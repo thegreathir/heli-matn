@@ -1,3 +1,5 @@
 {
-  "image": "mcr.microsoft.com/devcontainers/base:ubuntu"
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+  "appPort": ["8000:8000"],
+  "postCreateCommand": "sudo apt-get update && sudo apt-get install -y python3 python3-venv"
 }
