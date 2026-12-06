@@ -59,7 +59,8 @@ button {
   cursor: pointer;
   touch-action: manipulation;
 }
-button:disabled { opacity: .48; cursor: default; }
+button:disabled { cursor: default; }
+button:disabled:not(.keep-color) { opacity: .48; }
 :focus-visible { outline: 3px solid #648c73; outline-offset: 2px; }
 .primary { background: var(--green); border-color: var(--green); color: #fff; }
 .work {
@@ -81,12 +82,12 @@ button:disabled { opacity: .48; cursor: default; }
   margin: clamp(2px, 1vh, 10px) 0;
   color: #1f3829;
   text-align: center;
-  font-family: "Geeza Pro", Tahoma, Arial, sans-serif;
   font-size: clamp(1.5rem, 6vw, 3.075rem);
   font-weight: 600;
   line-height: 1.35;
   overflow-wrap: anywhere;
 }
+:lang(fa) { font-family: Vazirmatn, "Geeza Pro", Tahoma, Arial, sans-serif; }
 .writing-stage {
   display: grid;
   grid-template-rows: minmax(0, 1fr) auto minmax(0, 3fr);

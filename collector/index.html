@@ -5,6 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#f5f3ed">
   <title>Persian handwriting collector</title>
+  <link rel="preload" href="https://fonts.gstatic.com/s/vazirmatn/v16/Dxxo8j6PP2D_kU2muijlGMWWMmk.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400..700&amp;display=swap">
   <link rel="stylesheet" href="/app.css">
   <script defer src="/app.js"></script>
 </head>
@@ -39,7 +41,7 @@
         <section id="submission" aria-label="Collection submission">
           <button id="submit" type="button">Submit collection</button>
           <div class="upload-feedback">
-            <p id="upload-status" aria-live="polite">Accept every word to enable submission.</p>
+            <p id="upload-status" aria-live="polite"></p>
             <progress id="upload-progress" aria-label="Upload progress" value="0" max="1" hidden></progress>
           </div>
         </section>

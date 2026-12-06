@@ -10,6 +10,8 @@ const imagePrefix = "data:image/png;base64,";
 let dataset, db, cursor = 0, submission, activeStroke;
 let acceptedCount = 0, busy = false, uploading = false;
 let queuedDraft, savingDrafts = false, controlsScheduled = false, lastPenEnd = -Infinity;
+const fingersDown = new Set();
+let undoTap;
 
 for (const type of ["selectstart", "contextmenu"]) {
   document.addEventListener(type, event => event.preventDefault());
@@ -85,16 +87,21 @@ function controls() {
   const record = currentRecord();
   const locked = !!submission;
   const editingBlocked = editingInProgress();
-  ui["open-list"].disabled = editingBlocked;
-  ui.previous.disabled = editingBlocked || cursor === 0;
-  ui.retry.disabled = locked || editingBlocked || !visibleStrokes().length;
+  const keepButtonColor = !busy && !uploading && editingBlocked;
+  function setUnavailable(button, unavailable = false) {
+    button.disabled = unavailable || editingBlocked;
+    button.classList.toggle("keep-color", keepButtonColor && !unavailable);
+  }
+  setUnavailable(ui["open-list"]);
+  setUnavailable(ui.previous, cursor === 0);
+  setUnavailable(ui.retry, locked || !visibleStrokes().length);
   ui.cancel.hidden = locked || record.draft === undefined;
-  ui.cancel.disabled = locked || editingBlocked;
-  ui.save.disabled = editingBlocked || (locked ? cursor === dataset.prompts.length - 1
+  setUnavailable(ui.cancel, locked);
+  setUnavailable(ui.save, locked ? cursor === dataset.prompts.length - 1
     : !visibleStrokes().length || (!record.draft && cursor === dataset.prompts.length - 1));
   ui.save.textContent = locked ? "Next" : "Save & Next";
-  ui.submit.disabled = editingBlocked || acceptedCount !== dataset.prompts.length
-    || !!submission?.completedAt || storageFailures.size > 0;
+  setUnavailable(ui.submit, acceptedCount !== dataset.prompts.length
+    || !!submission?.completedAt || storageFailures.size > 0);
   ui.submit.textContent = submission?.completedAt ? "Collection submitted"
     : submission ? "Resume submission" : "Submit collection";
   ui.position.textContent = `Word ${cursor + 1} of ${dataset.prompts.length}`;
@@ -156,7 +163,7 @@ function showWord() {
   } else if (submission) {
     say(submission.completedAt ? "Accepted handwriting" : "Accepted handwriting · submission pending");
   } else if (currentRecord().draft !== undefined) {
-    say(visibleStrokes().length ? "Draft saved on this iPad." : "Write a new version with Apple Pencil.");
+    say("");
   } else {
     say(isAccepted(currentRecord()) ? "Use Retry to write a replacement." : "Use Apple Pencil to write the word.");
   }
@@ -207,6 +214,7 @@ function startStroke(event, point = event) {
       || point.clientY < bounds.top || point.clientY >= bounds.bottom) return false;
   // The iPad has one Pencil. A fresh tip contact supersedes a stale contact.
   if (activeStroke) finishStroke(point.timeStamp);
+  undoTap = undefined;
   activeStroke = {
     pointerId: event.pointerId, startedAt: point.timeStamp, bounds, points: [],
   };
@@ -260,7 +268,11 @@ function finishStroke(endedAt) {
   const id = currentId();
   const record = { ...currentRecord(), id, draft: [...visibleStrokes(), activeStroke.points] };
   activeStroke = undefined;
-  records.set(id, record);
+  queueDraft(record);
+}
+
+function queueDraft(record) {
+  records.set(record.id, record);
   queuedDraft = record;
   if (!savingDrafts) {
     savingDrafts = true;
@@ -270,15 +282,14 @@ function finishStroke(endedAt) {
 
 async function saveDrafts() {
   controls();
-  say("Saving draft on this iPad…");
+  if (!storageFailures.has(currentId())) say("");
   while (queuedDraft) {
     const record = queuedDraft;
     queuedDraft = undefined;
     try {
       await persistWord(record);
       if (!queuedDraft) {
-        storageFailures.delete(record.id);
-        say("Draft saved on this iPad.");
+        if (storageFailures.delete(record.id)) say("");
       }
     } catch (error) {
       if (!queuedDraft) {
@@ -296,7 +307,55 @@ for (const type of ["pointerup", "pointercancel"]) {
 }
 window.addEventListener("blur", event => {
   if (activeStroke) finishStroke(event.timeStamp);
+  fingersDown.clear();
+  undoTap = undefined;
 });
+
+function canUndoStroke() {
+  return !ui.work.hidden && !busy && !uploading && !submission && !activeStroke
+    && !!currentRecord().draft?.length;
+}
+
+function tapMoved(event) {
+  const start = undoTap?.contacts.get(event.pointerId);
+  return start && Math.hypot(event.clientX - start.clientX, event.clientY - start.clientY) > 14;
+}
+
+window.addEventListener("pointerdown", event => {
+  if (event.pointerType !== "touch") return;
+  fingersDown.add(event.pointerId);
+  const point = { clientX: event.clientX, clientY: event.clientY };
+  if (event.target !== canvas || !canUndoStroke()) {
+    undoTap = undefined;
+  } else if (fingersDown.size === 1) {
+    undoTap = { id: currentId(), startedAt: event.timeStamp, contacts: new Map([[event.pointerId, point]]) };
+  } else if (fingersDown.size === 2 && undoTap?.contacts.size === 1 && event.timeStamp - undoTap.startedAt <= 120) {
+    undoTap.contacts.set(event.pointerId, point);
+  } else {
+    undoTap = undefined;
+  }
+}, { capture: true });
+
+window.addEventListener("pointermove", event => {
+  if (event.pointerType === "touch" && tapMoved(event)) undoTap = undefined;
+}, { capture: true });
+
+for (const type of ["pointerup", "pointercancel"]) {
+  window.addEventListener(type, event => {
+    if (event.pointerType !== "touch" || !fingersDown.delete(event.pointerId)) return;
+    if (event.type === "pointercancel" || tapMoved(event)) undoTap = undefined;
+    if (fingersDown.size) return;
+    const tap = undoTap;
+    undoTap = undefined;
+    if (tap?.contacts.size !== 2 || event.timeStamp - tap.startedAt > 300
+        || !canUndoStroke() || tap.id !== currentId()) return;
+    const record = currentRecord();
+    const draft = record.draft.slice(0, -1);
+    queueDraft({ ...record, draft });
+    ink.clearRect(0, 0, canvas.width, canvas.height);
+    paint(ink, draft);
+  }, { capture: true });
+}
 
 if (new URLSearchParams(location.search).get("penDebug") === "1") {
   const entries = [];

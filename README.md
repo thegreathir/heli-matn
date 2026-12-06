@@ -17,8 +17,8 @@ The server listens on port **8000**. Open `http://localhost:8000` to check it on
 ## Use Chrome on iPad
 
 1. Join the same Wi-Fi network as the host, hold the iPad in portrait, and open Chrome. In a regular Chrome tab, enter `http://<host-Wi-Fi-IP>:8000` such as `http://192.168.1.42:8000`. Use this same address and port each time so Chrome can find the drafts stored for that site.
-2. Write the displayed word with Apple Pencil, including its dots and other detached marks. The baseline is a visual guide. Use **Save & Next** to accept the image. Use **Previous** or **Word list** to review or jump to a prompt. **Unfinished only** shows prompts still missing an accepted image.
-3. Use **Retry** to start with a fresh writing area. **Cancel** restores the previous accepted image if there is one. **Save & Next** replaces it. Completed strokes are stored in Chrome on the iPad. Wait for **Draft saved on this iPad** before closing or refreshing. If Wi-Fi drops while the app is open, you can keep writing and accepting words.
+2. Write the displayed word with Apple Pencil, including its dots and other detached marks. Tap the sketch box with two fingers to undo the last draft stroke. The baseline is a visual guide. Use **Save & Next** to accept the image. Use **Previous** or **Word list** to review or jump to a prompt. **Unfinished only** shows prompts still missing an accepted image.
+3. Use **Retry** to start with a fresh writing area. **Cancel** restores the previous accepted image if there is one. **Save & Next** replaces it. Completed strokes are saved in Chrome on the iPad. If Wi-Fi drops while the app is open, you can keep writing and accepting words.
 4. After accepting all 1,100 words, tap **Submit collection**. The upload uses the accepted versions and locks editing while submission is pending. If Wi-Fi drops, reconnect and tap **Resume submission**. Wait until the app says the host saved and verified all 1,100 words. Chrome retains the local data after confirmation.
 
 ## Find, verify, and export the collection
@@ -35,7 +35,7 @@ Open `handwriting-export/manifest.json` for the dataset version, accepted sample
 ## Test on the physical iPad
 
 1. In portrait, draw a line and immediately lift and touch down again to add quick dots and short strokes. Try both with your palm lifted and with it resting on the canvas. Then try dragging a finger inside the canvas and tapping a navigation button. Check that every Pencil mark appears, finger drags leave no ink, and the navigation button works.
-2. Refresh after the draft-saved message and look for the body and detached dot. Save the word, go back, tap **Retry**, write a different mark, and tap **Cancel**. Check that the accepted handwriting returns. Retry again and save to test replacement.
+2. Refresh after a short pause and look for the body and detached dot. Save the word, go back, tap **Retry**, write a different mark, and tap **Cancel**. Check that the accepted handwriting returns. Retry again and save to test replacement.
 3. Turn off Wi-Fi while the page is open. Write and accept a word, reconnect, and refresh. Check that the accepted count and handwriting survived.
 4. At 1,099 accepted words, confirm submission is disabled and the unfinished filter shows one prompt. Accept it and submit. Interrupt Wi-Fi while the upload counter is climbing, reconnect, and resume. Wait for the host confirmation.
 5. Restart the server using the same data directory, then run `verify` and `export` above. Expect 1,100 records in the manifest, 1,100 PNGs, and 1,100 stroke JSON files. Open an image containing detached marks to check that its marks appear and the guide is absent.
