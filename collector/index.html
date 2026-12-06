@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f5f3ed">
+  <title>Persian handwriting collector</title>
+  <link rel="stylesheet" href="/app.css">
+  <script defer src="/app.js"></script>
+</head>
+<body>
+  <main>
+    <header class="top">
+      <div>
+        <h1>Persian handwriting collector</h1>
+        <p id="accepted-count" aria-live="polite">Loading prompts…</p>
+      </div>
+      <button id="open-list" type="button" disabled>Word list</button>
+      <progress id="collection-progress" aria-label="Accepted words" value="0" max="1"></progress>
+    </header>
+
+    <section id="work" class="work" hidden aria-label="Current word">
+      <div class="toolbar">
+        <div class="prompt">
+          <div class="prompt-meta">
+            <span id="position"></span>
+            <button id="open-pen-log" type="button" hidden>Pencil log</button>
+            <span id="word-state"></span>
+          </div>
+          <h2 id="word" lang="fa" dir="rtl"></h2>
+        </div>
+        <nav aria-label="Prompt navigation and editing">
+          <button id="previous" type="button">Previous</button>
+          <button id="retry" type="button">Retry</button>
+          <button id="cancel" type="button" hidden>Cancel</button>
+          <button id="save" class="primary" type="button">Save &amp; Next</button>
+        </nav>
+        <p id="notice" aria-live="polite">Use Apple Pencil to write the word.</p>
+        <section id="submission" aria-label="Collection submission">
+          <button id="submit" type="button">Submit collection</button>
+          <div class="upload-feedback">
+            <p id="upload-status" aria-live="polite">Accept every word to enable submission.</p>
+            <progress id="upload-progress" aria-label="Upload progress" value="0" max="1" hidden></progress>
+          </div>
+        </section>
+      </div>
+      <div class="writing-stage">
+        <div class="writing-area">
+          <canvas id="ink" aria-label="Apple Pencil writing area"></canvas>
+        </div>
+      </div>
+    </section>
+
+    <dialog id="word-list" aria-labelledby="list-title">
+      <header>
+        <h2 id="list-title">Word list</h2>
+        <form method="dialog"><button type="submit">Close</button></form>
+      </header>
+      <label class="filter"><input id="unfinished" type="checkbox"> Unfinished only</label>
+      <div id="rows" class="rows"></div>
+    </dialog>
+    <dialog id="pen-log" aria-labelledby="pen-log-title">
+      <header>
+        <h2 id="pen-log-title">Pencil events</h2>
+        <form method="dialog"><button type="submit">Close</button></form>
+      </header>
+      <pre id="pen-log-entries" tabindex="0"></pre>
+    </dialog>
+  </main>
+</body>
+</html>
