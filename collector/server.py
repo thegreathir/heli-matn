@@ -39,9 +39,10 @@ def digest(data):
 
 
 class RequestError(Exception):
-    def __init__(self, message, status=400):
+    def __init__(self, message, status=400, code=None):
         super().__init__(message)
         self.status = status
+        self.code = code
 
 
 class Collection:
@@ -85,14 +86,32 @@ class Collection:
                     image_sha256 TEXT NOT NULL,
                     strokes_sha256 TEXT NOT NULL
                 );
+                CREATE TABLE IF NOT EXISTS upload_attempts (
+                    token TEXT PRIMARY KEY,
+                    expected_ids TEXT NOT NULL,
+                    status TEXT NOT NULL CHECK (status IN ('pending', 'published', 'superseded'))
+                );
+                CREATE TABLE IF NOT EXISTS staged_samples (
+                    prompt_id INTEGER PRIMARY KEY,
+                    text TEXT NOT NULL,
+                    png BLOB NOT NULL,
+                    strokes BLOB NOT NULL,
+                    image_sha256 TEXT NOT NULL,
+                    strokes_sha256 TEXT NOT NULL
+                );
             """)
+            db.execute("BEGIN IMMEDIATE")
+            if not any(row["name"] == "expected_ids" for row in db.execute("PRAGMA table_info(submission)")):
+                db.execute("ALTER TABLE submission ADD COLUMN expected_ids TEXT")
 
-    def verified_samples(self, db, decode_images=False):
-        rows = {row["prompt_id"]: row for row in db.execute("SELECT * FROM samples")}
-        if rows.keys() != self.by_id.keys():
-            raise RequestError("The host needs exactly one sample for every prompt.", 409)
+    def verified_samples(self, rows, expected_ids, decode_images=False):
+        rows = {row["prompt_id"]: row for row in rows}
+        if rows.keys() != set(expected_ids) or not rows.keys() <= self.by_id.keys():
+            raise RequestError("The stored samples do not match the submitted prompt IDs.", 409)
         for prompt in self.prompts:
-            row = rows[prompt["id"]]
+            row = rows.get(prompt["id"])
+            if row is None:
+                continue
             if (row["text"] != prompt["text"] or digest(row["png"]) != row["image_sha256"]
                     or digest(row["strokes"]) != row["strokes_sha256"]):
                 raise RequestError(f"Stored sample {prompt['id']} failed verification.", 409)
@@ -110,38 +129,63 @@ class Collection:
         token = body.get("token")
         if not isinstance(token, str) or not re.fullmatch(r"[0-9a-f]{32}", token):
             raise RequestError("Invalid submission token.")
+        if action == "start":
+            ids = body.get("ids")
+            if (not isinstance(ids, list) or len(ids) > len(self.prompts)
+                    or any(type(prompt_id) is not int or prompt_id not in self.by_id for prompt_id in ids)
+                    or len(set(ids)) != len(ids)):
+                raise RequestError("Provide the unique prompt IDs in this submission. Reload the collector if needed.")
+            declared_ids = json.dumps(sorted(ids))
 
         with closing(self.connect()) as db, db:
             db.execute("BEGIN IMMEDIATE")
-            state = db.execute("SELECT * FROM submission").fetchone()
-            if state is None:
+            attempt = db.execute("SELECT * FROM upload_attempts WHERE token = ?", (token,)).fetchone()
+            if attempt is None:
                 if action != "start":
                     raise RequestError("Start the submission first.", 409)
-                db.execute("INSERT INTO submission VALUES (1, ?, ?, NULL)", (token, self.version))
-            elif state["token"] != token or state["dataset_version"] != self.version:
-                raise RequestError("This dataset already has a submission from a different browser session.", 409)
+                db.execute("UPDATE upload_attempts SET status = 'superseded' WHERE status = 'pending'")
+                db.execute("DELETE FROM staged_samples")
+                db.execute("INSERT INTO upload_attempts VALUES (?, ?, 'pending')", (token, declared_ids))
+                return {"received": [], "completedAt": None}
 
-            completed_at = state["completed_at"] if state else None
+            status = attempt["status"]
+            if status == "superseded":
+                raise RequestError("A newer upload replaced this attempt.", 409, "superseded")
+            expected_ids = json.loads(attempt["expected_ids"])
+            published = status == "published"
+            completed_at = self.completed_state(db)["completed_at"] if published else None
+
             if action == "start":
-                received = [row[0] for row in db.execute("SELECT prompt_id FROM samples")]
+                if declared_ids != attempt["expected_ids"]:
+                    raise RequestError("The prompt IDs differ from the original upload attempt.", 409)
+                received = expected_ids if published else [
+                    row[0] for row in db.execute("SELECT prompt_id FROM staged_samples ORDER BY prompt_id")
+                ]
                 return {"received": received, "completedAt": completed_at}
             if action == "sample":
-                if completed_at:
-                    raise RequestError("The host already completed this collection.", 409)
-                self.save_sample(db, body)
+                self.save_sample(db, body, expected_ids, published)
                 return {"saved": True}
 
-            count = sum(1 for _ in self.verified_samples(db))
-            if completed_at is None:
+            if not published:
+                for _ in self.verified_samples(db.execute("SELECT * FROM staged_samples"), expected_ids):
+                    pass
                 completed_at = datetime.now(timezone.utc).isoformat()
-                db.execute("UPDATE submission SET completed_at = ? WHERE singleton = 1", (completed_at,))
-            return {"count": count, "completedAt": completed_at}
+                db.execute("DELETE FROM samples")
+                db.execute("INSERT INTO samples SELECT * FROM staged_samples")
+                db.execute("DELETE FROM staged_samples")
+                db.execute("UPDATE upload_attempts SET status = 'superseded' WHERE status = 'published'")
+                db.execute("UPDATE upload_attempts SET status = 'published' WHERE token = ?", (token,))
+                db.execute("""
+                    INSERT OR REPLACE INTO submission
+                        (singleton, token, dataset_version, completed_at, expected_ids) VALUES (1, ?, ?, ?, ?)
+                """, (token, self.version, completed_at, attempt["expected_ids"]))
+            return {"count": len(expected_ids), "completedAt": completed_at}
 
-    def save_sample(self, db, body):
+    def save_sample(self, db, body, expected_ids, published):
         prompt_id = body.get("id")
-        prompt = self.by_id.get(prompt_id) if type(prompt_id) is int else None
+        prompt = self.by_id[prompt_id] if type(prompt_id) is int and prompt_id in expected_ids else None
         if prompt is None or prompt["text"] != body.get("text"):
-            raise RequestError("Sample ID and text must match a project prompt.")
+            raise RequestError("Sample ID and text must match a prompt in this submission.")
         try:
             png = base64.b64decode(body.get("png"), validate=True)
         except (TypeError, ValueError, binascii.Error) as error:
@@ -155,44 +199,48 @@ class Collection:
         }
         stroke_data = json_bytes(stroke_record)
         image_hash, strokes_hash = digest(png), digest(stroke_data)
-        existing = db.execute(
-            "SELECT image_sha256, strokes_sha256 FROM samples WHERE prompt_id = ?", (prompt_id,)
-        ).fetchone()
+        table = "samples" if published else "staged_samples"
+        existing = db.execute(f"SELECT image_sha256, strokes_sha256 FROM {table} WHERE prompt_id = ?",
+                              (prompt_id,)).fetchone()
         if existing:
-            if tuple(existing) == (image_hash, strokes_hash):
-                return
-            # Pre-baseline uploads can still retry the same sample during a rollout.
-            del stroke_record["baselineY"]
-            legacy_hash = digest(json_bytes(stroke_record))
-            if tuple(existing) != (image_hash, legacy_hash):
+            if tuple(existing) != (image_hash, strokes_hash):
                 raise RequestError(f"Sample {prompt_id} differs from the existing upload.", 409)
             return
-        db.execute("INSERT INTO samples VALUES (?, ?, ?, ?, ?, ?)",
+        if published:
+            raise RequestError(f"Published sample {prompt_id} is missing.", 409)
+        db.execute("INSERT INTO staged_samples VALUES (?, ?, ?, ?, ?, ?)",
                    (prompt_id, prompt["text"], png, stroke_data, image_hash, strokes_hash))
 
     def completed_state(self, db):
-        state = db.execute("SELECT dataset_version, completed_at FROM submission").fetchone()
+        state = db.execute("SELECT * FROM submission").fetchone()
         if not state or state["dataset_version"] != self.version or not state["completed_at"]:
             raise RequestError("There is no completed collection for this dataset.", 409)
         return state
 
+    def published_samples(self, db, state, decode_images=False):
+        # Older receipts represent full collections and predate the expected ID column.
+        expected_ids = (json.loads(state["expected_ids"])
+                        if "expected_ids" in state.keys() and state["expected_ids"] is not None else self.by_id)
+        return self.verified_samples(db.execute("SELECT * FROM samples"), expected_ids, decode_images)
+
     def verify(self):
         with closing(self.connect()) as db:
-            self.completed_state(db)
-            return sum(1 for _ in self.verified_samples(db, decode_images=True))
+            db.execute("BEGIN")
+            return sum(1 for _ in self.published_samples(db, self.completed_state(db), decode_images=True))
 
     def export(self, destination):
         destination = destination.resolve()
         if destination.exists():
             raise FileExistsError(f"Export destination already exists: {destination}")
         with closing(self.connect()) as db:
+            db.execute("BEGIN")
             state = self.completed_state(db)
             with tempfile.TemporaryDirectory(dir=destination.parent) as temporary:
                 output = Path(temporary) / "export"
                 (output / "images").mkdir(parents=True)
                 (output / "strokes").mkdir()
                 samples = []
-                for row in self.verified_samples(db):
+                for row in self.published_samples(db, state):
                     prompt_id = row["prompt_id"]
                     image_path = f"images/{prompt_id}.png"
                     strokes_path = f"strokes/{prompt_id}.json"
@@ -301,7 +349,10 @@ class Handler(BaseHTTPRequestHandler):
                 raise RequestError("Invalid JSON.") from error
             response = self.server.collection.submit(path.rsplit("/", 1)[1], body)
         except RequestError as error:
-            self.send_json({"error": str(error)}, error.status)
+            payload = {"error": str(error)}
+            if error.code:
+                payload["code"] = error.code
+            self.send_json(payload, error.status)
         except sqlite3.Error as error:
             self.log_error("%s", error)
             self.send_json({"error": "The host could not save the submission."}, 500)
@@ -331,7 +382,7 @@ def main():
         elif not collection.database.is_file():
             parser.error(f"No host database found at {collection.database}")
         elif args.command == "verify":
-            print(f"Verified {collection.verify()} complete samples in {collection.database}")
+            print(f"Verified {collection.verify()} submitted samples in {collection.database}")
         else:
             print(collection.export(args.destination))
     except KeyboardInterrupt:

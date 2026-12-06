@@ -5,11 +5,11 @@ const canvas = ui.ink;
 const ink = canvas.getContext("2d");
 const records = new Map();
 const storageFailures = new Set();
-const submittedImages = new Map();
 const imagePrefix = "data:image/png;base64,";
-let dataset, db, cursor = 0, submission, activeStroke;
+let dataset, db, cursor = 0, activeStroke;
+let generation, resetChannel, uploadRequest, localRefreshNeeded = false;
 let acceptedCount = 0, busy = false, uploading = false;
-let queuedDraft, savingDrafts = false, controlsScheduled = false, lastPenEnd = -Infinity;
+let queuedDraft, savingDrafts = false, lastPenEnd = -Infinity;
 const fingersDown = new Set();
 let undoTap;
 
@@ -42,70 +42,55 @@ function storage(mode, operation) {
 }
 
 const wordKey = id => `word:${id}`;
+const newToken = () => Array.from(crypto.getRandomValues(new Uint8Array(16)),
+  byte => byte.toString(16).padStart(2, "0")).join("");
 const currentId = () => dataset.prompts[cursor].id;
 const currentRecord = () => records.get(currentId()) || {};
 const visibleStrokes = () => {
   const record = currentRecord();
-  return (!submission ? record.draft : undefined) ?? record.accepted?.strokes ?? [];
+  return record.draft ?? record.accepted?.strokes ?? [];
 };
 const isAccepted = record => !!record?.accepted?.png?.startsWith(imagePrefix)
   && record.accepted.png.length > imagePrefix.length && record.accepted.strokes?.length > 0;
-const say = message => { ui.notice.textContent = message; };
-const uploadStatus = message => { ui["upload-status"].textContent = message; };
 
-async function readRecords(storeMode = "readonly", startToken) {
-  const result = await storage(storeMode, store => {
-    const all = store.getAll();
-    const marker = store.get("submission");
-    all.onsuccess = marker.onsuccess = () => {
-      if (!startToken || all.readyState !== "done" || marker.readyState !== "done") return;
-      const saved = new Map(all.result.filter(item => item?.id !== undefined)
-        .map(item => [item.id, item]));
-      if (!marker.result && dataset.prompts.every(prompt => isAccepted(saved.get(prompt.id)))) {
-        store.put(startToken, "submission");
-      }
+async function writeStorage(operation) {
+  let stale = false;
+  const result = await storage("readwrite", store => {
+    const request = store.get("generation");
+    let writeResult;
+    request.onsuccess = () => {
+      stale = request.result !== generation;
+      if (!stale) writeResult = operation(store);
     };
-    return () => ({ values: all.result, marker: marker.result });
+    return () => typeof writeResult === "function" ? writeResult() : writeResult?.result;
   });
+  if (stale) {
+    localRefreshNeeded = true;
+    throw Error("Local handwriting was cleared in another tab.");
+  }
   return result;
 }
 
 function persistWord(record) {
-  let locked = false;
-  return storage("readwrite", store => {
-    const request = store.get("submission");
-    request.onsuccess = () => {
-      locked = !!request.result;
-      if (!locked) store.put(record, wordKey(record.id));
-    };
-  }).then(() => {
-    if (locked) throw Error("Submission started in another tab. Reload this page.");
+  return writeStorage(store => {
+    store.put(record, wordKey(record.id));
+    store.delete("submission");
   });
 }
 
 function controls() {
-  const record = currentRecord();
-  const locked = !!submission;
-  const editingBlocked = editingInProgress();
-  const keepButtonColor = !busy && !uploading && editingBlocked;
-  function setUnavailable(button, unavailable = false) {
-    button.disabled = unavailable || editingBlocked;
-    button.classList.toggle("keep-color", keepButtonColor && !unavailable);
+  if (localRefreshNeeded && !ui.work.hidden && !editingInProgress()) {
+    localRefreshNeeded = false;
+    void run(refreshAfterClear)();
+    return;
   }
-  setUnavailable(ui["open-list"]);
-  setUnavailable(ui.previous, cursor === 0);
-  setUnavailable(ui.retry, locked || !visibleStrokes().length);
-  ui.cancel.hidden = locked || record.draft === undefined;
-  setUnavailable(ui.cancel, locked);
-  setUnavailable(ui.save, locked ? cursor === dataset.prompts.length - 1
-    : !visibleStrokes().length || (!record.draft && cursor === dataset.prompts.length - 1));
-  ui.save.textContent = locked ? "Next" : "Save & Next";
-  setUnavailable(ui.submit, acceptedCount !== dataset.prompts.length
-    || !!submission?.completedAt || storageFailures.size > 0);
-  ui.submit.textContent = submission?.completedAt ? "Collection submitted"
-    : submission ? "Resume submission" : "Submit collection";
+  const record = currentRecord();
+  ui.previous.disabled = cursor === 0;
+  ui.retry.disabled = !visibleStrokes().length;
+  ui.save.disabled = !visibleStrokes().length || (!record.draft && cursor === dataset.prompts.length - 1);
+  ui.submit.disabled = storageFailures.size > 0;
   ui.position.textContent = `Word ${cursor + 1} of ${dataset.prompts.length}`;
-  ui["word-state"].textContent = !locked && record.draft !== undefined ? "Draft"
+  ui["word-state"].textContent = record.draft !== undefined ? "Draft"
     : isAccepted(record) ? "Accepted" : "Unfinished";
   ui["accepted-count"].textContent = `${acceptedCount.toLocaleString()} / ${dataset.prompts.length.toLocaleString()} accepted`;
   ui["collection-progress"].value = acceptedCount;
@@ -113,15 +98,6 @@ function controls() {
 
 function editingInProgress() {
   return busy || uploading || !!activeStroke || savingDrafts;
-}
-
-function scheduleControls() {
-  if (controlsScheduled) return;
-  controlsScheduled = true;
-  requestAnimationFrame(() => {
-    controlsScheduled = false;
-    controls();
-  });
 }
 
 function paintSegment(context, from, to) {
@@ -158,15 +134,6 @@ function showWord() {
   ui.word.textContent = dataset.prompts[cursor].text;
   ink.clearRect(0, 0, canvas.width, canvas.height);
   paint(ink, visibleStrokes());
-  if (storageFailures.has(currentId())) {
-    say("Draft storage failed. Add a stroke to retry autosave or use Save & Next.");
-  } else if (submission) {
-    say(submission.completedAt ? "Accepted handwriting" : "Accepted handwriting · submission pending");
-  } else if (currentRecord().draft !== undefined) {
-    say("");
-  } else {
-    say(isAccepted(currentRecord()) ? "Use Retry to write a replacement." : "Use Apple Pencil to write the word.");
-  }
   controls();
 }
 
@@ -205,7 +172,7 @@ function tipIsDown(event) {
 }
 
 function startStroke(event, point = event) {
-  if (ui.work.hidden || busy || uploading || submission || ui["word-list"].open || ui["pen-log"].open) return false;
+  if (ui.work.hidden || busy || uploading || ui["word-list"].open || ui["pen-log"].open) return false;
   if (activeStroke && point.timeStamp < activeStroke.startedAt) return false;
   const record = currentRecord();
   if (isAccepted(record) && record.draft === undefined) return false;
@@ -218,7 +185,6 @@ function startStroke(event, point = event) {
   activeStroke = {
     pointerId: event.pointerId, startedAt: point.timeStamp, bounds, points: [],
   };
-  scheduleControls();
   return true;
 }
 
@@ -281,20 +247,16 @@ function queueDraft(record) {
 }
 
 async function saveDrafts() {
-  controls();
-  if (!storageFailures.has(currentId())) say("");
   while (queuedDraft) {
     const record = queuedDraft;
     queuedDraft = undefined;
     try {
       await persistWord(record);
-      if (!queuedDraft) {
-        if (storageFailures.delete(record.id)) say("");
-      }
-    } catch (error) {
-      if (!queuedDraft) {
+      if (!queuedDraft) storageFailures.delete(record.id);
+    } catch {
+      if (!queuedDraft && !localRefreshNeeded && !storageFailures.has(record.id)) {
         storageFailures.add(record.id);
-        say(error.message || "Couldn't save this draft on the iPad.");
+        window.alert("Couldn't save this draft in the browser. Add a stroke to retry autosave or use Save & Next.");
       }
     }
   }
@@ -312,7 +274,7 @@ window.addEventListener("blur", event => {
 });
 
 function canUndoStroke() {
-  return !ui.work.hidden && !busy && !uploading && !submission && !activeStroke
+  return !ui.work.hidden && !busy && !uploading && !activeStroke
     && !!currentRecord().draft?.length;
 }
 
@@ -375,6 +337,7 @@ if (new URLSearchParams(location.search).get("penDebug") === "1") {
   }
   ui["open-pen-log"].hidden = false;
   ui["open-pen-log"].onclick = () => {
+    if (editingInProgress()) return;
     ui["pen-log-entries"].textContent = entries.join("\n") || "No Pencil events recorded.";
     ui["pen-log"].showModal();
     ui["pen-log-entries"].scrollTop = ui["pen-log-entries"].scrollHeight;
@@ -382,7 +345,7 @@ if (new URLSearchParams(location.search).get("penDebug") === "1") {
 }
 
 async function navigate(index) {
-  await storage("readwrite", store => store.put(index, "cursor"));
+  await writeStorage(store => store.put(index, "cursor"));
   cursor = index;
   showWord();
 }
@@ -391,11 +354,10 @@ function run(action) {
   return async () => {
     if (editingInProgress()) return;
     busy = true;
-    controls();
     try {
       await action();
     } catch (error) {
-      say(error.message || "The iPad could not save this change.");
+      window.alert(error.message || "The browser could not save this change.");
     } finally {
       busy = false;
       controls();
@@ -411,17 +373,9 @@ ui.retry.onclick = run(async () => {
   storageFailures.delete(record.id);
   showWord();
 });
-ui.cancel.onclick = run(async () => {
-  const { accepted } = currentRecord();
-  const record = { id: currentId(), accepted };
-  await persistWord(record);
-  records.set(record.id, record);
-  storageFailures.delete(record.id);
-  showWord();
-});
 ui.save.onclick = run(async () => {
   const old = currentRecord();
-  if (!submission && old.draft !== undefined) {
+  if (old.draft !== undefined) {
     const record = { id: currentId(), accepted: { strokes: old.draft, png: makeImage(old.draft) } };
     await persistWord(record);
     if (!isAccepted(old)) acceptedCount++;
@@ -430,9 +384,6 @@ ui.save.onclick = run(async () => {
     showWord();
   }
   if (cursor + 1 < dataset.prompts.length) await navigate(cursor + 1);
-  if (acceptedCount === dataset.prompts.length && !submission) {
-    uploadStatus("All words accepted. Ready to submit.");
-  }
 });
 
 function populateList() {
@@ -469,18 +420,24 @@ ui["open-list"].onclick = () => {
 };
 ui.unfinished.onchange = populateList;
 
-async function request(action, payload = {}) {
+async function request(token, action, payload = {}) {
+  if (localRefreshNeeded) throw Error("Local handwriting was cleared in another tab.");
   const controller = new AbortController();
+  uploadRequest = controller;
   const timer = setTimeout(() => controller.abort(), 60000);
   try {
     const response = await fetch(`/api/upload/${action}`, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ version: dataset.version, token: submission.token, ...payload }),
+      body: JSON.stringify({ version: dataset.version, token, ...payload }),
       signal: controller.signal,
     });
     const result = await response.json();
-    if (!response.ok) throw Error(result.error || `Host responded HTTP ${response.status}.`);
+    if (!response.ok) {
+      const error = Error(result.error || `Host responded HTTP ${response.status}.`);
+      error.code = result.code;
+      throw error;
+    }
     return result;
   } catch (error) {
     if (error.name === "AbortError" || error instanceof TypeError) {
@@ -489,62 +446,132 @@ async function request(action, payload = {}) {
     throw error;
   } finally {
     clearTimeout(timer);
+    uploadRequest = undefined;
   }
 }
 
-function showUploadProgress(count) {
-  ui["upload-progress"].hidden = false;
-  ui["upload-progress"].value = count;
-  uploadStatus(`Uploaded ${count.toLocaleString()} / ${dataset.prompts.length.toLocaleString()}`);
+function prepareSnapshot(emptyConfirmed = false) {
+  return writeStorage(store => {
+    const all = store.getAll();
+    const status = store.get("submission");
+    let snapshot;
+    status.onsuccess = () => {
+      const saved = new Map(all.result.filter(item => item?.id !== undefined).map(item => [item.id, item]));
+      const samples = new Map();
+      for (const prompt of dataset.prompts) {
+        const record = saved.get(prompt.id);
+        if (record?.draft?.length) {
+          samples.set(prompt.id, { strokes: record.draft });
+        } else if (isAccepted(record)) {
+          samples.set(prompt.id, record.accepted);
+        }
+      }
+      if ((!samples.size && !emptyConfirmed) || (samples.size && emptyConfirmed)) return;
+      const pending = status.result;
+      const marker = pending?.count === samples.size && !pending.completedAt
+        ? pending : { token: newToken(), count: samples.size };
+      store.put(marker, "submission");
+      snapshot = { marker, samples };
+    };
+    return () => snapshot;
+  });
+}
+
+function updateUploadMarker(token, receipt) {
+  return writeStorage(store => {
+    const request = store.get("submission");
+    request.onsuccess = () => {
+      if (request.result?.token !== token) return;
+      if (receipt) store.put(receipt, "submission");
+      else store.delete("submission");
+    };
+  });
 }
 
 async function submit() {
   if (editingInProgress() || ui.submit.disabled) return;
   uploading = true;
-  controls();
+  let token;
   try {
-    const candidate = { token: Array.from(crypto.getRandomValues(new Uint8Array(16)),
-      byte => byte.toString(16).padStart(2, "0")).join("") };
-    const { values, marker } = await readRecords("readwrite", candidate);
-    submittedImages.clear();
-    for (const record of values) {
-      if (record?.id !== undefined && isAccepted(record)) submittedImages.set(record.id, record.accepted);
+    let snapshot = await prepareSnapshot();
+    if (!snapshot) {
+      if (!window.confirm("This browser has no handwriting for this dataset. Erase all words from the host collection?")) return;
+      snapshot = await prepareSnapshot(true);
+      if (!snapshot) throw Error("Local handwriting changed. Tap Submit again.");
     }
-    if (!dataset.prompts.every(prompt => submittedImages.has(prompt.id))) {
-      throw Error("The iPad needs an accepted image for every word. Reload to refresh progress.");
-    }
-    submission = marker || candidate;
-    showWord();
-    uploadStatus("Checking saved uploads on the host…");
-    const { received } = await request("start");
+    const { marker, samples } = snapshot;
+    token = marker.token;
+    const { received } = await request(token, "start", { ids: [...samples.keys()] });
     const receivedIds = new Set(received);
-    showUploadProgress(receivedIds.size);
-    for (const prompt of dataset.prompts) {
-      if (receivedIds.has(prompt.id)) continue;
-      const accepted = submittedImages.get(prompt.id);
-      await request("sample", { ...prompt, png: accepted.png.slice(imagePrefix.length), strokes: accepted.strokes });
-      receivedIds.add(prompt.id);
-      showUploadProgress(receivedIds.size);
+    for (const { id, text } of dataset.prompts) {
+      const sample = samples.get(id);
+      if (!sample || receivedIds.has(id)) continue;
+      const png = (sample.png ?? makeImage(sample.strokes)).slice(imagePrefix.length);
+      await request(token, "sample", { id, text, png, strokes: sample.strokes });
     }
-    uploadStatus("Verifying the complete collection on the host…");
-    const result = await request("finish");
-    if (result.count !== dataset.prompts.length || !result.completedAt) {
-      throw Error("The host did not confirm the complete collection.");
+    const result = await request(token, "finish");
+    if (result.count !== samples.size || !result.completedAt) {
+      throw Error("The host did not confirm the submitted collection.");
     }
-    const receipt = { ...submission, completedAt: result.completedAt };
-    await storage("readwrite", store => store.put(receipt, "submission"));
-    submission = receipt;
-    uploadStatus(`Host saved and verified all ${result.count.toLocaleString()} words.`);
-    showWord();
+    await updateUploadMarker(token, { ...marker, completedAt: result.completedAt });
+    const words = result.count === 1 ? "word" : "words";
+    window.alert(`Host saved and verified ${result.count.toLocaleString()} ${words}.`);
   } catch (error) {
-    uploadStatus(`${error.message} ${submission ? "Choose Resume submission to try again." : ""}`.trim());
+    if (error.code === "superseded") {
+      try {
+        await updateUploadMarker(token);
+        window.alert(`${error.message} Tap Submit to try again.`);
+      } catch (storageError) {
+        window.alert(storageError.message);
+      }
+    } else {
+      const retry = token && !localRefreshNeeded ? " Tap Submit to try again." : "";
+      const message = localRefreshNeeded ? "Local handwriting was cleared in another tab." : error.message;
+      window.alert(`${message}${retry}`);
+    }
   } finally {
-    submittedImages.clear();
     uploading = false;
     controls();
   }
 }
 ui.submit.onclick = submit;
+
+async function loadLocal() {
+  const state = await storage("readonly", store => {
+    const all = store.getAll();
+    const position = store.get("cursor");
+    const reset = store.get("generation");
+    return () => ({ values: all.result, position: position.result, generation: reset.result });
+  });
+  records.clear();
+  storageFailures.clear();
+  for (const record of state.values) {
+    if (record?.id !== undefined) records.set(record.id, record);
+  }
+  acceptedCount = dataset.prompts.filter(prompt => isAccepted(records.get(prompt.id))).length;
+  cursor = Number.isInteger(state.position) && dataset.prompts[state.position] ? state.position : 0;
+  generation = state.generation;
+  showWord();
+}
+
+async function refreshAfterClear() {
+  ui["word-list"].close();
+  ui.unfinished.checked = false;
+  undoTap = undefined;
+  fingersDown.clear();
+  await loadLocal();
+}
+
+ui["clear-all"].onclick = run(async () => {
+  if (!window.confirm("Clear all handwriting, drafts, and progress for this dataset in this browser?")) return;
+  await writeStorage(store => {
+    store.clear();
+    store.put(newToken(), "generation");
+  });
+  resetChannel?.postMessage("clear");
+  await refreshAfterClear();
+  window.alert("Local handwriting cleared.");
+});
 
 async function load() {
   const response = await fetch("/api/dataset");
@@ -556,27 +583,23 @@ async function load() {
   writingArea.style.setProperty("--canvas-ratio", dataset.width / dataset.height);
   writingArea.style.setProperty("--baseline-position", `${dataset.baselineY / dataset.height * 100}%`);
   db = await openStorage(dataset.version);
-  const { values, marker } = await readRecords();
-  for (const record of values) {
-    if (record?.id !== undefined) records.set(record.id, record);
+  if (typeof BroadcastChannel === "function") {
+    resetChannel = new BroadcastChannel(db.name);
+    resetChannel.onmessage = event => {
+      if (event.data !== "clear") return;
+      localRefreshNeeded = true;
+      uploadRequest?.abort();
+      if (!ui.work.hidden) controls();
+    };
   }
-  acceptedCount = dataset.prompts.filter(prompt => isAccepted(records.get(prompt.id))).length;
-  const savedCursor = await storage("readonly", store => store.get("cursor"));
-  if (Number.isInteger(savedCursor) && dataset.prompts[savedCursor]) cursor = savedCursor;
-  submission = marker;
-  ui["collection-progress"].max = ui["upload-progress"].max = dataset.prompts.length;
-  if (submission?.completedAt) {
-    showUploadProgress(dataset.prompts.length);
-    uploadStatus(`Host saved and verified all ${dataset.prompts.length.toLocaleString()} words.`);
-  } else if (submission) {
-    uploadStatus("Submission pending. Choose Resume submission to continue.");
-  } else if (acceptedCount === dataset.prompts.length) {
-    uploadStatus("All words accepted. Ready to submit.");
-  }
-  showWord();
+  ui["collection-progress"].max = dataset.prompts.length;
+  await loadLocal();
   ui.work.hidden = false;
+  ui["open-list"].disabled = false;
+  controls();
 }
 
 load().catch(error => {
-  ui["accepted-count"].textContent = `${error.message || "Unable to open iPad storage."} Check the host and reload.`;
+  ui["accepted-count"].textContent = "";
+  window.alert(`${error.message || "Unable to open browser storage."} Check the host and reload.`);
 });
