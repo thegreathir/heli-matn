@@ -9,7 +9,8 @@ import os
 import shutil
 import sqlite3
 import sys
-from contextlib import closing
+import unicodedata
+from contextlib import closing, nullcontext
 from pathlib import Path
 from tempfile import TemporaryDirectory
 
@@ -17,9 +18,16 @@ from dotenv import dotenv_values
 from openai import APIConnectionError, APIStatusError, OpenAI
 from PIL import Image, ImageChops
 
-MODEL = "gpt-6.2-sol"
+DEFAULT_MODEL = "gpt-6.2-astra"
 INSTRUCTIONS = "Transcribe the Persian handwriting. Return only the text."
 IMAGE_FORMATS = ("PNG", "JPEG", "WEBP", "GIF")
+PERSIAN_CHARACTERS = str.maketrans(
+    "يك٠١٢٣٤٥٦٧٨٩۰۱۲۳۴۵۶۷۸۹", "یک01234567890123456789",
+)
+IGNORED_CHARACTERS = (
+    "\u200c\u0640"  # Zero-width non-joiner and tatweel.
+    "\u064b\u064c\u064d\u064e\u064f\u0650\u0651\u0652\u0670"  # Arabic vowel marks.
+)
 
 
 def create_client():
@@ -33,58 +41,89 @@ def create_client():
     return OpenAI(api_key=api_key, timeout=60)
 
 
-def prepare_image(data):
+def prepare_image(data: bytes) -> bytes:
     with Image.open(io.BytesIO(data), formats=IMAGE_FORMATS) as source:
         if getattr(source, "is_animated", False):
             raise ValueError("Use a single-frame image.")
-        media_type = Image.MIME[source.format]
         rgba = source.convert("RGBA")
 
     white = Image.new("RGBA", rgba.size, "white")
     image = Image.alpha_composite(white, rgba).convert("RGB")
     contrast = ImageChops.difference(image, white.convert("RGB")).convert("L")
     bounds = contrast.point(lambda value: 255 if value > 45 else 0).getbbox()
-    if bounds is None:
-        return data, media_type
-
-    left, top, right, bottom = bounds
-    padding = 20
-    frame = (
-        max(0, left - padding), max(0, top - padding),
-        min(image.width, right + padding), min(image.height, bottom + padding),
-    )
-    if frame == (0, 0, image.width, image.height):
-        return data, media_type
-
-    image = image.crop(frame)
-    if max(image.size) <= 768:
-        image = image.resize((image.width * 2, image.height * 2), Image.Resampling.LANCZOS)
+    if bounds is not None:
+        left, top, right, bottom = bounds
+        padding = 20
+        frame = (
+            max(0, left - padding), max(0, top - padding),
+            min(image.width, right + padding), min(image.height, bottom + padding),
+        )
+        if frame != (0, 0, image.width, image.height):
+            image = image.crop(frame)
+            if max(image.size) <= 768:
+                image = image.resize((image.width * 2, image.height * 2), Image.Resampling.LANCZOS)
+    image.info.clear()
     output = io.BytesIO()
     image.save(output, format="PNG")
-    return output.getvalue(), "image/png"
+    return output.getvalue()
 
 
-def transcribe(client, image):
-    image, media_type = prepare_image(image)
-    encoded_image = base64.b64encode(image).decode("ascii")
-    response = client.responses.create(
-        model=MODEL,
-        instructions=INSTRUCTIONS,
-        input=[{
-            "role": "user",
-            "content": [{
-                "type": "input_image",
-                "image_url": f"data:{media_type};base64,{encoded_image}",
-                "detail": "high",
+def transcribe(
+    image: bytes, *, model: str = DEFAULT_MODEL, client: OpenAI | None = None,
+) -> str:
+    """Read Persian handwriting from an image and return the model's text."""
+    encoded_image = base64.b64encode(prepare_image(image)).decode("ascii")
+    client_context = nullcontext(client) if client is not None else create_client()
+    with client_context as api:
+        response = api.responses.create(
+            model=model,
+            instructions=INSTRUCTIONS,
+            input=[{
+                "role": "user",
+                "content": [{
+                    "type": "input_image",
+                    "image_url": f"data:image/png;base64,{encoded_image}",
+                    "detail": "high",
+                }],
             }],
-        }],
-        reasoning={"effort": "low"},
-        store=False,
-    )
-    text = response.output_text.strip()
-    if response.status != "completed" or not text:
+            reasoning={"effort": "low"},
+            store=False,
+        )
+    if response.status != "completed":
         raise ValueError("The model did not return a complete transcription.")
-    return text
+    return response.output_text.strip()
+
+
+def _normalize_text(text: str) -> str:
+    text = unicodedata.normalize("NFKC", text).translate(PERSIAN_CHARACTERS)
+    return "".join(
+        char for char in text if not char.isspace() and char not in IGNORED_CHARACTERS
+    )
+
+
+def _character_errors(expected: str, actual: str) -> tuple[int, int]:
+    reference = _normalize_text(expected)
+    prediction = _normalize_text(actual)
+    if not reference:
+        raise ValueError("The reference must contain at least one scored character.")
+
+    previous = list(range(len(reference) + 1))
+    for row, predicted_char in enumerate(prediction, start=1):
+        current = [row]
+        for column, reference_char in enumerate(reference, start=1):
+            current.append(min(
+                previous[column] + 1,
+                current[-1] + 1,
+                previous[column - 1] + (reference_char != predicted_char),
+            ))
+        previous = current
+    return previous[-1], len(reference)
+
+
+def character_error_rate(expected: str, actual: str) -> float:
+    """Return Persian-normalized edit distance divided by reference length."""
+    edits, length = _character_errors(expected, actual)
+    return edits / length
 
 
 def read_samples(database, ids):
@@ -110,17 +149,21 @@ def load_samples(database, ids):
         return read_samples(unpacked, ids)
 
 
-def benchmark(client, samples):
-    matches = 0
-    print("ID\tExpected\tOCR\tExact", flush=True)
+def benchmark(client, samples, *, model):
+    total_edits = 0
+    total_characters = 0
+    print("ID\tReference\tOCR\tEdits\tReference characters\tCER", flush=True)
     for prompt_id, expected, png in samples:
-        actual = transcribe(client, png)
-        match = actual == expected
-        matches += match
+        actual = transcribe(png, model=model, client=client)
+        edits, characters = _character_errors(expected, actual)
+        total_edits += edits
+        total_characters += characters
         expected_field = json.dumps(expected, ensure_ascii=False)
         actual_field = json.dumps(actual, ensure_ascii=False)
-        print(f"{prompt_id}\t{expected_field}\t{actual_field}\t{'yes' if match else 'no'}", flush=True)
-    print(f"Exact matches: {matches}/{len(samples)} ({matches / len(samples):.1%})")
+        print(f"{prompt_id}\t{expected_field}\t{actual_field}\t{edits}\t{characters}\t"
+              f"{edits / characters:.1%}", flush=True)
+    print(f"Corpus CER {total_edits / total_characters:.2%} "
+          f"({total_edits} edits / {total_characters} reference characters, {len(samples)} images)")
 
 
 def main():
@@ -128,20 +171,20 @@ def main():
     commands = parser.add_subparsers(dest="command", required=True)
     image_parser = commands.add_parser("image", help="transcribe an image file")
     image_parser.add_argument("path", type=Path)
+    image_parser.add_argument("--model", default=DEFAULT_MODEL)
     benchmark_parser = commands.add_parser("benchmark", help="score samples from a collection")
     benchmark_parser.add_argument("database", type=Path)
     benchmark_parser.add_argument("--ids", type=int, nargs="+", required=True)
+    benchmark_parser.add_argument("--model", default=DEFAULT_MODEL)
     args = parser.parse_args()
 
     try:
         if args.command == "image":
-            image = args.path.read_bytes()
-            with create_client() as client:
-                print(transcribe(client, image))
+            print(transcribe(args.path.read_bytes(), model=args.model))
         else:
             samples = load_samples(args.database, dict.fromkeys(args.ids))
             with create_client() as client:
-                benchmark(client, samples)
+                benchmark(client, samples, model=args.model)
     except APIStatusError as error:
         print(f"OCR request failed with HTTP {error.status_code} ({type(error).__name__}).", file=sys.stderr)
         return 1

@@ -1,6 +1,6 @@
 # Persian handwriting OCR
 
-The CLI sends one image per request to `gpt-6.2-sol` through the OpenAI Responses API. The fixed instruction is “Transcribe the Persian handwriting. Return only the text.” The CLI crops white margins and enlarges small crops before sending them. For benchmarks, the stored words are used locally for scoring. [OpenAI model documentation](https://developers.openai.com/api/docs/models/gpt-6.2-sol)
+The OCR function sends one image per request through the OpenAI Responses API. Its fixed instruction is “Transcribe the Persian handwriting. Return only the text.” It crops white margins, enlarges small crops, and encodes a fresh PNG from the pixels to remove image metadata. Benchmark reference words and the project vocabulary stay local. [OpenAI model catalog](https://developers.openai.com/api/docs/models)
 
 ## Setup
 
@@ -19,34 +19,52 @@ Set `OPENAI_API_KEY` in your environment or in the ignored `ocr/.env` file. The 
 .venv/bin/python ocr/ocr.py image path/to/handwriting.png
 ```
 
-Supported formats are PNG, JPEG, WebP, and non-animated GIF. The CLI prints the transcription to standard output.
+Supported formats are PNG, JPEG, WebP, and non-animated GIF. The CLI prints the transcription to standard output. Pass `--model` to select a different OpenAI model.
+
+From Python, pass the image bytes to `transcribe`. The scoring function runs locally and returns a fraction.
+
+```python
+from pathlib import Path
+
+from ocr.ocr import character_error_rate, transcribe
+
+text = transcribe(Path("handwriting.png").read_bytes())
+score = character_error_rate("کتاب", text)
+```
 
 ## Benchmark the committed collection
 
-```sh
-.venv/bin/python ocr/ocr.py benchmark handwriting-data/*/collection.sqlite3.gz \
-  --ids 1 3 7 9 13 14 100 250 500 750 1000 1100
+```bash
+ids=()
+for ((i = 0; i < 48; i++)); do
+  ids+=("$((1 + i * 1099 / 47))")
+done
+for model in gpt-6-luna gpt-6.1-terra gpt-6.2-sol gpt-6.2-astra; do
+  .venv/bin/python ocr/ocr.py benchmark handwriting-data/*/collection.sqlite3.gz \
+    --model "$model" --ids "${ids[@]}"
+done
 ```
 
-The benchmark accepts either the gzip archive or an unpacked SQLite database. It compares the model text to each stored word exactly after stripping surrounding whitespace. Unicode differences such as zero-width non-joiners count as mismatches.
+The benchmark accepts either the gzip archive or an unpacked SQLite database. Every model receives the same image detail, low reasoning effort, and fixed instruction. Output includes the raw transcription and its character error rate (CER) for each image.
 
-### Results for 12 samples
+Scoring applies Unicode NFKC normalization, folds Arabic yeh and kaf into their Persian forms, and treats Persian, Arabic, and ASCII digits alike. It ignores whitespace, zero-width non-joiners, tatweel, and common Arabic vowel marks. Punctuation and spelling differences count as edits. Corpus CER divides total character insertions, deletions, and substitutions by total normalized reference characters. Lower is better. An empty output counts as deleting the reference, and extra output can push CER above 100%.
 
-On 2026-12-08, SQLite's integrity check passed and the committed archive contained 1,100 samples. On the 12 IDs above, the CLI matched **3 of 12 (25.0%)** using the white-margin crop and high image detail. An initial run with the full PNGs and automatic image detail matched **0 of 12**. These scores describe this sample of the collection.
+### Results
 
-| ID | Stored word | Model output | Exact match |
-| ---: | --- | --- | :---: |
-| 1 | `کتاب` | `کتاب` | Yes |
-| 3 | `گل` | `گل` | Yes |
-| 7 | `آهنگ` | `به\nآهنگ` | No |
-| 9 | `توأم` | `- ۲رام` | No |
-| 13 | `لذت‌بخش` | `لذت بخش` | No |
-| 14 | `جزئی‌نگری` | `د سه خبری ندری` | No |
-| 100 | `نظر` | `ترا` | No |
-| 250 | `حفاظت` | `ضمانت` | No |
-| 500 | `موضع` | `موضع` | Yes |
-| 750 | `محفظه` | `۱۰۰عضه` | No |
-| 1000 | `بعث` | `شب` | No |
-| 1100 | `به‌هم‌ریختگی` | `به عمر گلی` | No |
+On 2026-12-08 all four models completed the same 48-image sample, spanning 243 normalized reference characters. The committed archive passed SQLite's integrity check and contained 1,100 samples. **`gpt-6.2-astra` is the default** based on the lowest corpus CER in this run.
 
-`\n` denotes a line break. For sample 13 the model used a space where the stored word uses a zero-width non-joiner.
+| OpenAI model | Character edits | Corpus CER |
+| --- | ---: | ---: |
+| `gpt-6.2-astra` | 51 | **20.99%** |
+| `gpt-6.2-sol` | 63 | 25.93% |
+| `gpt-6.1-terra` | 67 | 27.57% |
+| `gpt-6-luna` | 184 | 75.72% |
+
+| ID | Reference | Astra | Sol | Terra | Luna |
+| ---: | --- | --- | --- | --- | --- |
+| 24 | `هیچ‌کس` | `هیچکس` | `هیچکس` | `هیچ کس` | `هفت سال` |
+| 94 | `لازم` | `لازم` | `بزم` | `نرم` | `سنگ` |
+| 188 | `پی` | `پ` | `بی` | `پ` | `چ` |
+| 328 | `شخصاً` | `سمعها` | `سهمی` | `۵۰۲\nسهمها` | `۸.۳\nجمعا` |
+
+`\n` denotes a line break. On ID 24, Astra, Sol, and Terra scored zero edits because the spacing variants normalize to the same characters. Astra still missed letters on ID 188 and returned a different word on ID 328.
