@@ -2,3 +2,4 @@
 __pycache__/
 handwriting-data/
 handwriting-export/
+/ocr/.env
