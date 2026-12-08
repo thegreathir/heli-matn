@@ -53,7 +53,7 @@ class RequestTests(unittest.TestCase):
             samples = ocr.load_samples(database, [1])
 
         with redirect_stdout(io.StringIO()) as output:
-            ocr.benchmark(client, samples, model="gpt-6.1-terra")
+            ocr.benchmark(client, samples)
 
         client.responses.create.assert_called_once()
         request = client.responses.create.call_args.kwargs
@@ -61,7 +61,7 @@ class RequestTests(unittest.TestCase):
         content, = message["content"]
         self.assertEqual(content["type"], "input_image")
         self.assertEqual(content["detail"], "high")
-        self.assertEqual(request["model"], "gpt-6.1-terra")
+        self.assertEqual(request["model"], "gpt-6.2-astra")
         self.assertFalse(request["store"])
         self.assertEqual(request["instructions"], "Transcribe the Persian handwriting. Return only the text.")
         self.assertNotIn(reference, json.dumps(request))
@@ -83,7 +83,7 @@ class RequestTests(unittest.TestCase):
         Image.new("RGB", (24, 24), "black").save(data, format="PNG")
         png = data.getvalue()
         with redirect_stdout(io.StringIO()) as output:
-            ocr.benchmark(client, [(1, "ب", png), (2, "کتاب", png)], model="gpt-6.2-sol")
+            ocr.benchmark(client, [(1, "ب", png), (2, "کتاب", png)])
         self.assertIn("Corpus CER 20.00% (1 edits / 5 reference characters, 2 images)", output.getvalue())
 
 

@@ -18,7 +18,7 @@ from dotenv import dotenv_values
 from openai import APIConnectionError, APIStatusError, OpenAI
 from PIL import Image, ImageChops
 
-DEFAULT_MODEL = "gpt-6.2-astra"
+MODEL = "gpt-6.2-astra"
 INSTRUCTIONS = "Transcribe the Persian handwriting. Return only the text."
 IMAGE_FORMATS = ("PNG", "JPEG", "WEBP", "GIF")
 PERSIAN_CHARACTERS = str.maketrans(
@@ -68,15 +68,13 @@ def prepare_image(data: bytes) -> bytes:
     return output.getvalue()
 
 
-def transcribe(
-    image: bytes, *, model: str = DEFAULT_MODEL, client: OpenAI | None = None,
-) -> str:
+def transcribe(image: bytes, *, client: OpenAI | None = None) -> str:
     """Read Persian handwriting from an image and return the model's text."""
     encoded_image = base64.b64encode(prepare_image(image)).decode("ascii")
     client_context = nullcontext(client) if client is not None else create_client()
     with client_context as api:
         response = api.responses.create(
-            model=model,
+            model=MODEL,
             instructions=INSTRUCTIONS,
             input=[{
                 "role": "user",
@@ -149,12 +147,12 @@ def load_samples(database, ids):
         return read_samples(unpacked, ids)
 
 
-def benchmark(client, samples, *, model):
+def benchmark(client, samples):
     total_edits = 0
     total_characters = 0
     print("ID\tReference\tOCR\tEdits\tReference characters\tCER", flush=True)
     for prompt_id, expected, png in samples:
-        actual = transcribe(png, model=model, client=client)
+        actual = transcribe(png, client=client)
         edits, characters = _character_errors(expected, actual)
         total_edits += edits
         total_characters += characters
@@ -171,20 +169,18 @@ def main():
     commands = parser.add_subparsers(dest="command", required=True)
     image_parser = commands.add_parser("image", help="transcribe an image file")
     image_parser.add_argument("path", type=Path)
-    image_parser.add_argument("--model", default=DEFAULT_MODEL)
     benchmark_parser = commands.add_parser("benchmark", help="score samples from a collection")
     benchmark_parser.add_argument("database", type=Path)
     benchmark_parser.add_argument("--ids", type=int, nargs="+", required=True)
-    benchmark_parser.add_argument("--model", default=DEFAULT_MODEL)
     args = parser.parse_args()
 
     try:
         if args.command == "image":
-            print(transcribe(args.path.read_bytes(), model=args.model))
+            print(transcribe(args.path.read_bytes()))
         else:
             samples = load_samples(args.database, dict.fromkeys(args.ids))
             with create_client() as client:
-                benchmark(client, samples, model=args.model)
+                benchmark(client, samples)
     except APIStatusError as error:
         print(f"OCR request failed with HTTP {error.status_code} ({type(error).__name__}).", file=sys.stderr)
         return 1
