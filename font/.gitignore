@@ -1,0 +1,14 @@
+.venv/
+work/
+vendor/
+__pycache__/
+.pytest_cache/
+*.pyc
+*.pyo
+*.tmp
+*.egg-info/
+.DS_Store
+output/iterations/*/*.ttf
+output/iterations/*/*.woff2
+output/iterations/*/ocr_cache.json
+output/iterations/*/ocr_lines.json

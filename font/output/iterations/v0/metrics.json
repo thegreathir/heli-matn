@@ -1,0 +1,9 @@
+{
+ "description": "Vazirmatn Bold at matched alef height (reference)",
+ "holdout_similarity": {
+  "similarity": 0.3393048231285758,
+  "chamfer_px": 7.35811498473565,
+  "iou": 0.34662335771058267
+ },
+ "vazir_scale": 0.44380816034359344
+}

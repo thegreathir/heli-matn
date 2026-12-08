@@ -1,0 +1,12 @@
+<!doctype html><html lang="fa"><head><meta charset="utf-8"><title>Heli Matn Hand</title>
+<style>@font-face{font-family:'Heli Matn Hand';src:url('../HeliMatnHand.woff2') format('woff2'),url('../HeliMatnHand.ttf') format('truetype');}
+body{font-family:sans-serif;margin:2rem;background:#fafafa}
+textarea{width:100%;height:5rem;font-size:1.1rem;direction:rtl}
+#out{font-family:'Heli Matn Hand';direction:rtl;background:#fff;border:1px solid #ddd;padding:1.5rem;line-height:2.4;white-space:pre-wrap}
+input{width:20rem}</style></head><body>
+<h1>Heli Matn Hand</h1><p>Type Persian text (Latin, digits and punctuation fall back to Vazirmatn).</p>
+<textarea id="t">بنی‌آدم اعضای یک پیکرند که در آفرینش ز یک گوهرند
+سال ۱۴۰۳ — نسخه‌ی 2.5 روی iPad Pro</textarea>
+<p>Size <input type="range" id="s" min="16" max="120" value="48"></p><div id="out"></div>
+<script>const t=document.getElementById('t'),o=document.getElementById('out'),s=document.getElementById('s');
+function u(){o.textContent=t.value;o.style.fontSize=s.value+'px'}t.oninput=u;s.oninput=u;u();</script></body></html>
