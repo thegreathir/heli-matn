@@ -30,6 +30,8 @@ The server listens on port **8000**. Open `http://localhost:8000` to check it on
 
 ## Use Chrome on iPad
 
+For visual iPad mockups of the writing screen, Word list modal, and `v2` expression/sentence prompts, see [docs/ipad-collector-mockup.md](docs/ipad-collector-mockup.md).
+
 1. Join the same Wi-Fi network as the host, hold the iPad in portrait, and open Chrome. In a regular Chrome tab, enter `http://<host-Wi-Fi-IP>:8000` such as `http://192.168.1.42:8000`. Use this same address and port each time so Chrome can find the drafts stored for that site.
 2. Write the displayed word with Apple Pencil, including its dots and other detached marks. Tap the sketch box with two fingers to undo the last draft stroke. The baseline is a visual guide. Use **Save & Next** to accept the image. Use **Previous** or **Word list** to review or jump to a prompt. **Unfinished only** shows prompts still missing an accepted image.
 3. Use **Retry** to start with a fresh writing area. Any previous accepted handwriting stays saved until you accept its replacement with **Save & Next**. Completed strokes are saved in Chrome on the iPad. If Wi-Fi drops while the app is open, you can keep writing and accepting words.
