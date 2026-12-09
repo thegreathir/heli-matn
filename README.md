@@ -1,6 +1,11 @@
 # Persian handwriting collector
 
-The collector uses the 1,100 prompts in this repository. It checks the word list against the metadata and uses the metadata IDs in the original order. The dataset version is a SHA-256 fingerprint of the ordered ID and text pairs, including all Unicode marks and zero-width characters.
+The repository includes two Persian handwriting prompt databases side by side:
+
+- **`v1`** (`farsi_words_1000.json` + `farsi_words_metadata.json`): the original 1,100 single-word Persian prompts (`sha256-6ded9a4dc47de962b517b765ca792d47c77bd84336112a996be8e9ebf530a624`).
+- **`v2`** (`farsi_words_v2.json` + `farsi_words_v2_metadata.json`): 1,100 extended Persian prompts (strictly disjoint from `v1`) covering contextual letter forms, Persian numerals (`۰–۹`), Arabic/Persian punctuation (`، ؛ ؟ ٪ ٫ ٬`), tatweel/kashida (`ـ`), contextual character repetitions, multi-word expressions (e.g., `رفت و آمد`), and compact 3–5 word sentences.
+
+Each dataset's version is a SHA-256 fingerprint of its ordered `(id, text)` pairs, including all Unicode marks and zero-width characters. Collections are stored in separate SQLite databases and separate browser IndexedDB stores per fingerprint, so `v1` and `v2` never overwrite each other. For a plain-English overview of combined `v1` + `v2` letter, punctuation, numeral, and sentence coverage, see [docs/persian-prompt-coverage.md](docs/persian-prompt-coverage.md).
 
 ## Start the server
 
@@ -9,7 +14,16 @@ On the computer that will keep the collection, run these commands from the proje
 ```sh
 python3 -m venv .venv
 .venv/bin/python -m pip install -r collector/requirements.txt
-.venv/bin/python collector/server.py serve
+.venv/bin/python collector/server.py datasets
+.venv/bin/python collector/server.py --dataset v2 serve
+```
+
+Choose which prompt set the server serves with `--dataset` (`v1` by default, `v2`, or a path to any custom JSON prompt file):
+
+```sh
+.venv/bin/python collector/server.py --dataset v1 serve
+.venv/bin/python collector/server.py --dataset v2 serve
+.venv/bin/python collector/server.py --dataset path/to/custom_words.json serve
 ```
 
 The server listens on port **8000**. Open `http://localhost:8000` to check it on the host. If running in the local Docker devcontainer, rebuild it once to install Python and publish **TCP 8000 from container to host (8000:8000)**. The iPad connects to the physical computer's Wi-Fi address, so TCP 8000 must be reachable through the host firewall. A remote devcontainer or a localhost-only VS Code tunnel is insufficient for access from the iPad over Wi-Fi.
@@ -24,11 +38,11 @@ The server listens on port **8000**. Open `http://localhost:8000` to check it on
 
 ## Find, verify, and export the collection
 
-The server prints its database path at startup. The default is `handwriting-data/sha256-<dataset fingerprint>/collection.sqlite3` within the project. The database stores the word mapping, PNGs, stroke records, and completed submission receipt. Keep the project dataset used for the collection to verify and export it later. The optional `--data-dir PATH` flag goes before `serve`, `verify`, or `export`.
+The server prints its database path at startup. The default is `handwriting-data/sha256-<dataset fingerprint>/collection.sqlite3` within the project. The database stores the word mapping, PNGs, stroke records, and completed submission receipt. Keep the project dataset used for the collection to verify and export it later. The optional `--data-dir PATH` and `--dataset v1|v2|PATH` flags go before `serve`, `verify`, or `export` (`--dataset` defaults to `v1`).
 
 ```sh
-.venv/bin/python collector/server.py verify
-.venv/bin/python collector/server.py export handwriting-export
+.venv/bin/python collector/server.py --dataset v2 verify
+.venv/bin/python collector/server.py --dataset v2 export handwriting-export-v2
 ```
 
 `verify` and `export` use the last successful submission, even while a replacement is uploading. Open `handwriting-export/manifest.json` for the dataset version, submitted samples in prompt order, and relative links to `images/<id>.png` and `strokes/<id>.json`. Export requires a fresh destination. Images are 1,000 × 420 pixels with a white background and no guide line. Stroke coordinates share that image space with the origin at the top left. The manifest and newly collected stroke files include `baselineY`, the guide's vertical coordinate in that space. For older stroke files, use the baseline in the manifest. Each stroke is an ordered array of points. `t` is Unix time in milliseconds. Pressure, tilt in degrees, and pen angles in radians are included when reported by the browser.

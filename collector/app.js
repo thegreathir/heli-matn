@@ -131,7 +131,11 @@ function paint(context, strokes) {
 }
 
 function showWord() {
-  ui.word.textContent = dataset.prompts[cursor].text;
+  const text = dataset.prompts[cursor].text;
+  const visibleLength = text.replace(/\u200c/g, "").length;
+  ui.word.textContent = text;
+  ui.word.classList.toggle("prompt-medium", visibleLength > 12 && visibleLength <= 18);
+  ui.word.classList.toggle("prompt-long", visibleLength > 18);
   ink.clearRect(0, 0, canvas.width, canvas.height);
   paint(ink, visibleStrokes());
   controls();

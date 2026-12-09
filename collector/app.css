@@ -79,16 +79,20 @@ button:disabled { cursor: default; }
 }
 .prompt-meta { display: flex; justify-content: space-between; gap: 10px; }
 #word {
+  --word-line-height: 1.35;
+  height: calc(clamp(1.5rem, 6vw, 3.075rem) * var(--word-line-height));
   margin: clamp(2px, 1vh, 10px) 0;
   color: #1f3829;
   text-align: center;
   font-size: clamp(1.5rem, 6vw, 3.075rem);
   font-weight: 600;
-  line-height: 1.35;
+  line-height: calc(clamp(1.5rem, 6vw, 3.075rem) * var(--word-line-height));
   overflow-x: auto;
   scrollbar-width: none;
   white-space: nowrap;
 }
+#word.prompt-medium { font-size: clamp(1.25rem, 4.4vw, 2.2rem); }
+#word.prompt-long { font-size: clamp(1.05rem, 3.5vw, 1.85rem); }
 :lang(fa) { font-family: Vazirmatn, "Geeza Pro", Tahoma, Arial, sans-serif; }
 .writing-stage {
   display: grid;
@@ -146,7 +150,7 @@ nav button:focus-visible { outline-offset: -3px; }
   nav button { padding-inline: 4px; font-size: .875rem; }
 }
 @media (max-height: 560px) and (min-width: 620px) {
-  #word { line-height: 1.1; }
+  #word { --word-line-height: 1.1; }
 }
 dialog {
   width: min(calc(100% - 32px), 560px);

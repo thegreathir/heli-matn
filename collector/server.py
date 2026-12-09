@@ -28,6 +28,11 @@ STATIC = {
     "/app.css": ("app.css", "text/css; charset=utf-8"),
     "/app.js": ("app.js", "text/javascript; charset=utf-8"),
 }
+BUILTIN_DATASETS = {
+    "v1": (ROOT / "farsi_words_1000.json", ROOT / "farsi_words_metadata.json", 1100),
+    "v2": (ROOT / "farsi_words_v2.json", ROOT / "farsi_words_v2_metadata.json", None),
+}
+DEFAULT_DATASET = "v1"
 
 
 def json_bytes(value):
@@ -38,6 +43,51 @@ def digest(data):
     return hashlib.sha256(data).hexdigest()
 
 
+def load_prompts(dataset_spec):
+    """Load ordered (id, text) prompts from a built-in dataset name or custom JSON file."""
+    if dataset_spec in BUILTIN_DATASETS:
+        words_path, meta_path, expected_count = BUILTIN_DATASETS[dataset_spec]
+        metadata = json.loads(meta_path.read_bytes())
+        words = json.loads(words_path.read_bytes())
+        if not isinstance(metadata, list) or not isinstance(words, list):
+            raise ValueError(f"Dataset {dataset_spec!r} files must be JSON lists.")
+        prompts = [{"id": item["id"], "text": item["word"]} for item in metadata]
+        if ((expected_count is not None and len(words) != expected_count)
+                or not words
+                or [p["text"] for p in prompts] != words
+                or len({p["id"] for p in prompts}) != len(words)
+                or any(type(p["id"]) is not int or p["id"] < 1 or not isinstance(p["text"], str) or not p["text"]
+                       for p in prompts)):
+            raise ValueError(f"Dataset {dataset_spec!r} prompt files disagree or contain invalid entries.")
+        return prompts
+
+    path = Path(dataset_spec)
+    if not path.is_file():
+        known = ", ".join(sorted(BUILTIN_DATASETS))
+        raise ValueError(f"Unknown dataset {dataset_spec!r}. Use one of ({known}) or a JSON file path.")
+    raw = json.loads(path.read_bytes())
+    if isinstance(raw, dict) and isinstance(raw.get("prompts"), list):
+        raw = raw["prompts"]
+    if not isinstance(raw, list) or not raw:
+        raise ValueError(f"Custom dataset {path} must be a non-empty JSON list.")
+    if all(isinstance(item, str) for item in raw):
+        if any(not item for item in raw):
+            raise ValueError(f"Custom dataset {path} contains an empty prompt.")
+        return [{"id": idx, "text": text} for idx, text in enumerate(raw, start=1)]
+    if all(isinstance(item, dict) for item in raw):
+        prompts = []
+        for idx, item in enumerate(raw, start=1):
+            prompt_id = item.get("id", idx)
+            text = item.get("text", item.get("word"))
+            if type(prompt_id) is not int or prompt_id < 1 or not isinstance(text, str) or not text:
+                raise ValueError(f"Custom dataset {path} has an invalid entry at index {idx}.")
+            prompts.append({"id": prompt_id, "text": text})
+        if len({p["id"] for p in prompts}) != len(prompts):
+            raise ValueError(f"Custom dataset {path} contains duplicate prompt IDs.")
+        return prompts
+    raise ValueError(f"Custom dataset {path} must be a list of strings or prompt objects.")
+
+
 class RequestError(Exception):
     def __init__(self, message, status=400, code=None):
         super().__init__(message)
@@ -46,15 +96,9 @@ class RequestError(Exception):
 
 
 class Collection:
-    def __init__(self, data_dir):
-        metadata = json.loads((ROOT / "farsi_words_metadata.json").read_bytes())
-        words = json.loads((ROOT / "farsi_words_1000.json").read_bytes())
-        self.prompts = [{"id": item["id"], "text": item["word"]} for item in metadata]
+    def __init__(self, data_dir, dataset_spec=DEFAULT_DATASET):
+        self.prompts = load_prompts(dataset_spec)
         self.by_id = {prompt["id"]: prompt for prompt in self.prompts}
-        if (len(words) != 1100 or [p["text"] for p in self.prompts] != words
-                or len(self.by_id) != len(words)
-                or any(type(p["id"]) is not int or p["id"] < 1 for p in self.prompts)):
-            raise ValueError("The two project prompt files must describe the same 1,100 prompts in order.")
         self.version = "sha256-" + digest(json_bytes(self.prompts))
         self.dataset = {
             "version": self.version, "width": WIDTH, "height": HEIGHT,
@@ -363,7 +407,10 @@ class Handler(BaseHTTPRequestHandler):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--data-dir", type=Path, default=ROOT / "handwriting-data")
+    parser.add_argument("--dataset", default=DEFAULT_DATASET,
+                        help="Dataset name (v1, v2) or path to a JSON prompt file.")
     commands = parser.add_subparsers(dest="command", required=True)
+    commands.add_parser("datasets", help="List built-in prompt datasets and database paths.")
     serve = commands.add_parser("serve")
     serve.add_argument("--host", default="0.0.0.0")
     serve.add_argument("--port", type=int, default=8000)
@@ -371,12 +418,19 @@ def main():
     commands.add_parser("export").add_argument("destination", type=Path)
     args = parser.parse_args()
     try:
-        collection = Collection(args.data_dir)
+        if args.command == "datasets":
+            for key in BUILTIN_DATASETS:
+                c = Collection(args.data_dir, key)
+                status = "present" if c.database.is_file() else "not created"
+                print(f"{key}: {len(c.prompts)} prompts | {c.version} | db={c.database} ({status})")
+            return
+        collection = Collection(args.data_dir, args.dataset)
         if args.command == "serve":
             collection.initialize()
             with ThreadingHTTPServer((args.host, args.port), Handler) as server:
                 server.collection = collection
                 print(f"Collector listening at http://{args.host}:{server.server_port}", flush=True)
+                print(f"Dataset ({args.dataset}): {len(collection.prompts)} prompts ({collection.version})", flush=True)
                 print(f"Host database: {collection.database}", flush=True)
                 server.serve_forever()
         elif not collection.database.is_file():
