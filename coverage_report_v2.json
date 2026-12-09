@@ -1,0 +1,305 @@
+{
+  "dataset_version": "sha256-964e321dcbc0a1e5bdf90c483d855b3cb1697fa5c932ce3e08af3300e966565e",
+  "dataset_summary": {
+    "total_prompts": 1100,
+    "unique_prompts": 1100,
+    "overlap_with_v1": 0,
+    "category_counts": {
+      "warmup": 20,
+      "forms": 280,
+      "numerals": 180,
+      "punctuation": 165,
+      "tatweel": 90,
+      "repetitions": 185,
+      "expressions": 100,
+      "sentences": 80
+    },
+    "visible_length": {
+      "min": 1,
+      "max": 24,
+      "mean": 9.05
+    },
+    "word_count": {
+      "min": 1,
+      "max": 5,
+      "multi_word_prompts": 673
+    },
+    "estimated_width_p75_px": {
+      "min": 28.3,
+      "max": 699.3,
+      "budget_cap": 700.0
+    }
+  },
+  "extended_character_coverage": {
+    "۰": {
+      "code_point": "U+06F0",
+      "name": "EXTENDED ARABIC-INDIC DIGIT ZERO",
+      "occurrences": 116
+    },
+    "۱": {
+      "code_point": "U+06F1",
+      "name": "EXTENDED ARABIC-INDIC DIGIT ONE",
+      "occurrences": 63
+    },
+    "۲": {
+      "code_point": "U+06F2",
+      "name": "EXTENDED ARABIC-INDIC DIGIT TWO",
+      "occurrences": 69
+    },
+    "۳": {
+      "code_point": "U+06F3",
+      "name": "EXTENDED ARABIC-INDIC DIGIT THREE",
+      "occurrences": 53
+    },
+    "۴": {
+      "code_point": "U+06F4",
+      "name": "EXTENDED ARABIC-INDIC DIGIT FOUR",
+      "occurrences": 52
+    },
+    "۵": {
+      "code_point": "U+06F5",
+      "name": "EXTENDED ARABIC-INDIC DIGIT FIVE",
+      "occurrences": 84
+    },
+    "۶": {
+      "code_point": "U+06F6",
+      "name": "EXTENDED ARABIC-INDIC DIGIT SIX",
+      "occurrences": 43
+    },
+    "۷": {
+      "code_point": "U+06F7",
+      "name": "EXTENDED ARABIC-INDIC DIGIT SEVEN",
+      "occurrences": 47
+    },
+    "۸": {
+      "code_point": "U+06F8",
+      "name": "EXTENDED ARABIC-INDIC DIGIT EIGHT",
+      "occurrences": 53
+    },
+    "۹": {
+      "code_point": "U+06F9",
+      "name": "EXTENDED ARABIC-INDIC DIGIT NINE",
+      "occurrences": 54
+    },
+    "،": {
+      "code_point": "U+060C",
+      "name": "ARABIC COMMA",
+      "occurrences": 73
+    },
+    "؛": {
+      "code_point": "U+061B",
+      "name": "ARABIC SEMICOLON",
+      "occurrences": 46
+    },
+    "؟": {
+      "code_point": "U+061F",
+      "name": "ARABIC QUESTION MARK",
+      "occurrences": 60
+    },
+    "٪": {
+      "code_point": "U+066A",
+      "name": "ARABIC PERCENT SIGN",
+      "occurrences": 36
+    },
+    "٫": {
+      "code_point": "U+066B",
+      "name": "ARABIC DECIMAL SEPARATOR",
+      "occurrences": 44
+    },
+    "٬": {
+      "code_point": "U+066C",
+      "name": "ARABIC THOUSANDS SEPARATOR",
+      "occurrences": 45
+    },
+    "ـ": {
+      "code_point": "U+0640",
+      "name": "ARABIC TATWEEL",
+      "occurrences": 135
+    }
+  },
+  "contextual_form_coverage": {
+    "supplementary_forms": {
+      "ء.isol": 8,
+      "آ.fina": 13,
+      "آ.isol": 88,
+      "أ.fina": 14,
+      "أ.isol": 8,
+      "ؤ.fina": 11,
+      "ؤ.isol": 7,
+      "ئ.fina": 9,
+      "ئ.init": 11,
+      "ئ.isol": 8,
+      "ئ.medi": 9
+    },
+    "ligatures": {
+      "لآ.fina": 2,
+      "لآ.isol": 9,
+      "لأ.fina": 6,
+      "لأ.isol": 1,
+      "لا.fina": 34,
+      "لا.isol": 16,
+      "لاً.fina": 10,
+      "لاً.isol": 10
+    },
+    "standard_forms_total_covered": 114,
+    "standard_forms": {
+      "ا.fina": 532,
+      "ا.isol": 327,
+      "ب.fina": 29,
+      "ب.init": 217,
+      "ب.isol": 49,
+      "ب.medi": 82,
+      "ت.fina": 183,
+      "ت.init": 118,
+      "ت.isol": 18,
+      "ت.medi": 100,
+      "ث.fina": 12,
+      "ث.init": 20,
+      "ث.isol": 5,
+      "ث.medi": 9,
+      "ج.fina": 8,
+      "ج.init": 44,
+      "ج.isol": 9,
+      "ج.medi": 35,
+      "ح.fina": 21,
+      "ح.init": 53,
+      "ح.isol": 11,
+      "ح.medi": 17,
+      "خ.fina": 9,
+      "خ.init": 95,
+      "خ.isol": 11,
+      "خ.medi": 36,
+      "د.fina": 230,
+      "د.isol": 272,
+      "ذ.fina": 21,
+      "ذ.isol": 12,
+      "ر.fina": 325,
+      "ر.isol": 285,
+      "ز.fina": 46,
+      "ز.isol": 106,
+      "س.fina": 9,
+      "س.init": 217,
+      "س.isol": 16,
+      "س.medi": 61,
+      "ش.fina": 28,
+      "ش.init": 166,
+      "ش.isol": 30,
+      "ش.medi": 40,
+      "ص.fina": 6,
+      "ص.init": 48,
+      "ص.isol": 2,
+      "ص.medi": 16,
+      "ض.fina": 5,
+      "ض.init": 18,
+      "ض.isol": 6,
+      "ض.medi": 6,
+      "ط.fina": 12,
+      "ط.init": 31,
+      "ط.isol": 8,
+      "ط.medi": 23,
+      "ظ.fina": 11,
+      "ظ.init": 18,
+      "ظ.isol": 4,
+      "ظ.medi": 14,
+      "ع.fina": 15,
+      "ع.init": 44,
+      "ع.isol": 6,
+      "ع.medi": 28,
+      "غ.fina": 6,
+      "غ.init": 22,
+      "غ.isol": 21,
+      "غ.medi": 11,
+      "ف.fina": 13,
+      "ف.init": 59,
+      "ف.isol": 23,
+      "ف.medi": 47,
+      "ق.fina": 17,
+      "ق.init": 56,
+      "ق.isol": 14,
+      "ق.medi": 35,
+      "ل.fina": 36,
+      "ل.init": 78,
+      "ل.isol": 26,
+      "ل.medi": 124,
+      "م.fina": 49,
+      "م.init": 245,
+      "م.isol": 45,
+      "م.medi": 71,
+      "ن.fina": 66,
+      "ن.init": 142,
+      "ن.isol": 69,
+      "ن.medi": 94,
+      "ه.fina": 109,
+      "ه.init": 67,
+      "ه.isol": 84,
+      "ه.medi": 59,
+      "و.fina": 243,
+      "و.isol": 211,
+      "پ.fina": 4,
+      "پ.init": 71,
+      "پ.isol": 10,
+      "پ.medi": 8,
+      "چ.fina": 15,
+      "چ.init": 81,
+      "چ.isol": 4,
+      "چ.medi": 5,
+      "ژ.fina": 6,
+      "ژ.isol": 15,
+      "ک.fina": 27,
+      "ک.init": 140,
+      "ک.isol": 15,
+      "ک.medi": 28,
+      "گ.fina": 17,
+      "گ.init": 58,
+      "گ.isol": 13,
+      "گ.medi": 18,
+      "ی.fina": 105,
+      "ی.init": 134,
+      "ی.isol": 67,
+      "ی.medi": 207
+    }
+  },
+  "spacing_and_repetition_coverage": {
+    "pre_space_letters_covered": 32,
+    "missing_pre_space_letters": [],
+    "post_space_letters_covered": 32,
+    "missing_post_space_letters": [],
+    "adjacent_repetition_strict_letters": 26,
+    "adjacent_repetition_contextual_letters": 32,
+    "missing_contextual_repetition_letters": [],
+    "contextual_repetition_counts": {
+      "ا": 6,
+      "ب": 16,
+      "ت": 9,
+      "ث": 3,
+      "ج": 4,
+      "ح": 4,
+      "خ": 5,
+      "د": 11,
+      "ذ": 2,
+      "ر": 10,
+      "ز": 5,
+      "س": 6,
+      "ش": 11,
+      "ص": 4,
+      "ض": 4,
+      "ط": 4,
+      "ظ": 3,
+      "ع": 4,
+      "غ": 4,
+      "ف": 4,
+      "ق": 2,
+      "ل": 5,
+      "م": 11,
+      "ن": 5,
+      "ه": 6,
+      "و": 6,
+      "پ": 4,
+      "چ": 6,
+      "ژ": 2,
+      "ک": 5,
+      "گ": 5,
+      "ی": 20
+    }
+  }
+}

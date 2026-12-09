@@ -17,7 +17,10 @@
         <h1>Persian handwriting collector</h1>
         <p id="accepted-count" aria-live="polite">Loading prompts…</p>
       </div>
-      <button id="open-list" type="button" disabled>Word list</button>
+      <div class="header-actions">
+        <select id="dataset-select" aria-label="Dataset" hidden></select>
+        <button id="open-list" type="button" disabled>Word list</button>
+      </div>
       <progress id="collection-progress" aria-label="Accepted words" value="0" max="1"></progress>
     </header>
 
@@ -51,7 +54,11 @@
         <h2 id="list-title">Word list</h2>
         <form method="dialog"><button type="submit">Close</button></form>
       </header>
-      <label class="filter"><input id="unfinished" type="checkbox"> Unfinished only</label>
+      <div class="list-controls">
+        <select id="category-filter" aria-label="Category filter" hidden></select>
+        <input id="word-search" type="search" placeholder="Search prompts…" aria-label="Search prompts">
+        <label class="filter"><input id="unfinished" type="checkbox"> Unfinished only</label>
+      </div>
       <div id="rows" class="rows"></div>
     </dialog>
     <dialog id="pen-log" aria-labelledby="pen-log-title">

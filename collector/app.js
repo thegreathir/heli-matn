@@ -6,15 +6,20 @@ const ink = canvas.getContext("2d");
 const records = new Map();
 const storageFailures = new Set();
 const imagePrefix = "data:image/png;base64,";
-let dataset, db, cursor = 0, activeStroke;
-let generation, resetChannel, uploadRequest, localRefreshNeeded = false;
+const DATASET_PREF_KEY = "persian-handwriting-dataset-id";
+
+let datasetsInfo, dataset, db, cursor = 0, activeIndices = [], activeCategory = "";
+let activeStroke, generation, resetChannel, uploadRequest, localRefreshNeeded = false;
 let acceptedCount = 0, busy = false, uploading = false;
 let queuedDraft, savingDrafts = false, lastPenEnd = -Infinity;
 const fingersDown = new Set();
 let undoTap;
 
 for (const type of ["selectstart", "contextmenu"]) {
-  document.addEventListener(type, event => event.preventDefault());
+  document.addEventListener(type, event => {
+    if (event.target?.tagName === "INPUT") return;
+    event.preventDefault();
+  });
 }
 
 // iPadOS Scribble can swallow rapid Pencil contacts unless the drawing surface handles touchmove.
@@ -44,8 +49,13 @@ function storage(mode, operation) {
 const wordKey = id => `word:${id}`;
 const newToken = () => Array.from(crypto.getRandomValues(new Uint8Array(16)),
   byte => byte.toString(16).padStart(2, "0")).join("");
-const currentId = () => dataset.prompts[cursor].id;
+const currentPrompt = () => dataset.prompts[cursor];
+const currentId = () => currentPrompt().id;
 const currentRecord = () => records.get(currentId()) || {};
+const queuePosition = () => {
+  const pos = activeIndices.indexOf(cursor);
+  return pos >= 0 ? pos : 0;
+};
 const visibleStrokes = () => {
   const record = currentRecord();
   return record.draft ?? record.accepted?.strokes ?? [];
@@ -78,6 +88,20 @@ function persistWord(record) {
   });
 }
 
+function recomputeActiveIndices() {
+  if (!dataset) return;
+  const serverIds = Array.isArray(dataset.activeIds) ? new Set(dataset.activeIds) : null;
+  activeIndices = [];
+  dataset.prompts.forEach((prompt, index) => {
+    if (serverIds && !serverIds.has(prompt.id)) return;
+    if (activeCategory && prompt.category !== activeCategory) return;
+    activeIndices.push(index);
+  });
+  if (!activeIndices.length) {
+    activeIndices = dataset.prompts.map((_, i) => i);
+  }
+}
+
 function controls() {
   if (localRefreshNeeded && !ui.work.hidden && !editingInProgress()) {
     localRefreshNeeded = false;
@@ -85,11 +109,20 @@ function controls() {
     return;
   }
   const record = currentRecord();
-  ui.previous.disabled = cursor === 0;
+  const pos = queuePosition();
+  ui.previous.disabled = pos <= 0;
   ui.retry.disabled = !visibleStrokes().length;
-  ui.save.disabled = !visibleStrokes().length || (!record.draft && cursor === dataset.prompts.length - 1);
+  ui.save.disabled = !visibleStrokes().length || (!record.draft && pos >= activeIndices.length - 1);
   ui.submit.disabled = storageFailures.size > 0;
-  ui.position.textContent = `Word ${cursor + 1} of ${dataset.prompts.length}`;
+  ui["dataset-select"].disabled = editingInProgress();
+
+  const isFiltered = activeIndices.length < dataset.prompts.length;
+  if (isFiltered) {
+    const label = activeCategory ? ` (${activeCategory})` : " (subset)";
+    ui.position.textContent = `Word ${pos + 1} of ${activeIndices.length}${label} · #${currentId()}`;
+  } else {
+    ui.position.textContent = `Word ${cursor + 1} of ${dataset.prompts.length}`;
+  }
   ui["word-state"].textContent = record.draft !== undefined ? "Draft"
     : isAccepted(record) ? "Accepted" : "Unfinished";
   ui["accepted-count"].textContent = `${acceptedCount.toLocaleString()} / ${dataset.prompts.length.toLocaleString()} accepted`;
@@ -131,7 +164,11 @@ function paint(context, strokes) {
 }
 
 function showWord() {
-  ui.word.textContent = dataset.prompts[cursor].text;
+  const text = currentPrompt().text;
+  const visLen = text.replace(/\u200c/g, "").length;
+  ui.word.textContent = text;
+  ui.word.classList.toggle("prompt-medium", visLen > 12 && visLen <= 18);
+  ui.word.classList.toggle("prompt-long", visLen > 18);
   ink.clearRect(0, 0, canvas.width, canvas.height);
   paint(ink, visibleStrokes());
   controls();
@@ -365,7 +402,10 @@ function run(action) {
   };
 }
 
-ui.previous.onclick = run(() => navigate(cursor - 1));
+ui.previous.onclick = run(async () => {
+  const pos = queuePosition();
+  if (pos > 0) await navigate(activeIndices[pos - 1]);
+});
 ui.retry.onclick = run(async () => {
   const record = { ...currentRecord(), id: currentId(), draft: [] };
   await persistWord(record);
@@ -383,14 +423,18 @@ ui.save.onclick = run(async () => {
     storageFailures.delete(record.id);
     showWord();
   }
-  if (cursor + 1 < dataset.prompts.length) await navigate(cursor + 1);
+  const pos = queuePosition();
+  if (pos + 1 < activeIndices.length) await navigate(activeIndices[pos + 1]);
 });
 
 function populateList() {
+  const query = ui["word-search"].value.trim();
   const fragment = document.createDocumentFragment();
-  dataset.prompts.forEach((prompt, index) => {
+  for (const index of activeIndices) {
+    const prompt = dataset.prompts[index];
     const record = records.get(prompt.id);
-    if (ui.unfinished.checked && isAccepted(record)) return;
+    if (ui.unfinished.checked && isAccepted(record)) continue;
+    if (query && !prompt.text.includes(query) && !String(prompt.id).includes(query)) continue;
     const row = document.createElement("button");
     row.type = "button";
     if (cursor === index) row.setAttribute("aria-current", "true");
@@ -408,8 +452,10 @@ function populateList() {
       ui["word-list"].close();
     });
     fragment.append(row);
-  });
-  if (!fragment.childElementCount) fragment.append("All words are accepted.");
+  }
+  if (!fragment.childElementCount) {
+    fragment.append(query ? "No matching prompts." : "All words in this view are accepted.");
+  }
   ui.rows.replaceChildren(fragment);
 }
 ui["open-list"].onclick = () => {
@@ -419,6 +465,17 @@ ui["open-list"].onclick = () => {
   ui.rows.querySelector("[aria-current]")?.scrollIntoView({ block: "nearest" });
 };
 ui.unfinished.onchange = populateList;
+ui["word-search"].oninput = populateList;
+ui["category-filter"].onchange = run(async () => {
+  activeCategory = ui["category-filter"].value;
+  recomputeActiveIndices();
+  if (!activeIndices.includes(cursor)) {
+    await navigate(activeIndices[0]);
+  } else {
+    controls();
+  }
+  populateList();
+});
 
 async function request(token, action, payload = {}) {
   if (localRefreshNeeded) throw Error("Local handwriting was cleared in another tab.");
@@ -549,7 +606,8 @@ async function loadLocal() {
     if (record?.id !== undefined) records.set(record.id, record);
   }
   acceptedCount = dataset.prompts.filter(prompt => isAccepted(records.get(prompt.id))).length;
-  cursor = Number.isInteger(state.position) && dataset.prompts[state.position] ? state.position : 0;
+  const savedCursor = Number.isInteger(state.position) && dataset.prompts[state.position] ? state.position : activeIndices[0];
+  cursor = activeIndices.includes(savedCursor) ? savedCursor : activeIndices[0];
   generation = state.generation;
   showWord();
 }
@@ -557,6 +615,7 @@ async function loadLocal() {
 async function refreshAfterClear() {
   ui["word-list"].close();
   ui.unfinished.checked = false;
+  ui["word-search"].value = "";
   undoTap = undefined;
   fingersDown.clear();
   await loadLocal();
@@ -573,15 +632,56 @@ ui["clear-all"].onclick = run(async () => {
   window.alert("Local handwriting cleared.");
 });
 
-async function load() {
-  const response = await fetch("/api/dataset");
+function populateCategoryFilter() {
+  const cats = dataset.categories || [];
+  if (!cats.length || Array.isArray(dataset.activeIds)) {
+    ui["category-filter"].hidden = true;
+    ui["category-filter"].replaceChildren();
+    activeCategory = "";
+    return;
+  }
+  const options = [new Option(`All categories (${dataset.prompts.length})`, "")];
+  const counts = new Map();
+  for (const p of dataset.prompts) {
+    if (p.category) counts.set(p.category, (counts.get(p.category) || 0) + 1);
+  }
+  for (const cat of cats) {
+    options.push(new Option(`${cat} (${counts.get(cat) || 0})`, cat));
+  }
+  ui["category-filter"].replaceChildren(...options);
+  ui["category-filter"].value = "";
+  ui["category-filter"].hidden = false;
+  activeCategory = "";
+}
+
+async function loadDataset(datasetId) {
+  resetChannel?.close();
+  resetChannel = undefined;
+  db?.close();
+  db = undefined;
+  localRefreshNeeded = false;
+  ui["word-list"].close();
+  ui.unfinished.checked = false;
+  ui["word-search"].value = "";
+
+  const url = datasetId ? `/api/dataset?id=${encodeURIComponent(datasetId)}` : "/api/dataset";
+  const response = await fetch(url);
   if (!response.ok) throw Error("Couldn't load prompts from the host.");
   dataset = await response.json();
+  if (!datasetsInfo?.pinned && dataset.id) {
+    try { localStorage.setItem(DATASET_PREF_KEY, dataset.id); } catch {}
+  }
+  if (!ui["dataset-select"].hidden) {
+    ui["dataset-select"].value = dataset.id;
+  }
   canvas.width = dataset.width;
   canvas.height = dataset.height;
   const writingArea = canvas.parentElement;
   writingArea.style.setProperty("--canvas-ratio", dataset.width / dataset.height);
   writingArea.style.setProperty("--baseline-position", `${dataset.baselineY / dataset.height * 100}%`);
+  populateCategoryFilter();
+  recomputeActiveIndices();
+
   db = await openStorage(dataset.version);
   if (typeof BroadcastChannel === "function") {
     resetChannel = new BroadcastChannel(db.name);
@@ -597,6 +697,36 @@ async function load() {
   ui.work.hidden = false;
   ui["open-list"].disabled = false;
   controls();
+}
+
+ui["dataset-select"].onchange = run(async () => {
+  await loadDataset(ui["dataset-select"].value);
+});
+
+async function load() {
+  const response = await fetch("/api/datasets");
+  if (response.ok) {
+    datasetsInfo = await response.json();
+    const list = datasetsInfo.datasets || [];
+    if (list.length > 1) {
+      ui["dataset-select"].replaceChildren(
+        ...list.map(item => new Option(`${item.id}: ${item.count.toLocaleString()} prompts`, item.id))
+      );
+      ui["dataset-select"].hidden = false;
+    } else {
+      ui["dataset-select"].hidden = true;
+    }
+    const queryId = new URLSearchParams(location.search).get("dataset");
+    let savedId = null;
+    try { savedId = localStorage.getItem(DATASET_PREF_KEY); } catch {}
+    const validIds = new Set(list.map(item => item.id));
+    const initialId = (queryId && validIds.has(queryId)) ? queryId
+      : (!datasetsInfo.pinned && savedId && validIds.has(savedId)) ? savedId
+      : datasetsInfo.default;
+    await loadDataset(initialId);
+  } else {
+    await loadDataset(null);
+  }
 }
 
 load().catch(error => {
