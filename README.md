@@ -5,7 +5,7 @@ The repository includes two Persian handwriting prompt databases side by side:
 - **`v1`** (`farsi_words_1000.json` + `farsi_words_metadata.json`): the original 1,100 single-word Persian prompts (`sha256-6ded9a4dc47de962b517b765ca792d47c77bd84336112a996be8e9ebf530a624`).
 - **`v2`** (`farsi_words_v2.json` + `farsi_words_v2_metadata.json`): 1,100 extended Persian prompts (strictly disjoint from `v1`) covering contextual letter forms, Persian numerals (`۰–۹`), Arabic/Persian punctuation (`، ؛ ؟ ٪ ٫ ٬`), tatweel/kashida (`ـ`), contextual character repetitions, multi-word expressions (e.g., `رفت و آمد`), and compact 3–5 word sentences.
 
-Each dataset's version is a SHA-256 fingerprint of its ordered `(id, text)` pairs, including all Unicode marks and zero-width characters. Collections are stored in separate SQLite databases and separate browser IndexedDB stores per fingerprint, so `v1` and `v2` never overwrite each other.
+Each dataset's version is a SHA-256 fingerprint of its ordered `(id, text)` pairs, including all Unicode marks and zero-width characters. Collections are stored in separate SQLite databases and separate browser IndexedDB stores per fingerprint, so `v1` and `v2` never overwrite each other. For a plain-English overview of combined `v1` + `v2` letter, punctuation, numeral, and sentence coverage, see [docs/persian-prompt-coverage.md](docs/persian-prompt-coverage.md).
 
 ## Start the server
 
