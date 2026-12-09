@@ -13,7 +13,7 @@ from pathlib import Path
 import re
 import sqlite3
 import tempfile
-from urllib.parse import parse_qs, urlsplit
+from urllib.parse import urlsplit
 
 from PIL import Image, UnidentifiedImageError
 
@@ -28,27 +28,11 @@ STATIC = {
     "/app.css": ("app.css", "text/css; charset=utf-8"),
     "/app.js": ("app.js", "text/javascript; charset=utf-8"),
 }
-
 BUILTIN_DATASETS = {
-    "v1": {
-        "id": "v1",
-        "label": "v1 — Original Persian Words",
-        "description": "Original 1,100 single-word Persian prompt dataset.",
-        "words": ROOT / "farsi_words_1000.json",
-        "metadata": ROOT / "farsi_words_metadata.json",
-        "expected_count": 1100,
-    },
-    "v2": {
-        "id": "v2",
-        "label": "v2 — Extended Persian (Numerals, Punctuation, Expressions, Sentences)",
-        "description": "1,100 prompts disjoint from v1 covering Persian numerals, punctuation, tatweel, contextual repetitions, multi-word expressions, and short sentences.",
-        "words": ROOT / "farsi_words_v2.json",
-        "metadata": ROOT / "farsi_words_v2_metadata.json",
-        "expected_count": None,
-    },
+    "v1": (ROOT / "farsi_words_1000.json", ROOT / "farsi_words_metadata.json", 1100),
+    "v2": (ROOT / "farsi_words_v2.json", ROOT / "farsi_words_v2_metadata.json", None),
 }
-DEFAULT_SERVE_DATASET = "v2"
-DEFAULT_CLI_DATASET = "v1"
+DEFAULT_DATASET = "v1"
 
 
 def json_bytes(value):
@@ -59,105 +43,49 @@ def digest(data):
     return hashlib.sha256(data).hexdigest()
 
 
-def parse_id_spec(spec, valid_ids):
-    """Parse an ID range expression like '1-50,120,200-220' into sorted unique IDs."""
-    selected = set()
-    for part in (token.strip() for token in spec.split(",")):
-        if not part:
-            continue
-        if "-" in part:
-            pieces = part.split("-", 1)
-            try:
-                start, end = int(pieces[0]), int(pieces[1])
-            except ValueError as error:
-                raise ValueError(f"Invalid ID range: {part!r}") from error
-            if start < 1 or end < start:
-                raise ValueError(f"Invalid ID range: {part!r}")
-            for prompt_id in range(start, end + 1):
-                if prompt_id not in valid_ids:
-                    raise ValueError(f"Prompt ID {prompt_id} does not exist in this dataset.")
-                selected.add(prompt_id)
-        else:
-            try:
-                prompt_id = int(part)
-            except ValueError as error:
-                raise ValueError(f"Invalid prompt ID: {part!r}") from error
-            if prompt_id not in valid_ids:
-                raise ValueError(f"Prompt ID {prompt_id} does not exist in this dataset.")
-            selected.add(prompt_id)
-    if not selected:
-        raise ValueError("ID filter matched zero prompts.")
-    return sorted(selected)
-
-
-def load_prompt_source(dataset_spec):
-    """Load prompts and optional UI metadata from a built-in dataset ID or a custom JSON path."""
+def load_prompts(dataset_spec):
+    """Load ordered (id, text) prompts from a built-in dataset name or custom JSON file."""
     if dataset_spec in BUILTIN_DATASETS:
-        entry = BUILTIN_DATASETS[dataset_spec]
-        metadata = json.loads(entry["metadata"].read_bytes())
-        words = json.loads(entry["words"].read_bytes())
+        words_path, meta_path, expected_count = BUILTIN_DATASETS[dataset_spec]
+        metadata = json.loads(meta_path.read_bytes())
+        words = json.loads(words_path.read_bytes())
         if not isinstance(metadata, list) or not isinstance(words, list):
             raise ValueError(f"Dataset {dataset_spec!r} files must be JSON lists.")
         prompts = [{"id": item["id"], "text": item["word"]} for item in metadata]
-        expected = entry["expected_count"]
-        if ((expected is not None and len(words) != expected)
+        if ((expected_count is not None and len(words) != expected_count)
                 or not words
                 or [p["text"] for p in prompts] != words
                 or len({p["id"] for p in prompts}) != len(words)
                 or any(type(p["id"]) is not int or p["id"] < 1 or not isinstance(p["text"], str) or not p["text"]
                        for p in prompts)):
             raise ValueError(f"Dataset {dataset_spec!r} prompt files disagree or contain invalid entries.")
-        prompt_categories = {
-            item["id"]: item["category"]
-            for item in metadata
-            if isinstance(item.get("category"), str) and item["category"]
-        }
-        return {
-            "id": entry["id"],
-            "label": entry["label"],
-            "description": entry["description"],
-            "prompts": prompts,
-            "prompt_categories": prompt_categories,
-        }
+        return prompts
 
     path = Path(dataset_spec)
     if not path.is_file():
         known = ", ".join(sorted(BUILTIN_DATASETS))
-        raise ValueError(f"Unknown dataset {dataset_spec!r}. Use one of ({known}) or a path to a JSON file.")
+        raise ValueError(f"Unknown dataset {dataset_spec!r}. Use one of ({known}) or a JSON file path.")
     raw = json.loads(path.read_bytes())
     if isinstance(raw, dict) and isinstance(raw.get("prompts"), list):
         raw = raw["prompts"]
     if not isinstance(raw, list) or not raw:
         raise ValueError(f"Custom dataset {path} must be a non-empty JSON list.")
-
-    prompts = []
-    prompt_categories = {}
     if all(isinstance(item, str) for item in raw):
-        for idx, text in enumerate(raw, start=1):
-            if not text:
-                raise ValueError(f"Custom dataset {path} contains an empty prompt at index {idx}.")
-            prompts.append({"id": idx, "text": text})
-    elif all(isinstance(item, dict) for item in raw):
+        if any(not item for item in raw):
+            raise ValueError(f"Custom dataset {path} contains an empty prompt.")
+        return [{"id": idx, "text": text} for idx, text in enumerate(raw, start=1)]
+    if all(isinstance(item, dict) for item in raw):
+        prompts = []
         for idx, item in enumerate(raw, start=1):
             prompt_id = item.get("id", idx)
             text = item.get("text", item.get("word"))
             if type(prompt_id) is not int or prompt_id < 1 or not isinstance(text, str) or not text:
                 raise ValueError(f"Custom dataset {path} has an invalid entry at index {idx}.")
             prompts.append({"id": prompt_id, "text": text})
-            if isinstance(item.get("category"), str) and item["category"]:
-                prompt_categories[prompt_id] = item["category"]
         if len({p["id"] for p in prompts}) != len(prompts):
             raise ValueError(f"Custom dataset {path} contains duplicate prompt IDs.")
-    else:
-        raise ValueError(f"Custom dataset {path} must be a list of strings or prompt objects.")
-
-    return {
-        "id": f"custom:{path.stem}",
-        "label": path.name,
-        "description": f"Custom prompt list loaded from {path}",
-        "prompts": prompts,
-        "prompt_categories": prompt_categories,
-    }
+        return prompts
+    raise ValueError(f"Custom dataset {path} must be a list of strings or prompt objects.")
 
 
 class RequestError(Exception):
@@ -168,77 +96,15 @@ class RequestError(Exception):
 
 
 class Collection:
-    def __init__(self, data_dir, dataset_spec=DEFAULT_CLI_DATASET, *, active_category=None, active_ids=None):
-        loaded = load_prompt_source(dataset_spec)
-        self.dataset_id = loaded["id"]
-        self.label = loaded["label"]
-        self.description = loaded["description"]
-        self.prompts = loaded["prompts"]
-        self.prompt_categories = loaded["prompt_categories"]
+    def __init__(self, data_dir, dataset_spec=DEFAULT_DATASET):
+        self.prompts = load_prompts(dataset_spec)
         self.by_id = {prompt["id"]: prompt for prompt in self.prompts}
-
-        # Version hash is strictly over canonical (id, text) pairs so v1 stays byte-for-byte invariant.
         self.version = "sha256-" + digest(json_bytes(self.prompts))
-
-        # Preserve category order of first appearance
-        seen_cats = []
-        for p in self.prompts:
-            cat = self.prompt_categories.get(p["id"])
-            if cat and cat not in seen_cats:
-                seen_cats.append(cat)
-        self.categories = seen_cats
-
-        selected_ids = None
-        if active_category is not None:
-            if active_category not in self.categories:
-                avail = ", ".join(self.categories) if self.categories else "none"
-                raise ValueError(f"Unknown category {active_category!r} for dataset {self.dataset_id!r} (available: {avail}).")
-            selected_ids = [p["id"] for p in self.prompts if self.prompt_categories.get(p["id"]) == active_category]
-        if active_ids is not None:
-            parsed = parse_id_spec(active_ids, self.by_id.keys())
-            if selected_ids is not None:
-                parsed_set = set(parsed)
-                selected_ids = [pid for pid in selected_ids if pid in parsed_set]
-                if not selected_ids:
-                    raise ValueError("The combined --category and --ids filters matched zero prompts.")
-            else:
-                selected_ids = parsed
-        self.active_ids = selected_ids
-
-        ui_prompts = []
-        for p in self.prompts:
-            row = {"id": p["id"], "text": p["text"]}
-            cat = self.prompt_categories.get(p["id"])
-            if cat:
-                row["category"] = cat
-            ui_prompts.append(row)
-
         self.dataset = {
-            "id": self.dataset_id,
-            "label": self.label,
-            "description": self.description,
-            "version": self.version,
-            "width": WIDTH,
-            "height": HEIGHT,
-            "baselineY": BASELINE_Y,
-            "prompts": ui_prompts,
-            "categories": self.categories,
+            "version": self.version, "width": WIDTH, "height": HEIGHT,
+            "baselineY": BASELINE_Y, "prompts": self.prompts,
         }
-        if self.active_ids is not None:
-            self.dataset["activeIds"] = self.active_ids
         self.database = data_dir.resolve() / self.version / "collection.sqlite3"
-        self._initialized = False
-
-    def summary(self):
-        return {
-            "id": self.dataset_id,
-            "label": self.label,
-            "description": self.description,
-            "version": self.version,
-            "count": len(self.prompts),
-            "categories": self.categories,
-            "hasDatabase": self.database.is_file(),
-        }
 
     def connect(self):
         connection = sqlite3.connect(self.database, timeout=30)
@@ -246,8 +112,6 @@ class Collection:
         return connection
 
     def initialize(self):
-        if self._initialized and self.database.is_file():
-            return
         self.database.parent.mkdir(parents=True, exist_ok=True)
         with closing(self.connect()) as db, db:
             db.executescript("""
@@ -283,7 +147,6 @@ class Collection:
             db.execute("BEGIN IMMEDIATE")
             if not any(row["name"] == "expected_ids" for row in db.execute("PRAGMA table_info(submission)")):
                 db.execute("ALTER TABLE submission ADD COLUMN expected_ids TEXT")
-        self._initialized = True
 
     def verified_samples(self, rows, expected_ids, decode_images=False):
         rows = {row["prompt_id"]: row for row in rows}
@@ -307,7 +170,6 @@ class Collection:
     def submit(self, action, body):
         if not isinstance(body, dict) or body.get("version") != self.version:
             raise RequestError("The host is serving a different dataset version.", 409)
-        self.initialize()
         token = body.get("token")
         if not isinstance(token, str) or not re.fullmatch(r"[0-9a-f]{32}", token):
             raise RequestError("Invalid submission token.")
@@ -433,7 +295,7 @@ class Collection:
                         "imageSha256": row["image_sha256"], "strokesSha256": row["strokes_sha256"],
                     })
                 manifest = {
-                    "schemaVersion": 1, "datasetId": self.dataset_id, "datasetVersion": self.version,
+                    "schemaVersion": 1, "datasetVersion": self.version,
                     "completedAt": state["completed_at"], "count": len(samples),
                     "baselineY": BASELINE_Y, "samples": samples,
                 }
@@ -502,22 +364,9 @@ class Handler(BaseHTTPRequestHandler):
         self.send_bytes(json_bytes(payload), "application/json; charset=utf-8", status)
 
     def do_GET(self):
-        parsed = urlsplit(self.path)
-        path = parsed.path
-        if path == "/api/datasets":
-            self.send_json({
-                "default": self.server.default_dataset_id,
-                "pinned": self.server.pinned,
-                "datasets": [c.summary() for c in self.server.collections.values()],
-            })
-        elif path == "/api/dataset":
-            params = parse_qs(parsed.query)
-            dataset_id = params.get("id", [self.server.default_dataset_id])[0]
-            collection = self.server.collections.get(dataset_id)
-            if collection is None:
-                self.send_json({"error": f"Unknown dataset: {dataset_id}"}, 404)
-            else:
-                self.send_json(collection.dataset)
+        path = urlsplit(self.path).path
+        if path == "/api/dataset":
+            self.send_json(self.server.collection.dataset)
         elif path in STATIC:
             name, content_type = STATIC[path]
             self.send_bytes((HERE / name).read_bytes(), content_type)
@@ -542,11 +391,7 @@ class Handler(BaseHTTPRequestHandler):
                 body = json.loads(self.rfile.read(size))
             except (ValueError, UnicodeError, RecursionError) as error:
                 raise RequestError("Invalid JSON.") from error
-            version = body.get("version") if isinstance(body, dict) else None
-            collection = self.server.collections_by_version.get(version)
-            if collection is None:
-                raise RequestError("The host is serving a different dataset version.", 409)
-            response = collection.submit(path.rsplit("/", 1)[1], body)
+            response = self.server.collection.submit(path.rsplit("/", 1)[1], body)
         except RequestError as error:
             payload = {"error": str(error)}
             if error.code:
@@ -559,43 +404,16 @@ class Handler(BaseHTTPRequestHandler):
             self.send_json(response)
 
 
-def build_server(host, port, data_dir, *, dataset=None, category=None, ids=None):
-    if dataset is not None or category is not None or ids is not None:
-        target = dataset or DEFAULT_SERVE_DATASET
-        collection = Collection(data_dir, target, active_category=category, active_ids=ids)
-        collection.initialize()
-        collections = {collection.dataset_id: collection}
-        default_id = collection.dataset_id
-        pinned = True
-    else:
-        collections = {}
-        for key in BUILTIN_DATASETS:
-            c = Collection(data_dir, key)
-            collections[c.dataset_id] = c
-        default_id = DEFAULT_SERVE_DATASET
-        collections[default_id].initialize()
-        pinned = False
-
-    server = ThreadingHTTPServer((host, port), Handler)
-    server.collections = collections
-    server.collections_by_version = {c.version: c for c in collections.values()}
-    server.default_dataset_id = default_id
-    server.pinned = pinned
-    return server
-
-
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--data-dir", type=Path, default=ROOT / "handwriting-data")
-    parser.add_argument("--dataset", default=None,
-                        help="Dataset ID (v1, v2) or path to a custom prompts JSON file.")
+    parser.add_argument("--dataset", default=DEFAULT_DATASET,
+                        help="Dataset name (v1, v2) or path to a JSON prompt file.")
     commands = parser.add_subparsers(dest="command", required=True)
-    commands.add_parser("datasets", help="List built-in prompt datasets and host database paths.")
+    commands.add_parser("datasets", help="List built-in prompt datasets and database paths.")
     serve = commands.add_parser("serve")
     serve.add_argument("--host", default="0.0.0.0")
     serve.add_argument("--port", type=int, default=8000)
-    serve.add_argument("--category", default=None, help="Focus capture on a single prompt category.")
-    serve.add_argument("--ids", default=None, help="Focus capture on specific prompt IDs (e.g. 1-50,120).")
     commands.add_parser("verify")
     commands.add_parser("export").add_argument("destination", type=Path)
     args = parser.parse_args()
@@ -604,23 +422,18 @@ def main():
             for key in BUILTIN_DATASETS:
                 c = Collection(args.data_dir, key)
                 status = "present" if c.database.is_file() else "not created"
-                cats = f" categories=[{', '.join(c.categories)}]" if c.categories else ""
-                print(f"{c.dataset_id}: {len(c.prompts)} prompts | {c.version} | db={c.database} ({status}){cats}")
+                print(f"{key}: {len(c.prompts)} prompts | {c.version} | db={c.database} ({status})")
             return
-
+        collection = Collection(args.data_dir, args.dataset)
         if args.command == "serve":
-            with build_server(args.host, args.port, args.data_dir,
-                              dataset=args.dataset, category=args.category, ids=args.ids) as server:
+            collection.initialize()
+            with ThreadingHTTPServer((args.host, args.port), Handler) as server:
+                server.collection = collection
                 print(f"Collector listening at http://{args.host}:{server.server_port}", flush=True)
-                for c in server.collections.values():
-                    marker = " (default)" if c.dataset_id == server.default_dataset_id else ""
-                    subset = f" [active subset: {len(c.active_ids)} prompts]" if c.active_ids is not None else ""
-                    print(f"Dataset {c.dataset_id}{marker}: {len(c.prompts)} prompts{subset} -> {c.database}", flush=True)
+                print(f"Dataset ({args.dataset}): {len(collection.prompts)} prompts ({collection.version})", flush=True)
+                print(f"Host database: {collection.database}", flush=True)
                 server.serve_forever()
-            return
-
-        collection = Collection(args.data_dir, args.dataset or DEFAULT_CLI_DATASET)
-        if not collection.database.is_file():
+        elif not collection.database.is_file():
             parser.error(f"No host database found at {collection.database}")
         elif args.command == "verify":
             print(f"Verified {collection.verify()} submitted samples in {collection.database}")

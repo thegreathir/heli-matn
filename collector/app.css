@@ -35,11 +35,6 @@ main {
   gap: 6px 12px;
 }
 .top progress { grid-column: 1 / -1; }
-.header-actions {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-}
 h1, h2, p { margin: 0; }
 h1 { font-size: clamp(1.18rem, 4vw, 1.7rem); line-height: 1.24; }
 #accepted-count { margin-top: 5px; }
@@ -52,7 +47,7 @@ progress {
   color: var(--muted);
   font-size: .94rem;
 }
-button, select {
+button {
   min-height: 46px;
   padding: 8px 15px;
   border: 1px solid var(--border);
@@ -64,23 +59,7 @@ button, select {
   cursor: pointer;
   touch-action: manipulation;
 }
-select {
-  max-width: 240px;
-  padding-inline: 10px;
-  font-weight: 600;
-}
-input[type="search"] {
-  min-height: 44px;
-  padding: 6px 12px;
-  border: 1px solid var(--border);
-  border-radius: 10px;
-  background: var(--paper);
-  color: inherit;
-  font: inherit;
-  -webkit-user-select: text;
-  user-select: text;
-}
-button:disabled, select:disabled { cursor: default; opacity: .65; }
+button:disabled { cursor: default; }
 :focus-visible { outline: 3px solid #648c73; outline-offset: 2px; }
 .primary { background: var(--green); border-color: var(--green); color: #fff; }
 .work {
@@ -100,24 +79,20 @@ button:disabled, select:disabled { cursor: default; opacity: .65; }
 }
 .prompt-meta { display: flex; justify-content: space-between; gap: 10px; }
 #word {
+  --word-line-height: 1.35;
+  height: calc(clamp(1.5rem, 6vw, 3.075rem) * var(--word-line-height));
   margin: clamp(2px, 1vh, 10px) 0;
   color: #1f3829;
   text-align: center;
   font-size: clamp(1.5rem, 6vw, 3.075rem);
   font-weight: 600;
-  line-height: 1.35;
-  white-space: normal;
-  text-wrap: balance;
-  overflow-wrap: break-word;
+  line-height: calc(clamp(1.5rem, 6vw, 3.075rem) * var(--word-line-height));
+  overflow-x: auto;
+  scrollbar-width: none;
+  white-space: nowrap;
 }
-#word.prompt-medium {
-  font-size: clamp(1.3rem, 4.4vw, 2.2rem);
-  line-height: 1.3;
-}
-#word.prompt-long {
-  font-size: clamp(1.1rem, 3.6vw, 1.75rem);
-  line-height: 1.28;
-}
+#word.prompt-medium { font-size: clamp(1.25rem, 4.4vw, 2.2rem); }
+#word.prompt-long { font-size: clamp(1.05rem, 3.5vw, 1.85rem); }
 :lang(fa) { font-family: Vazirmatn, "Geeza Pro", Tahoma, Arial, sans-serif; }
 .writing-stage {
   display: grid;
@@ -171,16 +146,11 @@ nav button {
 #save { margin-inline-start: auto; }
 nav button:focus-visible { outline-offset: -3px; }
 #clear-all { color: #8a382c; }
-@media (max-width: 520px) {
-  .top { grid-template-columns: minmax(0, 1fr); }
-  .header-actions { justify-content: flex-end; flex-wrap: wrap; }
-  select { max-width: 100%; flex: 1 1 160px; }
-}
 @media (max-width: 380px) {
   nav button { padding-inline: 4px; font-size: .875rem; }
 }
 @media (max-height: 560px) and (min-width: 620px) {
-  #word { line-height: 1.1; }
+  #word { --word-line-height: 1.1; }
 }
 dialog {
   width: min(calc(100% - 32px), 560px);
@@ -192,20 +162,12 @@ dialog {
   background: #fcfbf7;
   color: inherit;
 }
-dialog[open] { display: grid; grid-template-rows: auto auto minmax(0, 1fr); gap: 8px; }
+dialog[open] { display: grid; grid-template-rows: auto auto minmax(0, 1fr); }
 #pen-log[open] { grid-template-rows: auto minmax(0, 1fr); }
 #pen-log-entries { min-height: 0; overflow: auto; white-space: pre-wrap; }
 dialog::backdrop { background: #222b2780; }
 dialog header { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
-.list-controls {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 8px;
-}
-.list-controls select { flex: 1 1 160px; max-width: none; min-height: 44px; }
-.list-controls input[type="search"] { flex: 1 1 160px; }
-.filter { display: flex; gap: 8px; align-items: center; min-height: 44px; white-space: nowrap; }
+.filter { display: flex; gap: 8px; align-items: center; min-height: 48px; }
 .filter input { width: 20px; height: 20px; accent-color: var(--green); }
 .rows { min-height: 0; overflow-y: auto; overscroll-behavior: contain; }
 .rows button {
@@ -218,4 +180,4 @@ dialog header { display: flex; align-items: center; justify-content: space-betwe
   margin-bottom: 5px;
 }
 .rows button[aria-current] { background: #e7efe6; }
-.rows bdi { text-align: right; font-size: 1.15rem; }
+.rows bdi { text-align: right; font-size: 1.2rem; }

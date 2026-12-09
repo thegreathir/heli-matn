@@ -15,20 +15,15 @@ On the computer that will keep the collection, run these commands from the proje
 python3 -m venv .venv
 .venv/bin/python -m pip install -r collector/requirements.txt
 .venv/bin/python collector/server.py datasets
-.venv/bin/python collector/server.py serve
+.venv/bin/python collector/server.py --dataset v2 serve
 ```
 
-When started without `--dataset`, `serve` exposes all built-in datasets (`v1` and `v2`, defaulting to `v2`) and shows a **Dataset** dropdown in the browser header. You can also choose what to capture from the CLI:
+Choose which prompt set the server serves with `--dataset` (`v1` by default, `v2`, or a path to any custom JSON prompt file):
 
 ```sh
-# Pin the server to a single built-in dataset or any custom JSON word list
-.venv/bin/python collector/server.py --dataset v2 serve
 .venv/bin/python collector/server.py --dataset v1 serve
+.venv/bin/python collector/server.py --dataset v2 serve
 .venv/bin/python collector/server.py --dataset path/to/custom_words.json serve
-
-# Focus capture on a specific category or ID range (still saved under the dataset's full fingerprint)
-.venv/bin/python collector/server.py --dataset v2 --category numerals serve
-.venv/bin/python collector/server.py --dataset v2 --ids 1-50,120-150 serve
 ```
 
 The server listens on port **8000**. Open `http://localhost:8000` to check it on the host. If running in the local Docker devcontainer, rebuild it once to install Python and publish **TCP 8000 from container to host (8000:8000)**. The iPad connects to the physical computer's Wi-Fi address, so TCP 8000 must be reachable through the host firewall. A remote devcontainer or a localhost-only VS Code tunnel is insufficient for access from the iPad over Wi-Fi.
@@ -36,14 +31,14 @@ The server listens on port **8000**. Open `http://localhost:8000` to check it on
 ## Use Chrome on iPad
 
 1. Join the same Wi-Fi network as the host, hold the iPad in portrait, and open Chrome. In a regular Chrome tab, enter `http://<host-Wi-Fi-IP>:8000` such as `http://192.168.1.42:8000`. Use this same address and port each time so Chrome can find the drafts stored for that site.
-2. Write the displayed prompt with Apple Pencil, including its dots and other detached marks. Tap the sketch box with two fingers to undo the last draft stroke. The baseline is a visual guide. Use **Save & Next** to accept the image. Use **Previous** or **Word list** to review, search, filter by category (e.g., `numerals`, `punctuation`, `tatweel`, `repetitions`, `expressions`, `sentences`), or jump to a prompt. **Unfinished only** shows prompts still missing an accepted image. When multiple datasets are served, use the dataset dropdown in the header to switch between `v1` and `v2`.
+2. Write the displayed word with Apple Pencil, including its dots and other detached marks. Tap the sketch box with two fingers to undo the last draft stroke. The baseline is a visual guide. Use **Save & Next** to accept the image. Use **Previous** or **Word list** to review or jump to a prompt. **Unfinished only** shows prompts still missing an accepted image.
 3. Use **Retry** to start with a fresh writing area. Any previous accepted handwriting stays saved until you accept its replacement with **Save & Next**. Completed strokes are saved in Chrome on the iPad. If Wi-Fi drops while the app is open, you can keep writing and accepting words.
 4. Tap **Submit** at any time. Each word uploads its latest nonempty draft or, if there is no such draft, its accepted handwriting. A successful upload replaces the entire host collection with the submitted words. Submitting an empty browser collection requires confirmation and erases the host collection. If Wi-Fi drops, reconnect and tap **Submit** again to resume. Editing handwriting after an interruption starts a fresh upload on the next submission. An alert reports the result.
 5. Tap **Clear All** and confirm to remove the current dataset’s handwriting, drafts, position, and upload state from this browser. The app returns to the first word. The host keeps its published collection.
 
 ## Find, verify, and export the collection
 
-The server prints its database path at startup. The default is `handwriting-data/sha256-<dataset fingerprint>/collection.sqlite3` within the project. The database stores the word mapping, PNGs, stroke records, and completed submission receipt. Keep the project dataset used for the collection to verify and export it later. The optional `--data-dir PATH` and `--dataset v1|v2|PATH` flags go before `serve`, `verify`, or `export` (`verify` and `export` default to `v1` when `--dataset` is omitted).
+The server prints its database path at startup. The default is `handwriting-data/sha256-<dataset fingerprint>/collection.sqlite3` within the project. The database stores the word mapping, PNGs, stroke records, and completed submission receipt. Keep the project dataset used for the collection to verify and export it later. The optional `--data-dir PATH` and `--dataset v1|v2|PATH` flags go before `serve`, `verify`, or `export` (`--dataset` defaults to `v1`).
 
 ```sh
 .venv/bin/python collector/server.py --dataset v2 verify
