@@ -59,3 +59,22 @@ The server prints its database path at startup. The default is `handwriting-data
 6. Use **Clear All**, reload, and confirm that the browser opens on the first prompt without handwriting. Verify that the host still has the submitted words. Write and submit a different word and confirm that the new export contains just that word. Clear the browser again, then cancel an empty submission and check the host still has that word. Confirm an empty submission and verify that the host exports zero words.
 
 If a Pencil stroke is missed, open the same collector address with `?penDebug=1` at the end, reproduce it, then tap **Pencil log**. The log shows recent contact and pointer-capture events without coordinates or handwriting. It stays in the open tab and resets on reload.
+
+## Font showcase page (GitHub Pages)
+
+`site/index.html` is a one-page showcase of the **Heli Matn Hand** font: a single large, centered, editable textbox whose font size adapts to the device. It uses the font stack `"Heli Matn Hand", Vazirmatn`. Vazirmatn (regular) is loaded from Google Fonts at runtime and is never bundled in the repository or the deployed site. The workflow `.github/workflows/pages.yml` copies `font/output/HeliMatnHand.woff2` next to the page at build time and fails if any Vazirmatn file ends up in the site.
+
+Preview locally from the project root, then open `http://localhost:8080`:
+
+```sh
+cp font/output/HeliMatnHand.woff2 site/
+python3 -m http.server -d site 8080
+```
+
+Deploy:
+
+1. One-time setup: on GitHub open **Settings → Pages → Build and deployment** and set **Source** to **GitHub Actions**. Pages on a private repository requires a paid GitHub plan.
+2. Merge the pull request into `main`. The **Deploy showcase to GitHub Pages** workflow runs automatically on pushes to `main` that change `site/`, `font/output/HeliMatnHand.woff2`, or the workflow itself. It can also be started manually from **Actions → Deploy showcase to GitHub Pages → Run workflow**.
+3. When the run is green, the page is live at `https://thegreathir.github.io/heli-matn/`. The deployment URL is also shown on the run's summary.
+
+Committing a new `font/output/HeliMatnHand.woff2` to `main` redeploys the page with the updated font.
