@@ -1,0 +1,3687 @@
+{
+ "summary": {
+  "all": {
+   "cer": 0.18957771787960467,
+   "wer": 0.3496143958868895,
+   "space_cer": 0.18105999461931666,
+   "exact": 0.5175,
+   "n": 400,
+   "char_edits": 633,
+   "ref_chars": 3339
+  },
+  "db_v1": {
+   "cer": 0.23976608187134502,
+   "wer": 0.5,
+   "space_cer": 0.2553606237816764,
+   "exact": 0.6,
+   "n": 110,
+   "char_edits": 123,
+   "ref_chars": 513
+  },
+  "db_v2": {
+   "cer": 0.10285714285714286,
+   "wer": 0.1865079365079365,
+   "space_cer": 0.09734513274336283,
+   "exact": 0.7545454545454545,
+   "n": 110,
+   "char_edits": 90,
+   "ref_chars": 875
+  },
+  "numeric": {
+   "cer": 0.08374384236453201,
+   "wer": 0.2641509433962264,
+   "space_cer": 0.084070796460177,
+   "exact": 0.6666666666666666,
+   "n": 30,
+   "char_edits": 17,
+   "ref_chars": 203
+  },
+  "phrases": {
+   "cer": 0.1276595744680851,
+   "wer": 0.35365853658536583,
+   "space_cer": 0.125,
+   "exact": 0.42,
+   "n": 50,
+   "char_edits": 108,
+   "ref_chars": 846
+  },
+  "pseudo": {
+   "cer": 0.697841726618705,
+   "wer": 1.1,
+   "space_cer": 0.7122302158273381,
+   "exact": 0.0,
+   "n": 80,
+   "char_edits": 291,
+   "ref_chars": 417
+  },
+  "sentences": {
+   "cer": 0.008247422680412371,
+   "wer": 0.08403361344537816,
+   "space_cer": 0.011986301369863013,
+   "exact": 0.85,
+   "n": 20,
+   "char_edits": 4,
+   "ref_chars": 485
+  },
+  "db_holdout": {
+   "cer": 0.15345821325648415,
+   "wer": 0.281767955801105,
+   "space_cer": 0.1503267973856209,
+   "exact": 0.6772727272727272,
+   "n": 220,
+   "char_edits": 213,
+   "ref_chars": 1388
+  },
+  "unseen": {
+   "cer": 0.21527421834956434,
+   "wer": 0.40865384615384615,
+   "space_cer": 0.20256058527663465,
+   "exact": 0.32222222222222224,
+   "n": 180,
+   "char_edits": 420,
+   "ref_chars": 1951
+  }
+ },
+ "rows": [
+  {
+   "id": "v1:1",
+   "text": "کتاب",
+   "ocr": "کتب",
+   "edits": 1,
+   "chars": 4,
+   "cer": 0.25,
+   "group": "db_v1"
+  },
+  {
+   "id": "v1:6",
+   "text": "ماه",
+   "ocr": "ماه",
+   "edits": 0,
+   "chars": 3,
+   "cer": 0.0,
+   "group": "db_v1"
+  },
+  {
+   "id": "v1:10",
+   "text": "بفهمم",
+   "ocr": "بهمن",
+   "edits": 2,
+   "chars": 5,
+   "cer": 0.4,
+   "group": "db_v1"
+  },
+  {
+   "id": "v1:17",
+   "text": "عشق",
+   "ocr": "۵-عسق",
+   "edits": 3,
+   "chars": 3,
+   "cer": 1.0,
+   "group": "db_v1"
+  },
+  {
+   "id": "v1:23",
+   "text": "چطور",
+   "ocr": "چطور",
+   "edits": 0,
+   "chars": 4,
+   "cer": 0.0,
+   "group": "db_v1"
+  },
+  {
+   "id": "v1:30",
+   "text": "افتضاح",
+   "ocr": "افتضاح",
+   "edits": 0,
+   "chars": 6,
+   "cer": 0.0,
+   "group": "db_v1"
+  },
+  {
+   "id": "v1:40",
+   "text": "موقع",
+   "ocr": "موقع",
+   "edits": 0,
+   "chars": 4,
+   "cer": 0.0,
+   "group": "db_v1"
+  },
+  {
+   "id": "v1:51",
+   "text": "محض",
+   "ocr": "محض",
+   "edits": 0,
+   "chars": 3,
+   "cer": 0.0,
+   "group": "db_v1"
+  },
+  {
+   "id": "v1:57",
+   "text": "کمپ",
+   "ocr": "گپ",
+   "edits": 2,
+   "chars": 3,
+   "cer": 0.6666666666666666,
+   "group": "db_v1"
+  },
+  {
+   "id": "v1:69",
+   "text": "متأسفانه",
+   "ocr": "متاسفانه",
+   "edits": 1,
+   "chars": 8,
+   "cer": 0.125,
+   "group": "db_v1"
+  },
+  {
+   "id": "v1:79",
+   "text": "روان‌پزشک",
+   "ocr": "روان‌پزشک",
+   "edits": 0,
+   "chars": 8,
+   "cer": 0.0,
+   "group": "db_v1"
+  },
+  {
+   "id": "v1:108",
+   "text": "آقا",
+   "ocr": "۶۱۶",
+   "edits": 3,
+   "chars": 3,
+   "cer": 1.0,
+   "group": "db_v1"
+  },
+  {
+   "id": "v1:127",
+   "text": "لطفاً",
+   "ocr": "لطفاً",
+   "edits": 0,
+   "chars": 4,
+   "cer": 0.0,
+   "group": "db_v1"
+  },
+  {
+   "id": "v1:134",
+   "text": "کل",
+   "ocr": "کل",
+   "edits": 0,
+   "chars": 2,
+   "cer": 0.0,
+   "group": "db_v1"
+  },
+  {
+   "id": "v1:149",
+   "text": "شرط",
+   "ocr": "شرط",
+   "edits": 0,
+   "chars": 3,
+   "cer": 0.0,
+   "group": "db_v1"
+  },
+  {
+   "id": "v1:151",
+   "text": "کند",
+   "ocr": "کنند",
+   "edits": 1,
+   "chars": 3,
+   "cer": 0.3333333333333333,
+   "group": "db_v1"
+  },
+  {
+   "id": "v1:157",
+   "text": "چپ",
+   "ocr": "چیپ",
+   "edits": 1,
+   "chars": 2,
+   "cer": 0.5,
+   "group": "db_v1"
+  },
+  {
+   "id": "v1:172",
+   "text": "بعضی",
+   "ocr": "بعضی",
+   "edits": 0,
+   "chars": 4,
+   "cer": 0.0,
+   "group": "db_v1"
+  },
+  {
+   "id": "v1:183",
+   "text": "سوء",
+   "ocr": "سو؟",
+   "edits": 1,
+   "chars": 3,
+   "cer": 0.3333333333333333,
+   "group": "db_v1"
+  },
+  {
+   "id": "v1:187",
+   "text": "ترس",
+   "ocr": "ترس",
+   "edits": 0,
+   "chars": 3,
+   "cer": 0.0,
+   "group": "db_v1"
+  },
+  {
+   "id": "v1:188",
+   "text": "پی",
+   "ocr": "پ",
+   "edits": 1,
+   "chars": 2,
+   "cer": 0.5,
+   "group": "db_v1"
+  },
+  {
+   "id": "v1:192",
+   "text": "تک",
+   "ocr": "تک",
+   "edits": 0,
+   "chars": 2,
+   "cer": 0.0,
+   "group": "db_v1"
+  },
+  {
+   "id": "v1:197",
+   "text": "لی",
+   "ocr": "ی",
+   "edits": 1,
+   "chars": 2,
+   "cer": 0.5,
+   "group": "db_v1"
+  },
+  {
+   "id": "v1:206",
+   "text": "گرگ",
+   "ocr": "پلوپز",
+   "edits": 5,
+   "chars": 3,
+   "cer": 1.6666666666666667,
+   "group": "db_v1"
+  },
+  {
+   "id": "v1:214",
+   "text": "گیج",
+   "ocr": "مُج",
+   "edits": 2,
+   "chars": 3,
+   "cer": 0.6666666666666666,
+   "group": "db_v1"
+  },
+  {
+   "id": "v1:221",
+   "text": "قائل",
+   "ocr": "کامل",
+   "edits": 2,
+   "chars": 4,
+   "cer": 0.5,
+   "group": "db_v1"
+  },
+  {
+   "id": "v1:242",
+   "text": "کف",
+   "ocr": "کف",
+   "edits": 0,
+   "chars": 2,
+   "cer": 0.0,
+   "group": "db_v1"
+  },
+  {
+   "id": "v1:251",
+   "text": "عرض",
+   "ocr": "عرض",
+   "edits": 0,
+   "chars": 3,
+   "cer": 0.0,
+   "group": "db_v1"
+  },
+  {
+   "id": "v1:258",
+   "text": "کاخ",
+   "ocr": "کاخ",
+   "edits": 0,
+   "chars": 3,
+   "cer": 0.0,
+   "group": "db_v1"
+  },
+  {
+   "id": "v1:268",
+   "text": "خشک",
+   "ocr": "۶۰.حسب",
+   "edits": 6,
+   "chars": 3,
+   "cer": 2.0,
+   "group": "db_v1"
+  },
+  {
+   "id": "v1:283",
+   "text": "شجاع",
+   "ocr": "شجاع",
+   "edits": 0,
+   "chars": 4,
+   "cer": 0.0,
+   "group": "db_v1"
+  },
+  {
+   "id": "v1:296",
+   "text": "طبقه",
+   "ocr": "طبقه",
+   "edits": 0,
+   "chars": 4,
+   "cer": 0.0,
+   "group": "db_v1"
+  },
+  {
+   "id": "v1:303",
+   "text": "آکادمی",
+   "ocr": "آکادمی",
+   "edits": 0,
+   "chars": 6,
+   "cer": 0.0,
+   "group": "db_v1"
+  },
+  {
+   "id": "v1:316",
+   "text": "آنلاین",
+   "ocr": "آندین",
+   "edits": 2,
+   "chars": 6,
+   "cer": 0.3333333333333333,
+   "group": "db_v1"
+  },
+  {
+   "id": "v1:318",
+   "text": "پاپ",
+   "ocr": "پاپ",
+   "edits": 0,
+   "chars": 3,
+   "cer": 0.0,
+   "group": "db_v1"
+  },
+  {
+   "id": "v1:326",
+   "text": "شلوغ",
+   "ocr": "شلوغ",
+   "edits": 0,
+   "chars": 4,
+   "cer": 0.0,
+   "group": "db_v1"
+  },
+  {
+   "id": "v1:332",
+   "text": "الی",
+   "ocr": "الی",
+   "edits": 0,
+   "chars": 3,
+   "cer": 0.0,
+   "group": "db_v1"
+  },
+  {
+   "id": "v1:333",
+   "text": "برگ",
+   "ocr": "دن وب",
+   "edits": 4,
+   "chars": 3,
+   "cer": 1.3333333333333333,
+   "group": "db_v1"
+  },
+  {
+   "id": "v1:367",
+   "text": "نظام",
+   "ocr": "نظام",
+   "edits": 0,
+   "chars": 4,
+   "cer": 0.0,
+   "group": "db_v1"
+  },
+  {
+   "id": "v1:384",
+   "text": "مشخص",
+   "ocr": "محض",
+   "edits": 3,
+   "chars": 4,
+   "cer": 0.75,
+   "group": "db_v1"
+  },
+  {
+   "id": "v1:392",
+   "text": "لیگ",
+   "ocr": "سُ",
+   "edits": 3,
+   "chars": 3,
+   "cer": 1.0,
+   "group": "db_v1"
+  },
+  {
+   "id": "v1:419",
+   "text": "ملاحظه",
+   "ocr": "ملاحظه",
+   "edits": 0,
+   "chars": 6,
+   "cer": 0.0,
+   "group": "db_v1"
+  },
+  {
+   "id": "v1:437",
+   "text": "متهم",
+   "ocr": "می‌م",
+   "edits": 2,
+   "chars": 4,
+   "cer": 0.5,
+   "group": "db_v1"
+  },
+  {
+   "id": "v1:440",
+   "text": "جوخه",
+   "ocr": "صرف",
+   "edits": 4,
+   "chars": 4,
+   "cer": 1.0,
+   "group": "db_v1"
+  },
+  {
+   "id": "v1:444",
+   "text": "لامپ",
+   "ocr": "لامپ",
+   "edits": 0,
+   "chars": 4,
+   "cer": 0.0,
+   "group": "db_v1"
+  },
+  {
+   "id": "v1:446",
+   "text": "تهوع",
+   "ocr": "كهوع",
+   "edits": 1,
+   "chars": 4,
+   "cer": 0.25,
+   "group": "db_v1"
+  },
+  {
+   "id": "v1:453",
+   "text": "سحر",
+   "ocr": "سحر",
+   "edits": 0,
+   "chars": 3,
+   "cer": 0.0,
+   "group": "db_v1"
+  },
+  {
+   "id": "v1:456",
+   "text": "پمپ",
+   "ocr": "۱۳۱۰",
+   "edits": 4,
+   "chars": 3,
+   "cer": 1.3333333333333333,
+   "group": "db_v1"
+  },
+  {
+   "id": "v1:467",
+   "text": "رؤسا",
+   "ocr": "رؤسا",
+   "edits": 0,
+   "chars": 4,
+   "cer": 0.0,
+   "group": "db_v1"
+  },
+  {
+   "id": "v1:481",
+   "text": "وضوح",
+   "ocr": "وضوح",
+   "edits": 0,
+   "chars": 4,
+   "cer": 0.0,
+   "group": "db_v1"
+  },
+  {
+   "id": "v1:487",
+   "text": "تصاحب",
+   "ocr": "تصاحب",
+   "edits": 0,
+   "chars": 5,
+   "cer": 0.0,
+   "group": "db_v1"
+  },
+  {
+   "id": "v1:511",
+   "text": "اسرارآمیز",
+   "ocr": "اسرارآمیز",
+   "edits": 0,
+   "chars": 9,
+   "cer": 0.0,
+   "group": "db_v1"
+  },
+  {
+   "id": "v1:527",
+   "text": "ظلم",
+   "ocr": "ظلم",
+   "edits": 0,
+   "chars": 3,
+   "cer": 0.0,
+   "group": "db_v1"
+  },
+  {
+   "id": "v1:560",
+   "text": "مخارج",
+   "ocr": "مخارج",
+   "edits": 0,
+   "chars": 5,
+   "cer": 0.0,
+   "group": "db_v1"
+  },
+  {
+   "id": "v1:562",
+   "text": "مصنوعی",
+   "ocr": "مصنوعی",
+   "edits": 0,
+   "chars": 6,
+   "cer": 0.0,
+   "group": "db_v1"
+  },
+  {
+   "id": "v1:568",
+   "text": "متأثر",
+   "ocr": "سار",
+   "edits": 4,
+   "chars": 5,
+   "cer": 0.8,
+   "group": "db_v1"
+  },
+  {
+   "id": "v1:571",
+   "text": "بازپرس",
+   "ocr": "بازپرس",
+   "edits": 0,
+   "chars": 6,
+   "cer": 0.0,
+   "group": "db_v1"
+  },
+  {
+   "id": "v1:574",
+   "text": "آغشته",
+   "ocr": "-۵۰۲\nاعصاب",
+   "edits": 9,
+   "chars": 5,
+   "cer": 1.8,
+   "group": "db_v1"
+  },
+  {
+   "id": "v1:583",
+   "text": "پخت",
+   "ocr": "پت",
+   "edits": 1,
+   "chars": 3,
+   "cer": 0.3333333333333333,
+   "group": "db_v1"
+  },
+  {
+   "id": "v1:593",
+   "text": "آب‌پاش",
+   "ocr": "آبپاش",
+   "edits": 0,
+   "chars": 5,
+   "cer": 0.0,
+   "group": "db_v1"
+  },
+  {
+   "id": "v1:601",
+   "text": "جغد",
+   "ocr": "جند",
+   "edits": 1,
+   "chars": 3,
+   "cer": 0.3333333333333333,
+   "group": "db_v1"
+  },
+  {
+   "id": "v1:604",
+   "text": "گمرک",
+   "ocr": "۷/۰متر است",
+   "edits": 7,
+   "chars": 4,
+   "cer": 1.75,
+   "group": "db_v1"
+  },
+  {
+   "id": "v1:608",
+   "text": "علی‌رغم",
+   "ocr": "علی‌رغم",
+   "edits": 0,
+   "chars": 6,
+   "cer": 0.0,
+   "group": "db_v1"
+  },
+  {
+   "id": "v1:610",
+   "text": "حلزون",
+   "ocr": "حزرون",
+   "edits": 2,
+   "chars": 5,
+   "cer": 0.4,
+   "group": "db_v1"
+  },
+  {
+   "id": "v1:628",
+   "text": "عالیجناب",
+   "ocr": "عالیجناب",
+   "edits": 0,
+   "chars": 8,
+   "cer": 0.0,
+   "group": "db_v1"
+  },
+  {
+   "id": "v1:631",
+   "text": "منحصراً",
+   "ocr": "منحصراً",
+   "edits": 0,
+   "chars": 6,
+   "cer": 0.0,
+   "group": "db_v1"
+  },
+  {
+   "id": "v1:632",
+   "text": "خیاط",
+   "ocr": "خیاط",
+   "edits": 0,
+   "chars": 4,
+   "cer": 0.0,
+   "group": "db_v1"
+  },
+  {
+   "id": "v1:651",
+   "text": "مآل",
+   "ocr": "آل",
+   "edits": 1,
+   "chars": 3,
+   "cer": 0.3333333333333333,
+   "group": "db_v1"
+  },
+  {
+   "id": "v1:670",
+   "text": "مآب",
+   "ocr": "مآب",
+   "edits": 0,
+   "chars": 3,
+   "cer": 0.0,
+   "group": "db_v1"
+  },
+  {
+   "id": "v1:692",
+   "text": "جنب",
+   "ocr": "جذب",
+   "edits": 1,
+   "chars": 3,
+   "cer": 0.3333333333333333,
+   "group": "db_v1"
+  },
+  {
+   "id": "v1:699",
+   "text": "شهرک",
+   "ocr": "شهرک",
+   "edits": 0,
+   "chars": 4,
+   "cer": 0.0,
+   "group": "db_v1"
+  },
+  {
+   "id": "v1:705",
+   "text": "کاپ",
+   "ocr": "کاپ",
+   "edits": 0,
+   "chars": 3,
+   "cer": 0.0,
+   "group": "db_v1"
+  },
+  {
+   "id": "v1:721",
+   "text": "لباس‌شویی",
+   "ocr": "لباس‌شویی",
+   "edits": 0,
+   "chars": 8,
+   "cer": 0.0,
+   "group": "db_v1"
+  },
+  {
+   "id": "v1:723",
+   "text": "تخصص",
+   "ocr": "تخصص",
+   "edits": 0,
+   "chars": 4,
+   "cer": 0.0,
+   "group": "db_v1"
+  },
+  {
+   "id": "v1:724",
+   "text": "مسیحی",
+   "ocr": "میخى",
+   "edits": 3,
+   "chars": 5,
+   "cer": 0.6,
+   "group": "db_v1"
+  },
+  {
+   "id": "v1:725",
+   "text": "منصفه",
+   "ocr": "منصفانه",
+   "edits": 2,
+   "chars": 5,
+   "cer": 0.4,
+   "group": "db_v1"
+  },
+  {
+   "id": "v1:741",
+   "text": "مضطرب",
+   "ocr": "مضطرب",
+   "edits": 0,
+   "chars": 5,
+   "cer": 0.0,
+   "group": "db_v1"
+  },
+  {
+   "id": "v1:766",
+   "text": "اثاث",
+   "ocr": "اثاث",
+   "edits": 0,
+   "chars": 4,
+   "cer": 0.0,
+   "group": "db_v1"
+  },
+  {
+   "id": "v1:772",
+   "text": "جایگزینی",
+   "ocr": "جایگزینی",
+   "edits": 0,
+   "chars": 8,
+   "cer": 0.0,
+   "group": "db_v1"
+  },
+  {
+   "id": "v1:791",
+   "text": "قرنطینه",
+   "ocr": "قرنطینه",
+   "edits": 0,
+   "chars": 7,
+   "cer": 0.0,
+   "group": "db_v1"
+  },
+  {
+   "id": "v1:793",
+   "text": "انعطاف",
+   "ocr": "انعطاف",
+   "edits": 0,
+   "chars": 6,
+   "cer": 0.0,
+   "group": "db_v1"
+  },
+  {
+   "id": "v1:804",
+   "text": "چیپس",
+   "ocr": "مسیبی",
+   "edits": 4,
+   "chars": 4,
+   "cer": 1.0,
+   "group": "db_v1"
+  },
+  {
+   "id": "v1:822",
+   "text": "مضحک",
+   "ocr": "مفصل",
+   "edits": 3,
+   "chars": 4,
+   "cer": 0.75,
+   "group": "db_v1"
+  },
+  {
+   "id": "v1:838",
+   "text": "چسبیده",
+   "ocr": "چیست",
+   "edits": 4,
+   "chars": 6,
+   "cer": 0.6666666666666666,
+   "group": "db_v1"
+  },
+  {
+   "id": "v1:842",
+   "text": "ضعیفی",
+   "ocr": "ضعیفی",
+   "edits": 0,
+   "chars": 5,
+   "cer": 0.0,
+   "group": "db_v1"
+  },
+  {
+   "id": "v1:872",
+   "text": "بی‌طرف",
+   "ocr": "بی‌طرف",
+   "edits": 0,
+   "chars": 5,
+   "cer": 0.0,
+   "group": "db_v1"
+  },
+  {
+   "id": "v1:875",
+   "text": "عضلانی",
+   "ocr": "عضلانی",
+   "edits": 0,
+   "chars": 6,
+   "cer": 0.0,
+   "group": "db_v1"
+  },
+  {
+   "id": "v1:879",
+   "text": "پتانسیل",
+   "ocr": "پتانسیل",
+   "edits": 0,
+   "chars": 7,
+   "cer": 0.0,
+   "group": "db_v1"
+  },
+  {
+   "id": "v1:884",
+   "text": "گل‌فروش",
+   "ocr": "گل فروش",
+   "edits": 0,
+   "chars": 6,
+   "cer": 0.0,
+   "group": "db_v1"
+  },
+  {
+   "id": "v1:896",
+   "text": "خفگی",
+   "ocr": "به صفلی",
+   "edits": 4,
+   "chars": 4,
+   "cer": 1.0,
+   "group": "db_v1"
+  },
+  {
+   "id": "v1:902",
+   "text": "خوش‌آهنگ",
+   "ocr": "خوش‌حساب",
+   "edits": 4,
+   "chars": 7,
+   "cer": 0.5714285714285714,
+   "group": "db_v1"
+  },
+  {
+   "id": "v1:907",
+   "text": "تبعیض",
+   "ocr": "تبعیض",
+   "edits": 0,
+   "chars": 5,
+   "cer": 0.0,
+   "group": "db_v1"
+  },
+  {
+   "id": "v1:912",
+   "text": "تشییع",
+   "ocr": "ستیز",
+   "edits": 4,
+   "chars": 5,
+   "cer": 0.8,
+   "group": "db_v1"
+  },
+  {
+   "id": "v1:919",
+   "text": "خبیث",
+   "ocr": "خیر",
+   "edits": 2,
+   "chars": 4,
+   "cer": 0.5,
+   "group": "db_v1"
+  },
+  {
+   "id": "v1:927",
+   "text": "رؤیابافی",
+   "ocr": "رؤیابافی",
+   "edits": 0,
+   "chars": 8,
+   "cer": 0.0,
+   "group": "db_v1"
+  },
+  {
+   "id": "v1:928",
+   "text": "تحقق",
+   "ocr": "تحقق",
+   "edits": 0,
+   "chars": 4,
+   "cer": 0.0,
+   "group": "db_v1"
+  },
+  {
+   "id": "v1:940",
+   "text": "انقباض",
+   "ocr": "انقباض",
+   "edits": 0,
+   "chars": 6,
+   "cer": 0.0,
+   "group": "db_v1"
+  },
+  {
+   "id": "v1:946",
+   "text": "چاپ‌گر",
+   "ocr": "چاپ تو",
+   "edits": 2,
+   "chars": 5,
+   "cer": 0.4,
+   "group": "db_v1"
+  },
+  {
+   "id": "v1:967",
+   "text": "صمیمیت",
+   "ocr": "صبیت",
+   "edits": 3,
+   "chars": 6,
+   "cer": 0.5,
+   "group": "db_v1"
+  },
+  {
+   "id": "v1:986",
+   "text": "بذل",
+   "ocr": "بذل",
+   "edits": 0,
+   "chars": 3,
+   "cer": 0.0,
+   "group": "db_v1"
+  },
+  {
+   "id": "v1:992",
+   "text": "می‌لرزد",
+   "ocr": "می لرزد",
+   "edits": 0,
+   "chars": 6,
+   "cer": 0.0,
+   "group": "db_v1"
+  },
+  {
+   "id": "v1:1004",
+   "text": "بهره‌وری",
+   "ocr": "بهره‌وری",
+   "edits": 0,
+   "chars": 7,
+   "cer": 0.0,
+   "group": "db_v1"
+  },
+  {
+   "id": "v1:1023",
+   "text": "واژه‌سازی",
+   "ocr": "واژه‌سازی",
+   "edits": 0,
+   "chars": 8,
+   "cer": 0.0,
+   "group": "db_v1"
+  },
+  {
+   "id": "v1:1029",
+   "text": "میراث‌ها",
+   "ocr": "میراث‌ها",
+   "edits": 0,
+   "chars": 7,
+   "cer": 0.0,
+   "group": "db_v1"
+  },
+  {
+   "id": "v1:1039",
+   "text": "مسئله‌دار",
+   "ocr": "مسئله‌دار",
+   "edits": 0,
+   "chars": 8,
+   "cer": 0.0,
+   "group": "db_v1"
+  },
+  {
+   "id": "v1:1055",
+   "text": "ملحوظ",
+   "ocr": "ملحوظ",
+   "edits": 0,
+   "chars": 5,
+   "cer": 0.0,
+   "group": "db_v1"
+  },
+  {
+   "id": "v1:1056",
+   "text": "پیچ‌خوردگی",
+   "ocr": "سرخ‌خوردگی",
+   "edits": 3,
+   "chars": 9,
+   "cer": 0.3333333333333333,
+   "group": "db_v1"
+  },
+  {
+   "id": "v1:1061",
+   "text": "کژفهمی",
+   "ocr": "اُمی",
+   "edits": 4,
+   "chars": 6,
+   "cer": 0.6666666666666666,
+   "group": "db_v1"
+  },
+  {
+   "id": "v1:1078",
+   "text": "ثروت‌اندوز",
+   "ocr": "ثروت‌اندوز",
+   "edits": 0,
+   "chars": 9,
+   "cer": 0.0,
+   "group": "db_v1"
+  },
+  {
+   "id": "v1:1094",
+   "text": "پشت‌صحنه",
+   "ocr": "پُشت صحنه",
+   "edits": 0,
+   "chars": 7,
+   "cer": 0.0,
+   "group": "db_v1"
+  },
+  {
+   "id": "v2:1",
+   "text": "رود",
+   "ocr": "رود",
+   "edits": 0,
+   "chars": 3,
+   "cer": 0.0,
+   "group": "db_v2"
+  },
+  {
+   "id": "v2:2",
+   "text": "ابر",
+   "ocr": "ابر",
+   "edits": 0,
+   "chars": 3,
+   "cer": 0.0,
+   "group": "db_v2"
+  },
+  {
+   "id": "v2:3",
+   "text": "نور",
+   "ocr": "نور",
+   "edits": 0,
+   "chars": 3,
+   "cer": 0.0,
+   "group": "db_v2"
+  },
+  {
+   "id": "v2:6",
+   "text": "چای",
+   "ocr": "چای",
+   "edits": 0,
+   "chars": 3,
+   "cer": 0.0,
+   "group": "db_v2"
+  },
+  {
+   "id": "v2:8",
+   "text": "باران",
+   "ocr": "باران",
+   "edits": 0,
+   "chars": 5,
+   "cer": 0.0,
+   "group": "db_v2"
+  },
+  {
+   "id": "v2:10",
+   "text": "آب",
+   "ocr": "آب",
+   "edits": 0,
+   "chars": 2,
+   "cer": 0.0,
+   "group": "db_v2"
+  },
+  {
+   "id": "v2:11",
+   "text": "رفت و آمد",
+   "ocr": "رفت و آمد",
+   "edits": 0,
+   "chars": 7,
+   "cer": 0.0,
+   "group": "db_v2"
+  },
+  {
+   "id": "v2:12",
+   "text": "صبح بخیر",
+   "ocr": "صبح بخیر",
+   "edits": 0,
+   "chars": 7,
+   "cer": 0.0,
+   "group": "db_v2"
+  },
+  {
+   "id": "v2:13",
+   "text": "۱۲۳",
+   "ocr": "۱۲۳",
+   "edits": 0,
+   "chars": 3,
+   "cer": 0.0,
+   "group": "db_v2"
+  },
+  {
+   "id": "v2:14",
+   "text": "۴۵٪",
+   "ocr": "۴۵٪",
+   "edits": 0,
+   "chars": 3,
+   "cer": 0.0,
+   "group": "db_v2"
+  },
+  {
+   "id": "v2:15",
+   "text": "چرا؟",
+   "ocr": "چرا؟",
+   "edits": 0,
+   "chars": 4,
+   "cer": 0.0,
+   "group": "db_v2"
+  },
+  {
+   "id": "v2:17",
+   "text": "سـلام",
+   "ocr": "سلام",
+   "edits": 0,
+   "chars": 4,
+   "cer": 0.0,
+   "group": "db_v2"
+  },
+  {
+   "id": "v2:19",
+   "text": "هوا خوب است",
+   "ocr": "هوا خوب است",
+   "edits": 0,
+   "chars": 9,
+   "cer": 0.0,
+   "group": "db_v2"
+  },
+  {
+   "id": "v2:30",
+   "text": "مکافئ",
+   "ocr": "منافی",
+   "edits": 2,
+   "chars": 5,
+   "cer": 0.4,
+   "group": "db_v2"
+  },
+  {
+   "id": "v2:32",
+   "text": "متکئ",
+   "ocr": "→ ۵ میلی",
+   "edits": 5,
+   "chars": 4,
+   "cer": 1.25,
+   "group": "db_v2"
+  },
+  {
+   "id": "v2:35",
+   "text": "ظرف ممتلئ",
+   "ocr": "ظرف مسی",
+   "edits": 4,
+   "chars": 8,
+   "cer": 0.5,
+   "group": "db_v2"
+  },
+  {
+   "id": "v2:37",
+   "text": "متکئ بر",
+   "ocr": "سلّم بر",
+   "edits": 4,
+   "chars": 6,
+   "cer": 0.6666666666666666,
+   "group": "db_v2"
+  },
+  {
+   "id": "v2:72",
+   "text": "ملأ عام",
+   "ocr": "ملأعام",
+   "edits": 0,
+   "chars": 6,
+   "cer": 0.0,
+   "group": "db_v2"
+  },
+  {
+   "id": "v2:124",
+   "text": "فعلاً بمان",
+   "ocr": "نعمت‌‌جان",
+   "edits": 5,
+   "chars": 8,
+   "cer": 0.625,
+   "group": "db_v2"
+  },
+  {
+   "id": "v2:136",
+   "text": "لاغر",
+   "ocr": "لغز",
+   "edits": 2,
+   "chars": 4,
+   "cer": 0.5,
+   "group": "db_v2"
+  },
+  {
+   "id": "v2:139",
+   "text": "فلاح",
+   "ocr": "خلح",
+   "edits": 2,
+   "chars": 4,
+   "cer": 0.5,
+   "group": "db_v2"
+  },
+  {
+   "id": "v2:187",
+   "text": "طرح نو",
+   "ocr": "طرح نو",
+   "edits": 0,
+   "chars": 5,
+   "cer": 0.0,
+   "group": "db_v2"
+  },
+  {
+   "id": "v2:215",
+   "text": "هیچ",
+   "ocr": "هیچ",
+   "edits": 0,
+   "chars": 3,
+   "cer": 0.0,
+   "group": "db_v2"
+  },
+  {
+   "id": "v2:228",
+   "text": "چالاک",
+   "ocr": "چالاک",
+   "edits": 0,
+   "chars": 5,
+   "cer": 0.0,
+   "group": "db_v2"
+  },
+  {
+   "id": "v2:231",
+   "text": "کاخ سفید",
+   "ocr": "کاخ سفید",
+   "edits": 0,
+   "chars": 7,
+   "cer": 0.0,
+   "group": "db_v2"
+  },
+  {
+   "id": "v2:246",
+   "text": "توپ رنگی",
+   "ocr": "توپ زنی",
+   "edits": 2,
+   "chars": 7,
+   "cer": 0.2857142857142857,
+   "group": "db_v2"
+  },
+  {
+   "id": "v2:249",
+   "text": "کپه",
+   "ocr": "سیه",
+   "edits": 2,
+   "chars": 3,
+   "cer": 0.6666666666666666,
+   "group": "db_v2"
+  },
+  {
+   "id": "v2:304",
+   "text": "۳",
+   "ocr": "۳",
+   "edits": 0,
+   "chars": 1,
+   "cer": 0.0,
+   "group": "db_v2"
+  },
+  {
+   "id": "v2:320",
+   "text": "۲۹",
+   "ocr": "۲۹",
+   "edits": 0,
+   "chars": 2,
+   "cer": 0.0,
+   "group": "db_v2"
+  },
+  {
+   "id": "v2:322",
+   "text": "۳۷",
+   "ocr": "۳۷",
+   "edits": 0,
+   "chars": 2,
+   "cer": 0.0,
+   "group": "db_v2"
+  },
+  {
+   "id": "v2:332",
+   "text": "۶۲",
+   "ocr": "۶۲",
+   "edits": 0,
+   "chars": 2,
+   "cer": 0.0,
+   "group": "db_v2"
+  },
+  {
+   "id": "v2:335",
+   "text": "۷۰",
+   "ocr": "۷۰",
+   "edits": 0,
+   "chars": 2,
+   "cer": 0.0,
+   "group": "db_v2"
+  },
+  {
+   "id": "v2:361",
+   "text": "۸۰۲",
+   "ocr": "۸۰۲",
+   "edits": 0,
+   "chars": 3,
+   "cer": 0.0,
+   "group": "db_v2"
+  },
+  {
+   "id": "v2:362",
+   "text": "۸۹۰",
+   "ocr": "۸۹۰",
+   "edits": 0,
+   "chars": 3,
+   "cer": 0.0,
+   "group": "db_v2"
+  },
+  {
+   "id": "v2:409",
+   "text": "۰٫۷۵",
+   "ocr": "۰٫۷۵",
+   "edits": 0,
+   "chars": 4,
+   "cer": 0.0,
+   "group": "db_v2"
+  },
+  {
+   "id": "v2:417",
+   "text": "۱۰٫۵",
+   "ocr": "۱۰۱۵",
+   "edits": 1,
+   "chars": 4,
+   "cer": 0.25,
+   "group": "db_v2"
+  },
+  {
+   "id": "v2:419",
+   "text": "۱۵٫۳",
+   "ocr": "۱۵٫۳",
+   "edits": 0,
+   "chars": 4,
+   "cer": 0.0,
+   "group": "db_v2"
+  },
+  {
+   "id": "v2:425",
+   "text": "۵۸٫۹",
+   "ocr": "۵۸٫۹",
+   "edits": 0,
+   "chars": 4,
+   "cer": 0.0,
+   "group": "db_v2"
+  },
+  {
+   "id": "v2:438",
+   "text": "۲۰٪",
+   "ocr": "۲۰٪",
+   "edits": 0,
+   "chars": 3,
+   "cer": 0.0,
+   "group": "db_v2"
+  },
+  {
+   "id": "v2:464",
+   "text": "۴۵٪ تخفیف",
+   "ocr": "۴۵٪ تخفیف",
+   "edits": 0,
+   "chars": 8,
+   "cer": 0.0,
+   "group": "db_v2"
+  },
+  {
+   "id": "v2:467",
+   "text": "سال ۱۴۰۵",
+   "ocr": "سال ۱۴۰۵",
+   "edits": 0,
+   "chars": 7,
+   "cer": 0.0,
+   "group": "db_v2"
+  },
+  {
+   "id": "v2:493",
+   "text": "پدر، مادر و خواهر",
+   "ocr": "پدر، مادر و خواهر",
+   "edits": 0,
+   "chars": 14,
+   "cer": 0.0,
+   "group": "db_v2"
+  },
+  {
+   "id": "v2:495",
+   "text": "ماه، خورشید و ستاره",
+   "ocr": "ماه، خورشید و ستاره",
+   "edits": 0,
+   "chars": 16,
+   "cer": 0.0,
+   "group": "db_v2"
+  },
+  {
+   "id": "v2:498",
+   "text": "علم، هنر و ادب",
+   "ocr": "علم، هنر و ادب",
+   "edits": 0,
+   "chars": 11,
+   "cer": 0.0,
+   "group": "db_v2"
+  },
+  {
+   "id": "v2:507",
+   "text": "پیچ، مهره و آچار",
+   "ocr": "پیچ، مهره و آچار",
+   "edits": 0,
+   "chars": 13,
+   "cer": 0.0,
+   "group": "db_v2"
+  },
+  {
+   "id": "v2:521",
+   "text": "حتماً، فردا می‌آیم",
+   "ocr": "حتماً، فردا می‌آیم",
+   "edits": 0,
+   "chars": 14,
+   "cer": 0.0,
+   "group": "db_v2"
+  },
+  {
+   "id": "v2:541",
+   "text": "تهران، شیراز و یزد",
+   "ocr": "تهران، شیراز و یزد",
+   "edits": 0,
+   "chars": 15,
+   "cer": 0.0,
+   "group": "db_v2"
+  },
+  {
+   "id": "v2:544",
+   "text": "باران آمد؛ هوا خنک شد",
+   "ocr": "باران آمد؛ هوا خنک شد",
+   "edits": 0,
+   "chars": 17,
+   "cer": 0.0,
+   "group": "db_v2"
+  },
+  {
+   "id": "v2:551",
+   "text": "خسته بود؛ زود خوابید",
+   "ocr": "خسته بود؛ زود خوابید",
+   "edits": 0,
+   "chars": 17,
+   "cer": 0.0,
+   "group": "db_v2"
+  },
+  {
+   "id": "v2:570",
+   "text": "درس سخت است؛ بخوان",
+   "ocr": "درس سخت است؛ بخوان",
+   "edits": 0,
+   "chars": 15,
+   "cer": 0.0,
+   "group": "db_v2"
+  },
+  {
+   "id": "v2:573",
+   "text": "پنجره باز است؛ باد آمد",
+   "ocr": "پنجره باز است؛ باد آمد",
+   "edits": 0,
+   "chars": 18,
+   "cer": 0.0,
+   "group": "db_v2"
+  },
+  {
+   "id": "v2:588",
+   "text": "او خندید؛ من سکوت کردم",
+   "ocr": "او خندید؛ من سکوت کردم",
+   "edits": 0,
+   "chars": 18,
+   "cer": 0.0,
+   "group": "db_v2"
+  },
+  {
+   "id": "v2:597",
+   "text": "کجا می‌روی؟",
+   "ocr": "کجا می‌روی؟",
+   "edits": 0,
+   "chars": 9,
+   "cer": 0.0,
+   "group": "db_v2"
+  },
+  {
+   "id": "v2:599",
+   "text": "چرا دیر کردی؟",
+   "ocr": "چرا دیرکردی؟",
+   "edits": 0,
+   "chars": 11,
+   "cer": 0.0,
+   "group": "db_v2"
+  },
+  {
+   "id": "v2:641",
+   "text": "سیب، انار یا هلو؟",
+   "ocr": "سیب، انار یا هلو؟",
+   "edits": 0,
+   "chars": 14,
+   "cer": 0.0,
+   "group": "db_v2"
+  },
+  {
+   "id": "v2:653",
+   "text": "خـوب",
+   "ocr": "خوب",
+   "edits": 0,
+   "chars": 3,
+   "cer": 0.0,
+   "group": "db_v2"
+  },
+  {
+   "id": "v2:658",
+   "text": "طـلا",
+   "ocr": "طب",
+   "edits": 2,
+   "chars": 3,
+   "cer": 0.6666666666666666,
+   "group": "db_v2"
+  },
+  {
+   "id": "v2:659",
+   "text": "ظـفر",
+   "ocr": "ظفر",
+   "edits": 0,
+   "chars": 3,
+   "cer": 0.0,
+   "group": "db_v2"
+  },
+  {
+   "id": "v2:665",
+   "text": "گـل",
+   "ocr": "صُ",
+   "edits": 2,
+   "chars": 2,
+   "cer": 1.0,
+   "group": "db_v2"
+  },
+  {
+   "id": "v2:667",
+   "text": "مـهر",
+   "ocr": "مهر",
+   "edits": 0,
+   "chars": 3,
+   "cer": 0.0,
+   "group": "db_v2"
+  },
+  {
+   "id": "v2:691",
+   "text": "نغـمه",
+   "ocr": "نغمه",
+   "edits": 0,
+   "chars": 4,
+   "cer": 0.0,
+   "group": "db_v2"
+  },
+  {
+   "id": "v2:694",
+   "text": "سـلامت",
+   "ocr": "سلامت",
+   "edits": 0,
+   "chars": 5,
+   "cer": 0.0,
+   "group": "db_v2"
+  },
+  {
+   "id": "v2:696",
+   "text": "صـبر",
+   "ocr": "صبر",
+   "edits": 0,
+   "chars": 3,
+   "cer": 0.0,
+   "group": "db_v2"
+  },
+  {
+   "id": "v2:697",
+   "text": "امـید",
+   "ocr": "امید",
+   "edits": 0,
+   "chars": 4,
+   "cer": 0.0,
+   "group": "db_v2"
+  },
+  {
+   "id": "v2:708",
+   "text": "تـــا فردا",
+   "ocr": "تا فردا",
+   "edits": 0,
+   "chars": 6,
+   "cer": 0.0,
+   "group": "db_v2"
+  },
+  {
+   "id": "v2:710",
+   "text": "عجـــب هوایی",
+   "ocr": "حبب هوایی",
+   "edits": 2,
+   "chars": 8,
+   "cer": 0.25,
+   "group": "db_v2"
+  },
+  {
+   "id": "v2:716",
+   "text": "بـــاور نکردنی",
+   "ocr": "باورنکردنی",
+   "edits": 0,
+   "chars": 10,
+   "cer": 0.0,
+   "group": "db_v2"
+  },
+  {
+   "id": "v2:717",
+   "text": "آفریـــن بر تو",
+   "ocr": "آفرین بر تو",
+   "edits": 0,
+   "chars": 9,
+   "cer": 0.0,
+   "group": "db_v2"
+  },
+  {
+   "id": "v2:739",
+   "text": "ببخشید آقا",
+   "ocr": "واتس‌اپ",
+   "edits": 9,
+   "chars": 9,
+   "cer": 1.0,
+   "group": "db_v2"
+  },
+  {
+   "id": "v2:748",
+   "text": "افتتاح شد",
+   "ocr": "افتتاح شد",
+   "edits": 0,
+   "chars": 8,
+   "cer": 0.0,
+   "group": "db_v2"
+  },
+  {
+   "id": "v2:752",
+   "text": "ثابت ثابت",
+   "ocr": "مُت مُت",
+   "edits": 6,
+   "chars": 8,
+   "cer": 0.75,
+   "group": "db_v2"
+  },
+  {
+   "id": "v2:767",
+   "text": "صبح‌حسابی",
+   "ocr": "صبح حسابی",
+   "edits": 0,
+   "chars": 8,
+   "cer": 0.0,
+   "group": "db_v2"
+  },
+  {
+   "id": "v2:803",
+   "text": "بخشش بزرگ",
+   "ocr": "بخش بررود",
+   "edits": 4,
+   "chars": 8,
+   "cer": 0.5,
+   "group": "db_v2"
+  },
+  {
+   "id": "v2:810",
+   "text": "نقض ضوابط",
+   "ocr": "نقش ضوابط",
+   "edits": 1,
+   "chars": 8,
+   "cer": 0.125,
+   "group": "db_v2"
+  },
+  {
+   "id": "v2:821",
+   "text": "حفظ ظاهر",
+   "ocr": "مقام معظم",
+   "edits": 8,
+   "chars": 7,
+   "cer": 1.1428571428571428,
+   "group": "db_v2"
+  },
+  {
+   "id": "v2:827",
+   "text": "جمع عمومی",
+   "ocr": "حجۃ مومی",
+   "edits": 4,
+   "chars": 8,
+   "cer": 0.5,
+   "group": "db_v2"
+  },
+  {
+   "id": "v2:859",
+   "text": "گل لاله",
+   "ocr": "۳۰ ساله",
+   "edits": 3,
+   "chars": 6,
+   "cer": 0.5,
+   "group": "db_v2"
+  },
+  {
+   "id": "v2:880",
+   "text": "پچ‌پچ",
+   "ocr": "۴۴",
+   "edits": 4,
+   "chars": 4,
+   "cer": 1.0,
+   "group": "db_v2"
+  },
+  {
+   "id": "v2:883",
+   "text": "تیک‌تاک",
+   "ocr": "سیال",
+   "edits": 4,
+   "chars": 6,
+   "cer": 0.6666666666666666,
+   "group": "db_v2"
+  },
+  {
+   "id": "v2:896",
+   "text": "یواش یواش",
+   "ocr": "یواش یواش",
+   "edits": 0,
+   "chars": 8,
+   "cer": 0.0,
+   "group": "db_v2"
+  },
+  {
+   "id": "v2:902",
+   "text": "چشم در چشم",
+   "ocr": "چشم در چشم",
+   "edits": 0,
+   "chars": 8,
+   "cer": 0.0,
+   "group": "db_v2"
+  },
+  {
+   "id": "v2:913",
+   "text": "۸۸۸",
+   "ocr": "۸۸۸",
+   "edits": 0,
+   "chars": 3,
+   "cer": 0.0,
+   "group": "db_v2"
+  },
+  {
+   "id": "v2:925",
+   "text": "شست‌وشو",
+   "ocr": "شست‌وشو",
+   "edits": 0,
+   "chars": 6,
+   "cer": 0.0,
+   "group": "db_v2"
+  },
+  {
+   "id": "v2:928",
+   "text": "سود و زیان",
+   "ocr": "سود و زیان",
+   "edits": 0,
+   "chars": 8,
+   "cer": 0.0,
+   "group": "db_v2"
+  },
+  {
+   "id": "v2:941",
+   "text": "حرف و حدیث",
+   "ocr": "حرف و حدیث",
+   "edits": 0,
+   "chars": 8,
+   "cer": 0.0,
+   "group": "db_v2"
+  },
+  {
+   "id": "v2:949",
+   "text": "پشت و رو",
+   "ocr": "پُست و رو",
+   "edits": 1,
+   "chars": 6,
+   "cer": 0.16666666666666666,
+   "group": "db_v2"
+  },
+  {
+   "id": "v2:960",
+   "text": "علم و دانش",
+   "ocr": "علم و دانش",
+   "edits": 0,
+   "chars": 8,
+   "cer": 0.0,
+   "group": "db_v2"
+  },
+  {
+   "id": "v2:962",
+   "text": "فکر و خیال",
+   "ocr": "فکر و خیال",
+   "edits": 0,
+   "chars": 8,
+   "cer": 0.0,
+   "group": "db_v2"
+  },
+  {
+   "id": "v2:963",
+   "text": "خواب و بیداری",
+   "ocr": "خواب و سایری",
+   "edits": 4,
+   "chars": 11,
+   "cer": 0.36363636363636365,
+   "group": "db_v2"
+  },
+  {
+   "id": "v2:973",
+   "text": "تخت چوبی",
+   "ocr": "تخت چوبی",
+   "edits": 0,
+   "chars": 7,
+   "cer": 0.0,
+   "group": "db_v2"
+  },
+  {
+   "id": "v2:984",
+   "text": "نقص فنی",
+   "ocr": "نعل فنر",
+   "edits": 3,
+   "chars": 6,
+   "cer": 0.5,
+   "group": "db_v2"
+  },
+  {
+   "id": "v2:990",
+   "text": "نمک دریا",
+   "ocr": "کف دریا",
+   "edits": 3,
+   "chars": 7,
+   "cer": 0.42857142857142855,
+   "group": "db_v2"
+  },
+  {
+   "id": "v2:991",
+   "text": "سنگ سیاه",
+   "ocr": "سنگ سیاه",
+   "edits": 0,
+   "chars": 7,
+   "cer": 0.0,
+   "group": "db_v2"
+  },
+  {
+   "id": "v2:993",
+   "text": "قلم آبی",
+   "ocr": "قلم آبی",
+   "edits": 0,
+   "chars": 6,
+   "cer": 0.0,
+   "group": "db_v2"
+  },
+  {
+   "id": "v2:1011",
+   "text": "اسم نیک",
+   "ocr": "اسم نیک",
+   "edits": 0,
+   "chars": 6,
+   "cer": 0.0,
+   "group": "db_v2"
+  },
+  {
+   "id": "v2:1017",
+   "text": "غار تاریک",
+   "ocr": "غار تاریک",
+   "edits": 0,
+   "chars": 8,
+   "cer": 0.0,
+   "group": "db_v2"
+  },
+  {
+   "id": "v2:1025",
+   "text": "گربه کنار بخاری خوابید",
+   "ocr": "گربه کنار بخاری خوابید",
+   "edits": 0,
+   "chars": 19,
+   "cer": 0.0,
+   "group": "db_v2"
+  },
+  {
+   "id": "v2:1026",
+   "text": "کودک با توپ بازی کرد",
+   "ocr": "کودک با توپ بازی کرد",
+   "edits": 0,
+   "chars": 16,
+   "cer": 0.0,
+   "group": "db_v2"
+  },
+  {
+   "id": "v2:1029",
+   "text": "دوست من از سفر آمد",
+   "ocr": "دوست من از سفر آمد.",
+   "edits": 1,
+   "chars": 14,
+   "cer": 0.07142857142857142,
+   "group": "db_v2"
+  },
+  {
+   "id": "v2:1036",
+   "text": "صدای آب آرامش می‌دهد",
+   "ocr": "صدای آب آرامش می دهد",
+   "edits": 0,
+   "chars": 16,
+   "cer": 0.0,
+   "group": "db_v2"
+  },
+  {
+   "id": "v2:1038",
+   "text": "در حیاط باز مانده است",
+   "ocr": "در حیاط باز مانده است",
+   "edits": 0,
+   "chars": 17,
+   "cer": 0.0,
+   "group": "db_v2"
+  },
+  {
+   "id": "v2:1043",
+   "text": "خبر خوبی به ما رسید",
+   "ocr": "خبر خوبی به ما رسید",
+   "edits": 0,
+   "chars": 15,
+   "cer": 0.0,
+   "group": "db_v2"
+  },
+  {
+   "id": "v2:1044",
+   "text": "همه با دیدنش شاد شدند",
+   "ocr": "همه با دیدنش شاد شدند",
+   "edits": 0,
+   "chars": 17,
+   "cer": 0.0,
+   "group": "db_v2"
+  },
+  {
+   "id": "v2:1047",
+   "text": "بوی نان کوچه را گرفت",
+   "ocr": "بوی نان کوچه را گرفت",
+   "edits": 0,
+   "chars": 16,
+   "cer": 0.0,
+   "group": "db_v2"
+  },
+  {
+   "id": "v2:1052",
+   "text": "بازار امروز شلوغ بود",
+   "ocr": "بازار امروز شلوغ بود",
+   "edits": 0,
+   "chars": 17,
+   "cer": 0.0,
+   "group": "db_v2"
+  },
+  {
+   "id": "v2:1055",
+   "text": "کار ما خوب پیش رفت",
+   "ocr": "کار ما خوب پیش رفت",
+   "edits": 0,
+   "chars": 14,
+   "cer": 0.0,
+   "group": "db_v2"
+  },
+  {
+   "id": "v2:1060",
+   "text": "خوشنویسی هنر زیبایی است",
+   "ocr": "خوشنویسی هنر زیبایی است",
+   "edits": 0,
+   "chars": 20,
+   "cer": 0.0,
+   "group": "db_v2"
+  },
+  {
+   "id": "v2:1073",
+   "text": "گزارش کار آماده شده است",
+   "ocr": "گزارش کار آماده شده است",
+   "edits": 0,
+   "chars": 19,
+   "cer": 0.0,
+   "group": "db_v2"
+  },
+  {
+   "id": "v2:1082",
+   "text": "بهار با عطر گل آمد",
+   "ocr": "بهار با عطر گل آمد",
+   "edits": 0,
+   "chars": 14,
+   "cer": 0.0,
+   "group": "db_v2"
+  },
+  {
+   "id": "v2:1095",
+   "text": "صبح نو آغاز شده است",
+   "ocr": "صبح نو آغاز شده است",
+   "edits": 0,
+   "chars": 15,
+   "cer": 0.0,
+   "group": "db_v2"
+  },
+  {
+   "id": "pseudo:0",
+   "text": "دگتثچ",
+   "ocr": "۷۹- مسیح",
+   "edits": 7,
+   "chars": 5,
+   "cer": 1.4,
+   "group": "pseudo"
+  },
+  {
+   "id": "pseudo:1",
+   "text": "تژپجم",
+   "ocr": "جیپ",
+   "edits": 4,
+   "chars": 5,
+   "cer": 0.8,
+   "group": "pseudo"
+  },
+  {
+   "id": "pseudo:2",
+   "text": "ثشجمتح",
+   "ocr": "سُجَّع",
+   "edits": 5,
+   "chars": 6,
+   "cer": 0.8333333333333334,
+   "group": "pseudo"
+  },
+  {
+   "id": "pseudo:3",
+   "text": "تگتس",
+   "ocr": "جشنش",
+   "edits": 4,
+   "chars": 4,
+   "cer": 1.0,
+   "group": "pseudo"
+  },
+  {
+   "id": "pseudo:4",
+   "text": "خطل",
+   "ocr": "فصل",
+   "edits": 2,
+   "chars": 3,
+   "cer": 0.6666666666666666,
+   "group": "pseudo"
+  },
+  {
+   "id": "pseudo:5",
+   "text": "حظرچ",
+   "ocr": "صفرج",
+   "edits": 3,
+   "chars": 4,
+   "cer": 0.75,
+   "group": "pseudo"
+  },
+  {
+   "id": "pseudo:6",
+   "text": "زقچثتژی",
+   "ocr": "زمینی",
+   "edits": 5,
+   "chars": 7,
+   "cer": 0.7142857142857143,
+   "group": "pseudo"
+  },
+  {
+   "id": "pseudo:7",
+   "text": "معووقظش",
+   "ocr": "معروض -۱۲",
+   "edits": 5,
+   "chars": 7,
+   "cer": 0.7142857142857143,
+   "group": "pseudo"
+  },
+  {
+   "id": "pseudo:8",
+   "text": "شجظی",
+   "ocr": "سجضً",
+   "edits": 3,
+   "chars": 4,
+   "cer": 0.75,
+   "group": "pseudo"
+  },
+  {
+   "id": "pseudo:9",
+   "text": "نطثحل",
+   "ocr": "نُهُم",
+   "edits": 4,
+   "chars": 5,
+   "cer": 0.8,
+   "group": "pseudo"
+  },
+  {
+   "id": "pseudo:10",
+   "text": "غدیل",
+   "ocr": "ذیل",
+   "edits": 2,
+   "chars": 4,
+   "cer": 0.5,
+   "group": "pseudo"
+  },
+  {
+   "id": "pseudo:11",
+   "text": "ثعغ",
+   "ocr": "۹سخ",
+   "edits": 3,
+   "chars": 3,
+   "cer": 1.0,
+   "group": "pseudo"
+  },
+  {
+   "id": "pseudo:12",
+   "text": "یوثجض",
+   "ocr": "یُجض",
+   "edits": 2,
+   "chars": 5,
+   "cer": 0.4,
+   "group": "pseudo"
+  },
+  {
+   "id": "pseudo:13",
+   "text": "ثتظنطک",
+   "ocr": "صفر/۰۱۰-۶",
+   "edits": 9,
+   "chars": 6,
+   "cer": 1.5,
+   "group": "pseudo"
+  },
+  {
+   "id": "pseudo:14",
+   "text": "بوفذح",
+   "ocr": "نفخ",
+   "edits": 4,
+   "chars": 5,
+   "cer": 0.8,
+   "group": "pseudo"
+  },
+  {
+   "id": "pseudo:15",
+   "text": "تژطخشگ",
+   "ocr": "رطجسکج",
+   "edits": 6,
+   "chars": 6,
+   "cer": 1.0,
+   "group": "pseudo"
+  },
+  {
+   "id": "pseudo:16",
+   "text": "یجذنگض",
+   "ocr": "یوسف",
+   "edits": 5,
+   "chars": 6,
+   "cer": 0.8333333333333334,
+   "group": "pseudo"
+  },
+  {
+   "id": "pseudo:17",
+   "text": "مضلف",
+   "ocr": "مصنف",
+   "edits": 2,
+   "chars": 4,
+   "cer": 0.5,
+   "group": "pseudo"
+  },
+  {
+   "id": "pseudo:18",
+   "text": "سدجردس",
+   "ocr": "سرج رجن",
+   "edits": 3,
+   "chars": 6,
+   "cer": 0.5,
+   "group": "pseudo"
+  },
+  {
+   "id": "pseudo:19",
+   "text": "ایرص",
+   "ocr": "ایریص",
+   "edits": 1,
+   "chars": 4,
+   "cer": 0.25,
+   "group": "pseudo"
+  },
+  {
+   "id": "pseudo:20",
+   "text": "ادلقع",
+   "ocr": "ارفع",
+   "edits": 3,
+   "chars": 5,
+   "cer": 0.6,
+   "group": "pseudo"
+  },
+  {
+   "id": "pseudo:21",
+   "text": "توگگ",
+   "ocr": "وصل",
+   "edits": 3,
+   "chars": 4,
+   "cer": 0.75,
+   "group": "pseudo"
+  },
+  {
+   "id": "pseudo:22",
+   "text": "گچهگتز",
+   "ocr": "چتر",
+   "edits": 4,
+   "chars": 6,
+   "cer": 0.6666666666666666,
+   "group": "pseudo"
+  },
+  {
+   "id": "pseudo:23",
+   "text": "ژنذ",
+   "ocr": "رفتند",
+   "edits": 4,
+   "chars": 3,
+   "cer": 1.3333333333333333,
+   "group": "pseudo"
+  },
+  {
+   "id": "pseudo:24",
+   "text": "غتچ",
+   "ocr": "غج",
+   "edits": 2,
+   "chars": 3,
+   "cer": 0.6666666666666666,
+   "group": "pseudo"
+  },
+  {
+   "id": "pseudo:25",
+   "text": "دچق",
+   "ocr": "دق",
+   "edits": 1,
+   "chars": 3,
+   "cer": 0.3333333333333333,
+   "group": "pseudo"
+  },
+  {
+   "id": "pseudo:26",
+   "text": "بثژکدصف",
+   "ocr": "برکدصف",
+   "edits": 2,
+   "chars": 7,
+   "cer": 0.2857142857142857,
+   "group": "pseudo"
+  },
+  {
+   "id": "pseudo:27",
+   "text": "قهححیوه",
+   "ocr": "تهیوە",
+   "edits": 4,
+   "chars": 7,
+   "cer": 0.5714285714285714,
+   "group": "pseudo"
+  },
+  {
+   "id": "pseudo:28",
+   "text": "ظجدچغص",
+   "ocr": "ظبچفص",
+   "edits": 3,
+   "chars": 6,
+   "cer": 0.5,
+   "group": "pseudo"
+  },
+  {
+   "id": "pseudo:29",
+   "text": "ذبژقدب",
+   "ocr": "زریاب",
+   "edits": 5,
+   "chars": 6,
+   "cer": 0.8333333333333334,
+   "group": "pseudo"
+  },
+  {
+   "id": "pseudo:30",
+   "text": "ظجصقذفس",
+   "ocr": "نامقدس",
+   "edits": 5,
+   "chars": 7,
+   "cer": 0.7142857142857143,
+   "group": "pseudo"
+  },
+  {
+   "id": "pseudo:31",
+   "text": "غسزشگسز",
+   "ocr": "غنسلسن",
+   "edits": 5,
+   "chars": 7,
+   "cer": 0.7142857142857143,
+   "group": "pseudo"
+  },
+  {
+   "id": "pseudo:32",
+   "text": "یفببضهص",
+   "ocr": "یفیفهص",
+   "edits": 3,
+   "chars": 7,
+   "cer": 0.42857142857142855,
+   "group": "pseudo"
+  },
+  {
+   "id": "pseudo:33",
+   "text": "فنفق",
+   "ocr": "قش",
+   "edits": 4,
+   "chars": 4,
+   "cer": 1.0,
+   "group": "pseudo"
+  },
+  {
+   "id": "pseudo:34",
+   "text": "سچس",
+   "ocr": "سپس",
+   "edits": 1,
+   "chars": 3,
+   "cer": 0.3333333333333333,
+   "group": "pseudo"
+  },
+  {
+   "id": "pseudo:35",
+   "text": "زغژهاه",
+   "ocr": "زهرماه",
+   "edits": 3,
+   "chars": 6,
+   "cer": 0.5,
+   "group": "pseudo"
+  },
+  {
+   "id": "pseudo:36",
+   "text": "جحکزه",
+   "ocr": "مجهزه",
+   "edits": 3,
+   "chars": 5,
+   "cer": 0.6,
+   "group": "pseudo"
+  },
+  {
+   "id": "pseudo:37",
+   "text": "مغجگ",
+   "ocr": "به مبل",
+   "edits": 5,
+   "chars": 4,
+   "cer": 1.25,
+   "group": "pseudo"
+  },
+  {
+   "id": "pseudo:38",
+   "text": "گجذذخب",
+   "ocr": "ێصذزضب",
+   "edits": 4,
+   "chars": 6,
+   "cer": 0.6666666666666666,
+   "group": "pseudo"
+  },
+  {
+   "id": "pseudo:39",
+   "text": "ودهف",
+   "ocr": "رهف",
+   "edits": 2,
+   "chars": 4,
+   "cer": 0.5,
+   "group": "pseudo"
+  },
+  {
+   "id": "pseudo:40",
+   "text": "خباچ",
+   "ocr": "ضبج",
+   "edits": 3,
+   "chars": 4,
+   "cer": 0.75,
+   "group": "pseudo"
+  },
+  {
+   "id": "pseudo:41",
+   "text": "خمزژبصژ",
+   "ocr": "محمدرضا جعفری",
+   "edits": 11,
+   "chars": 7,
+   "cer": 1.5714285714285714,
+   "group": "pseudo"
+  },
+  {
+   "id": "pseudo:42",
+   "text": "شعصلخ",
+   "ocr": "سعطخ",
+   "edits": 3,
+   "chars": 5,
+   "cer": 0.6,
+   "group": "pseudo"
+  },
+  {
+   "id": "pseudo:43",
+   "text": "فول",
+   "ocr": "فعل",
+   "edits": 1,
+   "chars": 3,
+   "cer": 0.3333333333333333,
+   "group": "pseudo"
+  },
+  {
+   "id": "pseudo:44",
+   "text": "خدبنراد",
+   "ocr": "خذنبراد",
+   "edits": 3,
+   "chars": 7,
+   "cer": 0.42857142857142855,
+   "group": "pseudo"
+  },
+  {
+   "id": "pseudo:45",
+   "text": "دهحت",
+   "ocr": "دهت",
+   "edits": 1,
+   "chars": 4,
+   "cer": 0.25,
+   "group": "pseudo"
+  },
+  {
+   "id": "pseudo:46",
+   "text": "هچتشز",
+   "ocr": "پسر",
+   "edits": 5,
+   "chars": 5,
+   "cer": 1.0,
+   "group": "pseudo"
+  },
+  {
+   "id": "pseudo:47",
+   "text": "پچنبث",
+   "ocr": "ریسپ",
+   "edits": 5,
+   "chars": 5,
+   "cer": 1.0,
+   "group": "pseudo"
+  },
+  {
+   "id": "pseudo:48",
+   "text": "عزضنهش",
+   "ocr": "غرضش",
+   "edits": 4,
+   "chars": 6,
+   "cer": 0.6666666666666666,
+   "group": "pseudo"
+  },
+  {
+   "id": "pseudo:49",
+   "text": "صزنخلحگ",
+   "ocr": "متر تحمل",
+   "edits": 7,
+   "chars": 7,
+   "cer": 1.0,
+   "group": "pseudo"
+  },
+  {
+   "id": "pseudo:50",
+   "text": "عثشمثژ",
+   "ocr": "عیسی",
+   "edits": 5,
+   "chars": 6,
+   "cer": 0.8333333333333334,
+   "group": "pseudo"
+  },
+  {
+   "id": "pseudo:51",
+   "text": "حدقدص",
+   "ocr": "حدس",
+   "edits": 3,
+   "chars": 5,
+   "cer": 0.6,
+   "group": "pseudo"
+  },
+  {
+   "id": "pseudo:52",
+   "text": "وسچگ",
+   "ocr": "وسیلۀ",
+   "edits": 3,
+   "chars": 4,
+   "cer": 0.75,
+   "group": "pseudo"
+  },
+  {
+   "id": "pseudo:53",
+   "text": "ذسذمگغ",
+   "ocr": "دستمالم",
+   "edits": 5,
+   "chars": 6,
+   "cer": 0.8333333333333334,
+   "group": "pseudo"
+  },
+  {
+   "id": "pseudo:54",
+   "text": "زفعجقب",
+   "ocr": "زینب",
+   "edits": 4,
+   "chars": 6,
+   "cer": 0.6666666666666666,
+   "group": "pseudo"
+  },
+  {
+   "id": "pseudo:55",
+   "text": "ونبکغ",
+   "ocr": "و سپس",
+   "edits": 4,
+   "chars": 5,
+   "cer": 0.8,
+   "group": "pseudo"
+  },
+  {
+   "id": "pseudo:56",
+   "text": "طثحسچجص",
+   "ocr": "تشخیص",
+   "edits": 6,
+   "chars": 7,
+   "cer": 0.8571428571428571,
+   "group": "pseudo"
+  },
+  {
+   "id": "pseudo:57",
+   "text": "پرضخم",
+   "ocr": "پرچم",
+   "edits": 2,
+   "chars": 5,
+   "cer": 0.4,
+   "group": "pseudo"
+  },
+  {
+   "id": "pseudo:58",
+   "text": "گدیعج",
+   "ocr": "سنندج",
+   "edits": 4,
+   "chars": 5,
+   "cer": 0.8,
+   "group": "pseudo"
+  },
+  {
+   "id": "pseudo:59",
+   "text": "ترمثض",
+   "ocr": "رمض",
+   "edits": 2,
+   "chars": 5,
+   "cer": 0.4,
+   "group": "pseudo"
+  },
+  {
+   "id": "pseudo:60",
+   "text": "جصج",
+   "ocr": "مصج",
+   "edits": 1,
+   "chars": 3,
+   "cer": 0.3333333333333333,
+   "group": "pseudo"
+  },
+  {
+   "id": "pseudo:61",
+   "text": "سثصحواغ",
+   "ocr": "شمشانغ",
+   "edits": 6,
+   "chars": 7,
+   "cer": 0.8571428571428571,
+   "group": "pseudo"
+  },
+  {
+   "id": "pseudo:62",
+   "text": "لضخپشحذ",
+   "ocr": "ضضپسن",
+   "edits": 5,
+   "chars": 7,
+   "cer": 0.7142857142857143,
+   "group": "pseudo"
+  },
+  {
+   "id": "pseudo:63",
+   "text": "ترزظظ",
+   "ocr": "رزق",
+   "edits": 3,
+   "chars": 5,
+   "cer": 0.6,
+   "group": "pseudo"
+  },
+  {
+   "id": "pseudo:64",
+   "text": "ژطنرضفب",
+   "ocr": "رُظذضفب",
+   "edits": 4,
+   "chars": 7,
+   "cer": 0.5714285714285714,
+   "group": "pseudo"
+  },
+  {
+   "id": "pseudo:65",
+   "text": "پابزه",
+   "ocr": "پانزه",
+   "edits": 1,
+   "chars": 5,
+   "cer": 0.2,
+   "group": "pseudo"
+  },
+  {
+   "id": "pseudo:66",
+   "text": "نچمی",
+   "ocr": "نیمی",
+   "edits": 1,
+   "chars": 4,
+   "cer": 0.25,
+   "group": "pseudo"
+  },
+  {
+   "id": "pseudo:67",
+   "text": "گظژسغزخ",
+   "ocr": "مصرسکنخ",
+   "edits": 5,
+   "chars": 7,
+   "cer": 0.7142857142857143,
+   "group": "pseudo"
+  },
+  {
+   "id": "pseudo:68",
+   "text": "فتخاثص",
+   "ocr": "۹۰۰۰شانس",
+   "edits": 7,
+   "chars": 6,
+   "cer": 1.1666666666666667,
+   "group": "pseudo"
+  },
+  {
+   "id": "pseudo:69",
+   "text": "ذتجکطش",
+   "ocr": "زیبطس",
+   "edits": 5,
+   "chars": 6,
+   "cer": 0.8333333333333334,
+   "group": "pseudo"
+  },
+  {
+   "id": "pseudo:70",
+   "text": "پورذض",
+   "ocr": "پوررضی",
+   "edits": 2,
+   "chars": 5,
+   "cer": 0.4,
+   "group": "pseudo"
+  },
+  {
+   "id": "pseudo:71",
+   "text": "اصقغعش",
+   "ocr": "اصفععس",
+   "edits": 3,
+   "chars": 6,
+   "cer": 0.5,
+   "group": "pseudo"
+  },
+  {
+   "id": "pseudo:72",
+   "text": "ظژف",
+   "ocr": "ظرف",
+   "edits": 1,
+   "chars": 3,
+   "cer": 0.3333333333333333,
+   "group": "pseudo"
+  },
+  {
+   "id": "pseudo:73",
+   "text": "اغکج",
+   "ocr": "اینجا",
+   "edits": 3,
+   "chars": 4,
+   "cer": 0.75,
+   "group": "pseudo"
+  },
+  {
+   "id": "pseudo:74",
+   "text": "ضزشاجص",
+   "ocr": "ضزفساجص",
+   "edits": 2,
+   "chars": 6,
+   "cer": 0.3333333333333333,
+   "group": "pseudo"
+  },
+  {
+   "id": "pseudo:75",
+   "text": "دگپ",
+   "ocr": "پ، ه",
+   "edits": 3,
+   "chars": 3,
+   "cer": 1.0,
+   "group": "pseudo"
+  },
+  {
+   "id": "pseudo:76",
+   "text": "بظظسجد",
+   "ocr": "بنفشجز",
+   "edits": 4,
+   "chars": 6,
+   "cer": 0.6666666666666666,
+   "group": "pseudo"
+  },
+  {
+   "id": "pseudo:77",
+   "text": "کعیدطدپ",
+   "ocr": "گیدطدپ",
+   "edits": 2,
+   "chars": 7,
+   "cer": 0.2857142857142857,
+   "group": "pseudo"
+  },
+  {
+   "id": "pseudo:78",
+   "text": "مخبسجبپ",
+   "ocr": "مصیبت",
+   "edits": 5,
+   "chars": 7,
+   "cer": 0.7142857142857143,
+   "group": "pseudo"
+  },
+  {
+   "id": "pseudo:79",
+   "text": "قچکن",
+   "ocr": "ممکن",
+   "edits": 2,
+   "chars": 4,
+   "cer": 0.5,
+   "group": "pseudo"
+  },
+  {
+   "id": "phrases:0",
+   "text": "دانا اکنون صبور تقویم مسابقه",
+   "ocr": "دانا اکنون صبور تقویم مسابقه",
+   "edits": 0,
+   "chars": 24,
+   "cer": 0.0,
+   "group": "phrases"
+  },
+  {
+   "id": "phrases:1",
+   "text": "شنیدن پختن صبور تگرگ ماست",
+   "ocr": "شنیدن چنین صبور، طلب ماست",
+   "edits": 7,
+   "chars": 21,
+   "cer": 0.3333333333333333,
+   "group": "phrases"
+  },
+  {
+   "id": "phrases:2",
+   "text": "ترانه پختن دویدن",
+   "ocr": "ترانه چین دویدن",
+   "edits": 3,
+   "chars": 14,
+   "cer": 0.21428571428571427,
+   "group": "phrases"
+  },
+  {
+   "id": "phrases:3",
+   "text": "هواپیما شنیدن کشاورز",
+   "ocr": "هواپیما شنیدن کشاورز",
+   "edits": 0,
+   "chars": 18,
+   "cer": 0.0,
+   "group": "phrases"
+  },
+  {
+   "id": "phrases:4",
+   "text": "ماشین همیشه عکاسی",
+   "ocr": "ماشین همیشه عکاسی",
+   "edits": 0,
+   "chars": 15,
+   "cer": 0.0,
+   "group": "phrases"
+  },
+  {
+   "id": "phrases:5",
+   "text": "طوفان کهنه",
+   "ocr": "طوفان کهنه",
+   "edits": 0,
+   "chars": 9,
+   "cer": 0.0,
+   "group": "phrases"
+  },
+  {
+   "id": "phrases:6",
+   "text": "پیراهن فوتبال مداد مربا پاک‌کن",
+   "ocr": "پیراهن فوتبال ماد مرا پاک کن",
+   "edits": 2,
+   "chars": 25,
+   "cer": 0.08,
+   "group": "phrases"
+  },
+  {
+   "id": "phrases:7",
+   "text": "خوشحال امشب",
+   "ocr": "خوشحال امشب",
+   "edits": 0,
+   "chars": 10,
+   "cer": 0.0,
+   "group": "phrases"
+  },
+  {
+   "id": "phrases:8",
+   "text": "فرودگاه دانشگاه",
+   "ocr": "فرودگاه دانشگاه",
+   "edits": 0,
+   "chars": 14,
+   "cer": 0.0,
+   "group": "phrases"
+  },
+  {
+   "id": "phrases:9",
+   "text": "فروتن دایی طوفان",
+   "ocr": "فروتن دایی طوفان",
+   "edits": 0,
+   "chars": 14,
+   "cer": 0.0,
+   "group": "phrases"
+  },
+  {
+   "id": "phrases:10",
+   "text": "مسابقه خوابیدن",
+   "ocr": "مسابقه خوابیدن",
+   "edits": 0,
+   "chars": 13,
+   "cer": 0.0,
+   "group": "phrases"
+  },
+  {
+   "id": "phrases:11",
+   "text": "دیدن تگرگ مهربان دوغ",
+   "ocr": "دیدن ملکوت مهربان دروغ",
+   "edits": 6,
+   "chars": 17,
+   "cer": 0.35294117647058826,
+   "group": "phrases"
+  },
+  {
+   "id": "phrases:12",
+   "text": "میز خواننده گریستن",
+   "ocr": "میز خواسته نیستن",
+   "edits": 5,
+   "chars": 16,
+   "cer": 0.3125,
+   "group": "phrases"
+  },
+  {
+   "id": "phrases:13",
+   "text": "شلوار دوچرخه",
+   "ocr": "شلوار دوچرخه",
+   "edits": 0,
+   "chars": 11,
+   "cer": 0.0,
+   "group": "phrases"
+  },
+  {
+   "id": "phrases:14",
+   "text": "پیراهن نویسنده نوشتن گاهی تولد",
+   "ocr": "پیراهن نویسنده نوشتن گاهی تولد",
+   "edits": 0,
+   "chars": 26,
+   "cer": 0.0,
+   "group": "phrases"
+  },
+  {
+   "id": "phrases:15",
+   "text": "کبوتر شاگرد",
+   "ocr": "کبوترسانان",
+   "edits": 4,
+   "chars": 10,
+   "cer": 0.4,
+   "group": "phrases"
+  },
+  {
+   "id": "phrases:16",
+   "text": "کوهنوردی خاله پختن شاعر",
+   "ocr": "لو حضوردی خاله یتن شاعر",
+   "edits": 5,
+   "chars": 20,
+   "cer": 0.25,
+   "group": "phrases"
+  },
+  {
+   "id": "phrases:17",
+   "text": "ایستگاه بعدها",
+   "ocr": "ایستگاه بعدها",
+   "edits": 0,
+   "chars": 12,
+   "cer": 0.0,
+   "group": "phrases"
+  },
+  {
+   "id": "phrases:18",
+   "text": "تمیز صبحانه",
+   "ocr": "عزیز صبحانه",
+   "edits": 2,
+   "chars": 10,
+   "cer": 0.2,
+   "group": "phrases"
+  },
+  {
+   "id": "phrases:19",
+   "text": "قهوه‌ای ایستگاه خیابان باهوش",
+   "ocr": "قهوه‌ای ایستگاه خیابان باهوش",
+   "edits": 0,
+   "chars": 24,
+   "cer": 0.0,
+   "group": "phrases"
+  },
+  {
+   "id": "phrases:20",
+   "text": "شیرینی بستنی",
+   "ocr": "شیرینی سنتی",
+   "edits": 3,
+   "chars": 11,
+   "cer": 0.2727272727272727,
+   "group": "phrases"
+  },
+  {
+   "id": "phrases:21",
+   "text": "دویدن خاکستری",
+   "ocr": "دویدن خاکستری",
+   "edits": 0,
+   "chars": 12,
+   "cer": 0.0,
+   "group": "phrases"
+  },
+  {
+   "id": "phrases:22",
+   "text": "خواندن اتوبوس بعدها تخته دوغ",
+   "ocr": "خواندن اتوبوس بعدها کته درغ",
+   "edits": 3,
+   "chars": 24,
+   "cer": 0.125,
+   "group": "phrases"
+  },
+  {
+   "id": "phrases:23",
+   "text": "پرستار ماشین نانوا دانشمند",
+   "ocr": "پرستار ماشین نانوا داشتند",
+   "edits": 2,
+   "chars": 23,
+   "cer": 0.08695652173913043,
+   "group": "phrases"
+  },
+  {
+   "id": "phrases:24",
+   "text": "نوشتن کوهنوردی",
+   "ocr": "نوشین لاجوردی",
+   "edits": 5,
+   "chars": 13,
+   "cer": 0.38461538461538464,
+   "group": "phrases"
+  },
+  {
+   "id": "phrases:25",
+   "text": "انگور همسایه",
+   "ocr": "به زنبور همسایه",
+   "edits": 4,
+   "chars": 11,
+   "cer": 0.36363636363636365,
+   "group": "phrases"
+  },
+  {
+   "id": "phrases:26",
+   "text": "دیوار فرودگاه",
+   "ocr": "دیوار فرودگاه",
+   "edits": 0,
+   "chars": 12,
+   "cer": 0.0,
+   "group": "phrases"
+  },
+  {
+   "id": "phrases:27",
+   "text": "ترانه خندیدن خورش گاو اکنون",
+   "ocr": "ترانه ختسیدن خورش کاو اکنون",
+   "edits": 3,
+   "chars": 23,
+   "cer": 0.13043478260869565,
+   "group": "phrases"
+  },
+  {
+   "id": "phrases:28",
+   "text": "شنیدن پختن ماست",
+   "ocr": "شنیدنِ چَتِ ماست",
+   "edits": 3,
+   "chars": 13,
+   "cer": 0.23076923076923078,
+   "group": "phrases"
+  },
+  {
+   "id": "phrases:29",
+   "text": "خواندن کیف قهوه‌ای",
+   "ocr": "خواندن کیفرخواست",
+   "edits": 5,
+   "chars": 15,
+   "cer": 0.3333333333333333,
+   "group": "phrases"
+  },
+  {
+   "id": "phrases:30",
+   "text": "کهنه خواندن",
+   "ocr": "کهنه خواندن",
+   "edits": 0,
+   "chars": 10,
+   "cer": 0.0,
+   "group": "phrases"
+  },
+  {
+   "id": "phrases:31",
+   "text": "کوهستان نقاش دانا",
+   "ocr": "کوهستان نقاش دانا",
+   "edits": 0,
+   "chars": 15,
+   "cer": 0.0,
+   "group": "phrases"
+  },
+  {
+   "id": "phrases:32",
+   "text": "راستگو خیابان بستنی کباب",
+   "ocr": "راسته خیابان بستی کباب",
+   "edits": 3,
+   "chars": 21,
+   "cer": 0.14285714285714285,
+   "group": "phrases"
+  },
+  {
+   "id": "phrases:33",
+   "text": "صبور ابرها کیف نزدیک هواپیما",
+   "ocr": "صبور ابرها کیف تریک هواپیما",
+   "edits": 3,
+   "chars": 24,
+   "cer": 0.125,
+   "group": "phrases"
+  },
+  {
+   "id": "phrases:34",
+   "text": "خربزه شیرینی",
+   "ocr": "خزره سرینی",
+   "edits": 5,
+   "chars": 11,
+   "cer": 0.45454545454545453,
+   "group": "phrases"
+  },
+  {
+   "id": "phrases:35",
+   "text": "پزشک دیوار ورزشگاه مداد دانشمند",
+   "ocr": "پزشک دیوار ورزشگاه صاد دانشمند",
+   "edits": 2,
+   "chars": 27,
+   "cer": 0.07407407407407407,
+   "group": "phrases"
+  },
+  {
+   "id": "phrases:36",
+   "text": "قهوه‌ای اتوبوس ماشین بستنی",
+   "ocr": "قهوه ای اتوبوس ماشین بستنی",
+   "edits": 0,
+   "chars": 22,
+   "cer": 0.0,
+   "group": "phrases"
+  },
+  {
+   "id": "phrases:37",
+   "text": "دیوار طوفان صورتی",
+   "ocr": "دیوار طوفان صورتی",
+   "edits": 0,
+   "chars": 15,
+   "cer": 0.0,
+   "group": "phrases"
+  },
+  {
+   "id": "phrases:38",
+   "text": "پاک‌کن گفتن پرتقال تگرگ",
+   "ocr": "پاک کن بعث پرتقال ملّت",
+   "edits": 8,
+   "chars": 19,
+   "cer": 0.42105263157894735,
+   "group": "phrases"
+  },
+  {
+   "id": "phrases:39",
+   "text": "خوشحال نزدیک انگور دانا قهوه‌ای",
+   "ocr": "خوشحال تردیک ازلور دانتهوه ای",
+   "edits": 6,
+   "chars": 26,
+   "cer": 0.23076923076923078,
+   "group": "phrases"
+  },
+  {
+   "id": "phrases:40",
+   "text": "تخته کره نانوا",
+   "ocr": "میله لرزه نانوا",
+   "edits": 5,
+   "chars": 12,
+   "cer": 0.4166666666666667,
+   "group": "phrases"
+  },
+  {
+   "id": "phrases:41",
+   "text": "سینما مداد همسایه",
+   "ocr": "سینما صاد همسایه",
+   "edits": 2,
+   "chars": 15,
+   "cer": 0.13333333333333333,
+   "group": "phrases"
+  },
+  {
+   "id": "phrases:42",
+   "text": "مربا فوتبال تخته",
+   "ocr": "مربی فوتبال که",
+   "edits": 4,
+   "chars": 14,
+   "cer": 0.2857142857142857,
+   "group": "phrases"
+  },
+  {
+   "id": "phrases:43",
+   "text": "گاو قهوه‌ای فروتن",
+   "ocr": "قهوه‌ای فروتن",
+   "edits": 3,
+   "chars": 14,
+   "cer": 0.21428571428571427,
+   "group": "phrases"
+  },
+  {
+   "id": "phrases:44",
+   "text": "ابرها دوچرخه خواندن بیمارستان صبحانه",
+   "ocr": "ابرها دوچرخه خواندن بیمارستان صبحانه",
+   "edits": 0,
+   "chars": 32,
+   "cer": 0.0,
+   "group": "phrases"
+  },
+  {
+   "id": "phrases:45",
+   "text": "دانشگاه پختن",
+   "ocr": "دانشگاه پکن",
+   "edits": 2,
+   "chars": 11,
+   "cer": 0.18181818181818182,
+   "group": "phrases"
+  },
+  {
+   "id": "phrases:46",
+   "text": "دایی فوتبال کبوتر کهنه",
+   "ocr": "دایی فوتبال کشور کهنه",
+   "edits": 2,
+   "chars": 19,
+   "cer": 0.10526315789473684,
+   "group": "phrases"
+  },
+  {
+   "id": "phrases:47",
+   "text": "خواندن افسانه دقیقه طوفان",
+   "ocr": "خواندن افسانه دقیقه طوفان",
+   "edits": 0,
+   "chars": 22,
+   "cer": 0.0,
+   "group": "phrases"
+  },
+  {
+   "id": "phrases:48",
+   "text": "خواننده دیروز خورش تقویم لاک‌پشت",
+   "ocr": "خوانده دیروز خورش تقویم لاک پشت",
+   "edits": 1,
+   "chars": 27,
+   "cer": 0.037037037037037035,
+   "group": "phrases"
+  },
+  {
+   "id": "phrases:49",
+   "text": "پرتقال خاله",
+   "ocr": "پرتقال خاله",
+   "edits": 0,
+   "chars": 10,
+   "cer": 0.0,
+   "group": "phrases"
+  },
+  {
+   "id": "sentences:0",
+   "text": "بنی‌آدم اعضای یک پیکرند",
+   "ocr": "بنی آدم اعضای یک پیکرند",
+   "edits": 0,
+   "chars": 19,
+   "cer": 0.0,
+   "group": "sentences"
+  },
+  {
+   "id": "sentences:1",
+   "text": "که در آفرینش ز یک گوهرند",
+   "ocr": "که در آفرینش ز یک گوهرند",
+   "edits": 0,
+   "chars": 19,
+   "cer": 0.0,
+   "group": "sentences"
+  },
+  {
+   "id": "sentences:2",
+   "text": "توانا بود هر که دانا بود",
+   "ocr": "توانا بود هر که دانا بود",
+   "edits": 0,
+   "chars": 19,
+   "cer": 0.0,
+   "group": "sentences"
+  },
+  {
+   "id": "sentences:3",
+   "text": "ز دانش دل پیر برنا بود",
+   "ocr": "ز دانش دل پیر برنا بود",
+   "edits": 0,
+   "chars": 17,
+   "cer": 0.0,
+   "group": "sentences"
+  },
+  {
+   "id": "sentences:4",
+   "text": "امروز هوا آفتابی است و باد خنکی می‌وزد",
+   "ocr": "امروز هوا آفتابی است و باد خنکی می‌وزد",
+   "edits": 0,
+   "chars": 30,
+   "cer": 0.0,
+   "group": "sentences"
+  },
+  {
+   "id": "sentences:5",
+   "text": "کتابخانه از ساعت هشت صبح باز است",
+   "ocr": "کتابخانه از ساعت هشت صبح باز است",
+   "edits": 0,
+   "chars": 26,
+   "cer": 0.0,
+   "group": "sentences"
+  },
+  {
+   "id": "sentences:6",
+   "text": "خوشنویسی هنری کهن و زیباست",
+   "ocr": "خوشنویسی هنری کهن و زیباست",
+   "edits": 0,
+   "chars": 22,
+   "cer": 0.0,
+   "group": "sentences"
+  },
+  {
+   "id": "sentences:7",
+   "text": "باران بهاری روی شیشه نقش کشیده بود",
+   "ocr": "باران بهاری روی شیشه نقش کشیده بود",
+   "edits": 0,
+   "chars": 28,
+   "cer": 0.0,
+   "group": "sentences"
+  },
+  {
+   "id": "sentences:8",
+   "text": "پژوهشگران جوان درباره ستاره‌ها گفتگو کردند",
+   "ocr": "پژوهشگران جوان درباره ستاره‌ها گفت‌وگو کردند.",
+   "edits": 2,
+   "chars": 36,
+   "cer": 0.05555555555555555,
+   "group": "sentences"
+  },
+  {
+   "id": "sentences:9",
+   "text": "ظهر جمعه خانواده دور سفره نشستند",
+   "ocr": "ظهر جمعه خانواده دور سفره نشستند",
+   "edits": 0,
+   "chars": 27,
+   "cer": 0.0,
+   "group": "sentences"
+  },
+  {
+   "id": "sentences:10",
+   "text": "قایق کوچک آرام از ساحل دور شد",
+   "ocr": "قایق کوچک آرام از ساحل دور شد",
+   "edits": 0,
+   "chars": 23,
+   "cer": 0.0,
+   "group": "sentences"
+  },
+  {
+   "id": "sentences:11",
+   "text": "گنجشک‌ها روی شاخه درخت آواز می‌خوانند",
+   "ocr": "گنجشک‌ها روی شاخه درخت آواز می‌خوانند",
+   "edits": 0,
+   "chars": 30,
+   "cer": 0.0,
+   "group": "sentences"
+  },
+  {
+   "id": "sentences:12",
+   "text": "مادربزرگ برای نوه‌هایش قصه گفت",
+   "ocr": "مادربزرگ برای نوه‌هایش قصه گفت.",
+   "edits": 1,
+   "chars": 25,
+   "cer": 0.04,
+   "group": "sentences"
+  },
+  {
+   "id": "sentences:13",
+   "text": "دانش‌آموزان با شوق به مدرسه رفتند",
+   "ocr": "دانش‌آموزان با شوق به مدرسه رفتند",
+   "edits": 0,
+   "chars": 27,
+   "cer": 0.0,
+   "group": "sentences"
+  },
+  {
+   "id": "sentences:14",
+   "text": "در فصل پاییز برگ‌ها زرد می‌شوند",
+   "ocr": "در فصل پاییز برگ‌ها زرد می‌شوند",
+   "edits": 0,
+   "chars": 24,
+   "cer": 0.0,
+   "group": "sentences"
+  },
+  {
+   "id": "sentences:15",
+   "text": "او هر روز صبح ورزش می‌کند",
+   "ocr": "او هر روز صبح ورزش می‌کند.",
+   "edits": 1,
+   "chars": 19,
+   "cer": 0.05263157894736842,
+   "group": "sentences"
+  },
+  {
+   "id": "sentences:16",
+   "text": "شهر ما پر از درختان چنار است",
+   "ocr": "شهر ما پر از درختان چنار است",
+   "edits": 0,
+   "chars": 22,
+   "cer": 0.0,
+   "group": "sentences"
+  },
+  {
+   "id": "sentences:17",
+   "text": "نامه‌ای از دوست قدیمی‌ام رسید",
+   "ocr": "نامه‌ای از دوست قدیمی‌ام رسید",
+   "edits": 0,
+   "chars": 23,
+   "cer": 0.0,
+   "group": "sentences"
+  },
+  {
+   "id": "sentences:18",
+   "text": "چراغ‌های خیابان یکی یکی روشن شدند",
+   "ocr": "چراغ‌های خیابان یکی یکی روشن شدند",
+   "edits": 0,
+   "chars": 27,
+   "cer": 0.0,
+   "group": "sentences"
+  },
+  {
+   "id": "sentences:19",
+   "text": "ژاله روی گلبرگ‌ها می‌درخشید",
+   "ocr": "ژاله روی گلبرگ ها می درخشید",
+   "edits": 0,
+   "chars": 22,
+   "cer": 0.0,
+   "group": "sentences"
+  },
+  {
+   "id": "numeric:0",
+   "text": "۳۰٫۱٪",
+   "ocr": "۳۰,۱٪",
+   "edits": 1,
+   "chars": 5,
+   "cer": 0.2,
+   "group": "numeric"
+  },
+  {
+   "id": "numeric:1",
+   "text": "۶۲ تومان",
+   "ocr": "۶۲ تومان",
+   "edits": 0,
+   "chars": 7,
+   "cer": 0.0,
+   "group": "numeric"
+  },
+  {
+   "id": "numeric:2",
+   "text": "آیا ۲۳ کافی است؟",
+   "ocr": "آیا ۲۳ کافی است؟",
+   "edits": 0,
+   "chars": 13,
+   "cer": 0.0,
+   "group": "numeric"
+  },
+  {
+   "id": "numeric:3",
+   "text": "۵۴۷٪",
+   "ocr": "۵۴۷٪",
+   "edits": 0,
+   "chars": 4,
+   "cer": 0.0,
+   "group": "numeric"
+  },
+  {
+   "id": "numeric:4",
+   "text": "۳ نفر",
+   "ocr": "۳ نفر",
+   "edits": 0,
+   "chars": 4,
+   "cer": 0.0,
+   "group": "numeric"
+  },
+  {
+   "id": "numeric:5",
+   "text": "ترانه، گریستن؛ دانشمند",
+   "ocr": "ترانه‌نویسنْ؟ دانستنِ",
+   "edits": 8,
+   "chars": 20,
+   "cer": 0.4,
+   "group": "numeric"
+  },
+  {
+   "id": "numeric:6",
+   "text": "۱۲٬۰۶۴",
+   "ocr": "۱۲۱۰۶۴",
+   "edits": 1,
+   "chars": 6,
+   "cer": 0.16666666666666666,
+   "group": "numeric"
+  },
+  {
+   "id": "numeric:7",
+   "text": "ساعت ۲٫۴۱",
+   "ocr": "ساعت ۲,۴۱",
+   "edits": 1,
+   "chars": 8,
+   "cer": 0.125,
+   "group": "numeric"
+  },
+  {
+   "id": "numeric:8",
+   "text": "ساعت ۱٫۴۰",
+   "ocr": "ساعت ۱,۴۰",
+   "edits": 1,
+   "chars": 8,
+   "cer": 0.125,
+   "group": "numeric"
+  },
+  {
+   "id": "numeric:9",
+   "text": "سال ۵۷۴۱",
+   "ocr": "سال ۵۷۴۱",
+   "edits": 0,
+   "chars": 7,
+   "cer": 0.0,
+   "group": "numeric"
+  },
+  {
+   "id": "numeric:10",
+   "text": "۹۹ نفر",
+   "ocr": "۹۹ نفر",
+   "edits": 0,
+   "chars": 5,
+   "cer": 0.0,
+   "group": "numeric"
+  },
+  {
+   "id": "numeric:11",
+   "text": "۱۵",
+   "ocr": "۱۵",
+   "edits": 0,
+   "chars": 2,
+   "cer": 0.0,
+   "group": "numeric"
+  },
+  {
+   "id": "numeric:12",
+   "text": "ساعت ۱۰٫۲۹",
+   "ocr": "ساعت ۱۰,۲۹",
+   "edits": 1,
+   "chars": 9,
+   "cer": 0.1111111111111111,
+   "group": "numeric"
+  },
+  {
+   "id": "numeric:13",
+   "text": "ساعت ۴٫۱۸",
+   "ocr": "ساعت ۴,۱۸",
+   "edits": 1,
+   "chars": 8,
+   "cer": 0.125,
+   "group": "numeric"
+  },
+  {
+   "id": "numeric:14",
+   "text": "۶۶٫۷٪",
+   "ocr": "۶۶٫۷٪",
+   "edits": 0,
+   "chars": 5,
+   "cer": 0.0,
+   "group": "numeric"
+  },
+  {
+   "id": "numeric:15",
+   "text": "۴۷۴",
+   "ocr": "۴۷۴",
+   "edits": 0,
+   "chars": 3,
+   "cer": 0.0,
+   "group": "numeric"
+  },
+  {
+   "id": "numeric:16",
+   "text": "۴٬۷۸۹",
+   "ocr": "۴٫۷۸۹",
+   "edits": 1,
+   "chars": 5,
+   "cer": 0.2,
+   "group": "numeric"
+  },
+  {
+   "id": "numeric:17",
+   "text": "۵۹٫۰٪",
+   "ocr": "۵۹٫۰٪",
+   "edits": 0,
+   "chars": 5,
+   "cer": 0.0,
+   "group": "numeric"
+  },
+  {
+   "id": "numeric:18",
+   "text": "۶۷۶۳ نفر",
+   "ocr": "۶۷۶۳ نفر",
+   "edits": 0,
+   "chars": 7,
+   "cer": 0.0,
+   "group": "numeric"
+  },
+  {
+   "id": "numeric:19",
+   "text": "۱ نفر",
+   "ocr": "۱نفر",
+   "edits": 0,
+   "chars": 4,
+   "cer": 0.0,
+   "group": "numeric"
+  },
+  {
+   "id": "numeric:20",
+   "text": "۴۷٪",
+   "ocr": "۴۷٪",
+   "edits": 0,
+   "chars": 3,
+   "cer": 0.0,
+   "group": "numeric"
+  },
+  {
+   "id": "numeric:21",
+   "text": "۳٫۱۵٪",
+   "ocr": "۳٫۱۵٪",
+   "edits": 0,
+   "chars": 5,
+   "cer": 0.0,
+   "group": "numeric"
+  },
+  {
+   "id": "numeric:22",
+   "text": "آیا ۸۸۹ کافی است؟",
+   "ocr": "آیا ۸۸۹ کافی است؟",
+   "edits": 0,
+   "chars": 14,
+   "cer": 0.0,
+   "group": "numeric"
+  },
+  {
+   "id": "numeric:23",
+   "text": "۱۹۰",
+   "ocr": "۱۹۰",
+   "edits": 0,
+   "chars": 3,
+   "cer": 0.0,
+   "group": "numeric"
+  },
+  {
+   "id": "numeric:24",
+   "text": "۱۱ نفر",
+   "ocr": "۱۱ نفر",
+   "edits": 0,
+   "chars": 5,
+   "cer": 0.0,
+   "group": "numeric"
+  },
+  {
+   "id": "numeric:25",
+   "text": "آیا ۵۸۰۹ کافی است؟",
+   "ocr": "آیا ۵۸۰۹ کافی است؟",
+   "edits": 0,
+   "chars": 15,
+   "cer": 0.0,
+   "group": "numeric"
+  },
+  {
+   "id": "numeric:26",
+   "text": "۵۷۷۱ تومان",
+   "ocr": "۵۷۷۱ تومان",
+   "edits": 0,
+   "chars": 9,
+   "cer": 0.0,
+   "group": "numeric"
+  },
+  {
+   "id": "numeric:27",
+   "text": "۵٬۰۷۷",
+   "ocr": "۵۱۰۷۷",
+   "edits": 1,
+   "chars": 5,
+   "cer": 0.2,
+   "group": "numeric"
+  },
+  {
+   "id": "numeric:28",
+   "text": "۱٬۲۷۵",
+   "ocr": "۱,۲۷۵",
+   "edits": 1,
+   "chars": 5,
+   "cer": 0.2,
+   "group": "numeric"
+  },
+  {
+   "id": "numeric:29",
+   "text": "۴۰۷۰",
+   "ocr": "۴۰۷۰",
+   "edits": 0,
+   "chars": 4,
+   "cer": 0.0,
+   "group": "numeric"
+  }
+ ]
+}

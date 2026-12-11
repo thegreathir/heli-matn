@@ -1,0 +1,132 @@
+# Heli Matn Hand: a font built from both handwriting collections
+
+This directory turns the **2,200 Apple Pencil samples** in both committed databases into an installable
+OpenType font, **Heli Matn Hand**. Every iteration of the font is measured for visual similarity to the
+handwriting and for legibility by a zero-shot OCR model.
+
+| Database | Fingerprint | Samples | Content |
+|---|---|---:|---|
+| v1 | `sha256-6ded9a4d…` | 1,100 | single words, ZWNJ compounds, hamza, tanwin |
+| v2 | `sha256-964e321d…` | 1,100 | new words, 673 expressions/sentences, Persian digits, `، ؛ ؟ ٪ ٫ ٬`, kashida |
+
+| Deliverable | Path |
+|---|---|
+| Font | `output/HeliMatnHand.ttf`, `output/HeliMatnHand.woff2` |
+| Handwriting vs. font sheets | `output/showcase/db_comparison_holdout_*.png` (all 220 held-out samples), `db_comparison_harvest.png` |
+| Random-text sheets | `output/showcase/random_{pseudo,phrases,sentences,numeric}.png`, `random_mixed_fallback.png` |
+| Glyph table, live tester | `output/showcase/glyph_table.png`, `output/showcase/index.html` |
+| Iteration log | `output/ITERATIONS.md`, `output/iterations/summary.json`, `output/iterations/<v>/{config,metrics,ocr}.json` |
+| Visual audit (round 3) | `output/AUDIT.md`, `output/audit/v15/` (per-letter, pair-grid and random-text sheets), `output/audit/before_after_v9_v14.png` |
+| OCR baseline on the handwriting | `output/ocr/baseline_handwriting.json` |
+| Report | `output/REPORT.md` |
+
+## What is in the font
+
+The `cmap` has exactly **215 code points**: the **57 characters that occur in the databases** plus
+**158 aliases**. An alias is a code point that points to an already handwritten glyph (`ي ى ك`,
+the Arabic-Indic digits `٠١٢٣٧٨٩` that look the same as Persian ones, NBSP, zero-width controls, 137 Arabic
+presentation forms and 6 lam-alef ligature code points). **Every outline comes from the handwriting; no
+Vazirmatn glyph is embedded.** Latin letters, ASCII digits, Latin punctuation and anything else that was
+never handwritten falls back to Vazirmatn through the font stack:
+
+```css
+font-family: "Heli Matn Hand", Vazirmatn;
+```
+
+The Python renderer (`hwfont/shaping.py`, `StackRenderer`) does the same thing for the sheets.
+
+## Setup
+
+```sh
+cd font
+python3 -m venv .venv
+.venv/bin/pip install -r requirements.txt
+mkdir -p vendor && curl -sL -o vendor/vz.zip \
+  https://github.com/rastikerdar/vazirmatn/releases/download/v33.003/vazirmatn-v33.003.zip \
+  && unzip -q vendor/vz.zip -d vendor/vazirmatn
+echo 'OPENAI_API_KEY=sk-...' > .env      # gitignored; only needed for OCR scoring
+```
+
+Vazirmatn is used as the layout prior for segmentation and as the fallback when rendering. It is never
+shipped inside the font.
+
+## Pipeline
+
+```sh
+.venv/bin/python -m hwfont verify          # both DBs: fingerprints + per-sample SHA-256
+.venv/bin/python -m hwfont harvest         # segment the harvest split into glyph candidates
+.venv/bin/python -m hwfont ocr-baseline    # Astra on the held-out ORIGINAL handwriting
+.venv/bin/python -c "from hwfont.harvest import harvest; harvest(r2=True, name='library_r3', ranker='anatomy')"
+.venv/bin/python -c "from hwfont.versions import prepare_v15; prepare_v15()"  # needs conf_v14 (prepare_v10..v14 first)
+.venv/bin/python -m hwfont version v15 --config work/conf_v15.json            # build + score + log
+.venv/bin/python -m hwfont showcase --version v15                             # final font + sheets
+.venv/bin/python -m pytest tests -q
+```
+
+1. **Data** (`data.py`, `split.py`): decompresses both archives and verifies them exactly like
+   `collector/server.py`. It also removes iPadOS duplicate pen points (about 45% of raw points in both
+   databases). A seeded split holds out **220 samples (110 per database, spread across v2 categories)**
+   that are never used to build glyphs or tune anything.
+2. **Units** (`units.py`, `charset.py`): contextual forms come from Unicode joining rules, so v1 and v2
+   are handled identically. This was checked against both metadata files with 0 mismatches. Digits and
+   punctuation are symbol units and the kashida is a connector unit.
+3. **Segmentation** (`segment.py`, ported from the v5 branch and extended): a stroke-labelling DP and
+   join-point cuts, guided by a bidi-aware Vazirmatn layout so digit runs go left to right. Each
+   sentence gets two passes, with the layout re-fitted piecewise after the first. Gaps between letter
+   groups and across word spaces are recorded.
+4. **Harvest** (`harvest.py`): candidates for each form are ranked by structural validity, typicality and
+   segmentation quality. A ridge model learns side bearings and the word-space width from about 4,900
+   measured gaps (about 1,100 of them across spaces).
+5. **Outlines and font** (`outline.py`, `build.py`): centre lines are stroked with the collector's real
+   5.5 px round pen. The font gets `init/medi/fina`, `rlig` (لا لآ لأ, alef + tanwin), a GDEF and a tanwin
+   `mark` anchor.
+6. **Iterations** (`iterate.py`, `optimize.py`, `select.py`, `ocr_select.py`, `versions.py`): every
+   version is a complete font. It is scored on the held-out handwriting (visual) and by Astra on renders
+   of the held-out texts plus 180 unseen strings (`textgen.py`).
+
+### Round 3 (v10-v15): letterforms fixed at the root
+
+After a visual review (`یر` had an extra tooth, `ک` was round everywhere), the glyph pipeline was rebuilt.
+`harvest(r2=True, name="library_r3", ranker="anatomy")` keeps every candidate. Then:
+
+- **`anatomy.py`**: splits each candidate into body and marks, and computes a structural signature (teeth,
+  closed loop, body strokes). Candidates with the most common signature are kept, and the body-only medoid
+  over all of them is chosen. This removes the bias that picked a two-tooth `ی` and a round `ک`.
+- **`compose.py`**: letters of a rasm group (e.g. initial/medial `ب پ ت ث ن ی ئ`, `ج چ ح خ`, `س ش`,
+  `ک گ`) share one body. Each letter keeps its own typical marks, placed at their median offset. The font
+  stores these as TrueType composites (`body.*` + `mark.*`).
+- **`context.py`, `context_select.py`**: learned contextual alternates (for example the round `ک` before
+  `ا/ل`). A variant is kept only if it improves fast-render similarity on harvest samples of its own
+  context. One resolver drives both the fast renderer and the generated `calt` rules (test:
+  `test_round3.py`).
+- **`spacing.py`**: the word space is matched to the measured ink gaps between the writer's words.
+- **`audit.py`**: the audit sheets inspected before each version is OCR-scored (`python -c "from hwfont
+  import audit; ..."`, see `versions.py`).
+
+## OCR
+
+`hwfont/ocr/astra.py` is a port of the `feat/ocr` transcriber. It calls `gpt-6.2-astra` zero-shot with
+the fixed instruction *"Transcribe the Persian handwriting. Return only the text."* Images are cropped and
+re-encoded without metadata, and no vocabulary, examples or reference text is ever sent. Results are
+cached by image hash and a persistent request budget (6,000) is enforced. **Authentication, billing or
+quota errors halt the run (`OcrHalt`) and are never retried or worked around.** CER uses the `feat/ocr`
+Persian normalisation (`hwfont/ocr/score.py`).
+
+### Round 4 (v16-v19): read by body shape, dots as marks (`font2.py`, `select4.py`, `consistency.py`)
+
+- Letters share a body only if they differ by **dots or hamza** (و/ؤ, ی/ئ, ا/أ, initial/medial ئ with the ب
+  tooth). ک and گ, and آ (madda drawn into the body), have their own bodies.
+- **Font:** `init/medi/fina` → `rlig` decomposes each letter into a body + mark (multiple substitution) →
+  lam-alef and **harvested body n-gram** ligatures (mark-ignoring, longest first) → `calt` variants →
+  GPOS mark-to-base / mark-to-ligature for dots, hamza and tanwin.
+- **Body n-grams:** every run of 2-5 joined letters in the harvest samples, keyed by its body groups and
+  pooled across spellings. The body is taken whole from the most typical / most similar instance.
+- **One resolver** (`font2.tokens`) drives the fast renderer and the generated features. `test_round4.py`
+  checks parity with HarfBuzz on every prompt and suite, and checks consistency in both directions.
+- `output/CONSISTENCY.md`: twin check and cross-spelling fidelity of shared n-gram bodies.
+
+```sh
+.venv/bin/python -c "from hwfont.versions import prepare_v18; prepare_v18()"   # after prepare_v16/v17
+.venv/bin/python -m hwfont version v19 --config work/conf_v19.json
+.venv/bin/python -m hwfont showcase --version v19
+```

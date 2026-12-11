@@ -1,0 +1,26 @@
+{
+ "description": "Signature without height flags (teeth, loop, strokes) + unbiased typicality",
+ "cfg": {
+  "library": "library_r3",
+  "params": {
+   "pen_px": 5.5,
+   "smooth_sigma": 0.6,
+   "side_px": 4.0,
+   "join_flatten_px": 5.0,
+   "dot_scale": 1.2,
+   "bearing_gain": 1.0,
+   "bearing_offset": 0.0,
+   "connector_px": 7.0,
+   "space_px": 13.0
+  }
+ },
+ "build": {
+  "notes": [],
+  "glyphs": 156,
+  "cmap": 215,
+  "ascent": 2695,
+  "descent": -1772,
+  "composites": 0,
+  "shared_bodies": 0
+ }
+}

@@ -1,0 +1,2275 @@
+{
+ "ref-vazir": {
+  "description": "Vazirmatn Regular at matched alef height (legibility ceiling, not shipped)",
+  "visual": {
+   "similarity": 0.357829631132159,
+   "chamfer_px": 8.39922048213012,
+   "iou": 0.3221195507370274
+  },
+  "visual_by_dataset": {
+   "v1": {
+    "similarity": 0.35380091108512335,
+    "chamfer_px": 7.7106168409361695,
+    "iou": 0.31750773626847595
+   },
+   "v2": {
+    "similarity": 0.36185835117919474,
+    "chamfer_px": 9.08782412332407,
+    "iou": 0.3267313652055789
+   }
+  },
+  "ocr": {
+   "db_holdout": {
+    "cer": 0.0036023054755043226,
+    "wer": 0.024861878453038673,
+    "space_cer": 0.004575163398692811,
+    "exact": 0.9772727272727273,
+    "n": 220,
+    "char_edits": 5,
+    "ref_chars": 1388
+   },
+   "unseen": {
+    "cer": 0.006150691952844695,
+    "wer": 0.028846153846153848,
+    "space_cer": 0.0054869684499314125,
+    "exact": 0.9333333333333333,
+    "n": 180,
+    "char_edits": 12,
+    "ref_chars": 1951
+   },
+   "pseudo": {
+    "cer": 0.0,
+    "wer": 0.0,
+    "space_cer": 0.0,
+    "exact": 1.0,
+    "n": 80,
+    "char_edits": 0,
+    "ref_chars": 417
+   },
+   "phrases": {
+    "cer": 0.0,
+    "wer": 0.0,
+    "space_cer": 0.0,
+    "exact": 1.0,
+    "n": 50,
+    "char_edits": 0,
+    "ref_chars": 846
+   },
+   "sentences": {
+    "cer": 0.0,
+    "wer": 0.0,
+    "space_cer": 0.0,
+    "exact": 1.0,
+    "n": 20,
+    "char_edits": 0,
+    "ref_chars": 485
+   },
+   "numeric": {
+    "cer": 0.059113300492610835,
+    "wer": 0.22641509433962265,
+    "space_cer": 0.05309734513274336,
+    "exact": 0.6,
+    "n": 30,
+    "char_edits": 12,
+    "ref_chars": 203
+   },
+   "db_v1": {
+    "cer": 0.0,
+    "wer": 0.01818181818181818,
+    "space_cer": 0.001949317738791423,
+    "exact": 1.0,
+    "n": 110,
+    "char_edits": 0,
+    "ref_chars": 513
+   },
+   "db_v2": {
+    "cer": 0.005714285714285714,
+    "wer": 0.027777777777777776,
+    "space_cer": 0.0058997050147492625,
+    "exact": 0.9545454545454546,
+    "n": 110,
+    "char_edits": 5,
+    "ref_chars": 875
+   }
+  },
+  "ocr_requests_used": 4687,
+  "seconds": 138.2,
+  "notes": ""
+ },
+ "v1": {
+  "description": "v5 method ported; glyphs harvested from BOTH databases (top-ranked candidate per form); learned word space; handwritten digits, punctuation, kashida, tanwin mark",
+  "visual": {
+   "similarity": 0.6360181655715582,
+   "chamfer_px": 2.97777495601561,
+   "iou": 0.5182742073890302
+  },
+  "visual_by_dataset": {
+   "v1": {
+    "similarity": 0.6544677739630143,
+    "chamfer_px": 2.667247787220474,
+    "iou": 0.5408500584372642
+   },
+   "v2": {
+    "similarity": 0.6175685571801024,
+    "chamfer_px": 3.2883021248107465,
+    "iou": 0.49569835634079634
+   }
+  },
+  "visual_by_category": {
+   "expressions": 0.6804493842824418,
+   "forms": 0.6300968617605852,
+   "numerals": 0.7264188744703073,
+   "punctuation": 0.5656769378495884,
+   "repetitions": 0.6068351993157612,
+   "sentences": 0.5510015937597335,
+   "tatweel": 0.5789278029282009,
+   "warmup": 0.59690584089283,
+   "words": 0.6544677739630143
+  },
+  "build": {
+   "glyphs": 156,
+   "cmap": 215,
+   "ascent": 2715,
+   "descent": -1483
+  },
+  "fill_notes": [],
+  "notes": "The v5-branch method ported to both databases: top-ranked (most typical, structurally valid) candidate per form, learned side bearings and word space (16.8 px from 1,097 gaps across spaces), handwritten Persian digits, punctuation, kashida and a tanwin mark. It already beats the handwriting on held-out OCR (12.3% vs 18.2% CER).",
+  "ocr": {
+   "db_holdout": {
+    "cer": 0.12319884726224783,
+    "wer": 0.27900552486187846,
+    "space_cer": 0.12418300653594772,
+    "exact": 0.6863636363636364,
+    "n": 220,
+    "char_edits": 171,
+    "ref_chars": 1388
+   },
+   "unseen": {
+    "cer": 0.22091235263967196,
+    "wer": 0.43028846153846156,
+    "space_cer": 0.2089620484682213,
+    "exact": 0.3333333333333333,
+    "n": 180,
+    "char_edits": 431,
+    "ref_chars": 1951
+   },
+   "pseudo": {
+    "cer": 0.7074340527577938,
+    "wer": 1.1,
+    "space_cer": 0.7314148681055156,
+    "exact": 0.025,
+    "n": 80,
+    "char_edits": 295,
+    "ref_chars": 417
+   },
+   "phrases": {
+    "cer": 0.14420803782505912,
+    "wer": 0.42073170731707316,
+    "space_cer": 0.13854166666666667,
+    "exact": 0.38,
+    "n": 50,
+    "char_edits": 122,
+    "ref_chars": 846
+   },
+   "sentences": {
+    "cer": 0.002061855670103093,
+    "wer": 0.09243697478991597,
+    "space_cer": 0.010273972602739725,
+    "exact": 0.95,
+    "n": 20,
+    "char_edits": 1,
+    "ref_chars": 485
+   },
+   "numeric": {
+    "cer": 0.06403940886699508,
+    "wer": 0.20754716981132076,
+    "space_cer": 0.05752212389380531,
+    "exact": 0.6666666666666666,
+    "n": 30,
+    "char_edits": 13,
+    "ref_chars": 203
+   },
+   "db_v1": {
+    "cer": 0.19298245614035087,
+    "wer": 0.5181818181818182,
+    "space_cer": 0.21052631578947367,
+    "exact": 0.6090909090909091,
+    "n": 110,
+    "char_edits": 99,
+    "ref_chars": 513
+   },
+   "db_v2": {
+    "cer": 0.08228571428571428,
+    "wer": 0.1746031746031746,
+    "space_cer": 0.08062930186823992,
+    "exact": 0.7636363636363637,
+    "n": 110,
+    "char_edits": 72,
+    "ref_chars": 875
+   }
+  },
+  "ocr_requests_used": 622,
+  "seconds": 145.4
+ },
+ "v2": {
+  "description": "Candidate selection by visual similarity on harvest samples (coordinate descent, 3 sweeps) + global tuning: pen 6.5px, smoothing 0.6, connector 7px, space 16px",
+  "visual": {
+   "similarity": 0.6725122606326525,
+   "chamfer_px": 2.436193901391135,
+   "iou": 0.5561489012300773
+  },
+  "visual_by_dataset": {
+   "v1": {
+    "similarity": 0.6807392982969902,
+    "chamfer_px": 2.330003816719555,
+    "iou": 0.5714342845674025
+   },
+   "v2": {
+    "similarity": 0.6642852229683147,
+    "chamfer_px": 2.5423839860627155,
+    "iou": 0.5408635178927522
+   }
+  },
+  "visual_by_category": {
+   "expressions": 0.7183896515992317,
+   "forms": 0.6851163832067474,
+   "numerals": 0.7436078214320886,
+   "punctuation": 0.6647396322642981,
+   "repetitions": 0.6657857797851742,
+   "sentences": 0.6324333962045491,
+   "tatweel": 0.5913307791211156,
+   "warmup": 0.6033120842346821,
+   "words": 0.6807392982969902
+  },
+  "build": {
+   "glyphs": 156,
+   "cmap": 215,
+   "ascent": 2866,
+   "descent": -1670
+  },
+  "fill_notes": [],
+  "notes": "Coordinate-descent candidate selection plus global tuning, maximising pixel similarity on harvest samples. Similarity rose (0.636 to 0.673), but held-out CER rose from 12.3% to 19.0%: thicker strokes and compact glyphs blur dot clusters and close medial loops (for example شرط read as سرطان, پمپ as س).",
+  "ocr": {
+   "db_holdout": {
+    "cer": 0.19020172910662825,
+    "wer": 0.36464088397790057,
+    "space_cer": 0.18888888888888888,
+    "exact": 0.6045454545454545,
+    "n": 220,
+    "char_edits": 264,
+    "ref_chars": 1388
+   },
+   "unseen": {
+    "cer": 0.2813941568426448,
+    "wer": 0.5288461538461539,
+    "space_cer": 0.2706904435299497,
+    "exact": 0.24444444444444444,
+    "n": 180,
+    "char_edits": 549,
+    "ref_chars": 1951
+   },
+   "pseudo": {
+    "cer": 0.7482014388489209,
+    "wer": 1.175,
+    "space_cer": 0.7817745803357314,
+    "exact": 0.0,
+    "n": 80,
+    "char_edits": 312,
+    "ref_chars": 417
+   },
+   "phrases": {
+    "cer": 0.23167848699763594,
+    "wer": 0.5853658536585366,
+    "space_cer": 0.228125,
+    "exact": 0.2,
+    "n": 50,
+    "char_edits": 196,
+    "ref_chars": 846
+   },
+   "sentences": {
+    "cer": 0.04329896907216495,
+    "wer": 0.15126050420168066,
+    "space_cer": 0.046232876712328765,
+    "exact": 0.75,
+    "n": 20,
+    "char_edits": 21,
+    "ref_chars": 485
+   },
+   "numeric": {
+    "cer": 0.09852216748768473,
+    "wer": 0.22641509433962265,
+    "space_cer": 0.08849557522123894,
+    "exact": 0.6333333333333333,
+    "n": 30,
+    "char_edits": 20,
+    "ref_chars": 203
+   },
+   "db_v1": {
+    "cer": 0.2787524366471735,
+    "wer": 0.6181818181818182,
+    "space_cer": 0.30409356725146197,
+    "exact": 0.5545454545454546,
+    "n": 110,
+    "char_edits": 143,
+    "ref_chars": 513
+   },
+   "db_v2": {
+    "cer": 0.1382857142857143,
+    "wer": 0.25396825396825395,
+    "space_cer": 0.13077679449360866,
+    "exact": 0.6545454545454545,
+    "n": 110,
+    "char_edits": 121,
+    "ref_chars": 875
+   }
+  },
+  "ocr_requests_used": 1022,
+  "seconds": 149.6
+ },
+ "v3": {
+  "description": "Visual candidate selection + tuning with the pen fixed at the collector's real 5.5 px",
+  "visual": {
+   "similarity": 0.6632708310499656,
+   "chamfer_px": 2.5417568414289957,
+   "iou": 0.5446755954792637
+  },
+  "visual_by_dataset": {
+   "v1": {
+    "similarity": 0.6718932134904338,
+    "chamfer_px": 2.4312528074137347,
+    "iou": 0.5597654393638722
+   },
+   "v2": {
+    "similarity": 0.6546484486094978,
+    "chamfer_px": 2.652260875444256,
+    "iou": 0.529585751594655
+   }
+  },
+  "visual_by_category": {
+   "expressions": 0.7133319695973254,
+   "forms": 0.6687168452878509,
+   "numerals": 0.728709500268604,
+   "punctuation": 0.6579713624228407,
+   "repetitions": 0.6589431426928039,
+   "sentences": 0.6194013110919805,
+   "tatweel": 0.5902516928495005,
+   "warmup": 0.590693807764736,
+   "words": 0.6718932134904338
+  },
+  "build": {
+   "glyphs": 156,
+   "cmap": 215,
+   "ascent": 2852,
+   "descent": -1656
+  },
+  "fill_notes": [],
+  "notes": "v2 showed that maximising pixel similarity alone picked a 6.5 px pen, but the collector draws with a constant 5.5 px pen (`collector/app.js`, lineWidth = 5.5). Thicker strokes fill the writer's small three-dot loops and medial م, and Astra CER on held-out text rose from 12.3% to 19.0%. v3 repeats the selection with the pen fixed at the real 5.5 px.",
+  "ocr": {
+   "db_holdout": {
+    "cer": 0.164985590778098,
+    "wer": 0.30386740331491713,
+    "space_cer": 0.16209150326797386,
+    "exact": 0.6318181818181818,
+    "n": 220,
+    "char_edits": 229,
+    "ref_chars": 1388
+   },
+   "unseen": {
+    "cer": 0.2619169656586366,
+    "wer": 0.4831730769230769,
+    "space_cer": 0.2505715592135345,
+    "exact": 0.3,
+    "n": 180,
+    "char_edits": 511,
+    "ref_chars": 1951
+   },
+   "pseudo": {
+    "cer": 0.7194244604316546,
+    "wer": 1.1,
+    "space_cer": 0.7386091127098321,
+    "exact": 0.0125,
+    "n": 80,
+    "char_edits": 300,
+    "ref_chars": 417
+   },
+   "phrases": {
+    "cer": 0.20094562647754138,
+    "wer": 0.5060975609756098,
+    "space_cer": 0.19895833333333332,
+    "exact": 0.34,
+    "n": 50,
+    "char_edits": 170,
+    "ref_chars": 846
+   },
+   "sentences": {
+    "cer": 0.049484536082474224,
+    "wer": 0.15966386554621848,
+    "space_cer": 0.0547945205479452,
+    "exact": 0.8,
+    "n": 20,
+    "char_edits": 24,
+    "ref_chars": 485
+   },
+   "numeric": {
+    "cer": 0.08374384236453201,
+    "wer": 0.20754716981132076,
+    "space_cer": 0.0752212389380531,
+    "exact": 0.6666666666666666,
+    "n": 30,
+    "char_edits": 17,
+    "ref_chars": 203
+   },
+   "db_v1": {
+    "cer": 0.2631578947368421,
+    "wer": 0.5545454545454546,
+    "space_cer": 0.2826510721247563,
+    "exact": 0.5636363636363636,
+    "n": 110,
+    "char_edits": 135,
+    "ref_chars": 513
+   },
+   "db_v2": {
+    "cer": 0.10742857142857143,
+    "wer": 0.19444444444444445,
+    "space_cer": 0.10127826941986234,
+    "exact": 0.7,
+    "n": 110,
+    "char_edits": 94,
+    "ref_chars": 875
+   }
+  },
+  "ocr_requests_used": 1422,
+  "seconds": 142.0
+ },
+ "v4": {
+  "description": "v1 + OCR-guided candidate choice for the weakest characters (validation pseudo-words, visual guard)",
+  "visual": {
+   "similarity": 0.6354165793339963,
+   "chamfer_px": 2.981200293388033,
+   "iou": 0.5177602048689672
+  },
+  "visual_by_dataset": {
+   "v1": {
+    "similarity": 0.6530232055370765,
+    "chamfer_px": 2.681145543754241,
+    "iou": 0.5382905435015283
+   },
+   "v2": {
+    "similarity": 0.617809953130916,
+    "chamfer_px": 3.281255043021824,
+    "iou": 0.49722986623640625
+   }
+  },
+  "visual_by_category": {
+   "expressions": 0.6854021349358232,
+   "forms": 0.6351915106580683,
+   "numerals": 0.726482986043275,
+   "punctuation": 0.5605115730102704,
+   "repetitions": 0.6022697829603603,
+   "sentences": 0.5518496093739121,
+   "tatweel": 0.5803942296213738,
+   "warmup": 0.5961587308906899,
+   "words": 0.6530232055370765
+  },
+  "build": {
+   "glyphs": 156,
+   "cmap": 215,
+   "ascent": 2715,
+   "descent": -1481
+  },
+  "fill_notes": [],
+  "notes": "v2/v3 showed that choosing candidates purely by pixel similarity trades legibility for overlap. v4 starts again from v1 (the most typical candidate of every form) and changes a form only when Astra reads validation pseudo-words with the alternative clearly better (at least 2 fewer edits) and harvest visual similarity drops by no more than 0.01. Validation pseudo-words come from a separate seed and never overlap the test suites. Weak characters on the diagnosis set: گ 100%, ث 100%, ژ 100%, ق 92%, ذ 89%, ش 89%, ظ 88%, ح 86%, پ 86%, خ 85%, غ 83%, ف 79%, ت 77%, چ 76%. Forms changed (13): ش.fina گ.medi ف.init ح.init ق.medi غ.medi ذ.isol ف.fina ظ.medi ت.medi غ.fina ظ.isol ح.isol.",
+  "ocr": {
+   "db_holdout": {
+    "cer": 0.12463976945244956,
+    "wer": 0.2845303867403315,
+    "space_cer": 0.12549019607843137,
+    "exact": 0.6727272727272727,
+    "n": 220,
+    "char_edits": 173,
+    "ref_chars": 1388
+   },
+   "unseen": {
+    "cer": 0.21117375704766786,
+    "wer": 0.40865384615384615,
+    "space_cer": 0.1984453589391861,
+    "exact": 0.35555555555555557,
+    "n": 180,
+    "char_edits": 412,
+    "ref_chars": 1951
+   },
+   "pseudo": {
+    "cer": 0.697841726618705,
+    "wer": 1.0375,
+    "space_cer": 0.709832134292566,
+    "exact": 0.025,
+    "n": 80,
+    "char_edits": 291,
+    "ref_chars": 417
+   },
+   "phrases": {
+    "cer": 0.12529550827423167,
+    "wer": 0.39634146341463417,
+    "space_cer": 0.12291666666666666,
+    "exact": 0.46,
+    "n": 50,
+    "char_edits": 106,
+    "ref_chars": 846
+   },
+   "sentences": {
+    "cer": 0.002061855670103093,
+    "wer": 0.09243697478991597,
+    "space_cer": 0.010273972602739725,
+    "exact": 0.95,
+    "n": 20,
+    "char_edits": 1,
+    "ref_chars": 485
+   },
+   "numeric": {
+    "cer": 0.06896551724137931,
+    "wer": 0.20754716981132076,
+    "space_cer": 0.061946902654867256,
+    "exact": 0.6666666666666666,
+    "n": 30,
+    "char_edits": 14,
+    "ref_chars": 203
+   },
+   "db_v1": {
+    "cer": 0.20272904483430798,
+    "wer": 0.5272727272727272,
+    "space_cer": 0.21832358674463936,
+    "exact": 0.5909090909090909,
+    "n": 110,
+    "char_edits": 104,
+    "ref_chars": 513
+   },
+   "db_v2": {
+    "cer": 0.07885714285714286,
+    "wer": 0.17857142857142858,
+    "space_cer": 0.07866273352999016,
+    "exact": 0.7545454545454545,
+    "n": 110,
+    "char_edits": 69,
+    "ref_chars": 875
+   }
+  },
+  "ocr_requests_used": 2474,
+  "seconds": 56.7
+ },
+ "v5": {
+  "description": "v4 glyphs + global geometry tuning only (no candidate swaps)",
+  "visual": {
+   "similarity": 0.6416671397738068,
+   "chamfer_px": 2.8931696316804247,
+   "iou": 0.5245105869537996
+  },
+  "visual_by_dataset": {
+   "v1": {
+    "similarity": 0.6556895841617356,
+    "chamfer_px": 2.6571188258500906,
+    "iou": 0.5416778470173862
+   },
+   "v2": {
+    "similarity": 0.6276446953858779,
+    "chamfer_px": 3.129220437510759,
+    "iou": 0.5073433268902129
+   }
+  },
+  "visual_by_category": {
+   "expressions": 0.6776510172009461,
+   "forms": 0.65122195388223,
+   "numerals": 0.731679088727492,
+   "punctuation": 0.5835874275511271,
+   "repetitions": 0.6220174338524093,
+   "sentences": 0.5721203062578034,
+   "tatweel": 0.5768260612035158,
+   "warmup": 0.6004843470917492,
+   "words": 0.6556895841617356
+  },
+  "build": {
+   "glyphs": 156,
+   "cmap": 215,
+   "ascent": 2722,
+   "descent": -1484
+  },
+  "fill_notes": [],
+  "notes": "Keeps every v4 glyph choice and tunes only global geometry on harvest samples (pen fixed at 5.5 px): smoothing, side-bearing gain/offset, word space, join easing, dot scale and the connector into ح-family heads. Tuned values: pen_px=5.5, smooth_sigma=0.6, side_px=4.0, join_flatten_px=5.0, dot_scale=1.2, bearing_gain=1.0, bearing_offset=0.0, connector_px=7.0, space_px=13.0.",
+  "ocr": {
+   "db_holdout": {
+    "cer": 0.12463976945244956,
+    "wer": 0.287292817679558,
+    "space_cer": 0.12418300653594772,
+    "exact": 0.6863636363636364,
+    "n": 220,
+    "char_edits": 173,
+    "ref_chars": 1388
+   },
+   "unseen": {
+    "cer": 0.20861096873398258,
+    "wer": 0.4254807692307692,
+    "space_cer": 0.1984453589391861,
+    "exact": 0.3055555555555556,
+    "n": 180,
+    "char_edits": 407,
+    "ref_chars": 1951
+   },
+   "pseudo": {
+    "cer": 0.6474820143884892,
+    "wer": 1.1,
+    "space_cer": 0.6666666666666666,
+    "exact": 0.0125,
+    "n": 80,
+    "char_edits": 270,
+    "ref_chars": 417
+   },
+   "phrases": {
+    "cer": 0.14066193853427897,
+    "wer": 0.40853658536585363,
+    "space_cer": 0.13958333333333334,
+    "exact": 0.36,
+    "n": 50,
+    "char_edits": 119,
+    "ref_chars": 846
+   },
+   "sentences": {
+    "cer": 0.010309278350515464,
+    "wer": 0.07563025210084033,
+    "space_cer": 0.015410958904109588,
+    "exact": 0.95,
+    "n": 20,
+    "char_edits": 5,
+    "ref_chars": 485
+   },
+   "numeric": {
+    "cer": 0.06403940886699508,
+    "wer": 0.24528301886792453,
+    "space_cer": 0.05752212389380531,
+    "exact": 0.5666666666666667,
+    "n": 30,
+    "char_edits": 13,
+    "ref_chars": 203
+   },
+   "db_v1": {
+    "cer": 0.21442495126705652,
+    "wer": 0.4909090909090909,
+    "space_cer": 0.22807017543859648,
+    "exact": 0.6090909090909091,
+    "n": 110,
+    "char_edits": 110,
+    "ref_chars": 513
+   },
+   "db_v2": {
+    "cer": 0.072,
+    "wer": 0.1984126984126984,
+    "space_cer": 0.07177974434611603,
+    "exact": 0.7636363636363637,
+    "n": 110,
+    "char_edits": 63,
+    "ref_chars": 875
+   }
+  },
+  "ocr_requests_used": 2873,
+  "seconds": 136.4
+ },
+ "v6": {
+  "description": "v5 + visual candidate swaps guarded by OCR on validation pseudo-words",
+  "visual": {
+   "similarity": 0.6500720093227443,
+   "chamfer_px": 2.7691606791185235,
+   "iou": 0.5321712768094697
+  },
+  "visual_by_dataset": {
+   "v1": {
+    "similarity": 0.6659039257898097,
+    "chamfer_px": 2.5170279226856764,
+    "iou": 0.5511870364057124
+   },
+   "v2": {
+    "similarity": 0.6342400928556788,
+    "chamfer_px": 3.02129343555137,
+    "iou": 0.513155517213227
+   }
+  },
+  "visual_by_category": {
+   "expressions": 0.6823956583231932,
+   "forms": 0.6671516870174167,
+   "numerals": 0.735077926838983,
+   "punctuation": 0.5818179965135464,
+   "repetitions": 0.6382416488266899,
+   "sentences": 0.5747793664063778,
+   "tatweel": 0.5864528875559372,
+   "warmup": 0.6023094385331232,
+   "words": 0.6659039257898097
+  },
+  "build": {
+   "glyphs": 156,
+   "cmap": 215,
+   "ascent": 2773,
+   "descent": -1484
+  },
+  "fill_notes": [],
+  "notes": "Starts from v5. A form may switch to a visually better candidate (harvest similarity gain of at least 0.01) only if Astra reads validation pseudo-words with it at least as well as with the current glyph. 52 proposals, 29 accepted: ب.fina ب.init ب.medi ت.fina ث.fina ج.fina ج.init ح.isol خ.fina ذ.isol ش.isol ض.init ض.isol ط.init ظ.init ع.fina ع.isol غ.medi ق.fina ل.isol م.medi ه.medi پ.init پ.medi ک.init ک.medi گ.isol گ.medi ی.init.",
+  "ocr": {
+   "db_holdout": {
+    "cer": 0.1505763688760807,
+    "wer": 0.3259668508287293,
+    "space_cer": 0.1522875816993464,
+    "exact": 0.65,
+    "n": 220,
+    "char_edits": 209,
+    "ref_chars": 1388
+   },
+   "unseen": {
+    "cer": 0.21629933367503845,
+    "wer": 0.4423076923076923,
+    "space_cer": 0.205761316872428,
+    "exact": 0.31666666666666665,
+    "n": 180,
+    "char_edits": 422,
+    "ref_chars": 1951
+   },
+   "pseudo": {
+    "cer": 0.6882494004796164,
+    "wer": 1.05,
+    "space_cer": 0.7002398081534772,
+    "exact": 0.0125,
+    "n": 80,
+    "char_edits": 287,
+    "ref_chars": 417
+   },
+   "phrases": {
+    "cer": 0.12647754137115838,
+    "wer": 0.35365853658536583,
+    "space_cer": 0.12291666666666666,
+    "exact": 0.48,
+    "n": 50,
+    "char_edits": 107,
+    "ref_chars": 846
+   },
+   "sentences": {
+    "cer": 0.0288659793814433,
+    "wer": 0.23529411764705882,
+    "space_cer": 0.04452054794520548,
+    "exact": 0.75,
+    "n": 20,
+    "char_edits": 14,
+    "ref_chars": 485
+   },
+   "numeric": {
+    "cer": 0.06896551724137931,
+    "wer": 0.2641509433962264,
+    "space_cer": 0.061946902654867256,
+    "exact": 0.5666666666666667,
+    "n": 30,
+    "char_edits": 14,
+    "ref_chars": 203
+   },
+   "db_v1": {
+    "cer": 0.22612085769980506,
+    "wer": 0.5727272727272728,
+    "space_cer": 0.2475633528265107,
+    "exact": 0.5909090909090909,
+    "n": 110,
+    "char_edits": 116,
+    "ref_chars": 513
+   },
+   "db_v2": {
+    "cer": 0.10628571428571429,
+    "wer": 0.21825396825396826,
+    "space_cer": 0.10422812192723697,
+    "exact": 0.7090909090909091,
+    "n": 110,
+    "char_edits": 93,
+    "ref_chars": 875
+   }
+  },
+  "ocr_requests_used": 3416,
+  "seconds": 90.1
+ },
+ "v7": {
+  "description": "v5 + visual swaps with a stricter OCR guard (pseudo-words + harvest words)",
+  "visual": {
+   "similarity": 0.6445156675575641,
+   "chamfer_px": 2.8445711086590952,
+   "iou": 0.5263828797330777
+  },
+  "visual_by_dataset": {
+   "v1": {
+    "similarity": 0.6603185485610642,
+    "chamfer_px": 2.6042947281025204,
+    "iou": 0.5451975468349728
+   },
+   "v2": {
+    "similarity": 0.628712786554064,
+    "chamfer_px": 3.08484748921567,
+    "iou": 0.5075682126311828
+   }
+  },
+  "visual_by_category": {
+   "expressions": 0.6743498205157028,
+   "forms": 0.6512832907347109,
+   "numerals": 0.731679088727492,
+   "punctuation": 0.5774182639697992,
+   "repetitions": 0.6275485063069135,
+   "sentences": 0.5750000497520523,
+   "tatweel": 0.5843016728038589,
+   "warmup": 0.6031214226464212,
+   "words": 0.6603185485610642
+  },
+  "build": {
+   "glyphs": 156,
+   "cmap": 215,
+   "ascent": 2773,
+   "descent": -1484
+  },
+  "fill_notes": [],
+  "notes": "v6 raised similarity but held-out CER went from 12.5% to 15.1%: a 4-pseudo-word guard is too noisy. v7 repeats from v5 with a stricter guard: visual gain >= 0.015, and each swap must not increase Astra edits on 8 validation pseudo-words plus 4 real harvest words containing the form (held-out data untouched). 29 proposals, 14 accepted: ب.init ب.medi ث.fina ج.fina خ.fina ذ.isol ع.fina ع.isol غ.medi ق.fina ه.medi گ.fina گ.isol گ.medi.",
+  "ocr": {
+   "db_holdout": {
+    "cer": 0.12896253602305474,
+    "wer": 0.30662983425414364,
+    "space_cer": 0.13071895424836602,
+    "exact": 0.6727272727272727,
+    "n": 220,
+    "char_edits": 179,
+    "ref_chars": 1388
+   },
+   "unseen": {
+    "cer": 0.2193746796514608,
+    "wer": 0.44471153846153844,
+    "space_cer": 0.21033379058070417,
+    "exact": 0.29444444444444445,
+    "n": 180,
+    "char_edits": 428,
+    "ref_chars": 1951
+   },
+   "pseudo": {
+    "cer": 0.6762589928057554,
+    "wer": 1.1125,
+    "space_cer": 0.7002398081534772,
+    "exact": 0.0125,
+    "n": 80,
+    "char_edits": 282,
+    "ref_chars": 417
+   },
+   "phrases": {
+    "cer": 0.15011820330969267,
+    "wer": 0.42073170731707316,
+    "space_cer": 0.14895833333333333,
+    "exact": 0.32,
+    "n": 50,
+    "char_edits": 127,
+    "ref_chars": 846
+   },
+   "sentences": {
+    "cer": 0.012371134020618556,
+    "wer": 0.11764705882352941,
+    "space_cer": 0.02054794520547945,
+    "exact": 0.95,
+    "n": 20,
+    "char_edits": 6,
+    "ref_chars": 485
+   },
+   "numeric": {
+    "cer": 0.06403940886699508,
+    "wer": 0.24528301886792453,
+    "space_cer": 0.05752212389380531,
+    "exact": 0.5666666666666667,
+    "n": 30,
+    "char_edits": 13,
+    "ref_chars": 203
+   },
+   "db_v1": {
+    "cer": 0.2046783625730994,
+    "wer": 0.5,
+    "space_cer": 0.2222222222222222,
+    "exact": 0.6272727272727273,
+    "n": 110,
+    "char_edits": 105,
+    "ref_chars": 513
+   },
+   "db_v2": {
+    "cer": 0.08457142857142858,
+    "wer": 0.2222222222222222,
+    "space_cer": 0.08456243854473942,
+    "exact": 0.7181818181818181,
+    "n": 110,
+    "char_edits": 74,
+    "ref_chars": 875
+   }
+  },
+  "ocr_requests_used": 3833,
+  "seconds": 39.2
+ },
+ "v8": {
+  "description": "Round-2 segmentation (baseline-touching main path, pen-lift joining) + v5 geometry",
+  "visual": {
+   "similarity": 0.6462148486551313,
+   "chamfer_px": 2.7147174299083536,
+   "iou": 0.523946322346956
+  },
+  "visual_by_dataset": {
+   "v1": {
+    "similarity": 0.6494810304592469,
+    "chamfer_px": 2.702666299337403,
+    "iou": 0.5336284631053253
+   },
+   "v2": {
+    "similarity": 0.6429486668510159,
+    "chamfer_px": 2.726768560479304,
+    "iou": 0.5142641815885869
+   }
+  },
+  "visual_by_category": {
+   "expressions": 0.6872826837233645,
+   "forms": 0.6145226900220921,
+   "numerals": 0.7222420578040266,
+   "punctuation": 0.6291025818508401,
+   "repetitions": 0.659150209246443,
+   "sentences": 0.6141240180328164,
+   "tatweel": 0.6043814390909626,
+   "warmup": 0.6074965596857744,
+   "words": 0.6494810304592469
+  },
+  "build": {
+   "glyphs": 156,
+   "cmap": 215,
+   "ascent": 2685,
+   "descent": -1772
+  },
+  "fill_notes": [],
+  "notes": "Eye inspection of the v5 glyph table found segmentation defects rather than bad choices: ث.init lost its dots (the writer's three-dot loop is longer than the tooth and was taken as the letter body), and ح/ج/خ/چ finals carried stray strokes (pen lifts inside a connected group: only the longest stroke was cut into letters). Round-2 segmentation (harvest r2): the main path must touch the writing line, and pen-lifted pieces of a group are joined into one path with lifts preferred as cut points. Result: 0 failed samples (was 2) and no structurally invalid candidates in the ranked pools. Glyphs are the top-ranked round-2 candidates with v5's tuned geometry.",
+  "ocr": {
+   "db_holdout": {
+    "cer": 0.18876080691642652,
+    "wer": 0.3756906077348066,
+    "space_cer": 0.18888888888888888,
+    "exact": 0.5863636363636363,
+    "n": 220,
+    "char_edits": 262,
+    "ref_chars": 1388
+   },
+   "unseen": {
+    "cer": 0.26806765761148127,
+    "wer": 0.5024038461538461,
+    "space_cer": 0.252400548696845,
+    "exact": 0.24444444444444444,
+    "n": 180,
+    "char_edits": 523,
+    "ref_chars": 1951
+   },
+   "pseudo": {
+    "cer": 0.7074340527577938,
+    "wer": 1.1375,
+    "space_cer": 0.7290167865707434,
+    "exact": 0.0,
+    "n": 80,
+    "char_edits": 295,
+    "ref_chars": 417
+   },
+   "phrases": {
+    "cer": 0.22458628841607564,
+    "wer": 0.5304878048780488,
+    "space_cer": 0.21354166666666666,
+    "exact": 0.22,
+    "n": 50,
+    "char_edits": 190,
+    "ref_chars": 846
+   },
+   "sentences": {
+    "cer": 0.026804123711340205,
+    "wer": 0.13445378151260504,
+    "space_cer": 0.030821917808219176,
+    "exact": 0.8,
+    "n": 20,
+    "char_edits": 13,
+    "ref_chars": 485
+   },
+   "numeric": {
+    "cer": 0.12315270935960591,
+    "wer": 0.2830188679245283,
+    "space_cer": 0.11061946902654868,
+    "exact": 0.5666666666666667,
+    "n": 30,
+    "char_edits": 25,
+    "ref_chars": 203
+   },
+   "db_v1": {
+    "cer": 0.27485380116959063,
+    "wer": 0.6363636363636364,
+    "space_cer": 0.2962962962962963,
+    "exact": 0.5,
+    "n": 110,
+    "char_edits": 141,
+    "ref_chars": 513
+   },
+   "db_v2": {
+    "cer": 0.1382857142857143,
+    "wer": 0.2619047619047619,
+    "space_cer": 0.13470993117010815,
+    "exact": 0.6727272727272727,
+    "n": 110,
+    "char_edits": 121,
+    "ref_chars": 875
+   }
+  },
+  "ocr_requests_used": 4233,
+  "seconds": 143.1
+ },
+ "v9": {
+  "description": "v5 + round-2 glyphs only for the 9 structurally defective forms (missing dots, stray strokes)",
+  "visual": {
+   "similarity": 0.6482734569482895,
+   "chamfer_px": 2.753278180296392,
+   "iou": 0.5284845144847847
+  },
+  "visual_by_dataset": {
+   "v1": {
+    "similarity": 0.6615569287221121,
+    "chamfer_px": 2.559658318890455,
+    "iou": 0.5444587004064323
+   },
+   "v2": {
+    "similarity": 0.634989985174467,
+    "chamfer_px": 2.9468980417023274,
+    "iou": 0.5125103285631372
+   }
+  },
+  "visual_by_category": {
+   "expressions": 0.684944277537512,
+   "forms": 0.65122195388223,
+   "numerals": 0.731679088727492,
+   "punctuation": 0.5835874275511271,
+   "repetitions": 0.6620556938619585,
+   "sentences": 0.5683571388650402,
+   "tatweel": 0.5768260612035158,
+   "warmup": 0.615717034430048,
+   "words": 0.6615569287221121
+  },
+  "build": {
+   "glyphs": 156,
+   "cmap": 215,
+   "ascent": 2722,
+   "descent": -1537
+  },
+  "fill_notes": [],
+  "notes": "v8 (all round-2 glyphs) was cleaner by eye but less legible (held-out CER 18.9%): many medial forms got shorter and some spacing got tighter. v9 keeps v5 and replaces only the forms whose v5 glyph is structurally defective, taking the top round-2 candidate instead: forms missing their expected dots (ش.fina ث.init ش.isol ث.fina ژ.fina ث.isol لاً.isol; this explains Astra's frequent ش→س and ژ→ر errors) and the ح/ج finals with stray pen-lift strokes (ح.fina ج.fina).",
+  "ocr": {
+   "db_holdout": {
+    "cer": 0.12536023054755044,
+    "wer": 0.26519337016574585,
+    "space_cer": 0.12352941176470589,
+    "exact": 0.6954545454545454,
+    "n": 220,
+    "char_edits": 174,
+    "ref_chars": 1388
+   },
+   "unseen": {
+    "cer": 0.21988723731419785,
+    "wer": 0.4423076923076923,
+    "space_cer": 0.20987654320987653,
+    "exact": 0.3055555555555556,
+    "n": 180,
+    "char_edits": 429,
+    "ref_chars": 1951
+   },
+   "pseudo": {
+    "cer": 0.6690647482014388,
+    "wer": 1.1375,
+    "space_cer": 0.6954436450839329,
+    "exact": 0.0125,
+    "n": 80,
+    "char_edits": 279,
+    "ref_chars": 417
+   },
+   "phrases": {
+    "cer": 0.15721040189125296,
+    "wer": 0.4268292682926829,
+    "space_cer": 0.15416666666666667,
+    "exact": 0.36,
+    "n": 50,
+    "char_edits": 133,
+    "ref_chars": 846
+   },
+   "sentences": {
+    "cer": 0.008247422680412371,
+    "wer": 0.08403361344537816,
+    "space_cer": 0.0136986301369863,
+    "exact": 0.95,
+    "n": 20,
+    "char_edits": 4,
+    "ref_chars": 485
+   },
+   "numeric": {
+    "cer": 0.06403940886699508,
+    "wer": 0.24528301886792453,
+    "space_cer": 0.05752212389380531,
+    "exact": 0.5666666666666667,
+    "n": 30,
+    "char_edits": 13,
+    "ref_chars": 203
+   },
+   "db_v1": {
+    "cer": 0.2202729044834308,
+    "wer": 0.4818181818181818,
+    "space_cer": 0.23391812865497075,
+    "exact": 0.6181818181818182,
+    "n": 110,
+    "char_edits": 113,
+    "ref_chars": 513
+   },
+   "db_v2": {
+    "cer": 0.06971428571428571,
+    "wer": 0.17063492063492064,
+    "space_cer": 0.06784660766961652,
+    "exact": 0.7727272727272727,
+    "n": 110,
+    "char_edits": 61,
+    "ref_chars": 875
+   }
+  },
+  "ocr_requests_used": 4287,
+  "seconds": 24.6
+ },
+ "v9r": {
+  "description": "v9 re-scored with the fixed renderer (ink beyond the advance box, e.g. the ک slash, was clipped at line edges)",
+  "visual": {
+   "similarity": 0.6580520086127641,
+   "chamfer_px": 2.577704863444281,
+   "iou": 0.5351017115915505
+  },
+  "visual_by_dataset": {
+   "v1": {
+    "similarity": 0.6785813846108287,
+    "chamfer_px": 2.2374610752835786,
+    "iou": 0.5557069273987711
+   },
+   "v2": {
+    "similarity": 0.6375226326146995,
+    "chamfer_px": 2.917948651604985,
+    "iou": 0.51449649578433
+   }
+  },
+  "visual_by_category": {
+   "expressions": 0.6857979327540844,
+   "forms": 0.6671097897860404,
+   "numerals": 0.731679088727492,
+   "punctuation": 0.5843572508541731,
+   "repetitions": 0.6569139524272334,
+   "sentences": 0.5669434261699847,
+   "tatweel": 0.5864575361507849,
+   "warmup": 0.615717034430048,
+   "words": 0.6785813846108287
+  },
+  "build": {
+   "glyphs": 156,
+   "cmap": 215,
+   "ascent": 2722,
+   "descent": -1537
+  },
+  "fill_notes": [],
+  "notes": "Same font as v9. The renderer used for OCR and visual scoring clipped ink extending beyond the advance box at the start of a line (the ک/گ slash and hook). From v10 on, every score uses the fixed renderer; this row makes v9 comparable.",
+  "ocr": {
+   "db_holdout": {
+    "cer": 0.1260806916426513,
+    "wer": 0.2541436464088398,
+    "space_cer": 0.12418300653594772,
+    "exact": 0.7045454545454546,
+    "n": 220,
+    "char_edits": 175,
+    "ref_chars": 1388
+   },
+   "unseen": {
+    "cer": 0.21886212198872373,
+    "wer": 0.43990384615384615,
+    "space_cer": 0.20759030635573844,
+    "exact": 0.3055555555555556,
+    "n": 180,
+    "char_edits": 427,
+    "ref_chars": 1951
+   },
+   "pseudo": {
+    "cer": 0.6594724220623501,
+    "wer": 1.125,
+    "space_cer": 0.6810551558752997,
+    "exact": 0.0125,
+    "n": 80,
+    "char_edits": 275,
+    "ref_chars": 417
+   },
+   "phrases": {
+    "cer": 0.1595744680851064,
+    "wer": 0.4268292682926829,
+    "space_cer": 0.15520833333333334,
+    "exact": 0.36,
+    "n": 50,
+    "char_edits": 135,
+    "ref_chars": 846
+   },
+   "sentences": {
+    "cer": 0.008247422680412371,
+    "wer": 0.08403361344537816,
+    "space_cer": 0.0136986301369863,
+    "exact": 0.95,
+    "n": 20,
+    "char_edits": 4,
+    "ref_chars": 485
+   },
+   "numeric": {
+    "cer": 0.06403940886699508,
+    "wer": 0.24528301886792453,
+    "space_cer": 0.05752212389380531,
+    "exact": 0.5666666666666667,
+    "n": 30,
+    "char_edits": 13,
+    "ref_chars": 203
+   },
+   "db_v1": {
+    "cer": 0.21832358674463936,
+    "wer": 0.4636363636363636,
+    "space_cer": 0.23196881091617932,
+    "exact": 0.6363636363636364,
+    "n": 110,
+    "char_edits": 112,
+    "ref_chars": 513
+   },
+   "db_v2": {
+    "cer": 0.072,
+    "wer": 0.1626984126984127,
+    "space_cer": 0.06981317600786627,
+    "exact": 0.7727272727272727,
+    "n": 110,
+    "char_edits": 63,
+    "ref_chars": 875
+   }
+  },
+  "ocr_requests_used": 4814,
+  "seconds": 22.4
+ },
+ "v10": {
+  "description": "Round 3: structural-signature filter + unbiased typicality (one glyph per form)",
+  "visual": {
+   "similarity": 0.6395272987449705,
+   "chamfer_px": 2.755025593314593,
+   "iou": 0.5200338902019527
+  },
+  "visual_by_dataset": {
+   "v1": {
+    "similarity": 0.6471737024339517,
+    "chamfer_px": 2.623082052229537,
+    "iou": 0.5319081143851977
+   },
+   "v2": {
+    "similarity": 0.6318808950559893,
+    "chamfer_px": 2.8869691343996498,
+    "iou": 0.5081596660187075
+   }
+  },
+  "visual_by_category": {
+   "expressions": 0.6484688128163908,
+   "forms": 0.6409676985467948,
+   "numerals": 0.7159834651793361,
+   "punctuation": 0.631071628604327,
+   "repetitions": 0.660985295667018,
+   "sentences": 0.585191090529318,
+   "tatweel": 0.5533266005538772,
+   "warmup": 0.6120231361656805,
+   "words": 0.6471737024339517
+  },
+  "build": {
+   "glyphs": 156,
+   "cmap": 215,
+   "ascent": 2685,
+   "descent": -1476
+  },
+  "fill_notes": [],
+  "notes": "Round 3, step 1 (user audit: یر had an extra tooth, ک was round in every context). The old ranking cut each pool to the 60 most easily segmented candidates and took a chamfer medoid, which favoured easy contexts and mis-cuts (ی.init: 51 of 60 candidates have one tooth, yet the shipped one had two; ک.init: 153 of 180 samples are stems, yet the shipped one was round). New ranking (anatomy.py): keep only candidates with the most common structural signature (teeth, loop, ascender, descender, body strokes), then take the medoid over all of them, with quality only a weak tiebreak. Round-2 segmentation, v5 geometry.",
+  "ocr": {
+   "db_holdout": {
+    "cer": 0.20605187319884727,
+    "wer": 0.3453038674033149,
+    "space_cer": 0.19934640522875818,
+    "exact": 0.5681818181818182,
+    "n": 220,
+    "char_edits": 286,
+    "ref_chars": 1388
+   },
+   "unseen": {
+    "cer": 0.2778062532034854,
+    "wer": 0.5432692307692307,
+    "space_cer": 0.27206218564243256,
+    "exact": 0.25555555555555554,
+    "n": 180,
+    "char_edits": 542,
+    "ref_chars": 1951
+   },
+   "pseudo": {
+    "cer": 0.7434052757793765,
+    "wer": 1.2125,
+    "space_cer": 0.7793764988009593,
+    "exact": 0.0125,
+    "n": 80,
+    "char_edits": 310,
+    "ref_chars": 417
+   },
+   "phrases": {
+    "cer": 0.2281323877068558,
+    "wer": 0.5609756097560976,
+    "space_cer": 0.22708333333333333,
+    "exact": 0.22,
+    "n": 50,
+    "char_edits": 193,
+    "ref_chars": 846
+   },
+   "sentences": {
+    "cer": 0.03711340206185567,
+    "wer": 0.16806722689075632,
+    "space_cer": 0.04965753424657534,
+    "exact": 0.85,
+    "n": 20,
+    "char_edits": 18,
+    "ref_chars": 485
+   },
+   "numeric": {
+    "cer": 0.10344827586206896,
+    "wer": 0.32075471698113206,
+    "space_cer": 0.10176991150442478,
+    "exact": 0.5666666666666667,
+    "n": 30,
+    "char_edits": 21,
+    "ref_chars": 203
+   },
+   "db_v1": {
+    "cer": 0.3391812865497076,
+    "wer": 0.6363636363636364,
+    "space_cer": 0.35282651072124754,
+    "exact": 0.45454545454545453,
+    "n": 110,
+    "char_edits": 174,
+    "ref_chars": 513
+   },
+   "db_v2": {
+    "cer": 0.128,
+    "wer": 0.21825396825396826,
+    "space_cer": 0.12192723697148476,
+    "exact": 0.6818181818181818,
+    "n": 110,
+    "char_edits": 112,
+    "ref_chars": 875
+   }
+  },
+  "ocr_requests_used": 5153,
+  "seconds": 125.3
+ },
+ "v11": {
+  "description": "Signature without height flags (teeth, loop, strokes) + unbiased typicality",
+  "visual": {
+   "similarity": 0.6393259978362781,
+   "chamfer_px": 2.7643110746622255,
+   "iou": 0.5196053157901701
+  },
+  "visual_by_dataset": {
+   "v1": {
+    "similarity": 0.6552622785546032,
+    "chamfer_px": 2.5516711755744748,
+    "iou": 0.5358068521741696
+   },
+   "v2": {
+    "similarity": 0.6233897171179532,
+    "chamfer_px": 2.9769509737499766,
+    "iou": 0.5034037794061706
+   }
+  },
+  "visual_by_category": {
+   "expressions": 0.6343648172679118,
+   "forms": 0.6138040269930574,
+   "numerals": 0.7042671830236245,
+   "punctuation": 0.6169054984662308,
+   "repetitions": 0.6363275295724986,
+   "sentences": 0.5854683359053218,
+   "tatweel": 0.5602308313723777,
+   "warmup": 0.6318418921486852,
+   "words": 0.6552622785546032
+  },
+  "build": {
+   "glyphs": 156,
+   "cmap": 215,
+   "ascent": 2695,
+   "descent": -1772,
+   "composites": 0,
+   "shared_bodies": 0
+  },
+  "fill_notes": [],
+  "notes": "v10 fixed the shapes the user pointed out but held-out CER rose to 20.6%: its structural signature included height flags (ascender/descender), whose arbitrary thresholds split the tooth letters, and the majority side was the SHORT teeth. ت/ب/پ/ی teeth became too low and Astra skipped them (ت errors 36 -> 67, mostly deletions). v11 uses a signature of teeth, closed loop and body-stroke count only; the medoid then picks a typical height. Still one glyph per form.",
+  "ocr": {
+   "db_holdout": {
+    "cer": 0.18371757925072046,
+    "wer": 0.35911602209944754,
+    "space_cer": 0.18366013071895426,
+    "exact": 0.5909090909090909,
+    "n": 220,
+    "char_edits": 255,
+    "ref_chars": 1388
+   },
+   "unseen": {
+    "cer": 0.29779600205023066,
+    "wer": 0.5408653846153846,
+    "space_cer": 0.2812071330589849,
+    "exact": 0.2111111111111111,
+    "n": 180,
+    "char_edits": 581,
+    "ref_chars": 1951
+   },
+   "pseudo": {
+    "cer": 0.6810551558752997,
+    "wer": 1.0375,
+    "space_cer": 0.6882494004796164,
+    "exact": 0.0,
+    "n": 80,
+    "char_edits": 284,
+    "ref_chars": 417
+   },
+   "phrases": {
+    "cer": 0.3061465721040189,
+    "wer": 0.676829268292683,
+    "space_cer": 0.2947916666666667,
+    "exact": 0.12,
+    "n": 50,
+    "char_edits": 259,
+    "ref_chars": 846
+   },
+   "sentences": {
+    "cer": 0.032989690721649485,
+    "wer": 0.11764705882352941,
+    "space_cer": 0.03595890410958904,
+    "exact": 0.7,
+    "n": 20,
+    "char_edits": 16,
+    "ref_chars": 485
+   },
+   "numeric": {
+    "cer": 0.10837438423645321,
+    "wer": 0.32075471698113206,
+    "space_cer": 0.10619469026548672,
+    "exact": 0.6,
+    "n": 30,
+    "char_edits": 22,
+    "ref_chars": 203
+   },
+   "db_v1": {
+    "cer": 0.2631578947368421,
+    "wer": 0.5818181818181818,
+    "space_cer": 0.2787524366471735,
+    "exact": 0.5363636363636364,
+    "n": 110,
+    "char_edits": 135,
+    "ref_chars": 513
+   },
+   "db_v2": {
+    "cer": 0.13714285714285715,
+    "wer": 0.2619047619047619,
+    "space_cer": 0.13569321533923304,
+    "exact": 0.6454545454545455,
+    "n": 110,
+    "char_edits": 120,
+    "ref_chars": 875
+   }
+  },
+  "ocr_requests_used": 5543,
+  "seconds": 155.2
+ },
+ "v12": {
+  "description": "Shared rasm-group bodies + letter-specific typical marks (composites); robust loop detection",
+  "visual": {
+   "similarity": 0.6682116845794291,
+   "chamfer_px": 2.422396642652214,
+   "iou": 0.5452267259166054
+  },
+  "visual_by_dataset": {
+   "v1": {
+    "similarity": 0.6895807852554572,
+    "chamfer_px": 2.114250123744785,
+    "iou": 0.5694996695766024
+   },
+   "v2": {
+    "similarity": 0.6468425839034011,
+    "chamfer_px": 2.730543161559643,
+    "iou": 0.5209537822566082
+   }
+  },
+  "visual_by_category": {
+   "expressions": 0.7055585325503025,
+   "forms": 0.6378803975818066,
+   "numerals": 0.6994582889885527,
+   "punctuation": 0.650507401277914,
+   "repetitions": 0.6907011669878566,
+   "sentences": 0.5867613921987421,
+   "tatweel": 0.5807833284944374,
+   "warmup": 0.6161815726733841,
+   "words": 0.6895807852554572
+  },
+  "build": {
+   "glyphs": 307,
+   "cmap": 215,
+   "ascent": 2643,
+   "descent": -1772,
+   "composites": 135,
+   "shared_bodies": 61
+  },
+  "fill_notes": [],
+  "notes": "Round 3, step 2: letters that share a body (rasm groups, e.g. initial/medial ب پ ت ث ن ی ئ; ج چ ح خ; س ش; ک گ ...) now use ONE shared body, chosen by the anatomy ranking over the pooled samples of the group, plus their own marks. Each letter's marks (dots, ک slash, گ hook, hamza, madda, tanwin) are the typical mark shape of that letter, placed at the median offset from the body measured over the letter's own samples. Glyphs are TrueType composites (body.* + mark.* components), so بر and یر literally share the same body outline. Also: the loop test in the structural signature is now geometric (pen-path self-intersection); the earlier distance test missed this writer's small loops, so the majority vote picked flat medial م without its loop.",
+  "ocr": {
+   "db_holdout": {
+    "cer": 0.164985590778098,
+    "wer": 0.3259668508287293,
+    "space_cer": 0.16470588235294117,
+    "exact": 0.6136363636363636,
+    "n": 220,
+    "char_edits": 229,
+    "ref_chars": 1388
+   },
+   "unseen": {
+    "cer": 0.21732444900051257,
+    "wer": 0.3798076923076923,
+    "space_cer": 0.20438957475994513,
+    "exact": 0.35555555555555557,
+    "n": 180,
+    "char_edits": 424,
+    "ref_chars": 1951
+   },
+   "pseudo": {
+    "cer": 0.7026378896882494,
+    "wer": 1.0375,
+    "space_cer": 0.7074340527577938,
+    "exact": 0.0375,
+    "n": 80,
+    "char_edits": 293,
+    "ref_chars": 417
+   },
+   "phrases": {
+    "cer": 0.13002364066193853,
+    "wer": 0.32926829268292684,
+    "space_cer": 0.13020833333333334,
+    "exact": 0.46,
+    "n": 50,
+    "char_edits": 110,
+    "ref_chars": 846
+   },
+   "sentences": {
+    "cer": 0.012371134020618556,
+    "wer": 0.08403361344537816,
+    "space_cer": 0.017123287671232876,
+    "exact": 0.85,
+    "n": 20,
+    "char_edits": 6,
+    "ref_chars": 485
+   },
+   "numeric": {
+    "cer": 0.07389162561576355,
+    "wer": 0.20754716981132076,
+    "space_cer": 0.0752212389380531,
+    "exact": 0.7,
+    "n": 30,
+    "char_edits": 15,
+    "ref_chars": 203
+   },
+   "db_v1": {
+    "cer": 0.2884990253411306,
+    "wer": 0.5909090909090909,
+    "space_cer": 0.3060428849902534,
+    "exact": 0.509090909090909,
+    "n": 110,
+    "char_edits": 148,
+    "ref_chars": 513
+   },
+   "db_v2": {
+    "cer": 0.09257142857142857,
+    "wer": 0.21031746031746032,
+    "space_cer": 0.09341199606686332,
+    "exact": 0.7181818181818181,
+    "n": 110,
+    "char_edits": 81,
+    "ref_chars": 875
+   }
+  },
+  "ocr_requests_used": 5935,
+  "seconds": 197.2
+ },
+ "v13": {
+  "description": "v12 + learned contextual alternates (calt), accepted per context on harvest samples",
+  "visual": {
+   "similarity": 0.6778888185186356,
+   "chamfer_px": 2.302746081216643,
+   "iou": 0.552714489547553
+  },
+  "visual_by_dataset": {
+   "v1": {
+    "similarity": 0.7004755197718106,
+    "chamfer_px": 1.9918072794703852,
+    "iou": 0.5790609312072059
+   },
+   "v2": {
+    "similarity": 0.6553021172654606,
+    "chamfer_px": 2.6136848829629007,
+    "iou": 0.5263680478878999
+   }
+  },
+  "visual_by_category": {
+   "expressions": 0.7089295945038065,
+   "forms": 0.6575332661965572,
+   "numerals": 0.7034549331321782,
+   "punctuation": 0.6568594102736004,
+   "repetitions": 0.6896101171347387,
+   "sentences": 0.600678615906908,
+   "tatweel": 0.583647166381776,
+   "warmup": 0.6351458935514269,
+   "words": 0.7004755197718106
+  },
+  "build": {
+   "glyphs": 635,
+   "cmap": 215,
+   "ascent": 2645,
+   "descent": -1772,
+   "composites": 290,
+   "shared_bodies": 113
+  },
+  "fill_notes": [],
+  "notes": "Round 3, step 3: learned contextual alternates. For every shared body, candidates were split by the class of the neighbouring letter (next letter for initial/medial forms, previous letter for finals); 116 classes whose typical body differs from the default (distance > the class's own spread) were tested by fast-render similarity on harvest samples of that context, and 52 were accepted (gain > 0.003), e.g. round KAF.init before ا/ل (the user's کا/کلا vs کب/کس example), JIM.medi after a tooth, BEH.init before ص/م. The font gets them as calt rules generated from the same resolver the fast renderer uses.",
+  "ocr": {
+   "db_holdout": {
+    "cer": 0.14265129682997119,
+    "wer": 0.27071823204419887,
+    "space_cer": 0.13856209150326798,
+    "exact": 0.6545454545454545,
+    "n": 220,
+    "char_edits": 198,
+    "ref_chars": 1388
+   },
+   "unseen": {
+    "cer": 0.21783700666324962,
+    "wer": 0.41346153846153844,
+    "space_cer": 0.20804755372656608,
+    "exact": 0.35,
+    "n": 180,
+    "char_edits": 425,
+    "ref_chars": 1951
+   },
+   "pseudo": {
+    "cer": 0.7218225419664268,
+    "wer": 1.075,
+    "space_cer": 0.7362110311750599,
+    "exact": 0.025,
+    "n": 80,
+    "char_edits": 301,
+    "ref_chars": 417
+   },
+   "phrases": {
+    "cer": 0.12529550827423167,
+    "wer": 0.4024390243902439,
+    "space_cer": 0.13125,
+    "exact": 0.44,
+    "n": 50,
+    "char_edits": 106,
+    "ref_chars": 846
+   },
+   "sentences": {
+    "cer": 0.004123711340206186,
+    "wer": 0.08403361344537816,
+    "space_cer": 0.010273972602739725,
+    "exact": 0.9,
+    "n": 20,
+    "char_edits": 2,
+    "ref_chars": 485
+   },
+   "numeric": {
+    "cer": 0.07881773399014778,
+    "wer": 0.18867924528301888,
+    "space_cer": 0.07079646017699115,
+    "exact": 0.7,
+    "n": 30,
+    "char_edits": 16,
+    "ref_chars": 203
+   },
+   "db_v1": {
+    "cer": 0.24951267056530213,
+    "wer": 0.5272727272727272,
+    "space_cer": 0.2631578947368421,
+    "exact": 0.5545454545454546,
+    "n": 110,
+    "char_edits": 128,
+    "ref_chars": 513
+   },
+   "db_v2": {
+    "cer": 0.08,
+    "wer": 0.15873015873015872,
+    "space_cer": 0.07571288102261553,
+    "exact": 0.7545454545454545,
+    "n": 110,
+    "char_edits": 70,
+    "ref_chars": 875
+   }
+  },
+  "ocr_requests_used": 6173,
+  "seconds": 152.3
+ },
+ "v14": {
+  "description": "v13 + word space set from measured handwriting gaps (16 px)",
+  "visual": {
+   "similarity": 0.6800897386414541,
+   "chamfer_px": 2.2749819079497553,
+   "iou": 0.5548410010916789
+  },
+  "visual_by_dataset": {
+   "v1": {
+    "similarity": 0.7004755197718106,
+    "chamfer_px": 1.9918072794703852,
+    "iou": 0.5790609312072059
+   },
+   "v2": {
+    "similarity": 0.659703957511098,
+    "chamfer_px": 2.5581565364291263,
+    "iou": 0.530621070976152
+   }
+  },
+  "visual_by_category": {
+   "expressions": 0.7257593061239612,
+   "forms": 0.6529100440121899,
+   "numerals": 0.7051520074570211,
+   "punctuation": 0.6515731356062139,
+   "repetitions": 0.6871740217536135,
+   "sentences": 0.6165619882180321,
+   "tatweel": 0.5885238577306466,
+   "warmup": 0.6437537024098388,
+   "words": 0.7004755197718106
+  },
+  "build": {
+   "glyphs": 635,
+   "cmap": 215,
+   "ascent": 2645,
+   "descent": -1772,
+   "composites": 290,
+   "shared_bodies": 113
+  },
+  "fill_notes": [],
+  "notes": "Audit: words ran together compared with the handwriting. The space width had been tuned on visual similarity (13 px), which rewards compact renders. Measured directly instead: the writer's median ink-to-ink gap across a space is 19.5 px (1,101 gaps, IQR 12.6-26.4); the font gives 16.6 px at space 13 and 20.6 px at space 17, so the space is set to 16 px (gap ~19.6 px).",
+  "ocr": {
+   "db_holdout": {
+    "cer": 0.14121037463976946,
+    "wer": 0.26795580110497236,
+    "space_cer": 0.13856209150326798,
+    "exact": 0.6590909090909091,
+    "n": 220,
+    "char_edits": 196,
+    "ref_chars": 1388
+   },
+   "unseen": {
+    "cer": 0.20502306509482318,
+    "wer": 0.3629807692307692,
+    "space_cer": 0.19112940100594422,
+    "exact": 0.35555555555555557,
+    "n": 180,
+    "char_edits": 400,
+    "ref_chars": 1951
+   },
+   "pseudo": {
+    "cer": 0.7218225419664268,
+    "wer": 1.075,
+    "space_cer": 0.7362110311750599,
+    "exact": 0.025,
+    "n": 80,
+    "char_edits": 301,
+    "ref_chars": 417
+   },
+   "phrases": {
+    "cer": 0.1016548463356974,
+    "wer": 0.2926829268292683,
+    "space_cer": 0.1,
+    "exact": 0.5,
+    "n": 50,
+    "char_edits": 86,
+    "ref_chars": 846
+   },
+   "sentences": {
+    "cer": 0.006185567010309278,
+    "wer": 0.058823529411764705,
+    "space_cer": 0.008561643835616438,
+    "exact": 0.85,
+    "n": 20,
+    "char_edits": 3,
+    "ref_chars": 485
+   },
+   "numeric": {
+    "cer": 0.04926108374384237,
+    "wer": 0.18867924528301888,
+    "space_cer": 0.04424778761061947,
+    "exact": 0.6666666666666666,
+    "n": 30,
+    "char_edits": 10,
+    "ref_chars": 203
+   },
+   "db_v1": {
+    "cer": 0.24951267056530213,
+    "wer": 0.5272727272727272,
+    "space_cer": 0.2631578947368421,
+    "exact": 0.5545454545454546,
+    "n": 110,
+    "char_edits": 128,
+    "ref_chars": 513
+   },
+   "db_v2": {
+    "cer": 0.07771428571428571,
+    "wer": 0.15476190476190477,
+    "space_cer": 0.07571288102261553,
+    "exact": 0.7636363636363637,
+    "n": 110,
+    "char_edits": 68,
+    "ref_chars": 875
+   }
+  },
+  "ocr_requests_used": 6326,
+  "seconds": 135.8
+ },
+ "v15": {
+  "description": "v14 + OCR-guided shared-body choice for the weakest letters (visual guard)",
+  "visual": {
+   "similarity": 0.6831007327943536,
+   "chamfer_px": 2.2348298417648995,
+   "iou": 0.5572194175223403
+  },
+  "visual_by_dataset": {
+   "v1": {
+    "similarity": 0.702101113901081,
+    "chamfer_px": 1.9780403087569196,
+    "iou": 0.5794633094070417
+   },
+   "v2": {
+    "similarity": 0.6641003516876264,
+    "chamfer_px": 2.49161937477288,
+    "iou": 0.534975525637639
+   }
+  },
+  "visual_by_category": {
+   "expressions": 0.7272808619021076,
+   "forms": 0.6724687318719892,
+   "numerals": 0.7052261381081818,
+   "punctuation": 0.6439083715441528,
+   "repetitions": 0.6952416731101726,
+   "sentences": 0.6191873044178914,
+   "tatweel": 0.596647717461986,
+   "warmup": 0.6467873250207778,
+   "words": 0.702101113901081
+  },
+  "build": {
+   "glyphs": 635,
+   "cmap": 215,
+   "ascent": 2658,
+   "descent": -1772,
+   "composites": 290,
+   "shared_bodies": 113
+  },
+  "fill_notes": [],
+  "notes": "Round-3 version of the OCR-guided choice: 150 validation pseudo-words (separate seed, never the test suites) find the weakest characters (گ 100%, ث 100%, ژ 100%, ذ 100%, ق 83%, ش 83%, ح 82%, ض 81%); for each of their shared bodies the top-3 bodies are rendered in validation pseudo-words and read by Astra; a group switches only with at least 2 fewer edits and harvest visual similarity within 0.005. Groups changed (8): JIM.isol JIM.medi KAF.fina KAF.init KAF.isol SAD.init SIN.init SIN.isol. (Scored after fixing the calt context classes to include rlig ligatures such as اً, found by the resolver-parity test.)",
+  "ocr": {
+   "db_holdout": {
+    "cer": 0.1419308357348703,
+    "wer": 0.27900552486187846,
+    "space_cer": 0.13856209150326798,
+    "exact": 0.6545454545454545,
+    "n": 220,
+    "char_edits": 197,
+    "ref_chars": 1388
+   },
+   "unseen": {
+    "cer": 0.20399794976934904,
+    "wer": 0.3918269230769231,
+    "space_cer": 0.19433013260173754,
+    "exact": 0.35,
+    "n": 180,
+    "char_edits": 398,
+    "ref_chars": 1951
+   },
+   "pseudo": {
+    "cer": 0.697841726618705,
+    "wer": 1.075,
+    "space_cer": 0.7170263788968825,
+    "exact": 0.025,
+    "n": 80,
+    "char_edits": 291,
+    "ref_chars": 417
+   },
+   "phrases": {
+    "cer": 0.11465721040189125,
+    "wer": 0.3597560975609756,
+    "space_cer": 0.11666666666666667,
+    "exact": 0.42,
+    "n": 50,
+    "char_edits": 97,
+    "ref_chars": 846
+   },
+   "sentences": {
+    "cer": 0.0,
+    "wer": 0.06722689075630252,
+    "space_cer": 0.00684931506849315,
+    "exact": 1.0,
+    "n": 20,
+    "char_edits": 0,
+    "ref_chars": 485
+   },
+   "numeric": {
+    "cer": 0.04926108374384237,
+    "wer": 0.18867924528301888,
+    "space_cer": 0.04424778761061947,
+    "exact": 0.6666666666666666,
+    "n": 30,
+    "char_edits": 10,
+    "ref_chars": 203
+   },
+   "db_v1": {
+    "cer": 0.25146198830409355,
+    "wer": 0.5636363636363636,
+    "space_cer": 0.2631578947368421,
+    "exact": 0.5272727272727272,
+    "n": 110,
+    "char_edits": 129,
+    "ref_chars": 513
+   },
+   "db_v2": {
+    "cer": 0.07771428571428571,
+    "wer": 0.15476190476190477,
+    "space_cer": 0.07571288102261553,
+    "exact": 0.7818181818181819,
+    "n": 110,
+    "char_edits": 68,
+    "ref_chars": 875
+   }
+  },
+  "ocr_requests_used": 6954,
+  "seconds": 70.3
+ },
+ "v16": {
+  "description": "Round 4 architecture: body + dot/hamza marks (GSUB/GPOS), revised grouping (ک≠گ), variants",
+  "visual": {
+   "similarity": 0.6797187651018636,
+   "chamfer_px": 2.2659026600613466,
+   "iou": 0.555227559384642
+  },
+  "visual_by_dataset": {
+   "v1": {
+    "similarity": 0.6954784403080335,
+    "chamfer_px": 2.032217799647566,
+    "iou": 0.5758139664997781
+   },
+   "v2": {
+    "similarity": 0.6639590898956936,
+    "chamfer_px": 2.499587520475126,
+    "iou": 0.5346411522695058
+   }
+  },
+  "visual_by_category": {
+   "expressions": 0.7347818514830503,
+   "forms": 0.6470182892130648,
+   "numerals": 0.7019931887869352,
+   "punctuation": 0.6624930629325796,
+   "repetitions": 0.6794398773348168,
+   "sentences": 0.6395103182374642,
+   "tatweel": 0.5877417850475636,
+   "warmup": 0.6524264962367092,
+   "words": 0.6954784403080335
+  },
+  "build": {
+   "glyphs": 384,
+   "cmap": 215,
+   "ascent": 2831,
+   "descent": -1772,
+   "bodies": 160,
+   "ngrams": 0,
+   "variants": 91,
+   "marks": 73
+  },
+  "fill_notes": [],
+  "notes": "Round 4, step 1: new font architecture. Letters are decomposed in GSUB into a shared body and their own mark (dots, hamza, tanwin), which GPOS attaches at anchors on the body. Grouping revised with the user: letters share a body only when they differ by dots or hamza (و/ؤ, ی/ئ, ا/أ, and initial/medial ئ with the ب tooth), while ک and گ, and آ (madda drawn into the body by this writer) get their own bodies; v15 had wrongly merged ک and گ. Contextual variants re-learned on the new bodies: 91 of 246 accepted on harvest samples. No n-grams yet.",
+  "seconds": 53.6
+ },
+ "v17": {
+  "description": "v16 + harvested body n-gram ligatures (>= 5 instances, pooled across spellings)",
+  "visual": {
+   "similarity": 0.6793721266849886,
+   "chamfer_px": 2.259446840160506,
+   "iou": 0.5541097456427363
+  },
+  "visual_by_dataset": {
+   "v1": {
+    "similarity": 0.6997449642898884,
+    "chamfer_px": 1.9771137946778115,
+    "iou": 0.5779322337879601
+   },
+   "v2": {
+    "similarity": 0.6589992890800889,
+    "chamfer_px": 2.5417798856432006,
+    "iou": 0.5302872574975125
+   }
+  },
+  "visual_by_category": {
+   "expressions": 0.7133259614742856,
+   "forms": 0.6419544390836375,
+   "numerals": 0.7025903240299737,
+   "punctuation": 0.6722704725777381,
+   "repetitions": 0.6918888069910221,
+   "sentences": 0.6128201593871154,
+   "tatweel": 0.5978052886679817,
+   "warmup": 0.6331192889625537,
+   "words": 0.6997449642898884
+  },
+  "build": {
+   "glyphs": 679,
+   "cmap": 215,
+   "ascent": 3024,
+   "descent": -1772,
+   "bodies": 88,
+   "ngrams": 367,
+   "variants": 19,
+   "marks": 73
+  },
+  "fill_notes": [],
+  "notes": "Round 4, step 2: harvested body n-grams. Every run of 2-5 joined letters in the harvest samples is a body n-gram instance keyed by its sequence of body groups, with dots and hamza stripped, and instances are pooled across spellings (a handwritten تب serves بپ, نب, ثب ...). For each n-gram with >= 5 instances, the body is the medoid of the instances with the most common per-letter structure, taken whole from one handwritten sample, so the writer's own joins are kept and not re-assembled from cut letters. The font applies them as mark-ignoring ligatures (longest first); dots and hamza attach per letter component via mark-to-ligature. Variants for the letters that stay single were re-learned: 19 of 67 accepted.",
+  "ocr": {
+   "db_holdout": {
+    "cer": 0.138328530259366,
+    "wer": 0.2430939226519337,
+    "space_cer": 0.13398692810457516,
+    "exact": 0.6954545454545454,
+    "n": 220,
+    "char_edits": 192,
+    "ref_chars": 1388
+   },
+   "unseen": {
+    "cer": 0.21271143003587903,
+    "wer": 0.4014423076923077,
+    "space_cer": 0.19935985368084133,
+    "exact": 0.35,
+    "n": 180,
+    "char_edits": 415,
+    "ref_chars": 1951
+   },
+   "pseudo": {
+    "cer": 0.6882494004796164,
+    "wer": 1.075,
+    "space_cer": 0.7050359712230215,
+    "exact": 0.025,
+    "n": 80,
+    "char_edits": 287,
+    "ref_chars": 417
+   },
+   "phrases": {
+    "cer": 0.13947990543735225,
+    "wer": 0.3597560975609756,
+    "space_cer": 0.13125,
+    "exact": 0.42,
+    "n": 50,
+    "char_edits": 118,
+    "ref_chars": 846
+   },
+   "sentences": {
+    "cer": 0.002061855670103093,
+    "wer": 0.09243697478991597,
+    "space_cer": 0.010273972602739725,
+    "exact": 0.95,
+    "n": 20,
+    "char_edits": 1,
+    "ref_chars": 485
+   },
+   "numeric": {
+    "cer": 0.04433497536945813,
+    "wer": 0.20754716981132076,
+    "space_cer": 0.04424778761061947,
+    "exact": 0.7,
+    "n": 30,
+    "char_edits": 9,
+    "ref_chars": 203
+   },
+   "db_v1": {
+    "cer": 0.2553606237816764,
+    "wer": 0.4636363636363636,
+    "space_cer": 0.26705653021442494,
+    "exact": 0.6090909090909091,
+    "n": 110,
+    "char_edits": 131,
+    "ref_chars": 513
+   },
+   "db_v2": {
+    "cer": 0.06971428571428571,
+    "wer": 0.14682539682539683,
+    "space_cer": 0.06686332350049164,
+    "exact": 0.7818181818181819,
+    "n": 110,
+    "char_edits": 61,
+    "ref_chars": 875
+   }
+  },
+  "ocr_requests_used": 7322,
+  "seconds": 182.2
+ },
+ "v18": {
+  "description": "v17 + n-grams with >= 3 instances + per-n-gram instance choice by harvest similarity",
+  "visual": {
+   "similarity": 0.6859905114124596,
+   "chamfer_px": 2.203987421799608,
+   "iou": 0.5602280839677214
+  },
+  "visual_by_dataset": {
+   "v1": {
+    "similarity": 0.7073531491508325,
+    "chamfer_px": 1.9044536795366218,
+    "iou": 0.5844995909668886
+   },
+   "v2": {
+    "similarity": 0.6646278736740867,
+    "chamfer_px": 2.5035211640625943,
+    "iou": 0.535956576968554
+   }
+  },
+  "visual_by_category": {
+   "expressions": 0.7263184803915722,
+   "forms": 0.6473645375617227,
+   "numerals": 0.7030082403791572,
+   "punctuation": 0.6654346875063765,
+   "repetitions": 0.722607912781081,
+   "sentences": 0.6074800831541551,
+   "tatweel": 0.5944931456203715,
+   "warmup": 0.6438200020190619,
+   "words": 0.7073531491508325
+  },
+  "build": {
+   "glyphs": 941,
+   "cmap": 215,
+   "ascent": 3212,
+   "descent": -1868,
+   "bodies": 88,
+   "ngrams": 629,
+   "variants": 19,
+   "marks": 73
+  },
+  "fill_notes": [],
+  "notes": "Round 4, step 3: n-grams with >= 3 instances (coverage of letters inside joined groups: 90% of held-out, 87% of unseen text), and each n-gram picks among its top-3 typical instances the one whose body gives the highest fast-render similarity on the harvest words that use it (the cross-spelling audit showed some typical picks losing a tooth, e.g. سیخ). 229 of 424 n-grams switched.",
+  "seconds": 55.7
+ },
+ "v19": {
+  "description": "v18 + geometry re-tuned for the round-4 model: all current values confirmed (same font as v18), OCR safety-net check",
+  "visual": {
+   "similarity": 0.6859905114124596,
+   "chamfer_px": 2.203987421799608,
+   "iou": 0.5602280839677214
+  },
+  "visual_by_dataset": {
+   "v1": {
+    "similarity": 0.7073531491508325,
+    "chamfer_px": 1.9044536795366218,
+    "iou": 0.5844995909668886
+   },
+   "v2": {
+    "similarity": 0.6646278736740867,
+    "chamfer_px": 2.5035211640625943,
+    "iou": 0.535956576968554
+   }
+  },
+  "visual_by_category": {
+   "expressions": 0.7263184803915722,
+   "forms": 0.6473645375617227,
+   "numerals": 0.7030082403791572,
+   "punctuation": 0.6654346875063765,
+   "repetitions": 0.722607912781081,
+   "sentences": 0.6074800831541551,
+   "tatweel": 0.5944931456203715,
+   "warmup": 0.6438200020190619,
+   "words": 0.7073531491508325
+  },
+  "build": {
+   "glyphs": 941,
+   "cmap": 215,
+   "ascent": 3212,
+   "descent": -1868,
+   "bodies": 88,
+   "ngrams": 629,
+   "variants": 19,
+   "marks": 73
+  },
+  "fill_notes": [],
+  "notes": "Round 4, step 4: global geometry re-tuned for the new model on 300 harvest samples (model rebuilt per value; space stays at the measured 16 px). bearing_offset: 0.0 (0.7130) tried -1.0:0.7062, 0.0:0.7130, 1.0:0.7057, 2.0:0.6868 bearing_gain: 1.0 (0.7130) tried 0.8:0.7106, 1.0:0.7130, 1.2:0.7099 smooth_sigma: 0.6 (0.7130) tried 0.6:0.7130, 1.0:0.7110 connector_px: 7.0 (0.7130) tried 4.0:0.7121, 7.0:0.7130",
+  "ocr": {
+   "db_holdout": {
+    "cer": 0.15345821325648415,
+    "wer": 0.281767955801105,
+    "space_cer": 0.1503267973856209,
+    "exact": 0.6772727272727272,
+    "n": 220,
+    "char_edits": 213,
+    "ref_chars": 1388
+   },
+   "unseen": {
+    "cer": 0.21527421834956434,
+    "wer": 0.40865384615384615,
+    "space_cer": 0.20256058527663465,
+    "exact": 0.32222222222222224,
+    "n": 180,
+    "char_edits": 420,
+    "ref_chars": 1951
+   },
+   "pseudo": {
+    "cer": 0.697841726618705,
+    "wer": 1.1,
+    "space_cer": 0.7122302158273381,
+    "exact": 0.0,
+    "n": 80,
+    "char_edits": 291,
+    "ref_chars": 417
+   },
+   "phrases": {
+    "cer": 0.1276595744680851,
+    "wer": 0.35365853658536583,
+    "space_cer": 0.125,
+    "exact": 0.42,
+    "n": 50,
+    "char_edits": 108,
+    "ref_chars": 846
+   },
+   "sentences": {
+    "cer": 0.008247422680412371,
+    "wer": 0.08403361344537816,
+    "space_cer": 0.011986301369863013,
+    "exact": 0.85,
+    "n": 20,
+    "char_edits": 4,
+    "ref_chars": 485
+   },
+   "numeric": {
+    "cer": 0.08374384236453201,
+    "wer": 0.2641509433962264,
+    "space_cer": 0.084070796460177,
+    "exact": 0.6666666666666666,
+    "n": 30,
+    "char_edits": 17,
+    "ref_chars": 203
+   },
+   "db_v1": {
+    "cer": 0.23976608187134502,
+    "wer": 0.5,
+    "space_cer": 0.2553606237816764,
+    "exact": 0.6,
+    "n": 110,
+    "char_edits": 123,
+    "ref_chars": 513
+   },
+   "db_v2": {
+    "cer": 0.10285714285714286,
+    "wer": 0.1865079365079365,
+    "space_cer": 0.09734513274336283,
+    "exact": 0.7545454545454545,
+    "n": 110,
+    "char_edits": 90,
+    "ref_chars": 875
+   }
+  },
+  "ocr_requests_used": 7614,
+  "seconds": 163.3
+ }
+}

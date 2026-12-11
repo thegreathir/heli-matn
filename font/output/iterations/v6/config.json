@@ -1,0 +1,63 @@
+{
+ "description": "v5 + visual candidate swaps guarded by OCR on validation pseudo-words",
+ "cfg": {
+  "choice": {
+   "ش.fina": 1,
+   "گ.medi": 5,
+   "ف.init": 1,
+   "ح.init": 2,
+   "ق.medi": 2,
+   "غ.medi": 0,
+   "ذ.isol": 7,
+   "ف.fina": 1,
+   "ظ.medi": 1,
+   "ت.medi": 1,
+   "غ.fina": 1,
+   "ظ.isol": 3,
+   "ح.isol": 4,
+   "ب.fina": 5,
+   "ب.init": 4,
+   "ب.medi": 6,
+   "ت.fina": 2,
+   "ث.fina": 6,
+   "ج.fina": 1,
+   "ج.init": 7,
+   "خ.fina": 3,
+   "ش.isol": 3,
+   "ض.init": 4,
+   "ض.isol": 7,
+   "ط.init": 6,
+   "ظ.init": 4,
+   "ع.fina": 5,
+   "ع.isol": 1,
+   "ق.fina": 5,
+   "ل.isol": 5,
+   "م.medi": 7,
+   "ه.medi": 3,
+   "پ.init": 2,
+   "پ.medi": 1,
+   "ک.init": 1,
+   "ک.medi": 5,
+   "گ.isol": 1,
+   "ی.init": 7
+  },
+  "params": {
+   "pen_px": 5.5,
+   "smooth_sigma": 0.6,
+   "side_px": 4.0,
+   "join_flatten_px": 5.0,
+   "dot_scale": 1.2,
+   "bearing_gain": 1.0,
+   "bearing_offset": 0.0,
+   "connector_px": 7.0,
+   "space_px": 13.0
+  }
+ },
+ "build": {
+  "notes": [],
+  "glyphs": 156,
+  "cmap": 215,
+  "ascent": 2773,
+  "descent": -1484
+ }
+}

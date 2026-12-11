@@ -1,0 +1,27 @@
+{
+ "description": "v1 + OCR-guided candidate choice for the weakest characters (validation pseudo-words, visual guard)",
+ "cfg": {
+  "choice": {
+   "ش.fina": 1,
+   "گ.medi": 1,
+   "ف.init": 1,
+   "ح.init": 2,
+   "ق.medi": 2,
+   "غ.medi": 3,
+   "ذ.isol": 2,
+   "ف.fina": 1,
+   "ظ.medi": 1,
+   "ت.medi": 1,
+   "غ.fina": 1,
+   "ظ.isol": 3,
+   "ح.isol": 2
+  }
+ },
+ "build": {
+  "notes": [],
+  "glyphs": 156,
+  "cmap": 215,
+  "ascent": 2715,
+  "descent": -1481
+ }
+}
