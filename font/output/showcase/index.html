@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="fa" dir="rtl"><head><meta charset="utf-8"><title>Heli Matn Hand tester</title>
+<style>
+@font-face { font-family: "Heli Matn Hand"; src: url(../HeliMatnHand.woff2) format("woff2"),
+  url(../HeliMatnHand.ttf) format("truetype"); }
+@font-face { font-family: "Vazirmatn"; src: local("Vazirmatn"),
+  url(https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/fonts/webfonts/Vazirmatn-Regular.woff2) format("woff2"); }
+body { font-family: Vazirmatn, sans-serif; margin: 2rem; background: #fafafa; }
+textarea { width: 100%; height: 14rem; font-family: "Heli Matn Hand", Vazirmatn; font-size: var(--s, 48px);
+  line-height: 1.7; border: 1px solid #ccc; padding: 1rem; background: white; }
+</style></head><body>
+<h1>Heli Matn Hand</h1>
+<p>Font stack: <code>font-family: "Heli Matn Hand", Vazirmatn</code>. The font contains only handwritten
+glyphs (the database characters plus aliases). Anything else, like Latin letters, ASCII digits or Latin
+punctuation, is drawn by Vazirmatn.</p>
+<label>Size <input type="range" min="16" max="120" value="48"
+  oninput="document.documentElement.style.setProperty('--s', this.value + 'px')"></label>
+<textarea>بنی‌آدم اعضای یک پیکرند
+که در آفرینش ز یک گوهرند
+توانا بود هر که دانا بود
+ز دانش دل پیر برنا بود
+امروز هوا آفتابی است و باد خنکی می‌وزد
+کتابخانه از ساعت هشت صبح باز است
+۱۲۳۴۵۶۷۸۹۰ ، ؛ ؟ ٪ ٫ ٬ خیلـــی خوب
+Latin fallback: iPad 2.5!</textarea>
+</body></html>

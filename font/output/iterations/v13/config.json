@@ -1,0 +1,237 @@
+{
+ "description": "v12 + learned contextual alternates (calt), accepted per context on harvest samples",
+ "cfg": {
+  "library": "library_r3",
+  "params": {
+   "pen_px": 5.5,
+   "smooth_sigma": 0.6,
+   "side_px": 4.0,
+   "join_flatten_px": 5.0,
+   "dot_scale": 1.2,
+   "bearing_gain": 1.0,
+   "bearing_offset": 0.0,
+   "connector_px": 7.0,
+   "space_px": 13.0
+  },
+  "compose": true,
+  "variants": [
+   [
+    "JIM.medi",
+    "TOOTH"
+   ],
+   [
+    "JIM.medi",
+    "HEH"
+   ],
+   [
+    "JIM.init",
+    "MIM"
+   ],
+   [
+    "JIM.fina",
+    "ALEFLAM"
+   ],
+   [
+    "م.fina",
+    "SIN"
+   ],
+   [
+    "ل.medi",
+    "JIM"
+   ],
+   [
+    "SIN.init",
+    "JIM"
+   ],
+   [
+    "BEH.medi",
+    "SAD"
+   ],
+   [
+    "KAF.medi",
+    "ALEFLAM"
+   ],
+   [
+    "JIM.fina",
+    "TOOTH"
+   ],
+   [
+    "م.fina",
+    "TOOTH"
+   ],
+   [
+    "BEH.init",
+    "SAD"
+   ],
+   [
+    "SIN.medi",
+    "MIM"
+   ],
+   [
+    "FEH.init",
+    "SAD"
+   ],
+   [
+    "KAF.medi",
+    "SIN"
+   ],
+   [
+    "SIN.init",
+    "SIN"
+   ],
+   [
+    "م.fina",
+    "ALEFLAM"
+   ],
+   [
+    "AIN.medi",
+    "DAL"
+   ],
+   [
+    "RA.fina",
+    "HEH"
+   ],
+   [
+    "KAF.medi",
+    "TOOTH"
+   ],
+   [
+    "BEH.init",
+    "MIM"
+   ],
+   [
+    "BEH.medi",
+    "MIM"
+   ],
+   [
+    "TA.init",
+    "TOOTH"
+   ],
+   [
+    "ه.medi",
+    "TOOTH"
+   ],
+   [
+    "LAMALEF.fina",
+    "JIM"
+   ],
+   [
+    "FEH.init",
+    "FEH"
+   ],
+   [
+    "م.init",
+    "TA"
+   ],
+   [
+    "م.medi",
+    "ALEFLAM"
+   ],
+   [
+    "KAF.init",
+    "RA"
+   ],
+   [
+    "BEH.medi",
+    "TOOTH"
+   ],
+   [
+    "SIN.medi",
+    "HEH"
+   ],
+   [
+    "BEH.init",
+    "RA"
+   ],
+   [
+    "ه.medi",
+    "MIM"
+   ],
+   [
+    "م.init",
+    "SAD"
+   ],
+   [
+    "KAF.init",
+    "ALEFLAM"
+   ],
+   [
+    "BEH.medi",
+    "DAL"
+   ],
+   [
+    "TA.init",
+    "ALEFLAM"
+   ],
+   [
+    "م.init",
+    "FEH"
+   ],
+   [
+    "SAD.init",
+    "DAL"
+   ],
+   [
+    "TA.init",
+    "WAW"
+   ],
+   [
+    "TA.init",
+    "RA"
+   ],
+   [
+    "ه.fina",
+    "ALEFLAM"
+   ],
+   [
+    "AIN.init",
+    "RA"
+   ],
+   [
+    "TA.medi",
+    "HEH"
+   ],
+   [
+    "FEH.init",
+    "TA"
+   ],
+   [
+    "JIM.medi",
+    "FEH"
+   ],
+   [
+    "SIN.medi",
+    "TOOTH"
+   ],
+   [
+    "SIN.medi",
+    "ALEFLAM"
+   ],
+   [
+    "JIM.medi",
+    "RA"
+   ],
+   [
+    "BEH.medi",
+    "ALEFLAM"
+   ],
+   [
+    "KAF.init",
+    "FEH"
+   ],
+   [
+    "BEH.medi",
+    "RA"
+   ]
+  ]
+ },
+ "build": {
+  "notes": [],
+  "glyphs": 635,
+  "cmap": 215,
+  "ascent": 2645,
+  "descent": -1772,
+  "composites": 290,
+  "shared_bodies": 113
+ }
+}

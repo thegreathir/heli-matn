@@ -1,0 +1,12 @@
+fonttools[woff]>=4.60
+uharfbuzz>=0.50
+skia-pathops>=0.9
+freetype-py>=2.5
+numpy>=2.0
+scipy>=1.14
+scikit-image>=0.25
+Pillow>=11
+python-bidi>=0.6
+openai>=2
+python-dotenv>=1
+pytest>=8

@@ -1,0 +1,38 @@
+{
+ "description": "v4 glyphs + global geometry tuning only (no candidate swaps)",
+ "cfg": {
+  "choice": {
+   "ش.fina": 1,
+   "گ.medi": 1,
+   "ف.init": 1,
+   "ح.init": 2,
+   "ق.medi": 2,
+   "غ.medi": 3,
+   "ذ.isol": 2,
+   "ف.fina": 1,
+   "ظ.medi": 1,
+   "ت.medi": 1,
+   "غ.fina": 1,
+   "ظ.isol": 3,
+   "ح.isol": 2
+  },
+  "params": {
+   "pen_px": 5.5,
+   "smooth_sigma": 0.6,
+   "side_px": 4.0,
+   "join_flatten_px": 5.0,
+   "dot_scale": 1.2,
+   "bearing_gain": 1.0,
+   "bearing_offset": 0.0,
+   "connector_px": 7.0,
+   "space_px": 13.0
+  }
+ },
+ "build": {
+  "notes": [],
+  "glyphs": 156,
+  "cmap": 215,
+  "ascent": 2722,
+  "descent": -1484
+ }
+}

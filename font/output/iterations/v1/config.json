@@ -1,0 +1,11 @@
+{
+ "description": "v5 method ported; glyphs harvested from BOTH databases (top-ranked candidate per form); learned word space; handwritten digits, punctuation, kashida, tanwin mark",
+ "cfg": {},
+ "build": {
+  "notes": [],
+  "glyphs": 156,
+  "cmap": 215,
+  "ascent": 2715,
+  "descent": -1483
+ }
+}
