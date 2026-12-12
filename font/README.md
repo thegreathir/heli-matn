@@ -1,8 +1,9 @@
 # Heli Matn Hand: a font built from both handwriting collections
 
 This directory turns the **2,200 Apple Pencil samples** in both committed databases into an installable
-OpenType font, **Heli Matn Hand**. Every iteration of the font is measured for visual similarity to the
-handwriting and for legibility by a zero-shot OCR model.
+OpenType font, **Heli Matn Hand**. The current release is **v27**.
+[Compare the eight reported words](output/audit/v19_v27.png) or read the
+[manual audit](output/AUDIT.md). Versions 20–27 use visual comparisons and independent readings without OCR.
 
 | Database | Fingerprint | Samples | Content |
 |---|---|---:|---|
@@ -15,8 +16,8 @@ handwriting and for legibility by a zero-shot OCR model.
 | Handwriting vs. font sheets | `output/showcase/db_comparison_holdout_*.png` (all 220 held-out samples), `db_comparison_harvest.png` |
 | Random-text sheets | `output/showcase/random_{pseudo,phrases,sentences,numeric}.png`, `random_mixed_fallback.png` |
 | Glyph table, live tester | `output/showcase/glyph_table.png`, `output/showcase/index.html` |
-| Iteration log | `output/ITERATIONS.md`, `output/iterations/summary.json`, `output/iterations/<v>/{config,metrics,ocr}.json` |
-| Visual audit (round 3) | `output/AUDIT.md`, `output/audit/v15/` (per-letter, pair-grid and random-text sheets), `output/audit/before_after_v9_v14.png` |
+| Iteration log | `output/ITERATIONS.md`, `output/iterations/summary.json`, `output/iterations/<v>/{config,metrics}.json` and historical OCR results |
+| Visual audit (current and historical) | `output/AUDIT.md`, `output/audit/v27/` and `output/audit/v19_v27.png` |
 | OCR baseline on the handwriting | `output/ocr/baseline_handwriting.json` |
 | Report | `output/REPORT.md` |
 
@@ -44,13 +45,33 @@ python3 -m venv .venv
 mkdir -p vendor && curl -sL -o vendor/vz.zip \
   https://github.com/rastikerdar/vazirmatn/releases/download/v33.003/vazirmatn-v33.003.zip \
   && unzip -q vendor/vz.zip -d vendor/vazirmatn
-echo 'OPENAI_API_KEY=sk-...' > .env      # gitignored; only needed for OCR scoring
 ```
 
 Vazirmatn is used as the layout prior for segmentation and as the fallback when rendering. It is never
 shipped inside the font.
 
-## Pipeline
+## Rebuild v27 without OCR
+
+Run these commands from `font/` after setup. The labelled sheets require Pillow with RAQM and the
+FriBidi runtime (Ubuntu package `libfribidi0`). No API key is required.
+
+```sh
+.venv/bin/python -m hwfont verify
+.venv/bin/python -c "from hwfont.harvest import harvest; harvest(r2=True, name='library_r3', ranker='anatomy')"
+.venv/bin/python -m hwfont version v27 --no-ocr --config output/iterations/v27/config.json
+.venv/bin/python -m hwfont showcase --version v27
+.venv/bin/python -m hwfont.review
+.venv/bin/python -m pytest tests -q
+```
+
+The `review` number in a round-4 config applies the corresponding manual edits in
+`hwfont/curate.py` after the v19 selection. Patterns use body groups. A leading or trailing
+tatweel in a pattern specifies an open join. An alternate can match both neighbouring
+edges, even when one belongs to a ligature. The resolver, GSUB lookups and GPOS component
+anchors use the same model. The inventory probes in `hwfont/review.py` exercise joined bodies
+that never win the longest match in the harvest texts.
+
+## Historical pipeline through v19
 
 ```sh
 .venv/bin/python -m hwfont verify          # both DBs: fingerprints + per-sample SHA-256

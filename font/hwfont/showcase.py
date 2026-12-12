@@ -21,10 +21,12 @@ SHOW = OUTPUT / "showcase"
 
 
 def _ocr_maps(version):
+    p = ITER / version / "ocr.json"
+    if not p.exists():
+        return {}, {}
     from .evaluate import handwriting_baseline
     base = {r["id"]: r for r in handwriting_baseline()["rows"]}
-    p = ITER / version / "ocr.json"
-    font = {r["id"]: r for r in json.loads(p.read_text())["rows"]} if p.exists() else {}
+    font = {r["id"]: r for r in json.loads(p.read_text())["rows"]}
     return base, font
 
 
@@ -39,6 +41,15 @@ def main(version):
         lib = load_library(cfg.get("library", "library"))
         geoms, P = make_geoms(lib, cfg)
         info = build(geoms, P, ttf, version=f"6.{version.lstrip('v')}", woff2=True)
+    if cfg.get("review"):
+        from .consistency import write_report
+        write_report(version, ttf, M, load_library(cfg["library"]), cfg)
+        (OUTPUT / "SHIPPED_CONFIG.json").write_text(json.dumps(cfg, ensure_ascii=False, indent=1))
+    make_sheets(version, ttf, P)
+    return info
+
+
+def make_sheets(version, ttf, P):
     shutil.copy(VENDOR / "vazirmatn" / "OFL.txt", OUTPUT / "OFL-Vazirmatn.txt")
     r = renderer(str(ttf))
     ppu = 1.0 / P.scale
@@ -79,7 +90,7 @@ def main(version):
     for row in font.values():
         if not row["id"].startswith(("v1:", "v2:")):
             ocr_by_text[row["text"]] = f"OCR: «{row['ocr']}»  CER {row['cer']:.0%}"
-    titles = {"pseudo": "Random letter strings (no language prior), never seen by the OCR",
+    titles = {"pseudo": "Random letter strings",
               "phrases": "Random phrases of words that are not database prompts",
               "sentences": "Natural sentences not in the databases",
               "numeric": "Random digit / punctuation strings (handwritten ۰-۹ ، ؛ ؟ ٪ ٫ ٬)"}
@@ -93,7 +104,6 @@ def main(version):
                {}, cols=1)
     glyph_table(ttf, SHOW / "glyph_table.png")
     _html()
-    return info
 
 
 def _html():

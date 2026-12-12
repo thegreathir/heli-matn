@@ -1,7 +1,7 @@
 """Font-level checks. Run against output/HeliMatnHand.ttf (the shipped font)."""
 
 import subprocess
-from pathlib import Path
+import shutil
 
 import numpy as np
 import pytest
@@ -85,7 +85,7 @@ def test_presentation_forms_render_like_shaped_text():
 
 
 def test_ots_sanitize():
-    if not Path("/usr/bin/ots-sanitize").exists():
+    if not shutil.which("ots-sanitize"):
         pytest.skip("ots-sanitize unavailable")
     out = subprocess.run(["ots-sanitize", str(TTF), "/tmp/hmh-ots.ttf"], capture_output=True, text=True)
     assert out.returncode == 0, out.stderr

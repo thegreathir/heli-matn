@@ -51,6 +51,11 @@ def test_resolver_matches_harfbuzz(hb, marks):
     from hwfont.font2 import gname
     M = _model()
     texts = [s.text for s in load_samples()] + [t for v in suites().values() for t in v]
+    from hwfont.review import WORDS, probes
+    texts.extend(WORDS + "میخ مهیج بپیچ کمک کثر عشقم عشفق عشقی".split())
+    for bid, text in probes(M):
+        assert any(name == bid or name.startswith(bid + ".ctx") for name in _bodies(hb, marks, text))
+        texts.append(text)
     bad = []
     for text in texts:
         units, toks = font2.tokens(text, M)
@@ -108,3 +113,41 @@ def test_ligature_marks_land_on_their_own_component(hb, marks):
     tm = [v for k, v in pos.items() if k.startswith("mark.uni062A")]
     bm = [v for k, v in pos.items() if k.startswith("mark.uni0628")]
     assert tm and bm and tm[0] < bm[0]
+
+
+def test_reviewed_contexts_use_the_same_bodies_for_twins(hb, marks):
+    for a, b in [("کبر", "کثر"), ("نگین", "بگین"), ("یعنی", "بعنی"),
+                 ("عیس", "غبس"), ("عشقم", "عسفم"), ("شکل", "سکل")]:
+        assert _bodies(hb, marks, a) == _bodies(hb, marks, b)
+    for word in ("هما", "نگین", "کما", "یعنی", "عشقم", "عیس"):
+        assert any(".ctx" in n for n in _bodies(hb, marks, word))
+    assert not any(".ctx" in n for n in _bodies(hb, marks, "هم‌ا"))
+
+
+def test_reviewed_word_structure(hb, marks):
+    """Real isolated ink components catch spurious strokes inside a ligature."""
+    import freetype
+    from scipy.ndimage import label
+    from hwfont.review import WORDS
+    from hwfont.shaping import StackRenderer
+
+    r = StackRenderer(TTF)
+    for word, count in zip(WORDS, [1, 5, 3, 2, 2, 3, 3, 2]):
+        mask = np.asarray(r.render(word, 0.08)) < 128
+        assert label(mask, np.ones((3, 3)))[1] == count, word
+
+    # A horizontal cut a little above the join crosses two short sin
+    # teeth and the taller edge of the bowl, separately from the yeh.
+    gid = hb.order.index("body.SIN.fina")
+    hb.ft.set_pixel_sizes(0, 160)
+    hb.ft.load_glyph(gid, freetype.FT_LOAD_RENDER | freetype.FT_LOAD_NO_HINTING)
+    bm = hb.ft.glyph.bitmap
+    ink = np.array(bm.buffer).reshape(bm.rows, bm.pitch) > 127
+    assert max(label(row)[1] for row in ink[:hb.ft.glyph.bitmap_top]) >= 4
+
+
+@pytest.mark.parametrize("size", [32, 40, 55, 80])
+def test_reviewed_marks_clear_neighbouring_ink(size):
+    from hwfont.review import WORDS, mark_overlaps
+    texts = WORDS + "بین شکل شکست نمک تغییر آتش تاریخ یخ سیخ هیچ تکذیب کمان کمک بگین".split()
+    assert not any(mark_overlaps(TTF, texts, size))
