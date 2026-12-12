@@ -7,11 +7,14 @@ import json
 import random
 import shutil
 
+from fontTools.ttLib import TTFont
+
 from . import OUTPUT, VENDOR
 from .build import build
 from .data import by_key
 from .harvest import load_library
-from .iterate import ITER, make_geoms
+from .iterate import ITER, font_path, make_geoms
+from .releases import release_path
 from .render import renderer
 from .sheets import comparison_sheet, glyph_table, text_sheet
 from .split import split
@@ -30,17 +33,37 @@ def _ocr_maps(version):
     return base, font
 
 
+def _publish(built, target):
+    """Keep both archived files byte-identical when rebuilding a release."""
+    web = target.with_suffix(".woff2")
+    if target.exists() or web.exists():
+        if not target.is_file() or not web.is_file():
+            raise ValueError(f"Incomplete release {target.stem}")
+        with TTFont(target, recalcTimestamp=False) as old, TTFont(built, recalcTimestamp=False) as new:
+            # Build timestamps and the resulting file checksum can change on each run.
+            for field in ("created", "modified", "checkSumAdjustment"):
+                setattr(new["head"], field, getattr(old["head"], field))
+            if old.keys() != new.keys() or any(old.getTableData(k) != new.getTableData(k) for k in old.reader.keys()):
+                raise ValueError(f"{target.stem} already exists with different contents. Use a new version.")
+        return
+    target.parent.mkdir(parents=True, exist_ok=True)
+    shutil.copyfile(built, target)
+    shutil.copyfile(built.with_suffix(".woff2"), web)
+
+
 def main(version):
+    ttf = release_path(version)
     cfg = json.loads((ITER / version / "config.json").read_text())["cfg"]
-    ttf = OUTPUT / "HeliMatnHand.ttf"
+    built = font_path(version)
     if cfg.get("round") == 4:
         from . import font2
         M, P = font2.model_from_cfg(cfg)
-        info = font2.build(M, ttf, version=f"6.{version.lstrip('v')}", woff2=True)
+        info = font2.build(M, built, version=f"6.{version.lstrip('v')}", woff2=True)
     else:
         lib = load_library(cfg.get("library", "library"))
         geoms, P = make_geoms(lib, cfg)
-        info = build(geoms, P, ttf, version=f"6.{version.lstrip('v')}", woff2=True)
+        info = build(geoms, P, built, version=f"6.{version.lstrip('v')}", woff2=True)
+    _publish(built, ttf)
     if cfg.get("review"):
         from .consistency import write_report
         write_report(version, ttf, M, load_library(cfg["library"]), cfg)
@@ -103,16 +126,16 @@ def make_sheets(version, ttf, P):
                "Font stack \"Heli Matn Hand\", Vazirmatn: Latin, ASCII digits, Latin punctuation -> Vazirmatn",
                {}, cols=1)
     glyph_table(ttf, SHOW / "glyph_table.png")
-    _html()
+    _html(ttf)
 
 
-def _html():
+def _html(ttf):
     sample = "\n".join(suites()["sentences"][:6])
     html = f"""<!doctype html>
 <html lang="fa" dir="rtl"><head><meta charset="utf-8"><title>Heli Matn Hand tester</title>
 <style>
-@font-face {{ font-family: "Heli Matn Hand"; src: url(../HeliMatnHand.woff2) format("woff2"),
-  url(../HeliMatnHand.ttf) format("truetype"); }}
+@font-face {{ font-family: "Heli Matn Hand"; src: url(../fonts/{ttf.stem}.woff2) format("woff2"),
+  url(../fonts/{ttf.name}) format("truetype"); }}
 @font-face {{ font-family: "Vazirmatn"; src: local("Vazirmatn"),
   url(https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/fonts/webfonts/Vazirmatn-Regular.woff2) format("woff2"); }}
 body {{ font-family: Vazirmatn, sans-serif; margin: 2rem; background: #fafafa; }}

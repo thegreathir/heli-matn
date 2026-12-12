@@ -62,19 +62,21 @@ If a Pencil stroke is missed, open the same collector address with `?penDebug=1`
 
 ## Font showcase page (GitHub Pages)
 
-`site/index.html` is a one-page showcase of the **Heli Matn Hand** font: a single large, centered, editable textbox whose font size adapts to the device. It uses the font stack `"Heli Matn Hand", Vazirmatn`. Vazirmatn (regular) is loaded from Google Fonts at runtime and is never bundled in the repository or the deployed site. The workflow `.github/workflows/pages.yml` copies `font/output/HeliMatnHand.woff2` next to the page at build time and fails if any Vazirmatn file ends up in the site.
+The [live showcase](https://thegreathir.github.io/heli-matn/) has a single editable text box.
+The Pages build picks the highest numbered release in [the font archive](font/output/fonts/)
+and uses its WOFF2 filename for both the preload and `@font-face` in `site/index.html`.
+Each new release has its own URL. Browsers with a cached page can still request older
+versioned web fonts. The site loads Vazirmatn from Google Fonts for fallback text.
 
-Preview locally from the project root, then open `http://localhost:8080`:
+To preview the same build locally, run these commands from the repository root and open
+`http://localhost:8080`. The build uses only Python's standard library.
 
 ```sh
-cp font/output/HeliMatnHand.woff2 site/
-python3 -m http.server -d site 8080
+(cd font && python3 -m hwfont.releases)
+python3 -m http.server -d _site 8080
 ```
 
-Deploy:
-
-1. One-time setup: on GitHub open **Settings → Pages → Build and deployment** and set **Source** to **GitHub Actions**. Pages on a private repository requires a paid GitHub plan.
-2. Merge the pull request into `main`. The **Deploy showcase to GitHub Pages** workflow runs automatically on pushes to `main` that change `site/`, `font/output/HeliMatnHand.woff2`, or the workflow itself. It can also be started manually from **Actions → Deploy showcase to GitHub Pages → Run workflow**.
-3. When the run is green, the page is live at `https://thegreathir.github.io/heli-matn/`. The deployment URL is also shown on the run's summary.
-
-Committing a new `font/output/HeliMatnHand.woff2` to `main` redeploys the page with the updated font.
+Set **Settings → Pages → Build and deployment → Source** to **GitHub Actions**.
+Merging a [new font release](font/README.md#font-releases) into `main` redeploys the site.
+Changes to the page template, release builder or [workflow](.github/workflows/pages.yml)
+also trigger a deployment. You can rerun **Deploy showcase to GitHub Pages** from **Actions**.

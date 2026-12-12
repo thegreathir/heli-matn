@@ -12,7 +12,7 @@ OpenType font, **Heli Matn Hand**. The current release is **v27**.
 
 | Deliverable | Path |
 |---|---|
-| Font | `output/HeliMatnHand.ttf`, `output/HeliMatnHand.woff2` |
+| Font | [v27 TTF](output/fonts/HeliMatnHand-v27.ttf) · [v27 WOFF2](output/fonts/HeliMatnHand-v27.woff2) · [All releases](output/fonts/) |
 | Handwriting vs. font sheets | `output/showcase/db_comparison_holdout_*.png` (all 220 held-out samples), `db_comparison_harvest.png` |
 | Random-text sheets | `output/showcase/random_{pseudo,phrases,sentences,numeric}.png`, `random_mixed_fallback.png` |
 | Glyph table, live tester | `output/showcase/glyph_table.png`, `output/showcase/index.html` |
@@ -20,6 +20,24 @@ OpenType font, **Heli Matn Hand**. The current release is **v27**.
 | Visual audit (current and historical) | `output/AUDIT.md`, `output/audit/v27/` and `output/audit/v19_v27.png` |
 | OCR baseline on the handwriting | `output/ocr/baseline_handwriting.json` |
 | Report | `output/REPORT.md` |
+
+## Font releases
+
+The [archive](output/fonts/) contains the original binaries from all three releases found in Git history.
+The filename follows the iteration number. The embedded version remains as originally built.
+
+| Release | TTF | WOFF2 | Source commit | Embedded version |
+|---|---|---|---|---|
+| v27 | [Download](output/fonts/HeliMatnHand-v27.ttf) | [Download](output/fonts/HeliMatnHand-v27.woff2) | `4846707` | 6.27 |
+| v19 | [Download](output/fonts/HeliMatnHand-v19.ttf) | [Download](output/fonts/HeliMatnHand-v19.woff2) | `1cfe44e` | 6.19 |
+| v5 | [Download](output/fonts/HeliMatnHand-v5.ttf) | [Download](output/fonts/HeliMatnHand-v5.woff2) | `67a62f6` | 5 |
+
+Use `python -m hwfont version` for experiments in `work/fonts/`. To publish a completed
+iteration, run `python -m hwfont showcase --version vN` with the new release number.
+Commit both `output/fonts/HeliMatnHand-vN.ttf` and `output/fonts/HeliMatnHand-vN.woff2`
+along with the generated showcase. Rebuilding an existing release preserves its archived files
+and rejects changed font tables. Use a higher number for any font change so the
+[Pages build](../README.md#font-showcase-page-github-pages) serves a fresh URL.
 
 ## What is in the font
 

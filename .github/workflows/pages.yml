@@ -5,7 +5,9 @@ on:
     branches: [main]
     paths:
       - "site/**"
-      - "font/output/HeliMatnHand.woff2"
+      - "font/output/fonts/**"
+      - "font/hwfont/releases.py"
+      - "font/hwfont/__init__.py"
       - ".github/workflows/pages.yml"
   workflow_dispatch:
 
@@ -28,11 +30,8 @@ jobs:
       - uses: actions/checkout@v4
 
       - name: Assemble site
-        run: |
-          mkdir -p _site
-          cp site/index.html _site/
-          cp font/output/HeliMatnHand.woff2 _site/
-          touch _site/.nojekyll
+        working-directory: font
+        run: python3 -m hwfont.releases
 
       - name: Guard - Vazirmatn must not be bundled
         run: |
