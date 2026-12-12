@@ -132,6 +132,7 @@ class Model:
     bodies: dict = field(default_factory=dict)     # id -> Body
     single: dict = field(default_factory=dict)     # group -> body id
     variants: dict = field(default_factory=dict)   # (group, class) -> body id
+    contexts: list = field(default_factory=list)  # (previous edge, target id, next edge, alternate id)
     ngrams: dict = field(default_factory=dict)     # tuple(groups) -> body id
     marks: dict = field(default_factory=dict)      # mark glyph name -> Mark
     other: dict = field(default_factory=dict)      # symbol / kashida key -> GlyphGeom
@@ -332,6 +333,9 @@ def make_model(lib, P, cfg) -> Model:
         bid = f"body.{ascii_id(g)}.{cls}"
         M.bodies[bid] = single_body(ranked[0], P, alef_px, bid, (g,))
         M.variants[(g, cls)] = bid
+    if cfg.get("review"):
+        from .curate import revise
+        revise(M, lib, cfg["review"])
     return M
 
 
@@ -420,6 +424,17 @@ def tokens(text, M: Model):
             cls = CLASS_OF.get(nb[0]) if nb else None
             if cls and (tok["group"], cls) in M.variants:
                 tok["id"] = M.variants[(tok["group"], cls)]
+        # Match the exposed edges of adjacent bodies, including ligatures.
+        # A replacement has the same components as its source.
+        if M.contexts:
+            for j, tok in enumerate(toks):
+                prev = M.bodies.get(toks[j-1]["id"]) if j else None
+                nxt = M.bodies.get(toks[j+1]["id"]) if j+1 < len(toks) else None
+                for left, target, right, alt in M.contexts:
+                    if (target == tok["id"] and (not left or prev and prev.groups[-1] == left)
+                            and (not right or nxt and nxt.groups[0] == right)):
+                        tok["id"] = alt
+                        break
         out += toks
     return units, out
 
@@ -658,6 +673,18 @@ def build(M: Model, out_path, version="6.16", woff2=True) -> dict:
         fea.append("feature calt {\n  lookup CALT {\n    lookupflag IgnoreMarks;\n" + "\n".join(rules) +
                    "\n  } CALT;\n} calt;")
 
+    if M.contexts:
+        def edge(group, i):
+            if not group:
+                return ""
+            names = sorted(b.id for b in M.bodies.values() if b.groups[i] == group)
+            return "[" + " ".join(names) + "]"
+
+        rules = [f"    sub {edge(left, -1)} {target}' {edge(right, 0)} by {alt};"
+                 for left, target, right, alt in M.contexts]
+        fea.append("feature calt {\n  lookup JOINED {\n    lookupflag IgnoreMarks;\n" +
+                   "\n".join(rules) + "\n  } JOINED;\n} calt;")
+
     # ---------------- GPOS mark attachment
     fea.append("markClass [" + " ".join(n for n, m in M.marks.items() if m.kind == "above") + "] <anchor 0 0> @ABOVE;")
     below = [n for n, m in M.marks.items() if m.kind == "below"]
@@ -666,6 +693,7 @@ def build(M: Model, out_path, version="6.16", woff2=True) -> dict:
     A = lambda xy: f"<anchor {int(round(xy[0]))} {int(round(xy[1]))}>"
     lines = []
     ligs = set(M.ngrams.values()) | {M.single[g] for g in M.single if g.startswith(("LAMALEF.", "لآ."))}
+    ligs.update(alt for _, target, _, alt in M.contexts if target in ligs)
     for bid, b in M.bodies.items():
         if bid in ligs:
             parts = [f"{A(c['above'])} mark @ABOVE" + (f" {A(c['below'])} mark @BELOW" if below else "") for c in b.comps]
@@ -707,7 +735,7 @@ def build(M: Model, out_path, version="6.16", woff2=True) -> dict:
         f.save(str(out_path.with_suffix(".woff2")))
     return {"glyphs": len(order), "cmap": len(cmap), "ascent": asc, "descent": desc,
             "bodies": len([b for b in M.bodies if b.startswith("body.")]), "ngrams": len(M.ngrams),
-            "variants": len(M.variants), "marks": len(M.marks)}
+            "variants": len(M.variants) + len(M.contexts), "marks": len(M.marks)}
 
 
 def model_from_cfg(cfg, lib=None):

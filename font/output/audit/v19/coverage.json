@@ -1,0 +1,4405 @@
+[
+ {
+  "id": "ng.0001",
+  "probe": "بعببر",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:877"
+ },
+ {
+  "id": "ng.0002",
+  "probe": "ببجسبـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:644"
+ },
+ {
+  "id": "ng.0003",
+  "probe": "ـبجسبد",
+  "exercised": true,
+  "harvest": false,
+  "source": "v2:644"
+ },
+ {
+  "id": "ng.0004",
+  "probe": "مسبله",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:1026"
+ },
+ {
+  "id": "ng.0005",
+  "probe": "مطمبن",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:152"
+ },
+ {
+  "id": "ng.0006",
+  "probe": "عجبب",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:301"
+ },
+ {
+  "id": "ng.0007",
+  "probe": "علبط",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:1077"
+ },
+ {
+  "id": "ng.0008",
+  "probe": "ـعببر",
+  "exercised": true,
+  "harvest": false,
+  "source": "v1:806"
+ },
+ {
+  "id": "ng.0009",
+  "probe": "بعببـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:806"
+ },
+ {
+  "id": "ng.0010",
+  "probe": "ببببـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:368"
+ },
+ {
+  "id": "ng.0011",
+  "probe": "بببد",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:684"
+ },
+ {
+  "id": "ng.0012",
+  "probe": "بببر",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:16"
+ },
+ {
+  "id": "ng.0013",
+  "probe": "ببجا",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:587"
+ },
+ {
+  "id": "ng.0014",
+  "probe": "ببجسـ",
+  "exercised": true,
+  "harvest": false,
+  "source": "v1:249"
+ },
+ {
+  "id": "ng.0015",
+  "probe": "ببسبـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:1095"
+ },
+ {
+  "id": "ng.0016",
+  "probe": "بجببـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:1033"
+ },
+ {
+  "id": "ng.0017",
+  "probe": "بجبگـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:771"
+ },
+ {
+  "id": "ng.0018",
+  "probe": "بجسس",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:799"
+ },
+ {
+  "id": "ng.0019",
+  "probe": "بسبا",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:1083"
+ },
+ {
+  "id": "ng.0020",
+  "probe": "بسسب",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:1024"
+ },
+ {
+  "id": "ng.0021",
+  "probe": "بلبد",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:974"
+ },
+ {
+  "id": "ng.0022",
+  "probe": "بکببـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:339"
+ },
+ {
+  "id": "ng.0023",
+  "probe": "بگبر",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:1093"
+ },
+ {
+  "id": "ng.0024",
+  "probe": "ـبجبد",
+  "exercised": true,
+  "harvest": false,
+  "source": "v1:957"
+ },
+ {
+  "id": "ng.0025",
+  "probe": "ـبجسبـ",
+  "exercised": true,
+  "harvest": false,
+  "source": "v2:518"
+ },
+ {
+  "id": "ng.0026",
+  "probe": "ـبسببـ",
+  "exercised": true,
+  "harvest": false,
+  "source": "v1:719"
+ },
+ {
+  "id": "ng.0027",
+  "probe": "فبمب",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:1051"
+ },
+ {
+  "id": "ng.0028",
+  "probe": "جبسب",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:522"
+ },
+ {
+  "id": "ng.0029",
+  "probe": "جبگل",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:213"
+ },
+ {
+  "id": "ng.0030",
+  "probe": "ـجسبد",
+  "exercised": true,
+  "harvest": false,
+  "source": "v2:518"
+ },
+ {
+  "id": "ng.0031",
+  "probe": "سفبد",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:978"
+ },
+ {
+  "id": "ng.0032",
+  "probe": "ـسببه",
+  "exercised": true,
+  "harvest": false,
+  "source": "v1:1095"
+ },
+ {
+  "id": "ng.0033",
+  "probe": "ـسبله",
+  "exercised": true,
+  "harvest": false,
+  "source": "v1:1026"
+ },
+ {
+  "id": "ng.0034",
+  "probe": "طبفه",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:471"
+ },
+ {
+  "id": "ng.0035",
+  "probe": "ـطمبن",
+  "exercised": true,
+  "harvest": false,
+  "source": "v2:629"
+ },
+ {
+  "id": "ng.0036",
+  "probe": "لجطه",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:177"
+ },
+ {
+  "id": "ng.0037",
+  "probe": "مببا",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:159"
+ },
+ {
+  "id": "ng.0038",
+  "probe": "مبلب",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:34"
+ },
+ {
+  "id": "ng.0039",
+  "probe": "مجفو",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:172"
+ },
+ {
+  "id": "ng.0040",
+  "probe": "مسبا",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:1007"
+ },
+ {
+  "id": "ng.0041",
+  "probe": "مسبو",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:1070"
+ },
+ {
+  "id": "ng.0042",
+  "probe": "مسبلـ",
+  "exercised": true,
+  "harvest": false,
+  "source": "v2:42"
+ },
+ {
+  "id": "ng.0043",
+  "probe": "مطمبـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:45"
+ },
+ {
+  "id": "ng.0044",
+  "probe": "ممبو",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:20"
+ },
+ {
+  "id": "ng.0045",
+  "probe": "ممکن",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:645"
+ },
+ {
+  "id": "ng.0046",
+  "probe": "مهما",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:548"
+ },
+ {
+  "id": "ng.0047",
+  "probe": "هببب",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:41"
+ },
+ {
+  "id": "ng.0048",
+  "probe": "هسبی",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:620"
+ },
+ {
+  "id": "ng.0049",
+  "probe": "کبلو",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:432"
+ },
+ {
+  "id": "ng.0050",
+  "probe": "کسبد",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:578"
+ },
+ {
+  "id": "ng.0051",
+  "probe": "عجبـ",
+  "exercised": true,
+  "harvest": false,
+  "source": "v2:105"
+ },
+ {
+  "id": "ng.0052",
+  "probe": "عسل",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:324"
+ },
+ {
+  "id": "ng.0053",
+  "probe": "علبـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:890"
+ },
+ {
+  "id": "ng.0054",
+  "probe": "ـعببـ",
+  "exercised": true,
+  "harvest": false,
+  "source": "v2:877"
+ },
+ {
+  "id": "ng.0055",
+  "probe": "بعبـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:1079"
+ },
+ {
+  "id": "ng.0056",
+  "probe": "بعد",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:134"
+ },
+ {
+  "id": "ng.0057",
+  "probe": "ببع",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:1037"
+ },
+ {
+  "id": "ng.0058",
+  "probe": "ببعـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:963"
+ },
+ {
+  "id": "ng.0059",
+  "probe": "ببا",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:1063"
+ },
+ {
+  "id": "ng.0060",
+  "probe": "بببـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:694"
+ },
+ {
+  "id": "ng.0061",
+  "probe": "ببب",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:353"
+ },
+ {
+  "id": "ng.0062",
+  "probe": "ببد",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:976"
+ },
+ {
+  "id": "ng.0063",
+  "probe": "ببج",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:208"
+ },
+ {
+  "id": "ng.0064",
+  "probe": "ببجـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:644"
+ },
+ {
+  "id": "ng.0065",
+  "probe": "ببر",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:585"
+ },
+ {
+  "id": "ng.0066",
+  "probe": "ببس",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:38"
+ },
+ {
+  "id": "ng.0067",
+  "probe": "ببسـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:630"
+ },
+ {
+  "id": "ng.0068",
+  "probe": "ببطـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:321"
+ },
+ {
+  "id": "ng.0069",
+  "probe": "ببو",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:389"
+ },
+ {
+  "id": "ng.0070",
+  "probe": "ببلـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:951"
+ },
+ {
+  "id": "ng.0071",
+  "probe": "ببن",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:1096"
+ },
+ {
+  "id": "ng.0072",
+  "probe": "ببه",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:864"
+ },
+ {
+  "id": "ng.0073",
+  "probe": "ببگ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:466"
+ },
+ {
+  "id": "ng.0074",
+  "probe": "بفا",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:589"
+ },
+ {
+  "id": "ng.0075",
+  "probe": "بفبـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:925"
+ },
+ {
+  "id": "ng.0076",
+  "probe": "بفر",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:508"
+ },
+ {
+  "id": "ng.0077",
+  "probe": "بفص",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:406"
+ },
+ {
+  "id": "ng.0078",
+  "probe": "بفو",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:254"
+ },
+ {
+  "id": "ng.0079",
+  "probe": "بجا",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:587"
+ },
+ {
+  "id": "ng.0080",
+  "probe": "بجبـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:712"
+ },
+ {
+  "id": "ng.0081",
+  "probe": "بجب",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:504"
+ },
+ {
+  "id": "ng.0082",
+  "probe": "بجر",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:567"
+ },
+ {
+  "id": "ng.0083",
+  "probe": "بجصـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:1045"
+ },
+ {
+  "id": "ng.0084",
+  "probe": "بجس",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:1038"
+ },
+ {
+  "id": "ng.0085",
+  "probe": "بجسـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:781"
+ },
+ {
+  "id": "ng.0086",
+  "probe": "بجه",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:227"
+ },
+ {
+  "id": "ng.0087",
+  "probe": "بصا",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:813"
+ },
+ {
+  "id": "ng.0088",
+  "probe": "بسبـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:738"
+ },
+ {
+  "id": "ng.0089",
+  "probe": "بسب",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:1092"
+ },
+ {
+  "id": "ng.0090",
+  "probe": "بسد",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:88"
+ },
+ {
+  "id": "ng.0091",
+  "probe": "بسجـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:797"
+ },
+ {
+  "id": "ng.0092",
+  "probe": "بسسـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:1085"
+ },
+ {
+  "id": "ng.0093",
+  "probe": "بطا",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:613"
+ },
+ {
+  "id": "ng.0094",
+  "probe": "بلبـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:974"
+ },
+ {
+  "id": "ng.0095",
+  "probe": "بله",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:513"
+ },
+ {
+  "id": "ng.0096",
+  "probe": "بمی",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:735"
+ },
+ {
+  "id": "ng.0097",
+  "probe": "بها",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:992"
+ },
+ {
+  "id": "ng.0098",
+  "probe": "بهبـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:759"
+ },
+ {
+  "id": "ng.0099",
+  "probe": "بهن",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:547"
+ },
+ {
+  "id": "ng.0100",
+  "probe": "بکبـ",
+  "exercised": true,
+  "harvest": false,
+  "source": "v1:339"
+ },
+ {
+  "id": "ng.0101",
+  "probe": "بگبـ",
+  "exercised": true,
+  "harvest": false,
+  "source": "v1:1093"
+ },
+ {
+  "id": "ng.0102",
+  "probe": "بگر",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:14"
+ },
+ {
+  "id": "ng.0103",
+  "probe": "ـبعا",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:1071"
+ },
+ {
+  "id": "ng.0104",
+  "probe": "ـببع",
+  "exercised": true,
+  "harvest": false,
+  "source": "v2:830"
+ },
+ {
+  "id": "ng.0105",
+  "probe": "ـببا",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:959"
+ },
+ {
+  "id": "ng.0106",
+  "probe": "ـبببـ",
+  "exercised": true,
+  "harvest": false,
+  "source": "v1:947"
+ },
+ {
+  "id": "ng.0107",
+  "probe": "ـببب",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:824"
+ },
+ {
+  "id": "ng.0108",
+  "probe": "ـببد",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:719"
+ },
+ {
+  "id": "ng.0109",
+  "probe": "ـببجـ",
+  "exercised": true,
+  "harvest": false,
+  "source": "v2:1056"
+ },
+ {
+  "id": "ng.0110",
+  "probe": "ـببر",
+  "exercised": true,
+  "harvest": false,
+  "source": "v2:877"
+ },
+ {
+  "id": "ng.0111",
+  "probe": "ـببی",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:368"
+ },
+ {
+  "id": "ng.0112",
+  "probe": "ـببم",
+  "exercised": true,
+  "harvest": false,
+  "source": "v2:736"
+ },
+ {
+  "id": "ng.0113",
+  "probe": "ـببن",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:134"
+ },
+ {
+  "id": "ng.0114",
+  "probe": "ـببه",
+  "exercised": true,
+  "harvest": false,
+  "source": "v1:755"
+ },
+ {
+  "id": "ng.0115",
+  "probe": "ـبفه",
+  "exercised": true,
+  "harvest": false,
+  "source": "v2:818"
+ },
+ {
+  "id": "ng.0116",
+  "probe": "ـبجا",
+  "exercised": true,
+  "harvest": false,
+  "source": "v1:863"
+ },
+ {
+  "id": "ng.0117",
+  "probe": "ـبجبـ",
+  "exercised": true,
+  "harvest": false,
+  "source": "v1:957"
+ },
+ {
+  "id": "ng.0118",
+  "probe": "ـبجب",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:913"
+ },
+ {
+  "id": "ng.0119",
+  "probe": "ـبجر",
+  "exercised": true,
+  "harvest": false,
+  "source": "v2:1019"
+ },
+ {
+  "id": "ng.0120",
+  "probe": "ـبجسـ",
+  "exercised": true,
+  "harvest": false,
+  "source": "v2:518"
+ },
+ {
+  "id": "ng.0121",
+  "probe": "ـبجی",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:31"
+ },
+ {
+  "id": "ng.0122",
+  "probe": "ـبجه",
+  "exercised": true,
+  "harvest": false,
+  "source": "v2:1056"
+ },
+ {
+  "id": "ng.0123",
+  "probe": "ـبسا",
+  "exercised": true,
+  "harvest": false,
+  "source": "v1:637"
+ },
+ {
+  "id": "ng.0124",
+  "probe": "ـبسبـ",
+  "exercised": true,
+  "harvest": false,
+  "source": "v2:644"
+ },
+ {
+  "id": "ng.0125",
+  "probe": "ـبسب",
+  "exercised": true,
+  "harvest": false,
+  "source": "v2:762"
+ },
+ {
+  "id": "ng.0126",
+  "probe": "ـبطا",
+  "exercised": true,
+  "harvest": false,
+  "source": "v2:180"
+ },
+ {
+  "id": "ng.0127",
+  "probe": "ـبلب",
+  "exercised": true,
+  "harvest": false,
+  "source": "v1:34"
+ },
+ {
+  "id": "ng.0128",
+  "probe": "ـبلو",
+  "exercised": true,
+  "harvest": false,
+  "source": "v2:432"
+ },
+ {
+  "id": "ng.0129",
+  "probe": "ـبله",
+  "exercised": true,
+  "harvest": false,
+  "source": "v1:1058"
+ },
+ {
+  "id": "ng.0130",
+  "probe": "ـبما",
+  "exercised": true,
+  "harvest": false,
+  "source": "v1:953"
+ },
+ {
+  "id": "ng.0131",
+  "probe": "ـبمب",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:911"
+ },
+ {
+  "id": "ng.0132",
+  "probe": "ـبگبـ",
+  "exercised": true,
+  "harvest": false,
+  "source": "v1:829"
+ },
+ {
+  "id": "ng.0133",
+  "probe": "ـبگی",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:936"
+ },
+ {
+  "id": "ng.0134",
+  "probe": "ـبگل",
+  "exercised": true,
+  "harvest": false,
+  "source": "v2:1088"
+ },
+ {
+  "id": "ng.0135",
+  "probe": "فبا",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:111"
+ },
+ {
+  "id": "ng.0136",
+  "probe": "فبر",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:1041"
+ },
+ {
+  "id": "ng.0137",
+  "probe": "فبص",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:266"
+ },
+ {
+  "id": "ng.0138",
+  "probe": "فبق",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:841"
+ },
+ {
+  "id": "ng.0139",
+  "probe": "فبمـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:109"
+ },
+ {
+  "id": "ng.0140",
+  "probe": "فصا",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:263"
+ },
+ {
+  "id": "ng.0141",
+  "probe": "فصل",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:259"
+ },
+ {
+  "id": "ng.0142",
+  "probe": "فطر",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:518"
+ },
+ {
+  "id": "ng.0143",
+  "probe": "فلم",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:1040"
+ },
+ {
+  "id": "ng.0144",
+  "probe": "ـفبد",
+  "exercised": true,
+  "harvest": false,
+  "source": "v2:947"
+ },
+ {
+  "id": "ng.0145",
+  "probe": "ـفبفـ",
+  "exercised": true,
+  "harvest": false,
+  "source": "v1:580"
+ },
+ {
+  "id": "ng.0146",
+  "probe": "ـفسه",
+  "exercised": true,
+  "harvest": false,
+  "source": "v1:1083"
+ },
+ {
+  "id": "ng.0147",
+  "probe": "جبا",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:1093"
+ },
+ {
+  "id": "ng.0148",
+  "probe": "جببـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:1086"
+ },
+ {
+  "id": "ng.0149",
+  "probe": "جبد",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:608"
+ },
+ {
+  "id": "ng.0150",
+  "probe": "جبر",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:537"
+ },
+ {
+  "id": "ng.0151",
+  "probe": "جبسـ",
+  "exercised": true,
+  "harvest": false,
+  "source": "v2:522"
+ },
+ {
+  "id": "ng.0152",
+  "probe": "جبگ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:297"
+ },
+ {
+  "id": "ng.0153",
+  "probe": "جبگـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:887"
+ },
+ {
+  "id": "ng.0154",
+  "probe": "جفا",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:980"
+ },
+ {
+  "id": "ng.0155",
+  "probe": "جفبـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:580"
+ },
+ {
+  "id": "ng.0156",
+  "probe": "جفد",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:619"
+ },
+ {
+  "id": "ng.0157",
+  "probe": "جفط",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:1022"
+ },
+ {
+  "id": "ng.0158",
+  "probe": "جصو",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:351"
+ },
+ {
+  "id": "ng.0159",
+  "probe": "جسب",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:923"
+ },
+ {
+  "id": "ng.0160",
+  "probe": "جسم",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:1084"
+ },
+ {
+  "id": "ng.0161",
+  "probe": "جطو",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:645"
+ },
+ {
+  "id": "ng.0162",
+  "probe": "جمع",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:115"
+ },
+ {
+  "id": "ng.0163",
+  "probe": "جها",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:161"
+ },
+ {
+  "id": "ng.0164",
+  "probe": "ـجببـ",
+  "exercised": true,
+  "harvest": false,
+  "source": "v2:1033"
+ },
+ {
+  "id": "ng.0165",
+  "probe": "ـجبب",
+  "exercised": true,
+  "harvest": false,
+  "source": "v1:301"
+ },
+ {
+  "id": "ng.0166",
+  "probe": "ـجبد",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:1045"
+ },
+ {
+  "id": "ng.0167",
+  "probe": "ـجبر",
+  "exercised": true,
+  "harvest": false,
+  "source": "v2:712"
+ },
+ {
+  "id": "ng.0168",
+  "probe": "ـجبگـ",
+  "exercised": true,
+  "harvest": false,
+  "source": "v1:771"
+ },
+ {
+  "id": "ng.0169",
+  "probe": "ـجفو",
+  "exercised": true,
+  "harvest": false,
+  "source": "v1:862"
+ },
+ {
+  "id": "ng.0170",
+  "probe": "ـجسبـ",
+  "exercised": true,
+  "harvest": false,
+  "source": "v2:518"
+ },
+ {
+  "id": "ng.0171",
+  "probe": "ـجسس",
+  "exercised": true,
+  "harvest": false,
+  "source": "v1:799"
+ },
+ {
+  "id": "ng.0172",
+  "probe": "ـجطه",
+  "exercised": true,
+  "harvest": false,
+  "source": "v2:823"
+ },
+ {
+  "id": "ng.0173",
+  "probe": "صبد",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:260"
+ },
+ {
+  "id": "ng.0174",
+  "probe": "صبج",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:202"
+ },
+ {
+  "id": "ng.0175",
+  "probe": "صبر",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:519"
+ },
+ {
+  "id": "ng.0176",
+  "probe": "صبط",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:229"
+ },
+ {
+  "id": "ng.0177",
+  "probe": "صلع",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:811"
+ },
+ {
+  "id": "ng.0178",
+  "probe": "صله",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:479"
+ },
+ {
+  "id": "ng.0179",
+  "probe": "سعا",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:514"
+ },
+ {
+  "id": "ng.0180",
+  "probe": "سعر",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:959"
+ },
+ {
+  "id": "ng.0181",
+  "probe": "سبا",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:1060"
+ },
+ {
+  "id": "ng.0182",
+  "probe": "سببـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:836"
+ },
+ {
+  "id": "ng.0183",
+  "probe": "سبد",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:530"
+ },
+ {
+  "id": "ng.0184",
+  "probe": "سبفـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:888"
+ },
+ {
+  "id": "ng.0185",
+  "probe": "سبجـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:863"
+ },
+ {
+  "id": "ng.0186",
+  "probe": "سبر",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:1088"
+ },
+ {
+  "id": "ng.0187",
+  "probe": "سبگ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:1005"
+ },
+ {
+  "id": "ng.0188",
+  "probe": "سفبـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:947"
+ },
+ {
+  "id": "ng.0189",
+  "probe": "سفر",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:1048"
+ },
+ {
+  "id": "ng.0190",
+  "probe": "سفف",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:314"
+ },
+ {
+  "id": "ng.0191",
+  "probe": "سجب",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:890"
+ },
+ {
+  "id": "ng.0192",
+  "probe": "سمع",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:512"
+ },
+ {
+  "id": "ng.0193",
+  "probe": "سما",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:644"
+ },
+ {
+  "id": "ng.0194",
+  "probe": "سهر",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:1066"
+ },
+ {
+  "id": "ng.0195",
+  "probe": "سکسـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:579"
+ },
+ {
+  "id": "ng.0196",
+  "probe": "ـسبا",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:1001"
+ },
+ {
+  "id": "ng.0197",
+  "probe": "ـسببـ",
+  "exercised": true,
+  "harvest": false,
+  "source": "v1:1095"
+ },
+ {
+  "id": "ng.0198",
+  "probe": "ـسبد",
+  "exercised": true,
+  "harvest": false,
+  "source": "v2:644"
+ },
+ {
+  "id": "ng.0199",
+  "probe": "ـسبر",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:960"
+ },
+ {
+  "id": "ng.0200",
+  "probe": "ـسبو",
+  "exercised": true,
+  "harvest": false,
+  "source": "v2:51"
+ },
+ {
+  "id": "ng.0201",
+  "probe": "ـسبی",
+  "exercised": true,
+  "harvest": false,
+  "source": "v2:620"
+ },
+ {
+  "id": "ng.0202",
+  "probe": "ـسبلـ",
+  "exercised": true,
+  "harvest": false,
+  "source": "v2:42"
+ },
+ {
+  "id": "ng.0203",
+  "probe": "ـسبم",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:123"
+ },
+ {
+  "id": "ng.0204",
+  "probe": "ـسبن",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:753"
+ },
+ {
+  "id": "ng.0205",
+  "probe": "ـسبه",
+  "exercised": true,
+  "harvest": false,
+  "source": "v2:511"
+ },
+ {
+  "id": "ng.0206",
+  "probe": "ـسسب",
+  "exercised": true,
+  "harvest": false,
+  "source": "v2:1085"
+ },
+ {
+  "id": "ng.0207",
+  "probe": "طبفـ",
+  "exercised": true,
+  "harvest": false,
+  "source": "v2:471"
+ },
+ {
+  "id": "ng.0208",
+  "probe": "طهر",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:1054"
+ },
+ {
+  "id": "ng.0209",
+  "probe": "ـطبم",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:827"
+ },
+ {
+  "id": "ng.0210",
+  "probe": "ـطمبـ",
+  "exercised": true,
+  "harvest": false,
+  "source": "v2:45"
+ },
+ {
+  "id": "ng.0211",
+  "probe": "لببـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:988"
+ },
+ {
+  "id": "ng.0212",
+  "probe": "لبب",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:51"
+ },
+ {
+  "id": "ng.0213",
+  "probe": "لفط",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:990"
+ },
+ {
+  "id": "ng.0214",
+  "probe": "لجطـ",
+  "exercised": true,
+  "harvest": false,
+  "source": "v2:177"
+ },
+ {
+  "id": "ng.0215",
+  "probe": "ـلبد",
+  "exercised": true,
+  "harvest": false,
+  "source": "v2:974"
+ },
+ {
+  "id": "ng.0216",
+  "probe": "ـلبط",
+  "exercised": true,
+  "harvest": false,
+  "source": "v1:1077"
+ },
+ {
+  "id": "ng.0217",
+  "probe": "معا",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:25"
+ },
+ {
+  "id": "ng.0218",
+  "probe": "معبـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:289"
+ },
+ {
+  "id": "ng.0219",
+  "probe": "معر",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:359"
+ },
+ {
+  "id": "ng.0220",
+  "probe": "معلـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:869"
+ },
+ {
+  "id": "ng.0221",
+  "probe": "مبعـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:930"
+ },
+ {
+  "id": "ng.0222",
+  "probe": "مبا",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:115"
+ },
+ {
+  "id": "ng.0223",
+  "probe": "مببـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:496"
+ },
+ {
+  "id": "ng.0224",
+  "probe": "مبد",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:504"
+ },
+ {
+  "id": "ng.0225",
+  "probe": "مبفـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:121"
+ },
+ {
+  "id": "ng.0226",
+  "probe": "مبجـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:886"
+ },
+ {
+  "id": "ng.0227",
+  "probe": "مبر",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:479"
+ },
+ {
+  "id": "ng.0228",
+  "probe": "مبسـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:29"
+ },
+ {
+  "id": "ng.0229",
+  "probe": "مبطـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:861"
+ },
+ {
+  "id": "ng.0230",
+  "probe": "مبو",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:431"
+ },
+ {
+  "id": "ng.0231",
+  "probe": "مبلـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:34"
+ },
+ {
+  "id": "ng.0232",
+  "probe": "مفصـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:792"
+ },
+ {
+  "id": "ng.0233",
+  "probe": "مجا",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:231"
+ },
+ {
+  "id": "ng.0234",
+  "probe": "مجبـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:225"
+ },
+ {
+  "id": "ng.0235",
+  "probe": "مجد",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:340"
+ },
+ {
+  "id": "ng.0236",
+  "probe": "مجفـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:840"
+ },
+ {
+  "id": "ng.0237",
+  "probe": "مجر",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:783"
+ },
+ {
+  "id": "ng.0238",
+  "probe": "مجلـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:505"
+ },
+ {
+  "id": "ng.0239",
+  "probe": "مجمـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:489"
+ },
+ {
+  "id": "ng.0240",
+  "probe": "مسبـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:1082"
+ },
+ {
+  "id": "ng.0241",
+  "probe": "مطبـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:834"
+ },
+ {
+  "id": "ng.0242",
+  "probe": "مطلـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:950"
+ },
+ {
+  "id": "ng.0243",
+  "probe": "مطمـ",
+  "exercised": true,
+  "harvest": false,
+  "source": "v1:152"
+ },
+ {
+  "id": "ng.0244",
+  "probe": "ممبـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:20"
+ },
+ {
+  "id": "ng.0245",
+  "probe": "ممکـ",
+  "exercised": true,
+  "harvest": false,
+  "source": "v2:862"
+ },
+ {
+  "id": "ng.0246",
+  "probe": "مهبـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:957"
+ },
+ {
+  "id": "ng.0247",
+  "probe": "مهم",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:195"
+ },
+ {
+  "id": "ng.0248",
+  "probe": "مهمـ",
+  "exercised": true,
+  "harvest": false,
+  "source": "v1:548"
+ },
+ {
+  "id": "ng.0249",
+  "probe": "مکب",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:751"
+ },
+ {
+  "id": "ng.0250",
+  "probe": "ـمببـ",
+  "exercised": true,
+  "harvest": false,
+  "source": "v1:36"
+ },
+ {
+  "id": "ng.0251",
+  "probe": "ـمبد",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:746"
+ },
+ {
+  "id": "ng.0252",
+  "probe": "ـمبر",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:963"
+ },
+ {
+  "id": "ng.0253",
+  "probe": "ـمبو",
+  "exercised": true,
+  "harvest": false,
+  "source": "v2:20"
+ },
+ {
+  "id": "ng.0254",
+  "probe": "ـمبن",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:629"
+ },
+ {
+  "id": "ng.0255",
+  "probe": "ـمکن",
+  "exercised": true,
+  "harvest": false,
+  "source": "v2:862"
+ },
+ {
+  "id": "ng.0256",
+  "probe": "هببـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:284"
+ },
+ {
+  "id": "ng.0257",
+  "probe": "هبد",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:795"
+ },
+ {
+  "id": "ng.0258",
+  "probe": "هبج",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:1086"
+ },
+ {
+  "id": "ng.0259",
+  "probe": "هسبـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:620"
+ },
+ {
+  "id": "ng.0260",
+  "probe": "همجـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:760"
+ },
+ {
+  "id": "ng.0261",
+  "probe": "همه",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:571"
+ },
+ {
+  "id": "ng.0262",
+  "probe": "ـهبا",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:957"
+ },
+ {
+  "id": "ng.0263",
+  "probe": "ـهبر",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:749"
+ },
+ {
+  "id": "ng.0264",
+  "probe": "ـهما",
+  "exercised": true,
+  "harvest": false,
+  "source": "v2:558"
+ },
+ {
+  "id": "ng.0265",
+  "probe": "کبا",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:970"
+ },
+ {
+  "id": "ng.0266",
+  "probe": "کببـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:436"
+ },
+ {
+  "id": "ng.0267",
+  "probe": "کبسـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:681"
+ },
+ {
+  "id": "ng.0268",
+  "probe": "کبلـ",
+  "exercised": true,
+  "harvest": false,
+  "source": "v2:638"
+ },
+ {
+  "id": "ng.0269",
+  "probe": "کفس",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:506"
+ },
+ {
+  "id": "ng.0270",
+  "probe": "کجا",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:518"
+ },
+ {
+  "id": "ng.0271",
+  "probe": "کسبـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:813"
+ },
+ {
+  "id": "ng.0272",
+  "probe": "کسی",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:1013"
+ },
+ {
+  "id": "ng.0273",
+  "probe": "کمی",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:1067"
+ },
+ {
+  "id": "ng.0274",
+  "probe": "کهن",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:152"
+ },
+ {
+  "id": "ng.0275",
+  "probe": "ـکببـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:894"
+ },
+ {
+  "id": "ng.0276",
+  "probe": "ـکسبـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:910"
+ },
+ {
+  "id": "ng.0277",
+  "probe": "گفبـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:162"
+ },
+ {
+  "id": "ng.0278",
+  "probe": "گسبـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:754"
+ },
+ {
+  "id": "ng.0279",
+  "probe": "ـگبر",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:892"
+ },
+ {
+  "id": "ng.0280",
+  "probe": "ـگبن",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:744"
+ },
+ {
+  "id": "ng.0281",
+  "probe": "عا",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:764"
+ },
+ {
+  "id": "ng.0282",
+  "probe": "عبـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:767"
+ },
+ {
+  "id": "ng.0283",
+  "probe": "عب",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:468"
+ },
+ {
+  "id": "ng.0284",
+  "probe": "عد",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:835"
+ },
+ {
+  "id": "ng.0285",
+  "probe": "عفـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:375"
+ },
+ {
+  "id": "ng.0286",
+  "probe": "عجـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:105"
+ },
+ {
+  "id": "ng.0287",
+  "probe": "عر",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:282"
+ },
+ {
+  "id": "ng.0288",
+  "probe": "عصـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:633"
+ },
+ {
+  "id": "ng.0289",
+  "probe": "عسـ",
+  "exercised": true,
+  "harvest": false,
+  "source": "v1:324"
+ },
+ {
+  "id": "ng.0290",
+  "probe": "عطـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:821"
+ },
+ {
+  "id": "ng.0291",
+  "probe": "عو",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:44"
+ },
+ {
+  "id": "ng.0292",
+  "probe": "علـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:890"
+ },
+ {
+  "id": "ng.0293",
+  "probe": "عمـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:687"
+ },
+ {
+  "id": "ng.0294",
+  "probe": "ـعا",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:98"
+ },
+ {
+  "id": "ng.0295",
+  "probe": "ـعبـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:844"
+ },
+ {
+  "id": "ng.0296",
+  "probe": "ـعب",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:524"
+ },
+ {
+  "id": "ng.0297",
+  "probe": "ـعد",
+  "exercised": true,
+  "harvest": false,
+  "source": "v2:134"
+ },
+ {
+  "id": "ng.0298",
+  "probe": "ـعجـ",
+  "exercised": true,
+  "harvest": false,
+  "source": "v1:469"
+ },
+ {
+  "id": "ng.0299",
+  "probe": "ـعر",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:959"
+ },
+ {
+  "id": "ng.0300",
+  "probe": "ـعو",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:547"
+ },
+ {
+  "id": "ng.0301",
+  "probe": "ـعی",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:11"
+ },
+ {
+  "id": "ng.0302",
+  "probe": "ـعل",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:852"
+ },
+ {
+  "id": "ng.0303",
+  "probe": "ـعلـ",
+  "exercised": true,
+  "harvest": false,
+  "source": "v2:1058"
+ },
+ {
+  "id": "ng.0304",
+  "probe": "ـعمـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:963"
+ },
+ {
+  "id": "ng.0305",
+  "probe": "ـعه",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:512"
+ },
+ {
+  "id": "ng.0306",
+  "probe": "بع",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:422"
+ },
+ {
+  "id": "ng.0307",
+  "probe": "بعـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:885"
+ },
+ {
+  "id": "ng.0308",
+  "probe": "با",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:1058"
+ },
+ {
+  "id": "ng.0309",
+  "probe": "ببـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:976"
+ },
+ {
+  "id": "ng.0310",
+  "probe": "بب",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:749"
+ },
+ {
+  "id": "ng.0311",
+  "probe": "بد",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:1082"
+ },
+ {
+  "id": "ng.0312",
+  "probe": "بفـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:1090"
+ },
+ {
+  "id": "ng.0313",
+  "probe": "بج",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:189"
+ },
+ {
+  "id": "ng.0314",
+  "probe": "بجـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:959"
+ },
+ {
+  "id": "ng.0315",
+  "probe": "بر",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:1086"
+ },
+ {
+  "id": "ng.0316",
+  "probe": "بصـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:918"
+ },
+ {
+  "id": "ng.0317",
+  "probe": "بس",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:64"
+ },
+ {
+  "id": "ng.0318",
+  "probe": "بسـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:756"
+ },
+ {
+  "id": "ng.0319",
+  "probe": "بطـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:178"
+ },
+ {
+  "id": "ng.0320",
+  "probe": "بو",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:253"
+ },
+ {
+  "id": "ng.0321",
+  "probe": "بی",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:770"
+ },
+ {
+  "id": "ng.0322",
+  "probe": "بف",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:822"
+ },
+ {
+  "id": "ng.0323",
+  "probe": "بق",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:611"
+ },
+ {
+  "id": "ng.0324",
+  "probe": "بل",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:348"
+ },
+ {
+  "id": "ng.0325",
+  "probe": "بلـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:640"
+ },
+ {
+  "id": "ng.0326",
+  "probe": "بم",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:866"
+ },
+ {
+  "id": "ng.0327",
+  "probe": "بمـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:555"
+ },
+ {
+  "id": "ng.0328",
+  "probe": "بن",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:435"
+ },
+ {
+  "id": "ng.0329",
+  "probe": "به",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:1088"
+ },
+ {
+  "id": "ng.0330",
+  "probe": "بهـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:811"
+ },
+ {
+  "id": "ng.0331",
+  "probe": "بک",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:882"
+ },
+ {
+  "id": "ng.0332",
+  "probe": "بکـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:279"
+ },
+ {
+  "id": "ng.0333",
+  "probe": "بگ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:507"
+ },
+ {
+  "id": "ng.0334",
+  "probe": "بگـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:247"
+ },
+ {
+  "id": "ng.0335",
+  "probe": "ـبع",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:284"
+ },
+ {
+  "id": "ng.0336",
+  "probe": "ـبعـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:930"
+ },
+ {
+  "id": "ng.0337",
+  "probe": "ـبا",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:894"
+ },
+ {
+  "id": "ng.0338",
+  "probe": "ـببـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:755"
+ },
+ {
+  "id": "ng.0339",
+  "probe": "ـبب",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:715"
+ },
+ {
+  "id": "ng.0340",
+  "probe": "ـبد",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:884"
+ },
+ {
+  "id": "ng.0341",
+  "probe": "ـبفـ",
+  "exercised": true,
+  "harvest": false,
+  "source": "v2:120"
+ },
+ {
+  "id": "ng.0342",
+  "probe": "ـبج",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:538"
+ },
+ {
+  "id": "ng.0343",
+  "probe": "ـبجـ",
+  "exercised": true,
+  "harvest": false,
+  "source": "v1:913"
+ },
+ {
+  "id": "ng.0344",
+  "probe": "ـبر",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:709"
+ },
+ {
+  "id": "ng.0345",
+  "probe": "ـبص",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:502"
+ },
+ {
+  "id": "ng.0346",
+  "probe": "ـبصـ",
+  "exercised": true,
+  "harvest": false,
+  "source": "v1:809"
+ },
+ {
+  "id": "ng.0347",
+  "probe": "ـبس",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:302"
+ },
+ {
+  "id": "ng.0348",
+  "probe": "ـبسـ",
+  "exercised": true,
+  "harvest": false,
+  "source": "v2:522"
+ },
+ {
+  "id": "ng.0349",
+  "probe": "ـبط",
+  "exercised": true,
+  "harvest": false,
+  "source": "v2:270"
+ },
+ {
+  "id": "ng.0350",
+  "probe": "ـبطـ",
+  "exercised": true,
+  "harvest": false,
+  "source": "v1:1051"
+ },
+ {
+  "id": "ng.0351",
+  "probe": "ـبو",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:784"
+ },
+ {
+  "id": "ng.0352",
+  "probe": "ـبی",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:844"
+ },
+ {
+  "id": "ng.0353",
+  "probe": "ـبف",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:273"
+ },
+ {
+  "id": "ng.0354",
+  "probe": "ـبق",
+  "exercised": true,
+  "harvest": false,
+  "source": "v2:191"
+ },
+ {
+  "id": "ng.0355",
+  "probe": "ـبل",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:708"
+ },
+ {
+  "id": "ng.0356",
+  "probe": "ـبلـ",
+  "exercised": true,
+  "harvest": false,
+  "source": "v1:569"
+ },
+ {
+  "id": "ng.0357",
+  "probe": "ـبم",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:827"
+ },
+ {
+  "id": "ng.0358",
+  "probe": "ـبمـ",
+  "exercised": true,
+  "harvest": false,
+  "source": "v2:130"
+ },
+ {
+  "id": "ng.0359",
+  "probe": "ـبن",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:1096"
+ },
+ {
+  "id": "ng.0360",
+  "probe": "ـبه",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:1032"
+ },
+ {
+  "id": "ng.0361",
+  "probe": "ـبهـ",
+  "exercised": true,
+  "harvest": false,
+  "source": "v1:702"
+ },
+ {
+  "id": "ng.0362",
+  "probe": "ـبک",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:245"
+ },
+ {
+  "id": "ng.0363",
+  "probe": "ـبکـ",
+  "exercised": true,
+  "harvest": false,
+  "source": "v1:468"
+ },
+ {
+  "id": "ng.0364",
+  "probe": "ـبگ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:1005"
+ },
+ {
+  "id": "ng.0365",
+  "probe": "ـبگـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:829"
+ },
+ {
+  "id": "ng.0366",
+  "probe": "فعـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:234"
+ },
+ {
+  "id": "ng.0367",
+  "probe": "فا",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:452"
+ },
+ {
+  "id": "ng.0368",
+  "probe": "فبـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:957"
+ },
+ {
+  "id": "ng.0369",
+  "probe": "فب",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:83"
+ },
+ {
+  "id": "ng.0370",
+  "probe": "فد",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:1078"
+ },
+ {
+  "id": "ng.0371",
+  "probe": "ففـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:369"
+ },
+ {
+  "id": "ng.0372",
+  "probe": "فجـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:587"
+ },
+ {
+  "id": "ng.0373",
+  "probe": "فر",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:566"
+ },
+ {
+  "id": "ng.0374",
+  "probe": "فصـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:668"
+ },
+ {
+  "id": "ng.0375",
+  "probe": "فسـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:648"
+ },
+ {
+  "id": "ng.0376",
+  "probe": "فط",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:231"
+ },
+ {
+  "id": "ng.0377",
+  "probe": "فطـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:1030"
+ },
+ {
+  "id": "ng.0378",
+  "probe": "فو",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:839"
+ },
+ {
+  "id": "ng.0379",
+  "probe": "فق",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:144"
+ },
+ {
+  "id": "ng.0380",
+  "probe": "فل",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:399"
+ },
+ {
+  "id": "ng.0381",
+  "probe": "فلـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:1040"
+ },
+ {
+  "id": "ng.0382",
+  "probe": "فهـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:875"
+ },
+ {
+  "id": "ng.0383",
+  "probe": "ـفا",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:987"
+ },
+ {
+  "id": "ng.0384",
+  "probe": "ـفبـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:162"
+ },
+ {
+  "id": "ng.0385",
+  "probe": "ـفب",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:692"
+ },
+ {
+  "id": "ng.0386",
+  "probe": "ـفد",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:417"
+ },
+ {
+  "id": "ng.0387",
+  "probe": "ـفجـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:470"
+ },
+ {
+  "id": "ng.0388",
+  "probe": "ـفر",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:80"
+ },
+ {
+  "id": "ng.0389",
+  "probe": "ـفص",
+  "exercised": true,
+  "harvest": false,
+  "source": "v1:406"
+ },
+ {
+  "id": "ng.0390",
+  "probe": "ـفصـ",
+  "exercised": true,
+  "harvest": false,
+  "source": "v1:678"
+ },
+ {
+  "id": "ng.0391",
+  "probe": "ـفس",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:369"
+ },
+ {
+  "id": "ng.0392",
+  "probe": "ـفسـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:1083"
+ },
+ {
+  "id": "ng.0393",
+  "probe": "ـفط",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:1022"
+ },
+ {
+  "id": "ng.0394",
+  "probe": "ـفطـ",
+  "exercised": true,
+  "harvest": false,
+  "source": "v1:1090"
+ },
+ {
+  "id": "ng.0395",
+  "probe": "ـفو",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:218"
+ },
+ {
+  "id": "ng.0396",
+  "probe": "ـفی",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:33"
+ },
+ {
+  "id": "ng.0397",
+  "probe": "ـفف",
+  "exercised": true,
+  "harvest": false,
+  "source": "v2:840"
+ },
+ {
+  "id": "ng.0398",
+  "probe": "ـفل",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:247"
+ },
+ {
+  "id": "ng.0399",
+  "probe": "ـفلـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:882"
+ },
+ {
+  "id": "ng.0400",
+  "probe": "ـفه",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:48"
+ },
+ {
+  "id": "ng.0401",
+  "probe": "ـفهـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:642"
+ },
+ {
+  "id": "ng.0402",
+  "probe": "جعـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:346"
+ },
+ {
+  "id": "ng.0403",
+  "probe": "جا",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:363"
+ },
+ {
+  "id": "ng.0404",
+  "probe": "جبـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:522"
+ },
+ {
+  "id": "ng.0405",
+  "probe": "جب",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:754"
+ },
+ {
+  "id": "ng.0406",
+  "probe": "جد",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:157"
+ },
+ {
+  "id": "ng.0407",
+  "probe": "جفـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:250"
+ },
+ {
+  "id": "ng.0408",
+  "probe": "ججـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:556"
+ },
+ {
+  "id": "ng.0409",
+  "probe": "جر",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:1011"
+ },
+ {
+  "id": "ng.0410",
+  "probe": "جصـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:319"
+ },
+ {
+  "id": "ng.0411",
+  "probe": "جسـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:923"
+ },
+ {
+  "id": "ng.0412",
+  "probe": "جط",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:185"
+ },
+ {
+  "id": "ng.0413",
+  "probe": "جطـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:819"
+ },
+ {
+  "id": "ng.0414",
+  "probe": "جو",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:531"
+ },
+ {
+  "id": "ng.0415",
+  "probe": "جل",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:985"
+ },
+ {
+  "id": "ng.0416",
+  "probe": "جلـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:38"
+ },
+ {
+  "id": "ng.0417",
+  "probe": "جم",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:226"
+ },
+ {
+  "id": "ng.0418",
+  "probe": "جمـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:184"
+ },
+ {
+  "id": "ng.0419",
+  "probe": "جه",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:836"
+ },
+ {
+  "id": "ng.0420",
+  "probe": "جهـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:755"
+ },
+ {
+  "id": "ng.0421",
+  "probe": "جک",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:1014"
+ },
+ {
+  "id": "ng.0422",
+  "probe": "جکـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:748"
+ },
+ {
+  "id": "ng.0423",
+  "probe": "ـجا",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:210"
+ },
+ {
+  "id": "ng.0424",
+  "probe": "ـجبـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:499"
+ },
+ {
+  "id": "ng.0425",
+  "probe": "ـجب",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:165"
+ },
+ {
+  "id": "ng.0426",
+  "probe": "ـجد",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:546"
+ },
+ {
+  "id": "ng.0427",
+  "probe": "ـجفـ",
+  "exercised": true,
+  "harvest": false,
+  "source": "v1:1069"
+ },
+ {
+  "id": "ng.0428",
+  "probe": "ـجر",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:765"
+ },
+ {
+  "id": "ng.0429",
+  "probe": "ـجصـ",
+  "exercised": true,
+  "harvest": false,
+  "source": "v1:395"
+ },
+ {
+  "id": "ng.0430",
+  "probe": "ـجس",
+  "exercised": true,
+  "harvest": false,
+  "source": "v1:13"
+ },
+ {
+  "id": "ng.0431",
+  "probe": "ـجسـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:781"
+ },
+ {
+  "id": "ng.0432",
+  "probe": "ـجطـ",
+  "exercised": true,
+  "harvest": false,
+  "source": "v2:177"
+ },
+ {
+  "id": "ng.0433",
+  "probe": "ـجو",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:760"
+ },
+ {
+  "id": "ng.0434",
+  "probe": "ـجی",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:224"
+ },
+ {
+  "id": "ng.0435",
+  "probe": "ـجلـ",
+  "exercised": true,
+  "harvest": false,
+  "source": "v1:817"
+ },
+ {
+  "id": "ng.0436",
+  "probe": "ـجمـ",
+  "exercised": true,
+  "harvest": false,
+  "source": "v1:819"
+ },
+ {
+  "id": "ng.0437",
+  "probe": "ـجه",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:222"
+ },
+ {
+  "id": "ng.0438",
+  "probe": "ـجکـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:877"
+ },
+ {
+  "id": "ng.0439",
+  "probe": "صع",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:278"
+ },
+ {
+  "id": "ng.0440",
+  "probe": "صعـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:547"
+ },
+ {
+  "id": "ng.0441",
+  "probe": "صا",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:996"
+ },
+ {
+  "id": "ng.0442",
+  "probe": "صبـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:201"
+ },
+ {
+  "id": "ng.0443",
+  "probe": "صد",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:776"
+ },
+ {
+  "id": "ng.0444",
+  "probe": "صجـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:768"
+ },
+ {
+  "id": "ng.0445",
+  "probe": "صر",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:523"
+ },
+ {
+  "id": "ng.0446",
+  "probe": "صطـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:557"
+ },
+ {
+  "id": "ng.0447",
+  "probe": "صلـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:811"
+ },
+ {
+  "id": "ng.0448",
+  "probe": "صمـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:275"
+ },
+ {
+  "id": "ng.0449",
+  "probe": "صه",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:582"
+ },
+ {
+  "id": "ng.0450",
+  "probe": "ـصا",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:263"
+ },
+ {
+  "id": "ng.0451",
+  "probe": "ـصبـ",
+  "exercised": true,
+  "harvest": false,
+  "source": "v1:918"
+ },
+ {
+  "id": "ng.0452",
+  "probe": "ـصجـ",
+  "exercised": true,
+  "harvest": false,
+  "source": "v2:763"
+ },
+ {
+  "id": "ng.0453",
+  "probe": "ـصر",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:767"
+ },
+ {
+  "id": "ng.0454",
+  "probe": "ـصص",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:804"
+ },
+ {
+  "id": "ng.0455",
+  "probe": "ـصو",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:274"
+ },
+ {
+  "id": "ng.0456",
+  "probe": "ـصل",
+  "exercised": true,
+  "harvest": false,
+  "source": "v1:792"
+ },
+ {
+  "id": "ng.0457",
+  "probe": "ـصمـ",
+  "exercised": true,
+  "harvest": false,
+  "source": "v2:276"
+ },
+ {
+  "id": "ng.0458",
+  "probe": "ـصه",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:809"
+ },
+ {
+  "id": "ng.0459",
+  "probe": "سعـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:959"
+ },
+ {
+  "id": "ng.0460",
+  "probe": "سا",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:480"
+ },
+ {
+  "id": "ng.0461",
+  "probe": "سبـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:160"
+ },
+ {
+  "id": "ng.0462",
+  "probe": "سب",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:198"
+ },
+ {
+  "id": "ng.0463",
+  "probe": "سد",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:863"
+ },
+ {
+  "id": "ng.0464",
+  "probe": "سفـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:509"
+ },
+ {
+  "id": "ng.0465",
+  "probe": "سج",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:686"
+ },
+ {
+  "id": "ng.0466",
+  "probe": "سجـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:633"
+ },
+ {
+  "id": "ng.0467",
+  "probe": "سر",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:719"
+ },
+ {
+  "id": "ng.0468",
+  "probe": "سس",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:602"
+ },
+ {
+  "id": "ng.0469",
+  "probe": "سسـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:190"
+ },
+ {
+  "id": "ng.0470",
+  "probe": "سو",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:102"
+ },
+ {
+  "id": "ng.0471",
+  "probe": "سی",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:1080"
+ },
+ {
+  "id": "ng.0472",
+  "probe": "سلـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:783"
+ },
+ {
+  "id": "ng.0473",
+  "probe": "سمـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:986"
+ },
+ {
+  "id": "ng.0474",
+  "probe": "سن",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:545"
+ },
+ {
+  "id": "ng.0475",
+  "probe": "سه",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:892"
+ },
+ {
+  "id": "ng.0476",
+  "probe": "سهـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:779"
+ },
+ {
+  "id": "ng.0477",
+  "probe": "سکـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:53"
+ },
+ {
+  "id": "ng.0478",
+  "probe": "ـسعـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:451"
+ },
+ {
+  "id": "ng.0479",
+  "probe": "ـسا",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:837"
+ },
+ {
+  "id": "ng.0480",
+  "probe": "ـسبـ",
+  "exercised": true,
+  "harvest": false,
+  "source": "v2:120"
+ },
+ {
+  "id": "ng.0481",
+  "probe": "ـسب",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:923"
+ },
+ {
+  "id": "ng.0482",
+  "probe": "ـسد",
+  "exercised": true,
+  "harvest": false,
+  "source": "v1:199"
+ },
+ {
+  "id": "ng.0483",
+  "probe": "ـسفـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:882"
+ },
+ {
+  "id": "ng.0484",
+  "probe": "ـسجـ",
+  "exercised": true,
+  "harvest": false,
+  "source": "v1:866"
+ },
+ {
+  "id": "ng.0485",
+  "probe": "ـسر",
+  "exercised": true,
+  "harvest": false,
+  "source": "v1:681"
+ },
+ {
+  "id": "ng.0486",
+  "probe": "ـسس",
+  "exercised": true,
+  "harvest": false,
+  "source": "v2:795"
+ },
+ {
+  "id": "ng.0487",
+  "probe": "ـسسـ",
+  "exercised": true,
+  "harvest": false,
+  "source": "v2:1085"
+ },
+ {
+  "id": "ng.0488",
+  "probe": "ـسو",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:881"
+ },
+ {
+  "id": "ng.0489",
+  "probe": "ـسی",
+  "exercised": true,
+  "harvest": false,
+  "source": "v2:550"
+ },
+ {
+  "id": "ng.0490",
+  "probe": "ـسل",
+  "exercised": true,
+  "harvest": false,
+  "source": "v1:324"
+ },
+ {
+  "id": "ng.0491",
+  "probe": "ـسم",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:1014"
+ },
+ {
+  "id": "ng.0492",
+  "probe": "ـسمـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:623"
+ },
+ {
+  "id": "ng.0493",
+  "probe": "ـسه",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:190"
+ },
+ {
+  "id": "ng.0494",
+  "probe": "ـسک",
+  "exercised": true,
+  "harvest": false,
+  "source": "v2:1086"
+ },
+ {
+  "id": "ng.0495",
+  "probe": "ـسکـ",
+  "exercised": true,
+  "harvest": false,
+  "source": "v1:893"
+ },
+ {
+  "id": "ng.0496",
+  "probe": "ـسگـ",
+  "exercised": true,
+  "harvest": false,
+  "source": "v2:1074"
+ },
+ {
+  "id": "ng.0497",
+  "probe": "طعـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:735"
+ },
+ {
+  "id": "ng.0498",
+  "probe": "طا",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:501"
+ },
+ {
+  "id": "ng.0499",
+  "probe": "طبـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:11"
+ },
+ {
+  "id": "ng.0500",
+  "probe": "طر",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:838"
+ },
+ {
+  "id": "ng.0501",
+  "probe": "طو",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:477"
+ },
+ {
+  "id": "ng.0502",
+  "probe": "طلـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:343"
+ },
+ {
+  "id": "ng.0503",
+  "probe": "طهـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:685"
+ },
+ {
+  "id": "ng.0504",
+  "probe": "ـطا",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:462"
+ },
+ {
+  "id": "ng.0505",
+  "probe": "ـطبـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:816"
+ },
+ {
+  "id": "ng.0506",
+  "probe": "ـطفـ",
+  "exercised": true,
+  "harvest": false,
+  "source": "v1:1051"
+ },
+ {
+  "id": "ng.0507",
+  "probe": "ـطر",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:193"
+ },
+ {
+  "id": "ng.0508",
+  "probe": "ـطو",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:589"
+ },
+ {
+  "id": "ng.0509",
+  "probe": "ـطلـ",
+  "exercised": true,
+  "harvest": false,
+  "source": "v1:619"
+ },
+ {
+  "id": "ng.0510",
+  "probe": "ـطم",
+  "exercised": true,
+  "harvest": false,
+  "source": "v1:37"
+ },
+ {
+  "id": "ng.0511",
+  "probe": "ـطمـ",
+  "exercised": true,
+  "harvest": false,
+  "source": "v2:45"
+ },
+ {
+  "id": "ng.0512",
+  "probe": "ـطه",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:177"
+ },
+ {
+  "id": "ng.0513",
+  "probe": "لعـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:711"
+ },
+ {
+  "id": "ng.0514",
+  "probe": "لبـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:32"
+ },
+ {
+  "id": "ng.0515",
+  "probe": "لب",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:267"
+ },
+ {
+  "id": "ng.0516",
+  "probe": "لد",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:780"
+ },
+ {
+  "id": "ng.0517",
+  "probe": "لفـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:1003"
+ },
+ {
+  "id": "ng.0518",
+  "probe": "لجـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:1006"
+ },
+ {
+  "id": "ng.0519",
+  "probe": "لر",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:576"
+ },
+ {
+  "id": "ng.0520",
+  "probe": "لطـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:170"
+ },
+ {
+  "id": "ng.0521",
+  "probe": "لو",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:858"
+ },
+ {
+  "id": "ng.0522",
+  "probe": "لی",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:701"
+ },
+ {
+  "id": "ng.0523",
+  "probe": "له",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:489"
+ },
+ {
+  "id": "ng.0524",
+  "probe": "ـلع",
+  "exercised": true,
+  "harvest": false,
+  "source": "v1:569"
+ },
+ {
+  "id": "ng.0525",
+  "probe": "ـلبـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:1077"
+ },
+ {
+  "id": "ng.0526",
+  "probe": "ـلب",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:343"
+ },
+ {
+  "id": "ng.0527",
+  "probe": "ـلفـ",
+  "exercised": true,
+  "harvest": false,
+  "source": "v2:881"
+ },
+ {
+  "id": "ng.0528",
+  "probe": "ـلج",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:476"
+ },
+ {
+  "id": "ng.0529",
+  "probe": "ـلجـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:885"
+ },
+ {
+  "id": "ng.0530",
+  "probe": "ـلسـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:935"
+ },
+ {
+  "id": "ng.0531",
+  "probe": "ـلو",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:811"
+ },
+ {
+  "id": "ng.0532",
+  "probe": "ـلی",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:159"
+ },
+ {
+  "id": "ng.0533",
+  "probe": "ـلق",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:743"
+ },
+ {
+  "id": "ng.0534",
+  "probe": "ـلل",
+  "exercised": true,
+  "harvest": false,
+  "source": "v2:856"
+ },
+ {
+  "id": "ng.0535",
+  "probe": "ـلم",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:1058"
+ },
+ {
+  "id": "ng.0536",
+  "probe": "ـله",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:552"
+ },
+ {
+  "id": "ng.0537",
+  "probe": "معـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:659"
+ },
+ {
+  "id": "ng.0538",
+  "probe": "ما",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:390"
+ },
+ {
+  "id": "ng.0539",
+  "probe": "مبـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:812"
+ },
+ {
+  "id": "ng.0540",
+  "probe": "مد",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:864"
+ },
+ {
+  "id": "ng.0541",
+  "probe": "مفـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:119"
+ },
+ {
+  "id": "ng.0542",
+  "probe": "مج",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:398"
+ },
+ {
+  "id": "ng.0543",
+  "probe": "مجـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:505"
+ },
+ {
+  "id": "ng.0544",
+  "probe": "مر",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:400"
+ },
+ {
+  "id": "ng.0545",
+  "probe": "مصـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:277"
+ },
+ {
+  "id": "ng.0546",
+  "probe": "مسـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:1082"
+ },
+ {
+  "id": "ng.0547",
+  "probe": "مطـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:950"
+ },
+ {
+  "id": "ng.0548",
+  "probe": "مو",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:732"
+ },
+ {
+  "id": "ng.0549",
+  "probe": "می",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:325"
+ },
+ {
+  "id": "ng.0550",
+  "probe": "مآ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:65"
+ },
+ {
+  "id": "ng.0551",
+  "probe": "ملـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:771"
+ },
+ {
+  "id": "ng.0552",
+  "probe": "ممـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:863"
+ },
+ {
+  "id": "ng.0553",
+  "probe": "من",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:532"
+ },
+ {
+  "id": "ng.0554",
+  "probe": "مه",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:1042"
+ },
+ {
+  "id": "ng.0555",
+  "probe": "مهـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:707"
+ },
+ {
+  "id": "ng.0556",
+  "probe": "مکـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:781"
+ },
+ {
+  "id": "ng.0557",
+  "probe": "ـمع",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:101"
+ },
+ {
+  "id": "ng.0558",
+  "probe": "ـما",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:542"
+ },
+ {
+  "id": "ng.0559",
+  "probe": "ـمبـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:152"
+ },
+ {
+  "id": "ng.0560",
+  "probe": "ـمب",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:911"
+ },
+ {
+  "id": "ng.0561",
+  "probe": "ـمجـ",
+  "exercised": true,
+  "harvest": false,
+  "source": "v1:760"
+ },
+ {
+  "id": "ng.0562",
+  "probe": "ـمر",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:1049"
+ },
+ {
+  "id": "ng.0563",
+  "probe": "ـمسـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:777"
+ },
+ {
+  "id": "ng.0564",
+  "probe": "ـمو",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:489"
+ },
+ {
+  "id": "ng.0565",
+  "probe": "ـمی",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:1069"
+ },
+ {
+  "id": "ng.0566",
+  "probe": "ـمل",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:711"
+ },
+ {
+  "id": "ng.0567",
+  "probe": "ـملـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:1096"
+ },
+ {
+  "id": "ng.0568",
+  "probe": "ـمه",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:534"
+ },
+ {
+  "id": "ng.0569",
+  "probe": "ـمک",
+  "exercised": true,
+  "harvest": false,
+  "source": "v2:935"
+ },
+ {
+  "id": "ng.0570",
+  "probe": "ـمکـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:645"
+ },
+ {
+  "id": "ng.0571",
+  "probe": "ها",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:990"
+ },
+ {
+  "id": "ng.0572",
+  "probe": "هبـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:284"
+ },
+ {
+  "id": "ng.0573",
+  "probe": "هد",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:854"
+ },
+ {
+  "id": "ng.0574",
+  "probe": "هر",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:168"
+ },
+ {
+  "id": "ng.0575",
+  "probe": "هسـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:629"
+ },
+ {
+  "id": "ng.0576",
+  "probe": "هو",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:517"
+ },
+ {
+  "id": "ng.0577",
+  "probe": "هی",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:1091"
+ },
+ {
+  "id": "ng.0578",
+  "probe": "هم",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:991"
+ },
+ {
+  "id": "ng.0579",
+  "probe": "همـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:167"
+ },
+ {
+  "id": "ng.0580",
+  "probe": "ـها",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:522"
+ },
+ {
+  "id": "ng.0581",
+  "probe": "ـهبـ",
+  "exercised": true,
+  "harvest": false,
+  "source": "v1:377"
+ },
+ {
+  "id": "ng.0582",
+  "probe": "ـهد",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:826"
+ },
+ {
+  "id": "ng.0583",
+  "probe": "ـهر",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:483"
+ },
+ {
+  "id": "ng.0584",
+  "probe": "ـهو",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:642"
+ },
+ {
+  "id": "ng.0585",
+  "probe": "ـهم",
+  "exercised": true,
+  "harvest": false,
+  "source": "v2:195"
+ },
+ {
+  "id": "ng.0586",
+  "probe": "ـهمـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:469"
+ },
+ {
+  "id": "ng.0587",
+  "probe": "ـهن",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:65"
+ },
+ {
+  "id": "ng.0588",
+  "probe": "ـهه",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:875"
+ },
+ {
+  "id": "ng.0589",
+  "probe": "کا",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:253"
+ },
+ {
+  "id": "ng.0590",
+  "probe": "کبـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:280"
+ },
+ {
+  "id": "ng.0591",
+  "probe": "کب",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:1030"
+ },
+ {
+  "id": "ng.0592",
+  "probe": "کد",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:609"
+ },
+ {
+  "id": "ng.0593",
+  "probe": "کفـ",
+  "exercised": true,
+  "harvest": false,
+  "source": "v2:506"
+ },
+ {
+  "id": "ng.0594",
+  "probe": "کجـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:518"
+ },
+ {
+  "id": "ng.0595",
+  "probe": "کر",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:268"
+ },
+ {
+  "id": "ng.0596",
+  "probe": "کسـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:610"
+ },
+ {
+  "id": "ng.0597",
+  "probe": "کو",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:1014"
+ },
+ {
+  "id": "ng.0598",
+  "probe": "کلـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:55"
+ },
+ {
+  "id": "ng.0599",
+  "probe": "کم",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:576"
+ },
+ {
+  "id": "ng.0600",
+  "probe": "کمـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:93"
+ },
+ {
+  "id": "ng.0601",
+  "probe": "کن",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:519"
+ },
+ {
+  "id": "ng.0602",
+  "probe": "کهـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:152"
+ },
+ {
+  "id": "ng.0603",
+  "probe": "ـکا",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:497"
+ },
+ {
+  "id": "ng.0604",
+  "probe": "ـکبـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:784"
+ },
+ {
+  "id": "ng.0605",
+  "probe": "ـکب",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:898"
+ },
+ {
+  "id": "ng.0606",
+  "probe": "ـکد",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:512"
+ },
+ {
+  "id": "ng.0607",
+  "probe": "ـکر",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:944"
+ },
+ {
+  "id": "ng.0608",
+  "probe": "ـکسـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:579"
+ },
+ {
+  "id": "ng.0609",
+  "probe": "ـکو",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:659"
+ },
+ {
+  "id": "ng.0610",
+  "probe": "ـکی",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:1022"
+ },
+ {
+  "id": "ng.0611",
+  "probe": "ـکم",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:203"
+ },
+ {
+  "id": "ng.0612",
+  "probe": "ـکن",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:645"
+ },
+ {
+  "id": "ng.0613",
+  "probe": "ـکه",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:468"
+ },
+ {
+  "id": "ng.0614",
+  "probe": "گا",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:240"
+ },
+ {
+  "id": "ng.0615",
+  "probe": "گبـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:495"
+ },
+ {
+  "id": "ng.0616",
+  "probe": "گد",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:586"
+ },
+ {
+  "id": "ng.0617",
+  "probe": "گفـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:536"
+ },
+ {
+  "id": "ng.0618",
+  "probe": "گج",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:999"
+ },
+ {
+  "id": "ng.0619",
+  "probe": "گر",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:903"
+ },
+ {
+  "id": "ng.0620",
+  "probe": "گسـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:823"
+ },
+ {
+  "id": "ng.0621",
+  "probe": "گو",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:1013"
+ },
+ {
+  "id": "ng.0622",
+  "probe": "گل",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:1032"
+ },
+ {
+  "id": "ng.0623",
+  "probe": "ـگا",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:729"
+ },
+ {
+  "id": "ng.0624",
+  "probe": "ـگبـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:829"
+ },
+ {
+  "id": "ng.0625",
+  "probe": "ـگفـ",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:856"
+ },
+ {
+  "id": "ng.0626",
+  "probe": "ـگر",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:14"
+ },
+ {
+  "id": "ng.0627",
+  "probe": "ـگو",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:84"
+ },
+ {
+  "id": "ng.0628",
+  "probe": "ـگی",
+  "exercised": true,
+  "harvest": true,
+  "source": "v2:247"
+ },
+ {
+  "id": "ng.0629",
+  "probe": "ـگل",
+  "exercised": true,
+  "harvest": true,
+  "source": "v1:174"
+ }
+]

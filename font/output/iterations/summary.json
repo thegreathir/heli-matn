@@ -2271,5 +2271,357 @@
   },
   "ocr_requests_used": 7614,
   "seconds": 163.3
+ },
+ "v20": {
+  "description": "Remove unrelated strokes",
+  "visual": {
+   "similarity": 0.6831177911141227,
+   "chamfer_px": 2.233644483034854,
+   "iou": 0.5576283153180253
+  },
+  "visual_by_dataset": {
+   "v1": {
+    "similarity": 0.7028563310478998,
+    "chamfer_px": 1.9515170391983496,
+    "iou": 0.5801692849078908
+   },
+   "v2": {
+    "similarity": 0.663379251180346,
+    "chamfer_px": 2.5157719268713574,
+    "iou": 0.5350873457281597
+   }
+  },
+  "visual_by_category": {
+   "expressions": 0.7265191501629629,
+   "forms": 0.6381194999085983,
+   "numerals": 0.7030299651130577,
+   "punctuation": 0.6645570539029334,
+   "repetitions": 0.7233413876821082,
+   "sentences": 0.6062127527816682,
+   "tatweel": 0.5958512714994556,
+   "warmup": 0.6431333666635781,
+   "words": 0.7028563310478998
+  },
+  "build": {
+   "glyphs": 923,
+   "cmap": 215,
+   "ascent": 3082,
+   "descent": -1868,
+   "bodies": 88,
+   "ngrams": 611,
+   "variants": 19,
+   "marks": 73
+  },
+  "fill_notes": [],
+  "notes": "Inspected isolated bodies and detached marks. Removed foreign loops, bars and dots, including strokes from neighbouring letters. Reject malformed runs and use shorter joins. Recut the gaf group from بگیریم.",
+  "seconds": 2.7
+ },
+ "v21": {
+  "description": "Restore missing letter structure",
+  "visual": {
+   "similarity": 0.6847018934558695,
+   "chamfer_px": 2.218036304025096,
+   "iou": 0.5580880683602404
+  },
+  "visual_by_dataset": {
+   "v1": {
+    "similarity": 0.7080740863307287,
+    "chamfer_px": 1.891392251095933,
+    "iou": 0.5835165225754546
+   },
+   "v2": {
+    "similarity": 0.6613297005810105,
+    "chamfer_px": 2.5446803569542586,
+    "iou": 0.532659614145026
+   }
+  },
+  "visual_by_category": {
+   "expressions": 0.7205363521085515,
+   "forms": 0.6287195179479739,
+   "numerals": 0.7030082403791572,
+   "punctuation": 0.6677367072095292,
+   "repetitions": 0.7227631071246599,
+   "sentences": 0.606880583801433,
+   "tatweel": 0.5908910705896214,
+   "warmup": 0.6438200020190619,
+   "words": 0.7080740863307287
+  },
+  "build": {
+   "glyphs": 919,
+   "cmap": 215,
+   "ascent": 3024,
+   "descent": -1868,
+   "bodies": 88,
+   "ngrams": 607,
+   "variants": 19,
+   "marks": 73
+  },
+  "fill_notes": [],
+  "notes": "Restored medial and final mim, the tooth in final sin and the initial kaf stem. Recut both paths in که and shared the کثر outline from حداکثر with کبر.",
+  "seconds": 2.8
+ },
+ "v22": {
+  "description": "Contextual joined alternates",
+  "visual": {
+   "similarity": 0.6854414219824401,
+   "chamfer_px": 2.211445120872705,
+   "iou": 0.5588138953085109
+  },
+  "visual_by_dataset": {
+   "v1": {
+    "similarity": 0.7080740863307287,
+    "chamfer_px": 1.891392251095933,
+    "iou": 0.5835165225754546
+   },
+   "v2": {
+    "similarity": 0.6628087576341517,
+    "chamfer_px": 2.531497990649477,
+    "iou": 0.5341112680415672
+   }
+  },
+  "visual_by_category": {
+   "expressions": 0.7266852563490455,
+   "forms": 0.6287195179479739,
+   "numerals": 0.7030082403791572,
+   "punctuation": 0.6732089655294308,
+   "repetitions": 0.7227631071246599,
+   "sentences": 0.606880583801433,
+   "tatweel": 0.5908910705896214,
+   "warmup": 0.6438200020190619,
+   "words": 0.7080740863307287
+  },
+  "build": {
+   "glyphs": 924,
+   "cmap": 215,
+   "ascent": 3024,
+   "descent": -1868,
+   "bodies": 89,
+   "ngrams": 606,
+   "variants": 25,
+   "marks": 73
+  },
+  "fill_notes": [],
+  "notes": "Match either or both adjacent body edges, including edges inside ligatures. Added alternatives for هما کما یعنی عیس عشقم, with separate component anchors.",
+  "seconds": 2.7
+ },
+ "v23": {
+  "description": "Restore marks and reposition clusters",
+  "visual": {
+   "similarity": 0.6839845563784328,
+   "chamfer_px": 2.227669072421994,
+   "iou": 0.5573040606924904
+  },
+  "visual_by_dataset": {
+   "v1": {
+    "similarity": 0.7062856395284909,
+    "chamfer_px": 1.9092048828067634,
+    "iou": 0.5812716334875857
+   },
+   "v2": {
+    "similarity": 0.6616834732283746,
+    "chamfer_px": 2.5461332620372237,
+    "iou": 0.5333364878973952
+   }
+  },
+  "visual_by_category": {
+   "expressions": 0.7228285037242325,
+   "forms": 0.6287445452101226,
+   "numerals": 0.7030082403791572,
+   "punctuation": 0.6691945863608255,
+   "repetitions": 0.7223832567391181,
+   "sentences": 0.6059931943530097,
+   "tatweel": 0.5905448949655592,
+   "warmup": 0.6444589112183423,
+   "words": 0.7062856395284909
+  },
+  "build": {
+   "glyphs": 924,
+   "cmap": 215,
+   "ascent": 3024,
+   "descent": -1868,
+   "bodies": 89,
+   "ngrams": 606,
+   "variants": 25,
+   "marks": 73
+  },
+  "fill_notes": [],
+  "notes": "Used the complete چ bar and dot from گچ. Separate lower clusters on consecutive teeth and reposition above marks near slashes.",
+  "seconds": 2.7
+ },
+ "v24": {
+  "description": "Inspect common shapes and bowl joins",
+  "visual": {
+   "similarity": 0.6883290079380427,
+   "chamfer_px": 2.1709653631143238,
+   "iou": 0.561916233719929
+  },
+  "visual_by_dataset": {
+   "v1": {
+    "similarity": 0.7097421460168407,
+    "chamfer_px": 1.8800231816368858,
+    "iou": 0.5849394166059804
+   },
+   "v2": {
+    "similarity": 0.6669158698592451,
+    "chamfer_px": 2.4619075445917624,
+    "iou": 0.5388930508338777
+   }
+  },
+  "visual_by_category": {
+   "expressions": 0.7221162869958043,
+   "forms": 0.6570694307041187,
+   "numerals": 0.7030082403791572,
+   "punctuation": 0.658617911669846,
+   "repetitions": 0.7290014243471018,
+   "sentences": 0.6166809554212541,
+   "tatweel": 0.5954587605753392,
+   "warmup": 0.6468355618304311,
+   "words": 0.7097421460168407
+  },
+  "build": {
+   "glyphs": 924,
+   "cmap": 215,
+   "ascent": 3024,
+   "descent": -1868,
+   "bodies": 89,
+   "ngrams": 606,
+   "variants": 25,
+   "marks": 73
+  },
+  "fill_notes": [],
+  "notes": "Compared single candidates on harvest renders and selected clearer shared bodies by eye. Moved lower marks away from the final bowl. The first blind review still found contact in تاریخ and misread کمک.",
+  "seconds": 2.7
+ },
+ "v25": {
+  "description": "Repair lifted strokes and repeated kaf",
+  "visual": {
+   "similarity": 0.6872363364924868,
+   "chamfer_px": 2.1805543921009023,
+   "iou": 0.5610463827604616
+  },
+  "visual_by_dataset": {
+   "v1": {
+    "similarity": 0.7090863820673166,
+    "chamfer_px": 1.8865551623603043,
+    "iou": 0.5843378499842763
+   },
+   "v2": {
+    "similarity": 0.665386290917657,
+    "chamfer_px": 2.4745536218415003,
+    "iou": 0.5377549155366469
+   }
+  },
+  "visual_by_category": {
+   "expressions": 0.7221162869958043,
+   "forms": 0.6541098731597845,
+   "numerals": 0.7030082403791572,
+   "punctuation": 0.658617911669846,
+   "repetitions": 0.7199428616361006,
+   "sentences": 0.6166809554212541,
+   "tatweel": 0.5954587605753392,
+   "warmup": 0.6468355618304311,
+   "words": 0.7090863820673166
+  },
+  "build": {
+   "glyphs": 925,
+   "cmap": 215,
+   "ascent": 3024,
+   "descent": -1868,
+   "bodies": 89,
+   "ngrams": 606,
+   "variants": 26,
+   "marks": 73
+  },
+  "fill_notes": [],
+  "notes": "Used independent pen paths from یخ‌خرد, moved the slash closer in کبر, and distinguished both slashes in کمک. Raised the lower bar in هیچ.",
+  "seconds": 2.9
+ },
+ "v26": {
+  "description": "Refine neighbouring joins",
+  "visual": {
+   "similarity": 0.6869207917989726,
+   "chamfer_px": 2.184831199628821,
+   "iou": 0.5608051388453656
+  },
+  "visual_by_dataset": {
+   "v1": {
+    "similarity": 0.7090709777702685,
+    "chamfer_px": 1.8865885416152974,
+    "iou": 0.5842923004987005
+   },
+   "v2": {
+    "similarity": 0.6647706058276769,
+    "chamfer_px": 2.4830738576423443,
+    "iou": 0.5373179771920307
+   }
+  },
+  "visual_by_category": {
+   "expressions": 0.7177251591072151,
+   "forms": 0.6541098731597845,
+   "numerals": 0.7030082403791572,
+   "punctuation": 0.658617911669846,
+   "repetitions": 0.7199428616361006,
+   "sentences": 0.6162345576028571,
+   "tatweel": 0.5954587605753392,
+   "warmup": 0.6468355618304311,
+   "words": 0.7090709777702685
+  },
+  "build": {
+   "glyphs": 928,
+   "cmap": 215,
+   "ascent": 3024,
+   "descent": -1868,
+   "bodies": 89,
+   "ngrams": 606,
+   "variants": 29,
+   "marks": 73
+  },
+  "fill_notes": [],
+  "notes": "Used the shorter slash of کمان before alef, separated marks in آتش and قشنگ, and changed lower mark positions before a separate final jim. A shuffled reading identified the gaf in نگین as ambiguous.",
+  "seconds": 2.9
+ },
+ "v27": {
+  "description": "Clarify the gaf hook before final nun",
+  "visual": {
+   "similarity": 0.6869207917989726,
+   "chamfer_px": 2.184831199628821,
+   "iou": 0.5608051388453656
+  },
+  "visual_by_dataset": {
+   "v1": {
+    "similarity": 0.7090709777702685,
+    "chamfer_px": 1.8865885416152974,
+    "iou": 0.5842923004987005
+   },
+   "v2": {
+    "similarity": 0.6647706058276769,
+    "chamfer_px": 2.4830738576423443,
+    "iou": 0.5373179771920307
+   }
+  },
+  "visual_by_category": {
+   "expressions": 0.7177251591072151,
+   "forms": 0.6541098731597845,
+   "numerals": 0.7030082403791572,
+   "punctuation": 0.658617911669846,
+   "repetitions": 0.7199428616361006,
+   "sentences": 0.6162345576028571,
+   "tatweel": 0.5954587605753392,
+   "warmup": 0.6468355618304311,
+   "words": 0.7090709777702685
+  },
+  "build": {
+   "glyphs": 929,
+   "cmap": 215,
+   "ascent": 3024,
+   "descent": -1868,
+   "bodies": 89,
+   "ngrams": 606,
+   "variants": 30,
+   "marks": 73
+  },
+  "fill_notes": [],
+  "notes": "Put the steeper hook of بجنگیم over its stem. Keep the tooth marks separate, including alternate spellings. This combination is absent from harvest renders and has a dedicated probe.",
+  "seconds": 2.7
  }
 }

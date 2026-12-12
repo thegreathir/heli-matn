@@ -1,6 +1,6 @@
 """Versioned font iterations: build, score (visual + Astra OCR), log.
 
-Each version writes ``output/iterations/<v>/{config,metrics,ocr}.json`` and is
+Each version writes config and metrics, plus OCR results only when enabled, and is
 summarised in ``output/iterations/summary.json`` and ``output/ITERATIONS.md``.
 """
 
@@ -142,17 +142,21 @@ def _save_summary(summ):
 
 
 def write_markdown(summ):
-    from .evaluate import handwriting_baseline
-    base = handwriting_baseline()["summary"]
-    L = ["# Heli Matn Hand: iteration log (branch feat/handwriting-font-v6-2026-12-11)", "",
-         "**Shipped version: `v19`** (see [REPORT.md](REPORT.md) for why; visual audit in [AUDIT.md](AUDIT.md), consistency checks in [CONSISTENCY.md](CONSISTENCY.md)).", "",
+    # Historical figures only. A visual run must never trigger OCR.
+    baseline = OUTPUT / "ocr" / "baseline_handwriting.json"
+    base = json.loads(baseline.read_text())["summary"] if baseline.exists() else None
+    config = OUTPUT / "SHIPPED_CONFIG.json"
+    shipped = json.loads(config.read_text()).get("review", 19) if config.exists() else 19
+    L = ["# Heli Matn Hand iteration log", "",
+         f"**Shipped version `v{shipped}`** (see [REPORT.md](REPORT.md) for why; visual audit in [AUDIT.md](AUDIT.md), consistency checks in [CONSISTENCY.md](CONSISTENCY.md)).", "",
          "Each version is a complete font. **Visual** = mean similarity to the 220 held-out handwriting "
          "samples (110 from each database; never used to build glyphs). **OCR** = `gpt-6.2-astra` zero-shot "
          "character error rate (lower is better) on the font rendering of the same held-out texts, and on "
          "180 unseen strings (80 pseudo-words, 50 phrases, 20 sentences, 30 numeric strings).", "",
+         "From v20 onward reviews are visual. Dashes in OCR columns mean no OCR was run.", "",
          f"Reference: Astra reads the **original held-out handwriting** at "
          f"**{base['all']['cer']:.1%} CER** ({base['all']['exact']:.1%} exact; v1 {base['v1']['cer']:.1%}, "
-         f"v2 {base['v2']['cer']:.1%}).", "",
+         f"v2 {base['v2']['cer']:.1%})." if base else "", "",
          "| Version | Change | Visual sim | Chamfer px | IoU | OCR CER held-out | OCR exact held-out | "
          "OCR CER unseen | pseudo | phrases | sentences | numeric | Astra requests (cum.) |",
          "|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|"]
@@ -176,13 +180,17 @@ def run_version(version, cfg, description, notes="", ocr=True, lib=None):
     t0 = time.time()
     lib = None if cfg.get("round") == 4 else (lib or load_library(cfg.get("library", "library")))
     P, info = build_version(version, cfg, lib)
+    return log_version(version, cfg, description, notes, P, info, t0, ocr)
+
+
+def log_version(version, cfg, description, notes, P, info, t0, ocr=False):
     path = font_path(version)
     ppu = 1.0 / P.scale
     _, hold = split()
-    vis = score_visual(path, ppu, list(hold))
+    vis = score_visual(path, ppu, list(hold), workers=6)
     d = ITER / version
     d.mkdir(parents=True, exist_ok=True)
-    (d / "config.json").write_text(json.dumps({"description": description, "cfg": cfg, "build": info},
+    (d / "config.json").write_text(json.dumps({"description": description, "cfg": cfg, "build": info, "notes": notes},
                                               ensure_ascii=False, indent=1, default=str))
     (d / "metrics.json").write_text(json.dumps(vis, ensure_ascii=False, indent=1))
     entry = {"description": description, "visual": vis["summary"], "visual_by_dataset": vis["by_dataset"],

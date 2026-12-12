@@ -1,3 +1,34 @@
+# Manual review of Heli Matn Hand v27
+
+[Comparison with v19 and capture references](audit/v19_v27.png) · [Shared bodies before](audit/v19/joins.png) · [Shared bodies after](audit/v27/joins.png)
+
+The review used actual HarfBuzz shaping and FreeType renders. I compared body outlines with the original pen paths and inspected marks separately from the ink in the body. Only که has an exact whole-word reference. The other rows use matching parts of other words, including equivalent bodies that differ in dots.
+
+| Word | What was wrong in v19 | What changed |
+|---|---|---|
+| هما | The medial م looked like a small tooth. | Kept the high ه from همین‌طور (v1:167) and joined it to the م of اجتماعی (v1:534) before ا. |
+| نگین | A disconnected loop and a dot were baked into the گ body. | Recut the joined strokes of بگیریم (v1:295). Before final ن, place the steeper hook from بجنگیم (v1:829) above the stem. |
+| کبر | The join stepped down twice and the ب dot fell under ر. | Used the complete کثر ending of حداکثر (v1:414), with the dot under its own tooth. |
+| کما | The two diagonals from کمک survived in a single ک, and م had no head. | Combined the upright from کبد (v1:450), the short slash in کمان (v2:951) and the medial م of اجتماعی. |
+| که | The initial ک was a closed loop. | Recut the two original pen strokes in v1:61 into an upright and wave with one slash. |
+| یعنی | A short extra rise appeared at the join into ی and the ن dot was off centre. | Used the عت join in صنعتی (v1:844), which has the same undotted body as عن. Kept one full tooth and the low exit into ی. |
+| عشقم | Final م looked like an elbow. The marks sat unusually far from ش and ق. | Used the headed final م in چپم (v1:697) and shortened the join before ق. Preserved the authentic loop and bar seen in عـشق (v2:660). |
+| عیس | The final س lost one of its teeth. | Moved the cut in حبس (v1:302) to include both short teeth and the edge of the bowl. Shifted the ی bar under its own tooth. |
+
+## What changed in later readings
+
+Independent readers transcribed shuffled, unlabelled sheets. The first review of v24 misread کمک and identified a bar touching the bowl in تاریخ. The next review read both correctly but misread نگین. After the hook adjustment in v27 the reader identified all eight intended words, with reservations about کبر and عیس. The final reader had seen an earlier shuffled sheet. This is qualitative feedback, with no OCR score.
+
+v24 had the highest average image similarity in this round (0.68833). v27 (0.68692) retained the later corrections and still slightly exceeded v19 (0.68599). The practical improvement is easiest to see in the missing teeth, the medial and final م heads and the removed stray marks.
+
+## Coverage and remaining risks
+
+- The [v19 inventory](audit/v19/coverage.json) contains 629 joined bodies. Longer matches hid 121 of them in all harvest renders. The [v27 inventory](audit/v27/coverage.json) contains 606 joined bodies, including 108 hidden by longer matches. Explicit probes reached every one in both versions.
+- The [v27 sheets](audit/v27/) show every shared body, contextual alternate, joined glyph and separate mark in isolation. The eight-word comparison and related-spelling sheets exercise the assembled words.
+- An overlap scan of the 1,980 harvest texts at 40 pixels per em flagged 234 pairs in 212 samples in v19 and 91 pairs in 85 samples in v27. Each pair involves a mark and at least two shared ink pixels. Touching ink can be intentional. This check cannot detect a stray dot inside a body, which is why the isolated review matters.
+- Some upper loops can still be confused with dots. Long diagonals can also approach marks on neighbouring letters. The automated checks cover the eight examples and selected related words at 32, 40, 55 and 80 pixels per em.
+- The [consistency report](CONSISTENCY.md) checks dot and hamza twins and contrasts. The cross-spelling table measures default joined bodies. The tests also check the contextual alternates in full words.
+
 # Visual audit log (rounds 3 and 4)
 
 From v10 on, every version is rendered into audit sheets under `audit/<version>/`, and I inspect them before any OCR money is spent:

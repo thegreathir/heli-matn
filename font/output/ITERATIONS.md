@@ -1,8 +1,10 @@
-# Heli Matn Hand: iteration log (branch feat/handwriting-font-v6-2026-12-11)
+# Heli Matn Hand iteration log
 
-**Shipped version: `v19`** (see [REPORT.md](REPORT.md) for why; visual audit in [AUDIT.md](AUDIT.md), consistency checks in [CONSISTENCY.md](CONSISTENCY.md)).
+**Shipped version `v27`** (see [REPORT.md](REPORT.md) for why; visual audit in [AUDIT.md](AUDIT.md), consistency checks in [CONSISTENCY.md](CONSISTENCY.md)).
 
 Each version is a complete font. **Visual** = mean similarity to the 220 held-out handwriting samples (110 from each database; never used to build glyphs). **OCR** = `gpt-6.2-astra` zero-shot character error rate (lower is better) on the font rendering of the same held-out texts, and on 180 unseen strings (80 pseudo-words, 50 phrases, 20 sentences, 30 numeric strings).
+
+From v20 onward reviews are visual. Dashes in OCR columns mean no OCR was run.
 
 Reference: Astra reads the **original held-out handwriting** at **18.2% CER** (63.2% exact; v1 30.8%, v2 10.7%).
 
@@ -29,6 +31,14 @@ Reference: Astra reads the **original held-out handwriting** at **18.2% CER** (6
 | `v17` | v16 + harvested body n-gram ligatures (>= 5 instances, pooled across spellings) | 0.679 | 2.26 | 0.554 | 13.8% | 69.5% | 21.3% | 68.8% | 13.9% | 0.2% | 4.4% | 7322 |
 | `v18` | v17 + n-grams with >= 3 instances + per-n-gram instance choice by harvest similarity | 0.686 | 2.20 | 0.560 | — | — | — | — | — | — | — | — |
 | `v19` | v18 + geometry re-tuned for the round-4 model: all current values confirmed (same font as v18), OCR safety-net check | 0.686 | 2.20 | 0.560 | 15.3% | 67.7% | 21.5% | 69.8% | 12.8% | 0.8% | 8.4% | 7614 |
+| `v20` | Remove unrelated strokes | 0.683 | 2.23 | 0.558 | — | — | — | — | — | — | — | — |
+| `v21` | Restore missing letter structure | 0.685 | 2.22 | 0.558 | — | — | — | — | — | — | — | — |
+| `v22` | Contextual joined alternates | 0.685 | 2.21 | 0.559 | — | — | — | — | — | — | — | — |
+| `v23` | Restore marks and reposition clusters | 0.684 | 2.23 | 0.557 | — | — | — | — | — | — | — | — |
+| `v24` | Inspect common shapes and bowl joins | 0.688 | 2.17 | 0.562 | — | — | — | — | — | — | — | — |
+| `v25` | Repair lifted strokes and repeated kaf | 0.687 | 2.18 | 0.561 | — | — | — | — | — | — | — | — |
+| `v26` | Refine neighbouring joins | 0.687 | 2.18 | 0.561 | — | — | — | — | — | — | — | — |
+| `v27` | Clarify the gaf hook before final nun | 0.687 | 2.18 | 0.561 | — | — | — | — | — | — | — | — |
 
 ### `v1`
 
@@ -109,4 +119,36 @@ Round 4, step 3: n-grams with >= 3 instances (coverage of letters inside joined 
 ### `v19`
 
 Round 4, step 4: global geometry re-tuned for the new model on 300 harvest samples (model rebuilt per value; space stays at the measured 16 px). bearing_offset: 0.0 (0.7130) tried -1.0:0.7062, 0.0:0.7130, 1.0:0.7057, 2.0:0.6868 bearing_gain: 1.0 (0.7130) tried 0.8:0.7106, 1.0:0.7130, 1.2:0.7099 smooth_sigma: 0.6 (0.7130) tried 0.6:0.7130, 1.0:0.7110 connector_px: 7.0 (0.7130) tried 4.0:0.7121, 7.0:0.7130
+
+### `v20`
+
+Inspected isolated bodies and detached marks. Removed foreign loops, bars and dots, including strokes from neighbouring letters. Reject malformed runs and use shorter joins. Recut the gaf group from بگیریم.
+
+### `v21`
+
+Restored medial and final mim, the tooth in final sin and the initial kaf stem. Recut both paths in که and shared the کثر outline from حداکثر with کبر.
+
+### `v22`
+
+Match either or both adjacent body edges, including edges inside ligatures. Added alternatives for هما کما یعنی عیس عشقم, with separate component anchors.
+
+### `v23`
+
+Used the complete چ bar and dot from گچ. Separate lower clusters on consecutive teeth and reposition above marks near slashes.
+
+### `v24`
+
+Compared single candidates on harvest renders and selected clearer shared bodies by eye. Moved lower marks away from the final bowl. The first blind review still found contact in تاریخ and misread کمک.
+
+### `v25`
+
+Used independent pen paths from یخ‌خرد, moved the slash closer in کبر, and distinguished both slashes in کمک. Raised the lower bar in هیچ.
+
+### `v26`
+
+Used the shorter slash of کمان before alef, separated marks in آتش and قشنگ, and changed lower mark positions before a separate final jim. A shuffled reading identified the gaf in نگین as ambiguous.
+
+### `v27`
+
+Put the steeper hook of بجنگیم over its stem. Keep the tooth marks separate, including alternate spellings. This combination is absent from harvest renders and has a dedicated probe.
 

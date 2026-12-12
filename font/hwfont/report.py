@@ -38,8 +38,11 @@ FINAL_REASON = {
 
 def write(final: str):
     s = json.loads((ITER / "summary.json").read_text())
-    base = handwriting_baseline()["summary"]
     f = s[final]
+    if "ocr" not in f:
+        write_visual(final, f, s["v19"])
+        return
+    base = handwriting_baseline()["summary"]
     vz = s.get("ref-vazir", {})
     o, vo = f["ocr"], vz.get("ocr", {})
     pct = lambda d, k="cer": f"{d[k]:.1%}" if d else "—"
@@ -134,3 +137,46 @@ def write(final: str):
          "1 point CER between versions are within noise.",
          ]
     (OUTPUT / "REPORT.md").write_text("\n".join(L) + "\n", encoding="utf-8")
+
+def write_visual(version, entry, baseline):
+    build = entry["build"]
+    lines = [
+        f"# Heli Matn Hand {version}",
+        "",
+        f"[Eight words compared with v19 and the captures](audit/v19_{version}.png) · "
+        f"[Related spellings](audit/{version}/joins.png) · [Manual review](AUDIT.md) · "
+        "[Consistency](CONSISTENCY.md) · [Iterations](ITERATIONS.md)",
+        "",
+        "## Capture similarity",
+        "",
+        "All versions use the same 220 held-out captures, 110 from each collection. "
+        "Only the other 1,980 supplied pen strokes for glyph selection and editing. "
+        "These numbers measure image similarity. The manual review used no OCR.",
+        "",
+        f"| Measure | v19 | {version} |",
+        "|---|---:|---:|",
+    ]
+    for label, metric in [("Similarity", "similarity"), ("Mean Chamfer distance in px", "chamfer_px"),
+                          ("Ink intersection over union", "iou")]:
+        lines.append(f"| {label} | {baseline['visual'][metric]:.5f} | {entry['visual'][metric]:.5f} |")
+    for ds in ("v1", "v2"):
+        lines.append(f"| {ds} similarity | {baseline['visual_by_dataset'][ds]['similarity']:.5f} | "
+                     f"{entry['visual_by_dataset'][ds]['similarity']:.5f} |")
+    lines.extend([
+        "",
+        "## Shaping",
+        "",
+        f"The TTF and WOFF2 cover {build['cmap']} code points. The model contains "
+        f"{build['ngrams']} joined bodies, {build['variants']} contextual alternates and "
+        f"{build['marks']} separate marks. All outlines derive from Apple Pencil captures.",
+        "",
+        "The rules use the adjacent body shapes, including the first and last components "
+        "of already formed ligatures. Letter variants that differ only by dots or hamza "
+        "share outlines. ک and گ retain their distinct strokes, as do ا and آ.",
+        "",
+        "Use the regular Arabic shaping features, including contextual alternates and mark "
+        "attachment. Some handwritten hooks and clustered dots can still be ambiguous at "
+        "small sizes. See the manual review for specific cases.",
+        "",
+    ])
+    (OUTPUT / "REPORT.md").write_text("\n".join(lines), encoding="utf-8")
