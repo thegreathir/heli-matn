@@ -43,6 +43,9 @@
       outline: none;
       text-align: center;
     }
+    @media (max-width: 600px), (max-height: 500px) and (pointer: coarse) {
+      textarea { font-size: clamp(16px, 2vw + 1vh, 28px); }
+    }
     textarea:focus { border-color: #888; }
   </style>
 </head>
