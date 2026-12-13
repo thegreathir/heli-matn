@@ -2623,5 +2623,709 @@
   "fill_notes": [],
   "notes": "Put the steeper hook of بجنگیم over its stem. Keep the tooth marks separate, including alternate spellings. This combination is absent from harvest renders and has a dedicated probe.",
   "seconds": 2.7
+ },
+ "v28": {
+  "description": "Restore the shared initial sin",
+  "visual": {
+   "similarity": 0.6870602809001168,
+   "chamfer_px": 2.1834478646533655,
+   "iou": 0.5609361007542311
+  },
+  "visual_by_dataset": {
+   "v1": {
+    "similarity": 0.708858817802823,
+    "chamfer_px": 1.8886276287537718,
+    "iou": 0.5841169653352697
+   },
+   "v2": {
+    "similarity": 0.6652617439974108,
+    "chamfer_px": 2.4782681005529597,
+    "iou": 0.5377552361731922
+   }
+  },
+  "visual_by_category": {
+   "expressions": 0.7209572420213313,
+   "forms": 0.6541098731597845,
+   "numerals": 0.7030082403791572,
+   "punctuation": 0.6617770270015776,
+   "repetitions": 0.7199428616361006,
+   "sentences": 0.6146301268880959,
+   "tatweel": 0.5920911405081071,
+   "warmup": 0.6492039859927021,
+   "words": 0.708858817802823
+  },
+  "build": {
+   "glyphs": 929,
+   "cmap": 215,
+   "ascent": 3024,
+   "descent": -1868,
+   "bodies": 89,
+   "ngrams": 606,
+   "variants": 30,
+   "marks": 73
+  },
+  "fill_notes": [],
+  "notes": "Both سلام harvest references have three teeth. Use v1:67 instead of the four-tooth cut in مؤسس.",
+  "seconds": 1.8
+ },
+ "v29": {
+  "description": "Recover teeth in joined runs",
+  "visual": {
+   "similarity": 0.6878958394902075,
+   "chamfer_px": 2.1721078676232404,
+   "iou": 0.5617493064469097
+  },
+  "visual_by_dataset": {
+   "v1": {
+    "similarity": 0.7091586876594327,
+    "chamfer_px": 1.8823367380310805,
+    "iou": 0.584531895655606
+   },
+   "v2": {
+    "similarity": 0.6666329913209823,
+    "chamfer_px": 2.4618789972153996,
+    "iou": 0.5389667172382133
+   }
+  },
+  "visual_by_category": {
+   "expressions": 0.7209572420213313,
+   "forms": 0.6541098731597845,
+   "numerals": 0.7030082403791572,
+   "punctuation": 0.664819160579248,
+   "repetitions": 0.7199428616361006,
+   "sentences": 0.6223620794242033,
+   "tatweel": 0.5920911405081071,
+   "warmup": 0.6492039859927021,
+   "words": 0.7091586876594327
+  },
+  "build": {
+   "glyphs": 905,
+   "cmap": 215,
+   "ascent": 3024,
+   "descent": -1868,
+   "bodies": 89,
+   "ngrams": 582,
+   "variants": 30,
+   "marks": 73
+  },
+  "fill_notes": [],
+  "notes": "Drop 24 overly cursive or incomplete cuts. Restore the tooth before final ب in سیب and select intact forms of سر, سه and سلـ.",
+  "seconds": 0.6
+ },
+ "v30": {
+  "description": "Separate adjacent marks",
+  "visual": {
+   "similarity": 0.6852810383645016,
+   "chamfer_px": 2.22176050049074,
+   "iou": 0.5598644953114651
+  },
+  "visual_by_dataset": {
+   "v1": {
+    "similarity": 0.7046898505632608,
+    "chamfer_px": 1.9640946706713944,
+    "iou": 0.5815351206336569
+   },
+   "v2": {
+    "similarity": 0.6658722261657426,
+    "chamfer_px": 2.479426330310086,
+    "iou": 0.5381938699892732
+   }
+  },
+  "visual_by_category": {
+   "expressions": 0.7209572420213313,
+   "forms": 0.6541098731597845,
+   "numerals": 0.7030082403791572,
+   "punctuation": 0.6606707770281667,
+   "repetitions": 0.7199428616361006,
+   "sentences": 0.6216531359780452,
+   "tatweel": 0.5908848644223353,
+   "warmup": 0.6492039859927021,
+   "words": 0.7046898505632608
+  },
+  "build": {
+   "glyphs": 905,
+   "cmap": 215,
+   "ascent": 3024,
+   "descent": -1868,
+   "bodies": 89,
+   "ngrams": 582,
+   "variants": 30,
+   "marks": 73
+  },
+  "fill_notes": [],
+  "notes": "Review gaf hooks and the diagonal above شکل. Separate upper bars in مستقیم and lower marks in سیب.",
+  "seconds": 0.6
+ },
+ "v31": {
+  "description": "Preserve connected pen paths",
+  "visual": {
+   "similarity": 0.6851562922578531,
+   "chamfer_px": 2.2231876501622008,
+   "iou": 0.5595845049368495
+  },
+  "visual_by_dataset": {
+   "v1": {
+    "similarity": 0.7044403583499635,
+    "chamfer_px": 1.966948970014315,
+    "iou": 0.5809751398844257
+   },
+   "v2": {
+    "similarity": 0.6658722261657426,
+    "chamfer_px": 2.479426330310086,
+    "iou": 0.5381938699892732
+   }
+  },
+  "visual_by_category": {
+   "expressions": 0.7209572420213313,
+   "forms": 0.6541098731597845,
+   "numerals": 0.7030082403791572,
+   "punctuation": 0.6606707770281667,
+   "repetitions": 0.7199428616361006,
+   "sentences": 0.6216531359780452,
+   "tatweel": 0.5908848644223353,
+   "warmup": 0.6492039859927021,
+   "words": 0.7044403583499635
+  },
+  "build": {
+   "glyphs": 906,
+   "cmap": 215,
+   "ascent": 3024,
+   "descent": -1868,
+   "bodies": 89,
+   "ngrams": 583,
+   "variants": 30,
+   "marks": 73
+  },
+  "fill_notes": [],
+  "notes": "Use the original طح from سطح to stop the bowl crossing the loop. Revisit طر, the teeth of گسترده, and crowded mim joins.",
+  "seconds": 0.6
+ },
+ "v32": {
+  "description": "Contextual gaf spacing",
+  "visual": {
+   "similarity": 0.6858460455002138,
+   "chamfer_px": 2.2027363583991435,
+   "iou": 0.5599432404255181
+  },
+  "visual_by_dataset": {
+   "v1": {
+    "similarity": 0.705819864834685,
+    "chamfer_px": 1.926046386488201,
+    "iou": 0.5816926108617632
+   },
+   "v2": {
+    "similarity": 0.6658722261657426,
+    "chamfer_px": 2.479426330310086,
+    "iou": 0.5381938699892732
+   }
+  },
+  "visual_by_category": {
+   "expressions": 0.7209572420213313,
+   "forms": 0.6541098731597845,
+   "numerals": 0.7030082403791572,
+   "punctuation": 0.6606707770281667,
+   "repetitions": 0.7199428616361006,
+   "sentences": 0.6216531359780452,
+   "tatweel": 0.5908848644223353,
+   "warmup": 0.6492039859927021,
+   "words": 0.705819864834685
+  },
+  "build": {
+   "glyphs": 911,
+   "cmap": 215,
+   "ascent": 3024,
+   "descent": -1868,
+   "bodies": 94,
+   "ngrams": 583,
+   "variants": 35,
+   "marks": 73
+  },
+  "fill_notes": [],
+  "notes": "Read through ligatures for شگ and سگ. Move the shin dots below the hook, retain the loop of گ and separate the nun dot in آهنگ.",
+  "seconds": 0.6
+ },
+ "v33": {
+  "description": "Resolve neighbouring strokes",
+  "visual": {
+   "similarity": 0.6847712202680779,
+   "chamfer_px": 2.214017825046306,
+   "iou": 0.558968095810996
+  },
+  "visual_by_dataset": {
+   "v1": {
+    "similarity": 0.7036681586240335,
+    "chamfer_px": 1.9539333442127107,
+    "iou": 0.5797225197989672
+   },
+   "v2": {
+    "similarity": 0.6658742819121223,
+    "chamfer_px": 2.474102305879901,
+    "iou": 0.538213671823025
+   }
+  },
+  "visual_by_category": {
+   "expressions": 0.7209572420213313,
+   "forms": 0.6541098731597845,
+   "numerals": 0.7030082403791572,
+   "punctuation": 0.660044873868417,
+   "repetitions": 0.7198154974882783,
+   "sentences": 0.6221144614209299,
+   "tatweel": 0.5908902918752077,
+   "warmup": 0.6495303522480916,
+   "words": 0.7036681586240335
+  },
+  "build": {
+   "glyphs": 917,
+   "cmap": 215,
+   "ascent": 3024,
+   "descent": -1868,
+   "bodies": 97,
+   "ngrams": 583,
+   "variants": 41,
+   "marks": 73
+  },
+  "fill_notes": [],
+  "notes": "Blind reading and raster tests. Separate the hooks in خوشگل and آزمایشگاه. Correct lower clusters in بیچاره and check adjacent disconnected forms in تأثیر, اشک and کوچ.",
+  "seconds": 1.8
+ },
+ "v34": {
+  "description": "Limit spacing edits to crowded edges",
+  "visual": {
+   "similarity": 0.6868119718718161,
+   "chamfer_px": 2.1861203611860502,
+   "iou": 0.560512304168007
+  },
+  "visual_by_dataset": {
+   "v1": {
+    "similarity": 0.7073640570550305,
+    "chamfer_px": 1.9025901441311581,
+    "iou": 0.582515882332356
+   },
+   "v2": {
+    "similarity": 0.6662598866886017,
+    "chamfer_px": 2.4696505782409424,
+    "iou": 0.5385087260036578
+   }
+  },
+  "visual_by_category": {
+   "expressions": 0.7209572420213313,
+   "forms": 0.6541098731597845,
+   "numerals": 0.7030082403791572,
+   "punctuation": 0.6600337770413288,
+   "repetitions": 0.7203302298905692,
+   "sentences": 0.6221144614209299,
+   "tatweel": 0.5936107247490464,
+   "warmup": 0.6495303522480916,
+   "words": 0.7073640570550305
+  },
+  "build": {
+   "glyphs": 921,
+   "cmap": 215,
+   "ascent": 3024,
+   "descent": -1868,
+   "bodies": 97,
+   "ngrams": 583,
+   "variants": 45,
+   "marks": 73
+  },
+  "fill_notes": [],
+  "notes": "Restore normal hook bearings in مگس and نهنگ. Condition spacing on adjacent bodies in منتظر, دانش‌آموز and قژقژ.",
+  "seconds": 1.8
+ },
+ "v35": {
+  "description": "Check teeth in the compiled outlines",
+  "visual": {
+   "similarity": 0.6845310595287086,
+   "chamfer_px": 2.2154415257394784,
+   "iou": 0.5582427199494042
+  },
+  "visual_by_dataset": {
+   "v1": {
+    "similarity": 0.7029673900387245,
+    "chamfer_px": 1.96118802056979,
+    "iou": 0.5786000235482291
+   },
+   "v2": {
+    "similarity": 0.6660947290186928,
+    "chamfer_px": 2.4696950309091674,
+    "iou": 0.5378854163505793
+   }
+  },
+  "visual_by_category": {
+   "expressions": 0.7200045417371095,
+   "forms": 0.6541098731597845,
+   "numerals": 0.7030082403791572,
+   "punctuation": 0.6577428196055546,
+   "repetitions": 0.720385117257137,
+   "sentences": 0.6229497658203479,
+   "tatweel": 0.5947366675311069,
+   "warmup": 0.649541423286504,
+   "words": 0.7029673900387245
+  },
+  "build": {
+   "glyphs": 913,
+   "cmap": 215,
+   "ascent": 3024,
+   "descent": -1868,
+   "bodies": 98,
+   "ngrams": 574,
+   "variants": 46,
+   "marks": 73
+  },
+  "fill_notes": [],
+  "notes": "Look for extra and missing peaks spanning cuts, including نیست and نسترن. Compare structurally valid sources on harvest spellings. Keep the dedicated three-tooth سلام capture before lam-alef.",
+  "seconds": 1.8
+ },
+ "v36": {
+  "description": "Match isolated forms and lam-alef spacing",
+  "visual": {
+   "similarity": 0.6859467435537642,
+   "chamfer_px": 2.195676406503789,
+   "iou": 0.5598228030854461
+  },
+  "visual_by_dataset": {
+   "v1": {
+    "similarity": 0.7052184823741362,
+    "chamfer_px": 1.9387256071201553,
+    "iou": 0.5807129801748194
+   },
+   "v2": {
+    "similarity": 0.6666750047333924,
+    "chamfer_px": 2.452627205887423,
+    "iou": 0.5389326259960728
+   }
+  },
+  "visual_by_category": {
+   "expressions": 0.7171283439684818,
+   "forms": 0.6649056277699396,
+   "numerals": 0.7030082403791572,
+   "punctuation": 0.6627932368105502,
+   "repetitions": 0.7254487224952907,
+   "sentences": 0.6268502772163659,
+   "tatweel": 0.5943939963538543,
+   "warmup": 0.6311727913166204,
+   "words": 0.7052184823741362
+  },
+  "build": {
+   "glyphs": 915,
+   "cmap": 215,
+   "ascent": 3024,
+   "descent": -1868,
+   "bodies": 99,
+   "ngrams": 574,
+   "variants": 48,
+   "marks": 73
+  },
+  "fill_notes": [],
+  "notes": "Recover the descending mim of سلام after lam-alef. Select isolated forms from دلالاً، مهـربان، آب‌وهوا and چاپ دوم. Limit extra spacing in بر to a neighbouring yeh.",
+  "seconds": 1.8
+ },
+ "v37": {
+  "description": "Fit mim shoulders and final kaf joins",
+  "visual": {
+   "similarity": 0.6852142176160041,
+   "chamfer_px": 2.2006375560892693,
+   "iou": 0.5591352654730534
+  },
+  "visual_by_dataset": {
+   "v1": {
+    "similarity": 0.704101953654959,
+    "chamfer_px": 1.9409713971791638,
+    "iou": 0.5795322538774341
+   },
+   "v2": {
+    "similarity": 0.6663264815770491,
+    "chamfer_px": 2.4603037149993745,
+    "iou": 0.5387382770686725
+   }
+  },
+  "visual_by_category": {
+   "expressions": 0.7171283439684818,
+   "forms": 0.6531587150247968,
+   "numerals": 0.7030082403791572,
+   "punctuation": 0.6627932368105502,
+   "repetitions": 0.7254487224952907,
+   "sentences": 0.6268502772163659,
+   "tatweel": 0.5943939963538543,
+   "warmup": 0.6408742706423303,
+   "words": 0.704101953654959
+  },
+  "build": {
+   "glyphs": 919,
+   "cmap": 215,
+   "ascent": 3024,
+   "descent": -1868,
+   "bodies": 101,
+   "ngrams": 574,
+   "variants": 52,
+   "marks": 73
+  },
+  "fill_notes": [],
+  "notes": "Keep the original outline of the tall mim close to لا. Restore clearance after alef, the usual medial sin and gaf proportions, and separate marks in خشک and مثلث‌ثابت.",
+  "seconds": 1.8
+ },
+ "v38": {
+  "description": "Unify sin and clear crowded diagonals",
+  "visual": {
+   "similarity": 0.6852906781981991,
+   "chamfer_px": 2.1997866889173663,
+   "iou": 0.5595066370023268
+  },
+  "visual_by_dataset": {
+   "v1": {
+    "similarity": 0.7039855970946503,
+    "chamfer_px": 1.9404620423612395,
+    "iou": 0.5795917582769741
+   },
+   "v2": {
+    "similarity": 0.6665957593017477,
+    "chamfer_px": 2.4591113354734935,
+    "iou": 0.5394215157276797
+   }
+  },
+  "visual_by_category": {
+   "expressions": 0.7180653695842294,
+   "forms": 0.6532086748577245,
+   "numerals": 0.7030082403791572,
+   "punctuation": 0.6650962606906584,
+   "repetitions": 0.724879102726432,
+   "sentences": 0.6260125014503574,
+   "tatweel": 0.593268053571794,
+   "warmup": 0.6422512870091623,
+   "words": 0.7039855970946503
+  },
+  "build": {
+   "glyphs": 919,
+   "cmap": 215,
+   "ascent": 3025,
+   "descent": -1868,
+   "bodies": 101,
+   "ngrams": 574,
+   "variants": 52,
+   "marks": 73
+  },
+  "fill_notes": [],
+  "notes": "Use the three teeth of v1:67 for all ordinary initial sin and shin forms. Restore the usual bar in بر and clear the adjacent loops of خشک and تأثیرگذار.",
+  "seconds": 1.8
+ },
+ "v39": {
+  "description": "Recover adjacent medial teeth",
+  "visual": {
+   "similarity": 0.6877577487760407,
+   "chamfer_px": 2.1671299611572614,
+   "iou": 0.5619739166075068
+  },
+  "visual_by_dataset": {
+   "v1": {
+    "similarity": 0.7074626009511558,
+    "chamfer_px": 1.9048722460981435,
+    "iou": 0.58402067655826
+   },
+   "v2": {
+    "similarity": 0.6680528966009255,
+    "chamfer_px": 2.429387676216379,
+    "iou": 0.5399271566567537
+   }
+  },
+  "visual_by_category": {
+   "expressions": 0.7243473556033732,
+   "forms": 0.654327072124976,
+   "numerals": 0.7030082403791572,
+   "punctuation": 0.6641220241656993,
+   "repetitions": 0.7210321745133552,
+   "sentences": 0.6285992130898809,
+   "tatweel": 0.595397065528588,
+   "warmup": 0.6468885889199985,
+   "words": 0.7074626009511558
+  },
+  "build": {
+   "glyphs": 919,
+   "cmap": 215,
+   "ascent": 3025,
+   "descent": -1868,
+   "bodies": 101,
+   "ngrams": 574,
+   "variants": 52,
+   "marks": 73
+  },
+  "fill_notes": [],
+  "notes": "Review the two shallow teeth in شبنم after a blind reading. Compare shared با, بو, isolated waw and jim bodies with harvest spellings.",
+  "seconds": 1.8
+ },
+ "v40": {
+  "description": "Separate the bowl and its neighbours",
+  "visual": {
+   "similarity": 0.6858770528194174,
+   "chamfer_px": 2.192660173395029,
+   "iou": 0.5601133216890649
+  },
+  "visual_by_dataset": {
+   "v1": {
+    "similarity": 0.705837386864254,
+    "chamfer_px": 1.9207539901666923,
+    "iou": 0.5817169769835966
+   },
+   "v2": {
+    "similarity": 0.6659167187745807,
+    "chamfer_px": 2.4645663566233655,
+    "iou": 0.5385096663945332
+   }
+  },
+  "visual_by_category": {
+   "expressions": 0.7192452007319119,
+   "forms": 0.6452066308728269,
+   "numerals": 0.7030082403791572,
+   "punctuation": 0.661321734040535,
+   "repetitions": 0.7216017942822139,
+   "sentences": 0.626304662498281,
+   "tatweel": 0.5944198009146127,
+   "warmup": 0.6499804595419183,
+   "words": 0.705837386864254
+  },
+  "build": {
+   "glyphs": 919,
+   "cmap": 215,
+   "ascent": 3025,
+   "descent": -1868,
+   "bodies": 102,
+   "ngrams": 573,
+   "variants": 53,
+   "marks": 73
+  },
+  "fill_notes": [],
+  "notes": "Use the verified double medial tooth before mim. Keep the dot of باغ clear of the bowl and space چرخ after ra. Check the waw head in دو.",
+  "seconds": 1.8
+ },
+ "v41": {
+  "description": "Distinguish the teeth before mim",
+  "visual": {
+   "similarity": 0.6863158790643082,
+   "chamfer_px": 2.18600024390956,
+   "iou": 0.5605639159667188
+  },
+  "visual_by_dataset": {
+   "v1": {
+    "similarity": 0.7061410434454948,
+    "chamfer_px": 1.919161342373616,
+    "iou": 0.5822985197875896
+   },
+   "v2": {
+    "similarity": 0.6664907146831217,
+    "chamfer_px": 2.4528391454455036,
+    "iou": 0.5388293121458481
+   }
+  },
+  "visual_by_category": {
+   "expressions": 0.7211214186670976,
+   "forms": 0.6452066308728269,
+   "numerals": 0.7030082403791572,
+   "punctuation": 0.6631502796191727,
+   "repetitions": 0.7216017942822139,
+   "sentences": 0.6284136131032728,
+   "tatweel": 0.595397065528588,
+   "warmup": 0.6475991604876425,
+   "words": 0.7061410434454948
+  },
+  "build": {
+   "glyphs": 920,
+   "cmap": 215,
+   "ascent": 3025,
+   "descent": -1868,
+   "bodies": 102,
+   "ngrams": 573,
+   "variants": 54,
+   "marks": 73
+  },
+  "fill_notes": [],
+  "notes": "Apply the same pair of teeth in می‌بینم. Keep the compact waw of وضع, and separate both marks on the contextual form in استراتژی.",
+  "seconds": 1.8
+ },
+ "v42": {
+  "description": "Keep the dot near its own tooth",
+  "visual": {
+   "similarity": 0.6867681348866429,
+   "chamfer_px": 2.1795735899026156,
+   "iou": 0.5609224001377642
+  },
+  "visual_by_dataset": {
+   "v1": {
+    "similarity": 0.7067956769640104,
+    "chamfer_px": 1.9103802866655064,
+    "iou": 0.5829812492418992
+   },
+   "v2": {
+    "similarity": 0.6667405928092754,
+    "chamfer_px": 2.448766893139725,
+    "iou": 0.5388635510336289
+   }
+  },
+  "visual_by_category": {
+   "expressions": 0.7231239954486595,
+   "forms": 0.6452066308728269,
+   "numerals": 0.7030082403791572,
+   "punctuation": 0.6638415762360012,
+   "repetitions": 0.7210321745133552,
+   "sentences": 0.6286202729856892,
+   "tatweel": 0.595397065528588,
+   "warmup": 0.6472032993114616,
+   "words": 0.7067956769640104
+  },
+  "build": {
+   "glyphs": 921,
+   "cmap": 215,
+   "ascent": 3025,
+   "descent": -1868,
+   "bodies": 102,
+   "ngrams": 573,
+   "variants": 55,
+   "marks": 73
+  },
+  "fill_notes": [],
+  "notes": "Use full clearance for با only before an isolated ain bowl. Retain the ordinary بر anchors outside the crowded context of استراتژی.",
+  "seconds": 1.8
+ },
+ "v43": {
+  "description": "Separate the nun dot in نژادی",
+  "visual": {
+   "similarity": 0.6867681348866429,
+   "chamfer_px": 2.1795735899026156,
+   "iou": 0.5609224001377642
+  },
+  "visual_by_dataset": {
+   "v1": {
+    "similarity": 0.7067956769640104,
+    "chamfer_px": 1.9103802866655064,
+    "iou": 0.5829812492418992
+   },
+   "v2": {
+    "similarity": 0.6667405928092754,
+    "chamfer_px": 2.448766893139725,
+    "iou": 0.5388635510336289
+   }
+  },
+  "visual_by_category": {
+   "expressions": 0.7231239954486595,
+   "forms": 0.6452066308728269,
+   "numerals": 0.7030082403791572,
+   "punctuation": 0.6638415762360012,
+   "repetitions": 0.7210321745133552,
+   "sentences": 0.6286202729856892,
+   "tatweel": 0.595397065528588,
+   "warmup": 0.6472032993114616,
+   "words": 0.7067956769640104
+  },
+  "build": {
+   "glyphs": 922,
+   "cmap": 215,
+   "ascent": 3025,
+   "descent": -1868,
+   "bodies": 102,
+   "ngrams": 573,
+   "variants": 56,
+   "marks": 73
+  },
+  "fill_notes": [],
+  "notes": "Keep the upper dot outside the zhe loop before an isolated alef. Recheck all shared joins and contextual alternates.",
+  "seconds": 1.8
  }
 }

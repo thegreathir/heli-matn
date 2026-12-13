@@ -139,8 +139,8 @@ def _html(ttf):
 @font-face {{ font-family: "Vazirmatn"; src: local("Vazirmatn"),
   url(https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/fonts/webfonts/Vazirmatn-Regular.woff2) format("woff2"); }}
 body {{ font-family: Vazirmatn, sans-serif; margin: 2rem; background: #fafafa; }}
-textarea {{ width: 100%; height: 14rem; font-family: "Heli Matn Hand", Vazirmatn; font-size: var(--s, 48px);
-  line-height: 1.7; border: 1px solid #ccc; padding: 1rem; background: white; }}
+textarea {{ width: 100%; height: 65vh; font-family: "Heli Matn Hand", Vazirmatn; font-size: var(--s, 48px);
+  line-height: normal; border: 1px solid #ccc; padding: 1rem; background: white; }}
 </style></head><body>
 <h1>Heli Matn Hand</h1>
 <p>Font stack: <code>font-family: "Heli Matn Hand", Vazirmatn</code>. The font contains only handwritten

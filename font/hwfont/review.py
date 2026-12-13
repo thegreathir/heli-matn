@@ -184,3 +184,15 @@ if __name__ == "__main__":
     revised = deepcopy(original)
     curate.revise(revised, library, number)
     evidence(original, revised, release_path("v19"), release_path(f"v{number}"), f"v{number}")
+    if number >= 28:
+        from . import quality
+        previous = deepcopy(original)
+        curate.revise(previous, library, 27)
+        root = OUTPUT / "audit"
+        version = f"v{number}"
+        for v, m in (("v27", previous), (version, revised)):
+            print(v, quality.audit(m, release_path(v), root/v))
+        quality.comparison(release_path("v27"), release_path(version),
+                           root/f"v27_{version}.png", version, revised.P.scale)
+        quality.compare_initial_sin(release_path("v27"), release_path(version), version,
+                                    revised.P.scale, root/version/"initial_sin.json")

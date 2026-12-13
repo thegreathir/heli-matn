@@ -8,6 +8,7 @@ from fontTools.ttLib import TTFont
 
 from hwfont import OUTPUT
 from hwfont.releases import releases
+from hwfont.quality import READING, inventory, tooth_profile
 from hwfont.textgen import LETTERS, suites
 from hwfont.data import load_samples
 
@@ -37,22 +38,47 @@ def _bodies(hb, marks, text):
     return [g.name for g in hb.shape_line(text) if g.name not in marks]
 
 
-def _model():
+@pytest.fixture(scope="module")
+def model():
     import json
-    from hwfont import WORK, font2
-    from hwfont.iterate import ITER
-    import glob
+    from hwfont import font2
     cfg = json.loads((OUTPUT / "SHIPPED_CONFIG.json").read_text())
     return font2.model_from_cfg(cfg)[0]
 
 
-def test_resolver_matches_harfbuzz(hb, marks):
+@pytest.fixture(scope="module")
+def rows(model):
+    return inventory(model, TTF)
+
+
+def test_all_bodies_exercised_and_reviewed_peaks_match(model, rows):
+    assert {row["id"] for row in rows if row["probe"]} == set(model.bodies)
+    assert not [row for row in rows if row.get("observed") != row.get("expected")]
+
+
+def test_salam_uses_three_teeth_and_a_shared_join(hb, marks):
+    from scipy.ndimage import label
+    from hwfont.shaping import StackRenderer
+
+    join = _bodies(hb, marks, "سلا")
+    assert len(join) == 2
+    assert len(tooth_profile(hb, join[-1])) == 3
+    for text in ("سلام", "شلا", "سلاح", "سلامتی", "سلامت"):
+        assert _bodies(hb, marks, text)[-2:] == join
+    ink = np.asarray(StackRenderer(TTF).render("سلام", .08)) < 128
+    assert label(ink, np.ones((3, 3)))[1] == 2
+    # Between shin and mim each of ب and ن has its own rise.
+    assert len(tooth_profile(hb, _bodies(hb, marks, "شبنم")[1])) == 2
+
+
+def test_resolver_matches_harfbuzz(hb, marks, model, rows):
     from hwfont import font2
     from hwfont.font2 import gname
-    M = _model()
+    M = model
     texts = [s.text for s in load_samples()] + [t for v in suites().values() for t in v]
-    from hwfont.review import WORDS, probes
-    texts.extend(WORDS + "میخ مهیج بپیچ کمک کثر عشقم عشفق عشقی".split())
+    from hwfont.review import probes
+    texts.extend(READING + "میخ مهیج بپیچ عشفق عشقی تأثیر تا‌ثیر تا ثیر وج و‌ج هم‌ا".split())
+    texts.extend(row["probe"] for row in rows if row["probe"])
     for bid, text in probes(M):
         assert any(name == bid or name.startswith(bid + ".ctx") for name in _bodies(hb, marks, text))
         texts.append(text)
@@ -146,8 +172,11 @@ def test_reviewed_word_structure(hb, marks):
     assert max(label(row)[1] for row in ink[:hb.ft.glyph.bitmap_top]) >= 4
 
 
-@pytest.mark.parametrize("size", [32, 40, 55, 80])
+@pytest.mark.parametrize("size", [16, 20, 32, 40, 55, 80])
 def test_reviewed_marks_clear_neighbouring_ink(size):
-    from hwfont.review import WORDS, mark_overlaps
-    texts = WORDS + "بین شکل شکست نمک تغییر آتش تاریخ یخ سیخ هیچ تکذیب کمان کمک بگین".split()
-    assert not any(mark_overlaps(TTF, texts, size))
+    from hwfont.review import mark_overlaps
+    texts = READING + (
+        "بین شکست نمک تغییر آتش یخ هیچ تکذیب کمان باغ چرخ خشک تأثیرگذار نژادی استراتژی می‌بینم "
+        "آهنگ آثار منتظر اشک شگشت بیچاره پیچیدگی آزمایشگاه قژقژ"
+    ).split()
+    assert not [t for t, n in zip(texts, mark_overlaps(TTF, texts, size)) if n]
