@@ -7,11 +7,11 @@ import pytest
 from fontTools.ttLib import TTFont
 
 from hwfont import OUTPUT
+from hwfont.releases import releases
 from hwfont.textgen import LETTERS, suites
 from hwfont.data import load_samples
 
-TTF = OUTPUT / "HeliMatnHand.ttf"
-pytestmark = pytest.mark.skipif(not TTF.exists(), reason="font not built yet")
+TTF = releases()[-1]
 
 TWINS = ["بپتثنیئ", "جچحخ", "دذ", "رزژ", "سش", "صض", "طظ", "عغ", "فق", "وؤ", "اأ"]
 

@@ -175,7 +175,7 @@ if __name__ == "__main__":
     import json
     from . import OUTPUT, curate, font2
     from .harvest import load_library
-    from .iterate import font_path
+    from .releases import release_path
 
     config = json.loads((OUTPUT / "SHIPPED_CONFIG.json").read_text())
     number = config.pop("review")
@@ -183,6 +183,4 @@ if __name__ == "__main__":
     original, _ = font2.model_from_cfg(config, library)
     revised = deepcopy(original)
     curate.revise(revised, library, number)
-    if not font_path("v19").exists():
-        font2.build(original, font_path("v19"), "6.19", woff2=False)
-    evidence(original, revised, font_path("v19"), OUTPUT / "HeliMatnHand.ttf", f"v{number}")
+    evidence(original, revised, release_path("v19"), release_path(f"v{number}"), f"v{number}")

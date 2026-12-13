@@ -99,7 +99,7 @@ def write(final: str):
          "- Fallback: `font-family: \"Heli Matn Hand\", Vazirmatn`. Latin letters, ASCII digits and Latin "
          "punctuation are drawn by Vazirmatn (see `showcase/random_mixed_fallback.png`).", "",
          "## Deliverables", "",
-         "- [HeliMatnHand.ttf](HeliMatnHand.ttf), [HeliMatnHand.woff2](HeliMatnHand.woff2)",
+         f"- [TTF](fonts/HeliMatnHand-{final}.ttf) · [WOFF2](fonts/HeliMatnHand-{final}.woff2)",
          "- Handwriting vs. font: `showcase/db_comparison_holdout_1..6.png` (all 220 held-out samples, labelled with "
          "similarity and Astra's reading of both) and `showcase/db_comparison_harvest.png`",
          "- Random strings: `showcase/random_pseudo.png`, `random_phrases.png`, `random_sentences.png`, "
@@ -143,6 +143,7 @@ def write_visual(version, entry, baseline):
     lines = [
         f"# Heli Matn Hand {version}",
         "",
+        f"[TTF](fonts/HeliMatnHand-{version}.ttf) · [WOFF2](fonts/HeliMatnHand-{version}.woff2) · "
         f"[Eight words compared with v19 and the captures](audit/v19_{version}.png) · "
         f"[Related spellings](audit/{version}/joins.png) · [Manual review](AUDIT.md) · "
         "[Consistency](CONSISTENCY.md) · [Iterations](ITERATIONS.md)",

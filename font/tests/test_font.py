@@ -1,4 +1,4 @@
-"""Font-level checks. Run against output/HeliMatnHand.ttf (the shipped font)."""
+"""Font-level checks. Run against the latest release."""
 
 import subprocess
 import shutil
@@ -7,14 +7,13 @@ import numpy as np
 import pytest
 from fontTools.ttLib import TTFont
 
-from hwfont import OUTPUT
+from hwfont.releases import releases
 from hwfont.charset import EXPECTED_DB_CHARSET, all_aliases, font_codepoints
 from hwfont.data import load_samples
 from hwfont.render import renderer
 from hwfont.shaping import shaper
 
-TTF = OUTPUT / "HeliMatnHand.ttf"
-pytestmark = pytest.mark.skipif(not TTF.exists(), reason="font not built yet")
+TTF = releases()[-1]
 
 
 @pytest.fixture(scope="module")

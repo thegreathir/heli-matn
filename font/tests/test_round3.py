@@ -8,12 +8,11 @@ import numpy as np
 import pytest
 from fontTools.ttLib import TTFont
 
-from hwfont import OUTPUT
+from hwfont.releases import releases
 from hwfont.build import gname
 from hwfont.shaping import shaper
 
-TTF = OUTPUT / "HeliMatnHand.ttf"
-pytestmark = pytest.mark.skipif(not TTF.exists(), reason="font not built yet")
+TTF = releases()[-1]
 
 
 @pytest.fixture(scope="module")

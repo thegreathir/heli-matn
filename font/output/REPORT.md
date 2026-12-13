@@ -1,6 +1,6 @@
 # Heli Matn Hand v27
 
-[Eight words compared with v19 and the captures](audit/v19_v27.png) · [Related spellings](audit/v27/joins.png) · [Manual review](AUDIT.md) · [Consistency](CONSISTENCY.md) · [Iterations](ITERATIONS.md)
+[TTF](fonts/HeliMatnHand-v27.ttf) · [WOFF2](fonts/HeliMatnHand-v27.woff2) · [Eight words compared with v19 and the captures](audit/v19_v27.png) · [Related spellings](audit/v27/joins.png) · [Manual review](AUDIT.md) · [Consistency](CONSISTENCY.md) · [Iterations](ITERATIONS.md)
 
 ## Capture similarity
 
