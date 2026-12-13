@@ -40,7 +40,7 @@ def write(final: str):
     s = json.loads((ITER / "summary.json").read_text())
     f = s[final]
     if "ocr" not in f:
-        write_visual(final, f, s["v19"])
+        write_visual(final, f, s)
         return
     base = handwriting_baseline()["summary"]
     vz = s.get("ref-vazir", {})
@@ -138,13 +138,19 @@ def write(final: str):
          ]
     (OUTPUT / "REPORT.md").write_text("\n".join(L) + "\n", encoding="utf-8")
 
-def write_visual(version, entry, baseline):
+def write_visual(version, entry, summary):
+    versions = ["v19"]
+    proof = ""
+    if int(version[1:]) > 27:
+        versions.append("v27")
+        proof = f"[v27 and the original handwriting](audit/v27_{version}.png) · "
+    versions.append(version)
     build = entry["build"]
     lines = [
         f"# Heli Matn Hand {version}",
         "",
         f"[TTF](fonts/HeliMatnHand-{version}.ttf) · [WOFF2](fonts/HeliMatnHand-{version}.woff2) · "
-        f"[Eight words compared with v19 and the captures](audit/v19_{version}.png) · "
+        f"{proof}[Eight words compared with v19 and the captures](audit/v19_{version}.png) · "
         f"[Related spellings](audit/{version}/joins.png) · [Manual review](AUDIT.md) · "
         "[Consistency](CONSISTENCY.md) · [Iterations](ITERATIONS.md)",
         "",
@@ -154,15 +160,16 @@ def write_visual(version, entry, baseline):
         "Only the other 1,980 supplied pen strokes for glyph selection and editing. "
         "These numbers measure image similarity. The manual review used no OCR.",
         "",
-        f"| Measure | v19 | {version} |",
-        "|---|---:|---:|",
+        "| Measure | " + " | ".join(versions) + " |",
+        "|---|" + "---:|" * len(versions),
     ]
     for label, metric in [("Similarity", "similarity"), ("Mean Chamfer distance in px", "chamfer_px"),
                           ("Ink intersection over union", "iou")]:
-        lines.append(f"| {label} | {baseline['visual'][metric]:.5f} | {entry['visual'][metric]:.5f} |")
+        scores = [summary[v]["visual"][metric] for v in versions]
+        lines.append(f"| {label} | " + " | ".join(f"{n:.5f}" for n in scores) + " |")
     for ds in ("v1", "v2"):
-        lines.append(f"| {ds} similarity | {baseline['visual_by_dataset'][ds]['similarity']:.5f} | "
-                     f"{entry['visual_by_dataset'][ds]['similarity']:.5f} |")
+        scores = [summary[v]["visual_by_dataset"][ds]["similarity"] for v in versions]
+        lines.append(f"| {ds} similarity | " + " | ".join(f"{n:.5f}" for n in scores) + " |")
     lines.extend([
         "",
         "## Shaping",

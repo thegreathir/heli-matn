@@ -290,7 +290,7 @@ class Review:
 
 
 def revise(model, lib, version):
-    if version not in range(20, 28):
+    if version not in range(20, 44):
         raise ValueError(f"Unknown manual review version {version}")
     model.contexts = []
     r = Review(model, lib)
@@ -320,3 +320,241 @@ def revise(model, lib, version):
         r.move(b, 0, "above", 4, -3)
         r.move(b, 0, "below", 6, 0)
         r.alternate("نگیـ", b, nxt="ـن")
+    if version >= 28:
+        _structural_review(r, version)
+
+
+def _structural_review(r, version):
+    # The former cut between the two sins of مؤسس included a fourth
+    # tooth. Both occurrences of سلام start with three, shared by ش.
+    r.put("سـ", r.capture("v1:67", 0))
+    if version >= 29:
+        # Entire runs can hide the corrected single. In these harvest cuts
+        # the writer either swept through sin or the cut lost a tooth.
+        # Let the next shorter match supply the remaining letters.
+        r.remove("ستپـ سید ستقـ شح شی شما ـستأ ـسئو ـسئلـ ـسئله ـستم ـستن ـسته")
+        r.remove("ـیستنـ ـیست بستا ببخشـ مسئـ مسئو مسئلـ مسئله ـمسـ کسپـ گستـ")
+        for pattern, source, i in [
+            ("سر", "v1:236", 0), ("سلـ", "v2:587", 14), ("سه", "v1:591", 3),
+            ("ـیت", "v1:656", 1),
+        ]:
+            r.put(pattern, r.capture(source, i, 2))
+    if version >= 34:
+        # Save the original hook bearings for ordinary neighbours.
+        ordinary = {pat: deepcopy(r.get(pat)) for pat in ("ـگ", "ـگـ", "قژ", "منتـ")}
+    if version >= 30:
+        # Keep the loop of the gaf hook over its stem. The original
+        # attachment came from a much wider neighbour in the source.
+        for pat in ("ـگ", "ـگـ"):
+            b = r.get(pat)
+            stem, hook = b.strokes
+            top = stem[stem[:, 1].argmax()]
+            hook += top - hook[hook[:, 1].argmin()] + [-4*r.scale, 19*r.scale]
+        # Give adjacent bars separate attachment positions, including
+        # ت + ق in مستقیم and استقلال. Dotted and undotted twins share
+        # the component anchors even when only one of them needs a mark.
+        for pat, i, side, dx, dy in [
+            ("ـتقـ", 0, "above", 4, 3), ("ـتقـ", 1, "above", -5, -2),
+            ("ـیت", 0, "below", 8, 0), ("ـیت", 1, "below", -3, 0),
+            ("ـید", 0, "below", 6, 0), ("قژ", 0, "above", 2, 5),
+        ]:
+            r.move(r.get(pat), i, side, dx, dy)
+        # Use the shorter diagonal from the actual کمان capture.
+        b = r.get("شکـ")
+        b.strokes[-1] = r.capture("v2:951", 4).strokes[1] + [0, -6*r.scale]
+        b.source += "+v2:951"
+    if version >= 31:
+        # Preserve the two separate heads in سطح. Joining the stock bowl
+        # directly to the ط had drawn the bowl through the loop.
+        for pattern, key, i, count in [
+            ("ـطح", "v1:220", 1, 2), ("ـطر", "v1:47", 1, 2),
+            ("ـستر", "v1:558", 2, 3), ("ـیم", "v1:697", 1, 2),
+            ("ـیستـ", "v1:1095", 4, 3),
+        ]:
+            r.put(pattern, r.capture(key, i, count))
+        # The rightmost stroke of the new mim overlaps a low yeh bar.
+        r.move(r.get("ـیم"), 0, "below", 7, 0)
+    if version >= 32:
+        # A gaf hook extends into the preceding letter. Reserve a lower
+        # lane for the shin dots even when gaf starts a longer ligature.
+        for pattern in ("ـگـ", "ـگ"):
+            sin = deepcopy(r.get("سـ"))
+            r.move(sin, 0, "above", 5, -18)
+            r.alternate("سـ", sin, nxt=pattern)
+            gaf = deepcopy(r.get(pattern))
+            gaf.strokes[-1] += [-3*r.scale, 17*r.scale]
+            r.alternate(pattern, gaf, prev="سـ")
+        if version < 34:
+            # The high hook clears the nun dot in آهنگ.
+            gaf = deepcopy(r.get("ـگ"))
+            gaf.strokes[-1] += [0, 17*r.scale]
+            r.alternate("ـگ", gaf, prev="ـنـ")
+    if version >= 33:
+        # Blind readings of خوشگل and شگفت exposed the overlap of two
+        # pen loops. Keep both marks and put the gaf stem back above ل.
+        gl = r.combine(r.get("ـگـ"), r.get("ـل"))
+        gl.strokes[1] += [0, 18*r.scale]
+        r.put("ـگل", gl)
+        r.move(r.get("ـشگـ"), 0, "above", 3, -13)
+        r.move(r.get("ـشت"), 0, "above", -6, -4)
+        # The same gap is needed under the kaf slash in اشک.
+        sin = deepcopy(r.get("سـ"))
+        r.move(sin, 0, "above", 6, -16)
+        r.alternate("سـ", sin, nxt="ـک")
+        # Keep the isolated jim bowl clear of the preceding waw.
+        for prev in ("ـو", "و"):
+            jim = deepcopy(r.get("ج"))
+            jim.advance += round((7 if version >= 34 else 11)*r.scale)
+            r.alternate("ج", jim, prev=prev)
+        # Read exposed edges of adjacent ligatures, even after a letter
+        # with no left join. Avoid shifting dots in unrelated uses of با.
+        for pat, prev, dx, dy in [
+            ("تا", "آ", -18 if version >= 34 else -14, -11), ("ثیر", "ـا", -16, -1),
+        ]:
+            alt = deepcopy(r.get(pat))
+            r.move(alt, 0, "above", dx, dy)
+            r.alternate(pat, alt, prev=prev)
+        kr = deepcopy(r.get("کر"))
+        kr.strokes[-1] += [-24*r.scale, 0]
+        r.alternate("کر", kr, prev="ـد")
+        # Centre each bar on the tooth it owns. The compact pen cuts in
+        # these sequences otherwise superimpose two independent marks.
+        for pat, i, side, dx, dy in [
+            ("بچه", 0, "below", 11, 0), ("بیچـ", 0, "below", 7, 1),
+            ("بیچـ", 1, "below", 9, 3), ("بیچـ", 2, "below", 2, -5),
+            ("ـید", 0, "below", -8, 3), ("مستا", 2, "above", 9, 0),
+            ("ـتثنـ", 1, "above", -10, 0),
+            ("ـستر", 1, "above", 3, -2), ("ـستنـ", 1, "above", 6, -2),
+            ("ـستنـ", 2, "above", -4, 0),
+            ("منتـ", 1, "above", 8, 0),
+            ("منتـ", 2, "above", 9, 0), ("ـطر", 0, "above", 4, -5),
+            ("صبح", 1, "below", 5, 2), ("قژ", 0, "above", -7, 6),
+        ]:
+            r.move(r.get(pat), i, side, dx, dy)
+    if version >= 34:
+        # The moved hooks cost fidelity in نهنگ, مگس and لگن. Leave the
+        # lower version in the contextual rules only. Likewise, reserve
+        # the extra spacing of منتظر and قژقژ for their crowded edges.
+        for pat, nxt in [("منتـ", "ـطـ"), ("قژ", "قـ")]:
+            r.alternate(pat, deepcopy(r.get(pat)), nxt=nxt)
+        for pat, b in ordinary.items():
+            r.put(pat, b)
+        # The second qaf bar needs to clear the first zhe loop too.
+        alternate = deepcopy(r.get("قژ"))
+        r.move(alternate, 0, "above", -5, 11)
+        r.alternate("قژ", alternate, prev="ـژ")
+        # A rightward madda otherwise overwrites the shin dots in دانش‌آموز.
+        alef = deepcopy(r.get("آ"))
+        alef.advance += round(28*r.scale)
+        r.alternate("آ", alef, prev="ـش")
+        if version < 38:
+            r.move(r.get("بر"), 1, "above", -9 if version == 34 else -6, -6 if version == 34 else 0)
+        hook = deepcopy(r.get("گذ"))
+        hook.strokes[-1] += [(-30 if version >= 38 else -19)*r.scale, 5*r.scale]
+        r.alternate("گذ", hook, prev="ـر")
+    if version >= 35:
+        # Compare the upper contour of the finished outlines, not just
+        # individual source segments. A boundary peak can occur twice.
+        r.remove("نیسـ تبلـ تسبـ نشسـ لئیـ ـیسـ ـسر ـشسـ ـلسـ")
+        # Ranked on the harvest only, after rejecting bad tooth counts.
+        # Keep the exact initial stroke before the lam-alef ligature.
+        if version < 38:
+            r.alternate("سـ", deepcopy(r.get("سـ")), nxt="ـلا")
+            r.put("سـ", r.capture("v1:751", 0))
+        for pat, key, i, n in [
+            ("ـسـ", "v1:648", 1, 1),
+            ("سر", "v1:551", 0, 2), ("ـگـ", "v1:926", 3, 1),
+            ("ـگ", "v1:466", 2, 1), ("ـیم", "v2:179", 3, 2),
+        ]:
+            r.put(pat, r.capture(key, i, n))
+        r.move(r.get("ـیم"), 0, "below", 7, 0)
+        r.move(r.get("بر"), 0, "above", 6, 2)
+    if version >= 36:
+        # Restore the tall isolated mim after a lam-alef. Its second
+        # segmented path belongs to the preceding alef in v1:67.
+        mim = r.capture("v1:67", 2, keep={0: (0,)})
+        if version >= 37:
+            mim.advance -= round(8*r.scale)
+        r.alternate("م", mim, prev="ـلا")
+        for pat, key, i in [
+            ("م", "v2:972", 5), ("آ", "v1:820", 0), ("د", "v2:113", 0),
+            ("ن", "v2:684", 6),
+        ]:
+            r.put(pat, r.capture(key, i))
+        # Keep the more distant bar only when another mark needs it.
+        br = r.get("بر")
+        alt = deepcopy(br)
+        if version >= 41:
+            r.move(alt, 1, "above", -8, 0)
+        r.alternate("بر", alt, nxt="ی")
+        r.move(br, 0, "above", -6, -2)
+    if version >= 37:
+        # The short mim from چاپ دوم works after waw, but its head
+        # touches the vertical alef in ام. Retain the tall, open shoulder
+        # from مفهوم there and the compact form in other settings.
+        for prev in ("ا", "ـا"):
+            mim = r.capture("v1:642", 4)
+            mim.advance += round(3*r.scale)
+            r.alternate("م", mim, prev=prev)
+        # Do not generalise an unusually high accessory from خشمگین
+        # or the wide medial sin of قسط to every remaining context.
+        r.put("ـگـ", ordinary["ـگـ"])
+        r.put("ـگ", ordinary["ـگ"])
+        r.put("ـسـ", r.capture("v2:1010", 4))
+        # The shin loop needs the same clearance before final kaf when
+        # a longer glyph ending in sin wins the first lookup (خشک).
+        kh = deepcopy(r.get("خشـ"))
+        r.move(kh, 1, "above", 0, -17)
+        r.alternate("خشـ", kh, nxt="ـک")
+        ba = deepcopy(r.get("با"))
+        r.move(ba, 0, "above", -12, 0)
+        r.alternate("با", ba, prev="ـت")
+    if version >= 38:
+        # Use the same three-tooth sin throughout. Lift the diagonal over
+        # the final shin loop in خشک without moving the dots towards خ.
+        kaf = deepcopy(r.get("ـک"))
+        kaf.strokes[-1] += [0, 12*r.scale]
+        r.alternate("ـک", kaf, prev="ـشـ")
+    if version >= 39:
+        # Two adjacent medial teeth collapsed into one shallow bowl in
+        # شبنم. Read through the mim, which the peak counter skips.
+        r.put("ـبنم", r.capture("v1:339", 2, 3))
+        # Prefer the deeper, more distinct tooth of نان for the shared
+        # با run. The open bowl from کاج بلند also fits isolated ح.
+        for pat, key, i, n in [
+            ("با", "v1:4", 0, 2), ("بو", "v2:53", 5, 2),
+            ("و", "v2:828", 0, 1), ("ح", "v2:974", 2, 1),
+        ]:
+            r.put(pat, r.capture(key, i, n))
+    if version >= 40:
+        # Before mim the second tooth in بکنیم is still flat. Fall back
+        # to the two verified medial teeth and the separate final mim.
+        r.remove("ـبنم")
+        if version == 40:
+            r.put("و", r.capture("v1:860", 4))
+        ba = r.get("با")
+        if version >= 42:
+            # Only a following ain needs the full offset (باغ).
+            alt = deepcopy(ba)
+            r.move(alt, 0, "below", 11, 0)
+            r.alternate("با", alt, nxt="ع")
+            r.move(ba, 0, "below", 5, 0)
+        else:
+            r.move(ba, 0, "below", 11, 0)
+        jim = deepcopy(r.get("ح"))
+        jim.advance += round(10*r.scale)
+        r.alternate("ح", jim, prev="ـر")
+        if version < 42:
+            r.move(r.get("بر"), 1, "above", -6, 0)
+    if version >= 41:
+        # The short last rise of بینـ disappears against mim in می‌بینم.
+        # Preserve the special anchors before jim (بپیچ).
+        triple = r.combine(r.get("بـ"), r.get("ـبنـ"))
+        r.move(triple, 0, "below", 7, -2)
+        r.alternate("بینـ", triple, nxt="ـم")
+    if version >= 43:
+        # In نژادی the nun dot lands inside the loop of zhe. Use the
+        # wider upper anchors only before the nonjoining alef.
+        alt = deepcopy(r.get("بر"))
+        r.move(alt, 1, "above", -7, 0)
+        r.alternate("بر", alt, nxt="ا")

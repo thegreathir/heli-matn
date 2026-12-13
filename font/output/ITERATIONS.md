@@ -1,6 +1,6 @@
 # Heli Matn Hand iteration log
 
-**Shipped version `v27`** (see [REPORT.md](REPORT.md) for why; visual audit in [AUDIT.md](AUDIT.md), consistency checks in [CONSISTENCY.md](CONSISTENCY.md)).
+**Shipped version `v43`** (see [REPORT.md](REPORT.md) for why; visual audit in [AUDIT.md](AUDIT.md), consistency checks in [CONSISTENCY.md](CONSISTENCY.md)).
 
 Each version is a complete font. **Visual** = mean similarity to the 220 held-out handwriting samples (110 from each database; never used to build glyphs). **OCR** = `gpt-6.2-astra` zero-shot character error rate (lower is better) on the font rendering of the same held-out texts, and on 180 unseen strings (80 pseudo-words, 50 phrases, 20 sentences, 30 numeric strings).
 
@@ -39,6 +39,22 @@ Reference: Astra reads the **original held-out handwriting** at **18.2% CER** (6
 | `v25` | Repair lifted strokes and repeated kaf | 0.687 | 2.18 | 0.561 | — | — | — | — | — | — | — | — |
 | `v26` | Refine neighbouring joins | 0.687 | 2.18 | 0.561 | — | — | — | — | — | — | — | — |
 | `v27` | Clarify the gaf hook before final nun | 0.687 | 2.18 | 0.561 | — | — | — | — | — | — | — | — |
+| `v28` | Restore the shared initial sin | 0.687 | 2.18 | 0.561 | — | — | — | — | — | — | — | — |
+| `v29` | Recover teeth in joined runs | 0.688 | 2.17 | 0.562 | — | — | — | — | — | — | — | — |
+| `v30` | Separate adjacent marks | 0.685 | 2.22 | 0.560 | — | — | — | — | — | — | — | — |
+| `v31` | Preserve connected pen paths | 0.685 | 2.22 | 0.560 | — | — | — | — | — | — | — | — |
+| `v32` | Contextual gaf spacing | 0.686 | 2.20 | 0.560 | — | — | — | — | — | — | — | — |
+| `v33` | Resolve neighbouring strokes | 0.685 | 2.21 | 0.559 | — | — | — | — | — | — | — | — |
+| `v34` | Limit spacing edits to crowded edges | 0.687 | 2.19 | 0.561 | — | — | — | — | — | — | — | — |
+| `v35` | Check teeth in the compiled outlines | 0.685 | 2.22 | 0.558 | — | — | — | — | — | — | — | — |
+| `v36` | Match isolated forms and lam-alef spacing | 0.686 | 2.20 | 0.560 | — | — | — | — | — | — | — | — |
+| `v37` | Fit mim shoulders and final kaf joins | 0.685 | 2.20 | 0.559 | — | — | — | — | — | — | — | — |
+| `v38` | Unify sin and clear crowded diagonals | 0.685 | 2.20 | 0.560 | — | — | — | — | — | — | — | — |
+| `v39` | Recover adjacent medial teeth | 0.688 | 2.17 | 0.562 | — | — | — | — | — | — | — | — |
+| `v40` | Separate the bowl and its neighbours | 0.686 | 2.19 | 0.560 | — | — | — | — | — | — | — | — |
+| `v41` | Distinguish the teeth before mim | 0.686 | 2.19 | 0.561 | — | — | — | — | — | — | — | — |
+| `v42` | Keep the dot near its own tooth | 0.687 | 2.18 | 0.561 | — | — | — | — | — | — | — | — |
+| `v43` | Separate the nun dot in نژادی | 0.687 | 2.18 | 0.561 | — | — | — | — | — | — | — | — |
 
 ### `v1`
 
@@ -151,4 +167,68 @@ Used the shorter slash of کمان before alef, separated marks in آتش and ق
 ### `v27`
 
 Put the steeper hook of بجنگیم over its stem. Keep the tooth marks separate, including alternate spellings. This combination is absent from harvest renders and has a dedicated probe.
+
+### `v28`
+
+Both سلام harvest references have three teeth. Use v1:67 instead of the four-tooth cut in مؤسس.
+
+### `v29`
+
+Drop 24 overly cursive or incomplete cuts. Restore the tooth before final ب in سیب and select intact forms of سر, سه and سلـ.
+
+### `v30`
+
+Review gaf hooks and the diagonal above شکل. Separate upper bars in مستقیم and lower marks in سیب.
+
+### `v31`
+
+Use the original طح from سطح to stop the bowl crossing the loop. Revisit طر, the teeth of گسترده, and crowded mim joins.
+
+### `v32`
+
+Read through ligatures for شگ and سگ. Move the shin dots below the hook, retain the loop of گ and separate the nun dot in آهنگ.
+
+### `v33`
+
+Blind reading and raster tests. Separate the hooks in خوشگل and آزمایشگاه. Correct lower clusters in بیچاره and check adjacent disconnected forms in تأثیر, اشک and کوچ.
+
+### `v34`
+
+Restore normal hook bearings in مگس and نهنگ. Condition spacing on adjacent bodies in منتظر, دانش‌آموز and قژقژ.
+
+### `v35`
+
+Look for extra and missing peaks spanning cuts, including نیست and نسترن. Compare structurally valid sources on harvest spellings. Keep the dedicated three-tooth سلام capture before lam-alef.
+
+### `v36`
+
+Recover the descending mim of سلام after lam-alef. Select isolated forms from دلالاً، مهـربان، آب‌وهوا and چاپ دوم. Limit extra spacing in بر to a neighbouring yeh.
+
+### `v37`
+
+Keep the original outline of the tall mim close to لا. Restore clearance after alef, the usual medial sin and gaf proportions, and separate marks in خشک and مثلث‌ثابت.
+
+### `v38`
+
+Use the three teeth of v1:67 for all ordinary initial sin and shin forms. Restore the usual bar in بر and clear the adjacent loops of خشک and تأثیرگذار.
+
+### `v39`
+
+Review the two shallow teeth in شبنم after a blind reading. Compare shared با, بو, isolated waw and jim bodies with harvest spellings.
+
+### `v40`
+
+Use the verified double medial tooth before mim. Keep the dot of باغ clear of the bowl and space چرخ after ra. Check the waw head in دو.
+
+### `v41`
+
+Apply the same pair of teeth in می‌بینم. Keep the compact waw of وضع, and separate both marks on the contextual form in استراتژی.
+
+### `v42`
+
+Use full clearance for با only before an isolated ain bowl. Retain the ordinary بر anchors outside the crowded context of استراتژی.
+
+### `v43`
+
+Keep the upper dot outside the zhe loop before an isolated alef. Recheck all shared joins and contextual alternates.
 

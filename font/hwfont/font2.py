@@ -20,6 +20,7 @@ Font architecture (all standard Arabic OpenType):
 from __future__ import annotations
 
 import copy
+import os
 import random
 from collections import Counter, defaultdict
 from dataclasses import dataclass, field
@@ -312,7 +313,7 @@ def make_model(lib, P, cfg) -> Model:
         jobs = [(key, runs, P, alef_px, ng_choice.get("|".join(key), 0), cfg.get("ngram_pool", 80))
                 for key, runs in sorted(inst.items(), key=lambda t: (-len(t[0]), t[0]))
                 if len(runs) >= k_min and all(g in M.single for g in key)]
-        with Pool(28) as pool:
+        with Pool(min(28, os.cpu_count() or 1)) as pool:
             res = pool.map(_ngram_job, jobs, chunksize=2)
         for n, (key, body, info) in enumerate(res, start=1):
             bid = f"ng.{n:04d}"
@@ -424,18 +425,22 @@ def tokens(text, M: Model):
             cls = CLASS_OF.get(nb[0]) if nb else None
             if cls and (tok["group"], cls) in M.variants:
                 tok["id"] = M.variants[(tok["group"], cls)]
-        # Match the exposed edges of adjacent bodies, including ligatures.
-        # A replacement has the same components as its source.
-        if M.contexts:
-            for j, tok in enumerate(toks):
-                prev = M.bodies.get(toks[j-1]["id"]) if j else None
-                nxt = M.bodies.get(toks[j+1]["id"]) if j+1 < len(toks) else None
-                for left, target, right, alt in M.contexts:
-                    if (target == tok["id"] and (not left or prev and prev.groups[-1] == left)
-                            and (not right or nxt and nxt.groups[0] == right)):
-                        tok["id"] = alt
-                        break
         out += toks
+    # Like the JOINED lookup, read directly adjacent glyphs even across
+    # non-joining letters (e.g. أث in تأثیر). HarfBuzz skips ZWNJ in
+    # contextual backtrack/lookahead, but still breaks the joining forms.
+    if M.contexts:
+        def adjacent(a, b):
+            return units[a["units"][-1]].word == units[b["units"][0]].word
+
+        for j, tok in enumerate(out):
+            prev = M.bodies.get(out[j-1]["id"]) if j and adjacent(out[j-1], tok) else None
+            nxt = M.bodies.get(out[j+1]["id"]) if j+1 < len(out) and adjacent(tok, out[j+1]) else None
+            for left, target, right, alt in M.contexts:
+                if (target == tok["id"] and (not left or prev and prev.groups[-1] == left)
+                        and (not right or nxt and nxt.groups[0] == right)):
+                    tok["id"] = alt
+                    break
     return units, out
 
 

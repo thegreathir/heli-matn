@@ -1,3 +1,85 @@
+# Manual review of Heli Matn Hand v43
+
+[Compare v27, v43 and the original pen strokes](audit/v27_v43.png) · [Eight earlier words](audit/v19_v43.png) · [Related spellings](audit/v43/joins.png) · [Release report](REPORT.md)
+
+## What was wrong with سلام
+
+The initial س in v27 came from a cut between two س letters in مؤسس (v1:549).
+The cut included a fourth tooth. That same outline appeared 61 times in 60 of the
+1,980 harvest samples, including uses of ش. Both captures of سلام show three clear
+teeth. The writer used a single sweep in سلاح. We chose the clearer three-tooth
+version from v1:67 for both spellings. The change applies to the shared letter body.
+The detached م after لا also comes from v1:67, with the neighbouring alef stroke
+excluded and the gap fitted to the original.
+
+| Example | What the rendering showed | Change |
+|---|---|---|
+| سلام، سلامتی، سلاح | An extra rise before the lam-alef | Share the three-tooth initial form and the same lam-alef across these words. |
+| نیست، نسترن، سیب | Longer substitutions hid the corrected teeth or swallowed the next letter's rise. | Use shorter, intact joins and count peaks again after compilation. |
+| شگفت، خوشگل، شگرف | The ش dots and گ hook formed one knot. In خوشگل the two stems also crossed. | Separate the marks, keep the گ hook and compose the گ and ل stems in order. |
+| سطح، شطرنج | The bowl crossed the ط loop or the surrounding pen paths were hard to separate. | Use the joined طح from v1:220 and طر from v1:47. |
+| شبنم، می‌بینم | One medial tooth flattened against the next stroke before م. | Reuse the two distinct medial teeth from v1:767 and clear the lower marks. |
+| خشک، باغ، چرخ، نژادی | A diagonal, bowl or loop touched an adjacent mark. | Limit the extra clearance to the affected neighbours, including across naturally unjoined letters. |
+
+The [iteration log](ITERATIONS.md) records v28 through v43. Letter groups that differ
+only by dots or hamza still share bodies. ک and گ remain distinct, as do ا and آ.
+The resolver checks exposed edges after composing ligatures. A space breaks the
+context. A half-space breaks cursive joining while allowing HarfBuzz to look past it
+for an adjacent spacing adjustment.
+
+## Evidence
+
+| Check | v27 | v43 |
+|---|---:|---:|
+| Bodies exercised by HarfBuzz, including alternates | 705 / 705 | 698 / 698 |
+| Unexpected peak counts in simple bodies | 16 / 56 | 0 / 52 |
+| Potential mark overlaps at 40 pixels per em | 91 pairs in 85 samples | 54 pairs in 54 samples |
+| Mean similarity across the 60 affected harvest texts | 0.66788 | 0.68056 |
+| Similarity to سلام (v1:67) | 0.71964 | 0.95597 |
+| Similarity to سلام بر دوستان عزیز (v2:1097) | 0.46864 | 0.55399 |
+| Mean similarity across all 220 held-out texts | 0.68692 | 0.68677 |
+
+The examples and the [60-text subset](audit/v43/initial_sin.json) are from the harvest.
+Similarity improved on 33 of those 60 texts. The largest declines were عاشق and شگفت.
+In شگفت the more widely separated dots and hook also make the letters easier to
+distinguish in the blind readings. The independent 220-text
+score slipped by 0.00015 overall, with a decrease on v1 and an increase on v2.
+v39 scored 0.68776 but left the second tooth of شبنم flat and introduced collisions
+in باغ and چرخ. v43 keeps the later structural corrections.
+
+The [v27 inventory](audit/v27/structure.json) and [v43 inventory](audit/v43/structure.json)
+give a source, harvest usage and an actual shaping example for every body. The
+[ligature probes](audit/v43/coverage.json) reach all 573 joins, including 91 hidden
+in the harvest. The peak check measures the upper contour at 160 pixels per em
+for simple families with known counts. Loops and complex bowls require visual
+review. The overlap check flags two or more shared ink pixels involving a mark,
+including intentional touches. The 48 reading items and additional regression
+words passed at 16, 20, 32, 40, 55 and 80 pixels per em. Some other texts,
+including بچرخ and دلقک, still trigger the wider harvest scan.
+
+## Blind readings
+
+Two independent AI readers per version received numbered images in different
+orders without the intended text. Each sheet contained the same 48 items,
+including the original eight words, spelling contrasts, uncommon strings and
+two phrases. [Literal transcriptions and answer keys](audit/v43/readings.json)
+include each shuffle seed. The sheets can be reproduced with
+`hwfont.quality.reading_sheet` using the corresponding font and seed.
+
+| Version | First reader | Second reader |
+|---|---:|---:|
+| v27 | 24 / 48 | 31 / 48 |
+| v38 | 33 / 48 | 46 / 48 |
+| v43 | 45 / 48 | 45 / 48 |
+
+Readers recognized سلام even with the extra tooth in v27. That is why the tests
+also count the peaks directly. Both v43 readers misread هما, whose outline is
+unchanged from v27. One mistook the compact و in دو for د. Other individual
+misses were گسترده، شکر and نسترن. These are small qualitative reviews with
+different readers. They do not establish a general recognition rate.
+
+---
+
 # Manual review of Heli Matn Hand v27
 
 [Comparison with v19 and capture references](audit/v19_v27.png) · [Shared bodies before](audit/v19/joins.png) · [Shared bodies after](audit/v27/joins.png)

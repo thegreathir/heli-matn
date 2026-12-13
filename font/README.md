@@ -1,9 +1,9 @@
 # Heli Matn Hand: a font built from both handwriting collections
 
 This directory turns the **2,200 Apple Pencil samples** in both committed databases into an installable
-OpenType font, **Heli Matn Hand**. The current release is **v27**.
-[Compare the eight reported words](output/audit/v19_v27.png) or read the
-[manual audit](output/AUDIT.md). Versions 20–27 use visual comparisons and independent readings without OCR.
+OpenType font, **Heli Matn Hand**. The current release is **v43**.
+[Compare v27, v43 and the handwriting](output/audit/v27_v43.png), [inspect the eight original words](output/audit/v19_v43.png) or read the
+[manual audit](output/AUDIT.md). Versions 20–43 use visual comparisons and independent readings without OCR.
 
 | Database | Fingerprint | Samples | Content |
 |---|---|---:|---|
@@ -12,22 +12,23 @@ OpenType font, **Heli Matn Hand**. The current release is **v27**.
 
 | Deliverable | Path |
 |---|---|
-| Font | [v27 TTF](output/fonts/HeliMatnHand-v27.ttf) · [v27 WOFF2](output/fonts/HeliMatnHand-v27.woff2) · [All releases](output/fonts/) |
+| Font | [v43 TTF](output/fonts/HeliMatnHand-v43.ttf) · [v43 WOFF2](output/fonts/HeliMatnHand-v43.woff2) · [All releases](output/fonts/) |
 | Handwriting vs. font sheets | `output/showcase/db_comparison_holdout_*.png` (all 220 held-out samples), `db_comparison_harvest.png` |
 | Random-text sheets | `output/showcase/random_{pseudo,phrases,sentences,numeric}.png`, `random_mixed_fallback.png` |
 | Glyph table, live tester | `output/showcase/glyph_table.png`, `output/showcase/index.html` |
 | Iteration log | `output/ITERATIONS.md`, `output/iterations/summary.json`, `output/iterations/<v>/{config,metrics}.json` and historical OCR results |
-| Visual audit (current and historical) | `output/AUDIT.md`, `output/audit/v27/` and `output/audit/v19_v27.png` |
+| Visual audit (current and historical) | `output/AUDIT.md`, `output/audit/v43/` and `output/audit/v19_v43.png` |
 | OCR baseline on the handwriting | `output/ocr/baseline_handwriting.json` |
 | Report | `output/REPORT.md` |
 
 ## Font releases
 
-The [archive](output/fonts/) contains the original binaries from all three releases found in Git history.
+The [archive](output/fonts/) contains the original binaries from Git history and the current release.
 The filename follows the iteration number. The embedded version remains as originally built.
 
-| Release | TTF | WOFF2 | Source commit | Embedded version |
+| Release | TTF | WOFF2 | Source | Embedded version |
 |---|---|---|---|---|
+| v43 | [Download](output/fonts/HeliMatnHand-v43.ttf) | [Download](output/fonts/HeliMatnHand-v43.woff2) | [Build configuration](output/iterations/v43/config.json) | 6.43 |
 | v27 | [Download](output/fonts/HeliMatnHand-v27.ttf) | [Download](output/fonts/HeliMatnHand-v27.woff2) | `4846707` | 6.27 |
 | v19 | [Download](output/fonts/HeliMatnHand-v19.ttf) | [Download](output/fonts/HeliMatnHand-v19.woff2) | `1cfe44e` | 6.19 |
 | v5 | [Download](output/fonts/HeliMatnHand-v5.ttf) | [Download](output/fonts/HeliMatnHand-v5.woff2) | `67a62f6` | 5 |
@@ -68,7 +69,7 @@ mkdir -p vendor && curl -sL -o vendor/vz.zip \
 Vazirmatn is used as the layout prior for segmentation and as the fallback when rendering. It is never
 shipped inside the font.
 
-## Rebuild v27 without OCR
+## Rebuild v43 without OCR
 
 Run these commands from `font/` after setup. The labelled sheets require Pillow with RAQM and the
 FriBidi runtime (Ubuntu package `libfribidi0`). No API key is required.
@@ -76,8 +77,8 @@ FriBidi runtime (Ubuntu package `libfribidi0`). No API key is required.
 ```sh
 .venv/bin/python -m hwfont verify
 .venv/bin/python -c "from hwfont.harvest import harvest; harvest(r2=True, name='library_r3', ranker='anatomy')"
-.venv/bin/python -m hwfont version v27 --no-ocr --config output/iterations/v27/config.json
-.venv/bin/python -m hwfont showcase --version v27
+.venv/bin/python -m hwfont version v43 --no-ocr --config output/iterations/v43/config.json
+.venv/bin/python -m hwfont showcase --version v43
 .venv/bin/python -m hwfont.review
 .venv/bin/python -m pytest tests -q
 ```
@@ -88,6 +89,12 @@ tatweel in a pattern specifies an open join. An alternate can match both neighbo
 edges, even when one belongs to a ligature. The resolver, GSUB lookups and GPOS component
 anchors use the same model. The inventory probes in `hwfont/review.py` exercise joined bodies
 that never win the longest match in the harvest texts.
+
+The structural review in `hwfont/quality.py` also finds a spelling for every contextual
+alternate, counts peaks on simple compiled outlines and checks ink overlaps. For a
+blind review, call `reading_sheet(ttf_path, png_path, seed)` and send just the image
+to a reader. Compare their literal transcription with the returned list. See
+[the audit](output/AUDIT.md) for seeds, scores and the cases that still cause confusion.
 
 ## Historical pipeline through v19
 

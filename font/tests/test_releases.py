@@ -9,7 +9,7 @@ from hwfont.showcase import _publish
 
 
 def test_archived_releases_and_tester():
-    for version, internal in (("v5", "5"), ("v19", "6.19"), ("v27", "6.27")):
+    for version, internal in (("v5", "5"), ("v19", "6.19"), ("v27", "6.27"), ("v43", "6.43")):
         ttf = release_path(version)
         for path in (ttf, ttf.with_suffix(".woff2")):
             with TTFont(path) as font:
