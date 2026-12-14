@@ -44,15 +44,18 @@ and rejects changed font tables. Use a higher number for any font change so the
 
 The [live showcase](https://thegreathir.github.io/heli-matn/) has a single editable text box.
 The Pages build picks the highest numbered release in [the font archive](output/fonts/)
-and uses its WOFF2 filename for both the preload and `@font-face` in [the site template](../site/index.html).
+and uses Jinja2 to render that WOFF2 filename into the [page preload](../site/index.html)
+and the [`@font-face` stylesheet](../site/font.css).
 Each new release has its own URL. Browsers with a cached page can still request older
 versioned web fonts. The site loads Vazirmatn from Google Fonts for fallback text.
 
 To preview the same build locally, run these commands from the repository root and open
-`http://localhost:8080`. The build uses only Python's standard library.
+`http://localhost:8080`.
 
 ```sh
-(cd font && python3 -m hwfont.releases)
+python3 -m venv .venv
+.venv/bin/python -m pip install -r site/requirements.txt
+(cd font && ../.venv/bin/python -m hwfont.releases)
 python3 -m http.server -d _site 8080
 ```
 

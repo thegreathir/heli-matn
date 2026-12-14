@@ -31,7 +31,10 @@ jobs:
 
       - name: Assemble site
         working-directory: font
-        run: python3 -m hwfont.releases
+        run: |
+          python3 -m venv "$RUNNER_TEMP/pages-venv"
+          "$RUNNER_TEMP/pages-venv/bin/python" -m pip install -r ../site/requirements.txt
+          "$RUNNER_TEMP/pages-venv/bin/python" -m hwfont.releases
 
       - name: Guard - Vazirmatn must not be bundled
         run: |

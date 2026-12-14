@@ -29,9 +29,12 @@ def test_site_selects_latest_numeric_release_and_keeps_old_urls(tmp_path):
         web.write_text(version)
         build_site(site, tmp_path)
         html = (site / "index.html").read_text()
+        css = (site / "font.css").read_text()
+        assert 'href="font.css"' in html
         assert f'href="fonts/{web.name}"' in html
-        assert f'url("fonts/{web.name}")' in html
-        assert "{{FONT_FILE}}" not in html
+        assert f'url("fonts/{web.name}")' in css
+        assert "{{ font_file }}" not in html
+        assert "{{ font_file }}" not in css
     assert (site / "fonts/HeliMatnHand-v9.woff2").read_text() == "v9"
     assert not list(site.rglob("*.ttf"))
 
