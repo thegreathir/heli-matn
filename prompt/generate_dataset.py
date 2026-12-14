@@ -3,8 +3,8 @@
 
 Python 3.12.12, regex==2025.11.3. No ML dependencies.
     python -m pip install regex==2025.11.3
-    python generate_dataset.py --output-dir .
-    python generate_dataset.py --test
+    python -m prompt.generate_dataset
+    python -m prompt.generate_dataset --test
 By default, downloads and verifies three pinned public inputs. For offline
 runs, put the unmodified inputs named in SOURCES in --input-dir (default
 .farsi_inputs next to this script). --weights accepts a JSON object of numeric

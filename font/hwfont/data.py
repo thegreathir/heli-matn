@@ -25,6 +25,7 @@ from . import REPO, WORK
 
 WIDTH, HEIGHT = 1000, 420
 BASELINE_Y = 285.6
+PROMPT_DIR = REPO / "prompt"
 
 DATASETS = {
     "v1": ("farsi_words_1000.json", "farsi_words_metadata.json"),
@@ -40,8 +41,8 @@ def _json_bytes(value):
 def prompts(dataset: str):
     """Return (fingerprint, {id: metadata}) for a built-in dataset."""
     words_file, meta_file = DATASETS[dataset]
-    metadata = json.loads((REPO / meta_file).read_bytes())
-    words = json.loads((REPO / words_file).read_bytes())
+    metadata = json.loads((PROMPT_DIR / meta_file).read_bytes())
+    words = json.loads((PROMPT_DIR / words_file).read_bytes())
     items = [{"id": m["id"], "text": m["word"]} for m in metadata]
     if [p["text"] for p in items] != words or len({p["id"] for p in items}) != len(items):
         raise ValueError(f"Prompt files of {dataset} disagree")

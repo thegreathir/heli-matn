@@ -1,6 +1,6 @@
 # Combined Persian Prompt Coverage (`v1` + `v2`)
 
-This document explains what is inside the repository's two Persian (Farsi) handwriting prompt files—[`farsi_words_1000.json`](../farsi_words_1000.json) (**`v1`**) and [`farsi_words_v2.json`](../farsi_words_v2.json) (**`v2`**)—and how they complement each other when combined.
+This document explains what is inside the repository's two Persian (Farsi) handwriting prompt files—[`farsi_words_1000.json`](farsi_words_1000.json) (**`v1`**) and [`farsi_words_v2.json`](farsi_words_v2.json) (**`v2`**)—and how they complement each other when combined.
 
 It is written for anyone who reads and writes Persian and wants to understand what these 2,200 prompts cover, without needing any prior background on the repository.
 
@@ -178,3 +178,25 @@ To keep the prompts natural and consistent for modern Persian writers, both `v1`
 - **No Arabic keyboard variants**: Arabic kaf (`ك`), Arabic yeh (`ي`), alef maksura (`ى`), and teh marbuta (`ة`) are excluded in favor of standard Persian `ک`, `ی`, and `ه`.
 - **No non-Persian Arabic forms**: `إ`, `لإ`, `ۀ` / `هٔ`, and standalone combining hamza/madda marks are excluded.
 - **No unrequested symbols or Latin**: No English/Latin letters, no ASCII digits (`0–9`), and no extra punctuation outside the Persian set listed above (no `.`, `!`, `:`, or quotation marks).
+
+## Generate the datasets
+
+Run these commands from the repository root. The v1 generator uses Python 3.12.12
+and requires `regex`. The v2 generator uses only the standard library on Python 3.10
+or later.
+
+```sh
+python3 -m pip install regex==2025.11.3
+python3 -m prompt.generate_dataset --test
+python3 -m prompt.generate_dataset_v2 --test
+python3 -m prompt.generate_dataset
+python3 -m prompt.generate_dataset_v2
+```
+
+Both generators write their prompt list, metadata, and coverage report to `prompt/`
+by default. Pass `--output-dir PATH` to write elsewhere. The v1 generator downloads
+pinned inputs by default and accepts `--input-dir PATH` for offline generation.
+The v2 generator uses the bundled v1 prompt list to avoid repeating its prompts.
+
+The generated coverage reports are available for [v1](coverage_report.json) and
+[v2](coverage_report_v2.json).

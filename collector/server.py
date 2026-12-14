@@ -20,6 +20,7 @@ from PIL import Image, UnidentifiedImageError
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
+PROMPT_DIR = ROOT / "prompt"
 WIDTH, HEIGHT = 1000, 420
 BASELINE_Y = 285.6
 MAX_REQUEST_BYTES = 8 * 1024 * 1024
@@ -29,8 +30,8 @@ STATIC = {
     "/app.js": ("app.js", "text/javascript; charset=utf-8"),
 }
 BUILTIN_DATASETS = {
-    "v1": (ROOT / "farsi_words_1000.json", ROOT / "farsi_words_metadata.json", 1100),
-    "v2": (ROOT / "farsi_words_v2.json", ROOT / "farsi_words_v2_metadata.json", None),
+    "v1": (PROMPT_DIR / "farsi_words_1000.json", PROMPT_DIR / "farsi_words_metadata.json", 1100),
+    "v2": (PROMPT_DIR / "farsi_words_v2.json", PROMPT_DIR / "farsi_words_v2_metadata.json", None),
 }
 DEFAULT_DATASET = "v1"
 
