@@ -1,3 +1,4 @@
+-r ../site/requirements.txt
 fonttools[woff]>=4.60
 uharfbuzz>=0.50
 skia-pathops>=0.9

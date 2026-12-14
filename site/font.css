@@ -1,0 +1,5 @@
+@font-face {
+  font-family: "Heli Matn Hand";
+  src: url("fonts/{{ font_file }}") format("woff2");
+  font-display: swap;
+}
