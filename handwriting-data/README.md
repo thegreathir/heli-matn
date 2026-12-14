@@ -14,6 +14,22 @@ Each directory is named for the SHA-256 fingerprint of its ordered prompt IDs
 and text. See the [prompt coverage report](../prompt/README.md) for details on
 both datasets.
 
+## Samples from the archives
+
+Each row pairs the prompt in Vazirmatn with the matching iPad sample. The
+handwriting comes from the PNG stored in the archive, cropped to the ink.
+The numbers identify the prompts within each dataset.
+
+### v1 · Single words
+
+![Four v1 samples with Vazirmatn references and iPad handwriting: کتاب، خوش‌لباس، توضیح، چاپ‌پذیر](images/v1-handwriting-samples.png)
+
+### v2 · Expressions, numerals, and sentences
+
+![Four v2 samples with Vazirmatn references and iPad handwriting: رفت و آمد، ۰٫۸ گرم، آیا ۱۲٬۵۰۰ تومان است؟، آسمان پر از ستاره است](images/v2-handwriting-samples.png)
+
+## Verify the archives
+
 After [setting up the font tools](../font/README.md#setup), run
 `python -m hwfont verify` from `font/` to check both archives against their prompt
 lists and verify the image and stroke checksums. For recording or exporting a
