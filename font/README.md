@@ -38,7 +38,28 @@ iteration, run `python -m hwfont showcase --version vN` with the new release num
 Commit both `output/fonts/HeliMatnHand-vN.ttf` and `output/fonts/HeliMatnHand-vN.woff2`
 along with the generated showcase. Rebuilding an existing release preserves its archived files
 and rejects changed font tables. Use a higher number for any font change so the
-[Pages build](../README.md#font-showcase-page-github-pages) serves a fresh URL.
+[Pages build](#github-pages-showcase) serves a fresh URL.
+
+## GitHub Pages showcase
+
+The [live showcase](https://thegreathir.github.io/heli-matn/) has a single editable text box.
+The Pages build picks the highest numbered release in [the font archive](output/fonts/)
+and uses its WOFF2 filename for both the preload and `@font-face` in [the site template](../site/index.html).
+Each new release has its own URL. Browsers with a cached page can still request older
+versioned web fonts. The site loads Vazirmatn from Google Fonts for fallback text.
+
+To preview the same build locally, run these commands from the repository root and open
+`http://localhost:8080`. The build uses only Python's standard library.
+
+```sh
+(cd font && python3 -m hwfont.releases)
+python3 -m http.server -d _site 8080
+```
+
+Set **Settings → Pages → Build and deployment → Source** to **GitHub Actions**.
+Merging a [new font release](#font-releases) into `main` redeploys the site.
+Changes to the page template, release builder or [workflow](../.github/workflows/pages.yml)
+also trigger a deployment. You can rerun **Deploy showcase to GitHub Pages** from **Actions**.
 
 ## What is in the font
 

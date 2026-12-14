@@ -2,8 +2,8 @@
 """Build the extended Persian handwriting dataset v2 (1,100 prompts).
 
 Standard library only (Python 3.10+). Zero external dependencies.
-    python3 generate_dataset_v2.py --test
-    python3 generate_dataset_v2.py --output-dir .
+    python3 -m prompt.generate_dataset_v2 --test
+    python3 -m prompt.generate_dataset_v2
 
 Outputs alongside v1 (without touching v1 files and with zero prompt overlap with v1):
     farsi_words_v2.json

@@ -1,5 +1,6 @@
 .venv/
 __pycache__/
-handwriting-data/
+/handwriting-data/*
+!/handwriting-data/README.md
 handwriting-export/
 _site/
