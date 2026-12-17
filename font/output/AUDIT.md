@@ -1,3 +1,24 @@
+# Manual review of Heli Matn Hand v99
+
+[Release report](REPORT.md) · [Trial ledger](audit/v99/LEDGER.md) · [V43, v71, v99 and the original strokes](audit/v99/harvest-01.png)
+
+The starting release is v43. V71 supplied the first set of local mark corrections, numeral changes, the open م and the angular ending of تاریخ. The latest review retained those fixes, revised medial ج and related bodies, and reduced the clearance needed for the return stroke in چرخ.
+
+| Case | What to inspect |
+|---|---|
+| هما and کما | The two eyes of ه and the head of م remain distinct. The diagonal in کما is closer to its stem and still detached. |
+| مجهز and تصحیح | The medial head occupies its own space. The lower ی bar stays within the bowl. The readings remain difficult. |
+| بچرخ and برج | The tail passes above the return. The lower dots stay outside the rim. |
+| تگرگ and شاگرد | The ت bar and the ش loop clear the neighboring hook. |
+| سلام and شبنم | Three initial teeth and two medial rises survive compilation. |
+| تر and تژ | The tall three-dot loop has a separate anchor. Ordinary تر retains its existing position. |
+
+[Body comparison](audit/v99/bodies.png) · [Probes](audit/v99/probes.png) · [Remaining held-out overlaps](audit/v99/flags-01.png) · [Coverage](audit/v99/coverage.json)
+
+The two readers received independently shuffled plates with seeds 38613 and 51803 from `hwfont.comparison.blind`, with v99 first, v43 as the control and `contrasts=True`. Their [readings](audit/v99/readings.json) include all 960 replies. The preference judges separately viewed the same 75 shuffled rows from `strips` with the v43 and v99 paths, the original collector scale and `blinded=True`. The [votes](audit/v99/preferences.json) include the row numbers and middle-column assignment.
+
+---
+
 # Manual review of Heli Matn Hand v43
 
 [Compare v27, v43 and the original pen strokes](audit/v27_v43.png) · [Eight earlier words](audit/v19_v43.png) · [Related spellings](audit/v43/joins.png) · [Release report](REPORT.md)

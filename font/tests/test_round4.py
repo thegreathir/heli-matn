@@ -90,7 +90,10 @@ def test_resolver_matches_harfbuzz(hb, marks, model, rows):
             u = units[t["units"][0]]
             if t["kind"] == "other":
                 tx, form = t["id"].rsplit(".", 1)
-                exp[u.chars[0]] = "uni0640" if tx == "\u0640" else gname(tx, form)
+                if tx == "ـ":
+                    exp[u.chars[0]] = "uni0640.repeat" if form == "repeat" else "uni0640"
+                else:
+                    exp[u.chars[0]] = gname(tx, form)
             else:
                 exp[u.chars[0]] = t["id"]
         got = {}

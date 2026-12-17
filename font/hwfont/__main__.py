@@ -14,7 +14,7 @@ def main():
     v = sub.add_parser("version", help="build + score one font version from a config JSON")
     v.add_argument("name")
     v.add_argument("--config", help="JSON file with {description, cfg}")
-    v.add_argument("--no-ocr", action="store_true")
+    v.add_argument("--no-ocr", action="store_true", help="accepted for compatibility, visual scoring is the default")
     sc = sub.add_parser("showcase", help="final font + deliverable sheets")
     sc.add_argument("--version", required=True)
     args = ap.parse_args()
@@ -36,7 +36,7 @@ def main():
     elif args.cmd == "version":
         from .iterate import run_version
         conf = json.load(open(args.config)) if args.config else {"description": args.name, "cfg": {}}
-        e = run_version(args.name, conf["cfg"], conf["description"], conf.get("notes", ""), ocr=not args.no_ocr)
+        e = run_version(args.name, conf["cfg"], conf["description"], conf.get("notes", ""), ocr=False)
         print(json.dumps({k: e.get(k) for k in ("visual", "ocr")}, indent=1))
     elif args.cmd == "showcase":
         from .showcase import main as show

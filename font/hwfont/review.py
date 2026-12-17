@@ -179,10 +179,11 @@ if __name__ == "__main__":
 
     config = json.loads((OUTPUT / "SHIPPED_CONFIG.json").read_text())
     number = config.pop("review")
+    refinement = config.pop("refinement", None)
     library = load_library(config["library"])
     original, _ = font2.model_from_cfg(config, library)
     revised = deepcopy(original)
-    curate.revise(revised, library, number)
+    curate.revise(revised, library, number, refinement)
     evidence(original, revised, release_path("v19"), release_path(f"v{number}"), f"v{number}")
     if number >= 28:
         from . import quality

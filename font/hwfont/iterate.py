@@ -176,7 +176,7 @@ def write_markdown(summ):
     (OUTPUT / "ITERATIONS.md").write_text("\n".join(L) + "\n", encoding="utf-8")
 
 
-def run_version(version, cfg, description, notes="", ocr=True, lib=None):
+def run_version(version, cfg, description, notes="", ocr=False, lib=None):
     t0 = time.time()
     lib = None if cfg.get("round") == 4 else (lib or load_library(cfg.get("library", "library")))
     P, info = build_version(version, cfg, lib)

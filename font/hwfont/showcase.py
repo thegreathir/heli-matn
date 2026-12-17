@@ -27,8 +27,9 @@ def _ocr_maps(version):
     p = ITER / version / "ocr.json"
     if not p.exists():
         return {}, {}
-    from .evaluate import handwriting_baseline
-    base = {r["id"]: r for r in handwriting_baseline()["rows"]}
+    # Historical captions may use archived results only. Never submit images.
+    baseline = OUTPUT / "ocr" / "baseline_handwriting.json"
+    base = {r["id"]: r for r in json.loads(baseline.read_text())["rows"]} if baseline.exists() else {}
     font = {r["id"]: r for r in json.loads(p.read_text())["rows"]}
     return base, font
 

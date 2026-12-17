@@ -1,0 +1,7038 @@
+[
+ {
+  "reader": "g",
+  "seed": 38613,
+  "version": "v43",
+  "summary": {
+   "original": {
+    "literal": 36,
+    "cer": 0.10824742268041238,
+    "wer": 0.22641509433962265,
+    "space_cer": 0.10552763819095477,
+    "exact": 0.75,
+    "n": 48,
+    "char_edits": 21,
+    "ref_chars": 194
+   },
+   "pseudo": {
+    "literal": 4,
+    "cer": 0.5347721822541966,
+    "wer": 0.9625,
+    "space_cer": 0.5371702637889688,
+    "exact": 0.05,
+    "n": 80,
+    "char_edits": 223,
+    "ref_chars": 417
+   },
+   "phrases": {
+    "literal": 41,
+    "cer": 0.026004728132387706,
+    "wer": 0.06707317073170732,
+    "space_cer": 0.022916666666666665,
+    "exact": 0.82,
+    "n": 50,
+    "char_edits": 22,
+    "ref_chars": 846
+   },
+   "sentences": {
+    "literal": 20,
+    "cer": 0.0,
+    "wer": 0.0,
+    "space_cer": 0.0,
+    "exact": 1.0,
+    "n": 20,
+    "char_edits": 0,
+    "ref_chars": 485
+   },
+   "numeric": {
+    "literal": 26,
+    "cer": 0.019704433497536946,
+    "wer": 0.07547169811320754,
+    "space_cer": 0.017699115044247787,
+    "exact": 0.8666666666666667,
+    "n": 30,
+    "char_edits": 4,
+    "ref_chars": 203
+   },
+   "contrasts": {
+    "literal": 7,
+    "cer": 0.21153846153846154,
+    "wer": 0.4166666666666667,
+    "space_cer": 0.21153846153846154,
+    "exact": 0.5833333333333334,
+    "n": 12,
+    "char_edits": 11,
+    "ref_chars": 52
+   },
+   "unseen": {
+    "literal": 91,
+    "cer": 0.12762685802152743,
+    "wer": 0.22115384615384615,
+    "space_cer": 0.11431184270690443,
+    "exact": 0.5055555555555555,
+    "n": 180,
+    "char_edits": 249,
+    "ref_chars": 1951
+   }
+  },
+  "rows": [
+   {
+    "number": 4,
+    "group": "pseudo",
+    "index": 23,
+    "expected": "ژنذ",
+    "reading": "رشد"
+   },
+   {
+    "number": 5,
+    "group": "pseudo",
+    "index": 42,
+    "expected": "شعصلخ",
+    "reading": "شعصلخ"
+   },
+   {
+    "number": 6,
+    "group": "pseudo",
+    "index": 1,
+    "expected": "تژپجم",
+    "reading": "ترچیم"
+   },
+   {
+    "number": 7,
+    "group": "original",
+    "index": 23,
+    "expected": "سیب",
+    "reading": "سیب"
+   },
+   {
+    "number": 8,
+    "group": "pseudo",
+    "index": 73,
+    "expected": "اغکج",
+    "reading": "اعلاجک"
+   },
+   {
+    "number": 13,
+    "group": "original",
+    "index": 9,
+    "expected": "سلامتی",
+    "reading": "سلامتی"
+   },
+   {
+    "number": 16,
+    "group": "original",
+    "index": 19,
+    "expected": "سی",
+    "reading": "سی"
+   },
+   {
+    "number": 17,
+    "group": "contrasts",
+    "index": 0,
+    "expected": "مجهز",
+    "reading": "هجز"
+   },
+   {
+    "number": 18,
+    "group": "contrasts",
+    "index": 1,
+    "expected": "تصحیح",
+    "reading": "تصهیع"
+   },
+   {
+    "number": 19,
+    "group": "original",
+    "index": 27,
+    "expected": "گسترده",
+    "reading": "گسترده"
+   },
+   {
+    "number": 21,
+    "group": "pseudo",
+    "index": 8,
+    "expected": "شجظی",
+    "reading": "شبطی"
+   },
+   {
+    "number": 22,
+    "group": "pseudo",
+    "index": 45,
+    "expected": "دهحت",
+    "reading": "رهت"
+   },
+   {
+    "number": 27,
+    "group": "pseudo",
+    "index": 62,
+    "expected": "لضخپشحذ",
+    "reading": "منخپشخز"
+   },
+   {
+    "number": 30,
+    "group": "pseudo",
+    "index": 30,
+    "expected": "ظجصقذفس",
+    "reading": "ظبعتفرفس"
+   },
+   {
+    "number": 32,
+    "group": "original",
+    "index": 32,
+    "expected": "نگینک",
+    "reading": "گنیک"
+   },
+   {
+    "number": 39,
+    "group": "pseudo",
+    "index": 75,
+    "expected": "دگپ",
+    "reading": "گپ"
+   },
+   {
+    "number": 40,
+    "group": "original",
+    "index": 45,
+    "expected": "سیگنال",
+    "reading": "سنگین"
+   },
+   {
+    "number": 43,
+    "group": "pseudo",
+    "index": 57,
+    "expected": "پرضخم",
+    "reading": "رپنخم"
+   },
+   {
+    "number": 44,
+    "group": "pseudo",
+    "index": 64,
+    "expected": "ژطنرضفب",
+    "reading": "شظنزضفب"
+   },
+   {
+    "number": 45,
+    "group": "pseudo",
+    "index": 32,
+    "expected": "یفببضهص",
+    "reading": "نیببفقهص"
+   },
+   {
+    "number": 47,
+    "group": "pseudo",
+    "index": 48,
+    "expected": "عزضنهش",
+    "reading": "غرضنکش"
+   },
+   {
+    "number": 48,
+    "group": "original",
+    "index": 14,
+    "expected": "سیخ",
+    "reading": "سیخ"
+   },
+   {
+    "number": 49,
+    "group": "original",
+    "index": 5,
+    "expected": "یعنی",
+    "reading": "یعنی"
+   },
+   {
+    "number": 52,
+    "group": "contrasts",
+    "index": 4,
+    "expected": "بچرخ",
+    "reading": "کریخ"
+   },
+   {
+    "number": 53,
+    "group": "pseudo",
+    "index": 52,
+    "expected": "وسچگ",
+    "reading": "وسپگ"
+   },
+   {
+    "number": 55,
+    "group": "pseudo",
+    "index": 0,
+    "expected": "دگتثچ",
+    "reading": "گشپح"
+   },
+   {
+    "number": 60,
+    "group": "pseudo",
+    "index": 7,
+    "expected": "معووقظش",
+    "reading": "معروفتاش"
+   },
+   {
+    "number": 63,
+    "group": "original",
+    "index": 6,
+    "expected": "عشقم",
+    "reading": "عشتعم"
+   },
+   {
+    "number": 64,
+    "group": "original",
+    "index": 38,
+    "expected": "ستم",
+    "reading": "ستم"
+   },
+   {
+    "number": 68,
+    "group": "pseudo",
+    "index": 37,
+    "expected": "مغجگ",
+    "reading": "منگب"
+   },
+   {
+    "number": 69,
+    "group": "original",
+    "index": 17,
+    "expected": "خوشگل",
+    "reading": "خوشگل"
+   },
+   {
+    "number": 70,
+    "group": "pseudo",
+    "index": 24,
+    "expected": "غتچ",
+    "reading": "غیچ"
+   },
+   {
+    "number": 71,
+    "group": "pseudo",
+    "index": 77,
+    "expected": "کعیدطدپ",
+    "reading": "کویر طبپ"
+   },
+   {
+    "number": 72,
+    "group": "pseudo",
+    "index": 51,
+    "expected": "حدقدص",
+    "reading": "حترص"
+   },
+   {
+    "number": 74,
+    "group": "original",
+    "index": 31,
+    "expected": "کمک",
+    "reading": "کمک"
+   },
+   {
+    "number": 76,
+    "group": "pseudo",
+    "index": 67,
+    "expected": "گظژسغزخ",
+    "reading": "گظرشقزخ"
+   },
+   {
+    "number": 77,
+    "group": "pseudo",
+    "index": 26,
+    "expected": "بثژکدصف",
+    "reading": "بششلارضف"
+   },
+   {
+    "number": 78,
+    "group": "pseudo",
+    "index": 3,
+    "expected": "تگتس",
+    "reading": "تگلست"
+   },
+   {
+    "number": 80,
+    "group": "pseudo",
+    "index": 35,
+    "expected": "زغژهاه",
+    "reading": "زغرشاه"
+   },
+   {
+    "number": 81,
+    "group": "pseudo",
+    "index": 9,
+    "expected": "نطثحل",
+    "reading": "ناشص"
+   },
+   {
+    "number": 83,
+    "group": "pseudo",
+    "index": 34,
+    "expected": "سچس",
+    "reading": "سحپس"
+   },
+   {
+    "number": 84,
+    "group": "original",
+    "index": 46,
+    "expected": "سلام بر دوستان عزیز",
+    "reading": "سلام بر دوستان عزیز"
+   },
+   {
+    "number": 85,
+    "group": "original",
+    "index": 42,
+    "expected": "غبس",
+    "reading": "غبس"
+   },
+   {
+    "number": 86,
+    "group": "original",
+    "index": 33,
+    "expected": "قشنگ",
+    "reading": "تشنگ"
+   },
+   {
+    "number": 88,
+    "group": "original",
+    "index": 40,
+    "expected": "بگین",
+    "reading": "بگین"
+   },
+   {
+    "number": 92,
+    "group": "original",
+    "index": 11,
+    "expected": "سلاح",
+    "reading": "سلح"
+   },
+   {
+    "number": 93,
+    "group": "pseudo",
+    "index": 4,
+    "expected": "خطل",
+    "reading": "خفل"
+   },
+   {
+    "number": 97,
+    "group": "pseudo",
+    "index": 18,
+    "expected": "سدجردس",
+    "reading": "سجررس"
+   },
+   {
+    "number": 99,
+    "group": "pseudo",
+    "index": 78,
+    "expected": "مخبسجبپ",
+    "reading": "مضسجیبپ"
+   },
+   {
+    "number": 100,
+    "group": "original",
+    "index": 16,
+    "expected": "شگفت",
+    "reading": "شگفت"
+   },
+   {
+    "number": 102,
+    "group": "pseudo",
+    "index": 61,
+    "expected": "سثصحواغ",
+    "reading": "شمهواع"
+   },
+   {
+    "number": 103,
+    "group": "pseudo",
+    "index": 72,
+    "expected": "ظژف",
+    "reading": "ظرف"
+   },
+   {
+    "number": 114,
+    "group": "original",
+    "index": 0,
+    "expected": "هما",
+    "reading": "هما"
+   },
+   {
+    "number": 115,
+    "group": "contrasts",
+    "index": 6,
+    "expected": "طرح",
+    "reading": "طرح"
+   },
+   {
+    "number": 116,
+    "group": "original",
+    "index": 47,
+    "expected": "یک دو سه",
+    "reading": "یک دو سه"
+   },
+   {
+    "number": 119,
+    "group": "pseudo",
+    "index": 25,
+    "expected": "دچق",
+    "reading": "دچت"
+   },
+   {
+    "number": 120,
+    "group": "original",
+    "index": 8,
+    "expected": "سلام",
+    "reading": "سلام"
+   },
+   {
+    "number": 121,
+    "group": "pseudo",
+    "index": 47,
+    "expected": "پچنبث",
+    "reading": "چینش"
+   },
+   {
+    "number": 122,
+    "group": "pseudo",
+    "index": 6,
+    "expected": "زقچثتژی",
+    "reading": "زتشپشرژی"
+   },
+   {
+    "number": 123,
+    "group": "pseudo",
+    "index": 65,
+    "expected": "پابزه",
+    "reading": "پاره"
+   },
+   {
+    "number": 125,
+    "group": "pseudo",
+    "index": 50,
+    "expected": "عثشمثژ",
+    "reading": "عششرش"
+   },
+   {
+    "number": 128,
+    "group": "contrasts",
+    "index": 9,
+    "expected": "همایون",
+    "reading": "همایون"
+   },
+   {
+    "number": 130,
+    "group": "pseudo",
+    "index": 36,
+    "expected": "جحکزه",
+    "reading": "کجازه"
+   },
+   {
+    "number": 131,
+    "group": "original",
+    "index": 28,
+    "expected": "شکر",
+    "reading": "شکر"
+   },
+   {
+    "number": 132,
+    "group": "original",
+    "index": 39,
+    "expected": "نسترن",
+    "reading": "نسترن"
+   },
+   {
+    "number": 133,
+    "group": "original",
+    "index": 3,
+    "expected": "کما",
+    "reading": "کما"
+   },
+   {
+    "number": 134,
+    "group": "pseudo",
+    "index": 15,
+    "expected": "تژطخشگ",
+    "reading": "ترطخشگ"
+   },
+   {
+    "number": 136,
+    "group": "original",
+    "index": 29,
+    "expected": "تاریخ",
+    "reading": "تاریخ"
+   },
+   {
+    "number": 137,
+    "group": "pseudo",
+    "index": 59,
+    "expected": "ترمثض",
+    "reading": "ترشص"
+   },
+   {
+    "number": 138,
+    "group": "pseudo",
+    "index": 69,
+    "expected": "ذتجکطش",
+    "reading": "تزکبطش"
+   },
+   {
+    "number": 139,
+    "group": "original",
+    "index": 30,
+    "expected": "شکل",
+    "reading": "شکص"
+   },
+   {
+    "number": 140,
+    "group": "pseudo",
+    "index": 12,
+    "expected": "یوثجض",
+    "reading": "یوشجض"
+   },
+   {
+    "number": 141,
+    "group": "pseudo",
+    "index": 49,
+    "expected": "صزنخلحگ",
+    "reading": "منزگخطب"
+   },
+   {
+    "number": 143,
+    "group": "contrasts",
+    "index": 2,
+    "expected": "تلخیص",
+    "reading": "تغیص"
+   },
+   {
+    "number": 144,
+    "group": "pseudo",
+    "index": 79,
+    "expected": "قچکن",
+    "reading": "تمکین"
+   },
+   {
+    "number": 145,
+    "group": "original",
+    "index": 12,
+    "expected": "سگ",
+    "reading": "سنگ"
+   },
+   {
+    "number": 148,
+    "group": "pseudo",
+    "index": 70,
+    "expected": "پورذض",
+    "reading": "پورذض"
+   },
+   {
+    "number": 149,
+    "group": "original",
+    "index": 21,
+    "expected": "شما",
+    "reading": "شما"
+   },
+   {
+    "number": 150,
+    "group": "original",
+    "index": 22,
+    "expected": "سید",
+    "reading": "سیر"
+   },
+   {
+    "number": 151,
+    "group": "pseudo",
+    "index": 11,
+    "expected": "ثعغ",
+    "reading": "شخ"
+   },
+   {
+    "number": 167,
+    "group": "original",
+    "index": 26,
+    "expected": "مستند",
+    "reading": "مشتنر"
+   },
+   {
+    "number": 169,
+    "group": "pseudo",
+    "index": 44,
+    "expected": "خدبنراد",
+    "reading": "خربزاد"
+   },
+   {
+    "number": 170,
+    "group": "contrasts",
+    "index": 5,
+    "expected": "برج",
+    "reading": "برج"
+   },
+   {
+    "number": 171,
+    "group": "pseudo",
+    "index": 60,
+    "expected": "جصج",
+    "reading": "صبح"
+   },
+   {
+    "number": 174,
+    "group": "pseudo",
+    "index": 76,
+    "expected": "بظظسجد",
+    "reading": "ناظسجر"
+   },
+   {
+    "number": 176,
+    "group": "pseudo",
+    "index": 13,
+    "expected": "ثتظنطک",
+    "reading": "شتاضفلک"
+   },
+   {
+    "number": 180,
+    "group": "pseudo",
+    "index": 63,
+    "expected": "ترزظظ",
+    "reading": "ترزظاف"
+   },
+   {
+    "number": 181,
+    "group": "original",
+    "index": 24,
+    "expected": "مستقیم",
+    "reading": "مستقیم"
+   },
+   {
+    "number": 182,
+    "group": "original",
+    "index": 4,
+    "expected": "که",
+    "reading": "که"
+   },
+   {
+    "number": 183,
+    "group": "pseudo",
+    "index": 22,
+    "expected": "گچهگتز",
+    "reading": "گچ‌پز"
+   },
+   {
+    "number": 185,
+    "group": "original",
+    "index": 37,
+    "expected": "شگین",
+    "reading": "شگین"
+   },
+   {
+    "number": 187,
+    "group": "original",
+    "index": 18,
+    "expected": "سر",
+    "reading": "سر"
+   },
+   {
+    "number": 188,
+    "group": "pseudo",
+    "index": 17,
+    "expected": "مضلف",
+    "reading": "مختلف"
+   },
+   {
+    "number": 190,
+    "group": "contrasts",
+    "index": 7,
+    "expected": "دو",
+    "reading": "دو"
+   },
+   {
+    "number": 191,
+    "group": "contrasts",
+    "index": 8,
+    "expected": "چرخ",
+    "reading": "چرخ"
+   },
+   {
+    "number": 192,
+    "group": "pseudo",
+    "index": 5,
+    "expected": "حظرچ",
+    "reading": "خفرچ"
+   },
+   {
+    "number": 193,
+    "group": "original",
+    "index": 1,
+    "expected": "نگین",
+    "reading": "نگین"
+   },
+   {
+    "number": 194,
+    "group": "original",
+    "index": 10,
+    "expected": "شطرنج",
+    "reading": "شطرنج"
+   },
+   {
+    "number": 195,
+    "group": "original",
+    "index": 35,
+    "expected": "شبنم",
+    "reading": "شنیم"
+   },
+   {
+    "number": 197,
+    "group": "pseudo",
+    "index": 53,
+    "expected": "ذسذمگغ",
+    "reading": "زنشمخگ"
+   },
+   {
+    "number": 199,
+    "group": "pseudo",
+    "index": 71,
+    "expected": "اصقغعش",
+    "reading": "اصتعفعش"
+   },
+   {
+    "number": 200,
+    "group": "original",
+    "index": 7,
+    "expected": "عیس",
+    "reading": "عیس"
+   },
+   {
+    "number": 201,
+    "group": "pseudo",
+    "index": 10,
+    "expected": "غدیل",
+    "reading": "غریل"
+   },
+   {
+    "number": 202,
+    "group": "pseudo",
+    "index": 41,
+    "expected": "خمزژبصژ",
+    "reading": "خزرشبرش"
+   },
+   {
+    "number": 203,
+    "group": "original",
+    "index": 43,
+    "expected": "کثر",
+    "reading": "کش"
+   },
+   {
+    "number": 207,
+    "group": "pseudo",
+    "index": 21,
+    "expected": "توگگ",
+    "reading": "تولگ"
+   },
+   {
+    "number": 209,
+    "group": "pseudo",
+    "index": 56,
+    "expected": "طثحسچجص",
+    "reading": "طشکسپجبص"
+   },
+   {
+    "number": 210,
+    "group": "original",
+    "index": 34,
+    "expected": "شگرف",
+    "reading": "شگرف"
+   },
+   {
+    "number": 211,
+    "group": "pseudo",
+    "index": 39,
+    "expected": "ودهف",
+    "reading": "ودهف"
+   },
+   {
+    "number": 212,
+    "group": "pseudo",
+    "index": 55,
+    "expected": "ونبکغ",
+    "reading": "ونکج"
+   },
+   {
+    "number": 213,
+    "group": "pseudo",
+    "index": 20,
+    "expected": "ادلقع",
+    "reading": "ادلتع"
+   },
+   {
+    "number": 215,
+    "group": "pseudo",
+    "index": 33,
+    "expected": "فنفق",
+    "reading": "قضت"
+   },
+   {
+    "number": 217,
+    "group": "pseudo",
+    "index": 27,
+    "expected": "قهححیوه",
+    "reading": "قهیوه"
+   },
+   {
+    "number": 218,
+    "group": "original",
+    "index": 44,
+    "expected": "سبت",
+    "reading": "سبت"
+   },
+   {
+    "number": 222,
+    "group": "pseudo",
+    "index": 74,
+    "expected": "ضزشاجص",
+    "reading": "منزشاحب"
+   },
+   {
+    "number": 225,
+    "group": "original",
+    "index": 36,
+    "expected": "شلا",
+    "reading": "شله"
+   },
+   {
+    "number": 226,
+    "group": "pseudo",
+    "index": 40,
+    "expected": "خباچ",
+    "reading": "ضباچ"
+   },
+   {
+    "number": 228,
+    "group": "contrasts",
+    "index": 10,
+    "expected": "تگرگ",
+    "reading": "گرب"
+   },
+   {
+    "number": 229,
+    "group": "pseudo",
+    "index": 46,
+    "expected": "هچتشز",
+    "reading": "هپتشز"
+   },
+   {
+    "number": 230,
+    "group": "pseudo",
+    "index": 14,
+    "expected": "بوفذح",
+    "reading": "بوقرخ"
+   },
+   {
+    "number": 233,
+    "group": "original",
+    "index": 41,
+    "expected": "عسفم",
+    "reading": "عسفم"
+   },
+   {
+    "number": 234,
+    "group": "original",
+    "index": 2,
+    "expected": "کبر",
+    "reading": "کبر"
+   },
+   {
+    "number": 237,
+    "group": "pseudo",
+    "index": 68,
+    "expected": "فتخاثص",
+    "reading": "فتشنص"
+   },
+   {
+    "number": 239,
+    "group": "pseudo",
+    "index": 43,
+    "expected": "فول",
+    "reading": "فول"
+   },
+   {
+    "number": 240,
+    "group": "pseudo",
+    "index": 58,
+    "expected": "گدیعج",
+    "reading": "گرج"
+   },
+   {
+    "number": 241,
+    "group": "pseudo",
+    "index": 16,
+    "expected": "یجذنگض",
+    "reading": "کینبلض"
+   },
+   {
+    "number": 244,
+    "group": "original",
+    "index": 25,
+    "expected": "مسئله",
+    "reading": "مسئله"
+   },
+   {
+    "number": 245,
+    "group": "original",
+    "index": 13,
+    "expected": "سطح",
+    "reading": "سطح"
+   },
+   {
+    "number": 246,
+    "group": "contrasts",
+    "index": 11,
+    "expected": "شاگرد",
+    "reading": "شاگرد"
+   },
+   {
+    "number": 252,
+    "group": "pseudo",
+    "index": 31,
+    "expected": "غسزشگسز",
+    "reading": "غسنرشگز"
+   },
+   {
+    "number": 253,
+    "group": "pseudo",
+    "index": 29,
+    "expected": "ذبژقدب",
+    "reading": "زریشتب"
+   },
+   {
+    "number": 254,
+    "group": "original",
+    "index": 20,
+    "expected": "سلب",
+    "reading": "سلب"
+   },
+   {
+    "number": 257,
+    "group": "pseudo",
+    "index": 28,
+    "expected": "ظجدچغص",
+    "reading": "ظبردچمض"
+   },
+   {
+    "number": 258,
+    "group": "original",
+    "index": 15,
+    "expected": "شیخ",
+    "reading": "شیخ"
+   },
+   {
+    "number": 265,
+    "group": "pseudo",
+    "index": 66,
+    "expected": "نچمی",
+    "reading": "کمی"
+   },
+   {
+    "number": 267,
+    "group": "pseudo",
+    "index": 19,
+    "expected": "ایرص",
+    "reading": "اریص"
+   },
+   {
+    "number": 269,
+    "group": "pseudo",
+    "index": 38,
+    "expected": "گجذذخب",
+    "reading": "گبزخب"
+   },
+   {
+    "number": 270,
+    "group": "pseudo",
+    "index": 54,
+    "expected": "زفعجقب",
+    "reading": "زقهعبب"
+   },
+   {
+    "number": 275,
+    "group": "pseudo",
+    "index": 2,
+    "expected": "ثشجمتح",
+    "reading": "ششجیتع"
+   },
+   {
+    "number": 276,
+    "group": "contrasts",
+    "index": 3,
+    "expected": "قهرمانان",
+    "reading": "قهرمانان"
+   },
+   {
+    "number": 281,
+    "group": "sentences",
+    "index": 17,
+    "expected": "نامه‌ای از دوست قدیمی‌ام رسید",
+    "reading": "نامه‌ای از دوست قدیمی‌ام رسید"
+   },
+   {
+    "number": 282,
+    "group": "phrases",
+    "index": 5,
+    "expected": "طوفان کهنه",
+    "reading": "طوفان کهنه"
+   },
+   {
+    "number": 284,
+    "group": "phrases",
+    "index": 9,
+    "expected": "فروتن دایی طوفان",
+    "reading": "فروتن دایی طوفان"
+   },
+   {
+    "number": 290,
+    "group": "numeric",
+    "index": 28,
+    "expected": "۱٬۲۷۵",
+    "reading": "۱٬۲۷۵"
+   },
+   {
+    "number": 291,
+    "group": "sentences",
+    "index": 14,
+    "expected": "در فصل پاییز برگ‌ها زرد می‌شوند",
+    "reading": "در فصل پاییز برگ‌ها زرد می‌شوند"
+   },
+   {
+    "number": 293,
+    "group": "sentences",
+    "index": 2,
+    "expected": "توانا بود هر که دانا بود",
+    "reading": "توانا بود هر که دانا بود"
+   },
+   {
+    "number": 294,
+    "group": "phrases",
+    "index": 48,
+    "expected": "خواننده دیروز خورش تقویم لاک‌پشت",
+    "reading": "خواسته دیروز خودش تقویم لاک‌پشت"
+   },
+   {
+    "number": 295,
+    "group": "phrases",
+    "index": 14,
+    "expected": "پیراهن نویسنده نوشتن گاهی تولد",
+    "reading": "پیراهن نویسنده نوشتن گاهی تولد"
+   },
+   {
+    "number": 299,
+    "group": "phrases",
+    "index": 45,
+    "expected": "دانشگاه پختن",
+    "reading": "دانشگاه پختن"
+   },
+   {
+    "number": 301,
+    "group": "phrases",
+    "index": 25,
+    "expected": "انگور همسایه",
+    "reading": "انگور همسایه"
+   },
+   {
+    "number": 307,
+    "group": "phrases",
+    "index": 44,
+    "expected": "ابرها دوچرخه خواندن بیمارستان صبحانه",
+    "reading": "ابرها دوچرخه خواندن بیمارستان صبحانه"
+   },
+   {
+    "number": 308,
+    "group": "numeric",
+    "index": 16,
+    "expected": "۴٬۷۸۹",
+    "reading": "۴٬۷۸۹"
+   },
+   {
+    "number": 310,
+    "group": "sentences",
+    "index": 4,
+    "expected": "امروز هوا آفتابی است و باد خنکی می‌وزد",
+    "reading": "امروز هوا آفتابی است و باد خنکی می‌وزد"
+   },
+   {
+    "number": 311,
+    "group": "phrases",
+    "index": 20,
+    "expected": "شیرینی بستنی",
+    "reading": "شیرینی بستنی"
+   },
+   {
+    "number": 314,
+    "group": "sentences",
+    "index": 6,
+    "expected": "خوشنویسی هنری کهن و زیباست",
+    "reading": "خوشنویسی هنری کهن و زیباست"
+   },
+   {
+    "number": 315,
+    "group": "numeric",
+    "index": 13,
+    "expected": "ساعت ۴٫۱۸",
+    "reading": "ساعت ۴:۱۸"
+   },
+   {
+    "number": 317,
+    "group": "phrases",
+    "index": 1,
+    "expected": "شنیدن پختن صبور تگرگ ماست",
+    "reading": "شنیدن پختن صبور گلاب ماست"
+   },
+   {
+    "number": 319,
+    "group": "numeric",
+    "index": 24,
+    "expected": "۱۱ نفر",
+    "reading": "۱۱ نفر"
+   },
+   {
+    "number": 320,
+    "group": "phrases",
+    "index": 7,
+    "expected": "خوشحال امشب",
+    "reading": "خوشحال امشب"
+   },
+   {
+    "number": 321,
+    "group": "numeric",
+    "index": 3,
+    "expected": "۵۴۷٪",
+    "reading": "۵۴۷٪"
+   },
+   {
+    "number": 322,
+    "group": "phrases",
+    "index": 2,
+    "expected": "ترانه پختن دویدن",
+    "reading": "ترانه پختن دویدن"
+   },
+   {
+    "number": 323,
+    "group": "phrases",
+    "index": 11,
+    "expected": "دیدن تگرگ مهربان دوغ",
+    "reading": "دیدن گلاب مهربان دروغ"
+   },
+   {
+    "number": 326,
+    "group": "numeric",
+    "index": 14,
+    "expected": "۶۶٫۷٪",
+    "reading": "۶۶٫۷٪"
+   },
+   {
+    "number": 327,
+    "group": "sentences",
+    "index": 0,
+    "expected": "بنی‌آدم اعضای یک پیکرند",
+    "reading": "بنی‌آدم اعضای یک پیکرند"
+   },
+   {
+    "number": 328,
+    "group": "phrases",
+    "index": 18,
+    "expected": "تمیز صبحانه",
+    "reading": "تمیز صبحانه"
+   },
+   {
+    "number": 329,
+    "group": "numeric",
+    "index": 17,
+    "expected": "۵۹٫۰٪",
+    "reading": "۵۹٫۰٪"
+   },
+   {
+    "number": 330,
+    "group": "numeric",
+    "index": 5,
+    "expected": "ترانه، گریستن؛ دانشمند",
+    "reading": "ترانه، گریستن؛ دانشمند"
+   },
+   {
+    "number": 332,
+    "group": "phrases",
+    "index": 3,
+    "expected": "هواپیما شنیدن کشاورز",
+    "reading": "هواپیما شنیدن کشاورز"
+   },
+   {
+    "number": 336,
+    "group": "phrases",
+    "index": 36,
+    "expected": "قهوه‌ای اتوبوس ماشین بستنی",
+    "reading": "قهوه‌ای اتوبوس ماشین بستنی"
+   },
+   {
+    "number": 337,
+    "group": "numeric",
+    "index": 26,
+    "expected": "۵۷۷۱ تومان",
+    "reading": "۵۷۷۱ تومان"
+   },
+   {
+    "number": 339,
+    "group": "phrases",
+    "index": 26,
+    "expected": "دیوار فرودگاه",
+    "reading": "دیوار فرودگاه"
+   },
+   {
+    "number": 342,
+    "group": "phrases",
+    "index": 21,
+    "expected": "دویدن خاکستری",
+    "reading": "دویدن خاکستری"
+   },
+   {
+    "number": 343,
+    "group": "phrases",
+    "index": 0,
+    "expected": "دانا اکنون صبور تقویم مسابقه",
+    "reading": "دان اکنون صبور تقویم مسابقه"
+   },
+   {
+    "number": 345,
+    "group": "phrases",
+    "index": 22,
+    "expected": "خواندن اتوبوس بعدها تخته دوغ",
+    "reading": "خواندن اتوبوس بعدها تخته دروغ"
+   },
+   {
+    "number": 348,
+    "group": "sentences",
+    "index": 10,
+    "expected": "قایق کوچک آرام از ساحل دور شد",
+    "reading": "قایق کوچک آرام از ساحل دور شد"
+   },
+   {
+    "number": 349,
+    "group": "sentences",
+    "index": 8,
+    "expected": "پژوهشگران جوان درباره ستاره‌ها گفتگو کردند",
+    "reading": "پژوهشگران جوان درباره ستاره‌ها گفتگو کردند"
+   },
+   {
+    "number": 350,
+    "group": "numeric",
+    "index": 4,
+    "expected": "۳ نفر",
+    "reading": "۳ نفر"
+   },
+   {
+    "number": 352,
+    "group": "numeric",
+    "index": 9,
+    "expected": "سال ۵۷۴۱",
+    "reading": "سال ۵۷۴۱"
+   },
+   {
+    "number": 357,
+    "group": "sentences",
+    "index": 3,
+    "expected": "ز دانش دل پیر برنا بود",
+    "reading": "ز دانش دل پیر برنا بود"
+   },
+   {
+    "number": 360,
+    "group": "phrases",
+    "index": 35,
+    "expected": "پزشک دیوار ورزشگاه مداد دانشمند",
+    "reading": "پزشک دیوار ورزشگاه مداد دانشمند"
+   },
+   {
+    "number": 364,
+    "group": "numeric",
+    "index": 6,
+    "expected": "۱۲٬۰۶۴",
+    "reading": "۱۲٬۰۶۴"
+   },
+   {
+    "number": 365,
+    "group": "phrases",
+    "index": 6,
+    "expected": "پیراهن فوتبال مداد مربا پاک‌کن",
+    "reading": "پیراهن فوتبال مداد مربا پاک‌کن"
+   },
+   {
+    "number": 366,
+    "group": "phrases",
+    "index": 41,
+    "expected": "سینما مداد همسایه",
+    "reading": "سینما مداد همسایه"
+   },
+   {
+    "number": 367,
+    "group": "sentences",
+    "index": 5,
+    "expected": "کتابخانه از ساعت هشت صبح باز است",
+    "reading": "کتابخانه از ساعت هشت صبح باز است"
+   },
+   {
+    "number": 370,
+    "group": "phrases",
+    "index": 34,
+    "expected": "خربزه شیرینی",
+    "reading": "خربزه شیرینی"
+   },
+   {
+    "number": 371,
+    "group": "numeric",
+    "index": 29,
+    "expected": "۴۰۷۰",
+    "reading": "۴۰۷۰"
+   },
+   {
+    "number": 373,
+    "group": "phrases",
+    "index": 28,
+    "expected": "شنیدن پختن ماست",
+    "reading": "شنیدن پختن ماست"
+   },
+   {
+    "number": 376,
+    "group": "phrases",
+    "index": 47,
+    "expected": "خواندن افسانه دقیقه طوفان",
+    "reading": "خواندن افسانه دقیقه طوفان"
+   },
+   {
+    "number": 377,
+    "group": "phrases",
+    "index": 37,
+    "expected": "دیوار طوفان صورتی",
+    "reading": "دیوار طوفان صورتی"
+   },
+   {
+    "number": 378,
+    "group": "sentences",
+    "index": 18,
+    "expected": "چراغ‌های خیابان یکی یکی روشن شدند",
+    "reading": "چراغ‌های خیابان یکی یکی روشن شدند"
+   },
+   {
+    "number": 379,
+    "group": "sentences",
+    "index": 13,
+    "expected": "دانش‌آموزان با شوق به مدرسه رفتند",
+    "reading": "دانش‌آموزان با شوق به مدرسه رفتند"
+   },
+   {
+    "number": 380,
+    "group": "numeric",
+    "index": 8,
+    "expected": "ساعت ۱٫۴۰",
+    "reading": "ساعت ۱:۴۰"
+   },
+   {
+    "number": 381,
+    "group": "phrases",
+    "index": 42,
+    "expected": "مربا فوتبال تخته",
+    "reading": "مربا فوتبال تخته"
+   },
+   {
+    "number": 383,
+    "group": "numeric",
+    "index": 25,
+    "expected": "آیا ۵۸۰۹ کافی است؟",
+    "reading": "آیا ۵۸۰۹ کافی است؟"
+   },
+   {
+    "number": 387,
+    "group": "phrases",
+    "index": 27,
+    "expected": "ترانه خندیدن خورش گاو اکنون",
+    "reading": "ترانه خندیدن خودش گاو اکنون"
+   },
+   {
+    "number": 388,
+    "group": "phrases",
+    "index": 8,
+    "expected": "فرودگاه دانشگاه",
+    "reading": "فرودگاه دانشگاه"
+   },
+   {
+    "number": 389,
+    "group": "phrases",
+    "index": 43,
+    "expected": "گاو قهوه‌ای فروتن",
+    "reading": "گاو قهوه‌ای فروتن"
+   },
+   {
+    "number": 390,
+    "group": "sentences",
+    "index": 1,
+    "expected": "که در آفرینش ز یک گوهرند",
+    "reading": "که در آفرینش ز یک گوهرند"
+   },
+   {
+    "number": 391,
+    "group": "phrases",
+    "index": 33,
+    "expected": "صبور ابرها کیف نزدیک هواپیما",
+    "reading": "صبور ابرها کیف نزدیک هواپیما"
+   },
+   {
+    "number": 392,
+    "group": "numeric",
+    "index": 0,
+    "expected": "۳۰٫۱٪",
+    "reading": "۳۰٫۱٪"
+   },
+   {
+    "number": 393,
+    "group": "sentences",
+    "index": 12,
+    "expected": "مادربزرگ برای نوه‌هایش قصه گفت",
+    "reading": "مادربزرگ برای نوه‌هایش قصه گفت"
+   },
+   {
+    "number": 396,
+    "group": "phrases",
+    "index": 15,
+    "expected": "کبوتر شاگرد",
+    "reading": "کبوتر شاگرد"
+   },
+   {
+    "number": 397,
+    "group": "numeric",
+    "index": 7,
+    "expected": "ساعت ۲٫۴۱",
+    "reading": "ساعت ۲:۴۱"
+   },
+   {
+    "number": 399,
+    "group": "phrases",
+    "index": 49,
+    "expected": "پرتقال خاله",
+    "reading": "پرتقال خاله"
+   },
+   {
+    "number": 402,
+    "group": "phrases",
+    "index": 32,
+    "expected": "راستگو خیابان بستنی کباب",
+    "reading": "راستگو خیابان بستنی کباب"
+   },
+   {
+    "number": 403,
+    "group": "numeric",
+    "index": 11,
+    "expected": "۱۵",
+    "reading": "۱۵"
+   },
+   {
+    "number": 404,
+    "group": "numeric",
+    "index": 2,
+    "expected": "آیا ۲۳ کافی است؟",
+    "reading": "آیا ۲۳ کافی است؟"
+   },
+   {
+    "number": 405,
+    "group": "phrases",
+    "index": 24,
+    "expected": "نوشتن کوهنوردی",
+    "reading": "نوشتن کوهنوردی"
+   },
+   {
+    "number": 406,
+    "group": "numeric",
+    "index": 23,
+    "expected": "۱۹۰",
+    "reading": "۱۹۰"
+   },
+   {
+    "number": 408,
+    "group": "phrases",
+    "index": 38,
+    "expected": "پاک‌کن گفتن پرتقال تگرگ",
+    "reading": "پاک‌کن گفتن پرتقال گلاب"
+   },
+   {
+    "number": 411,
+    "group": "phrases",
+    "index": 19,
+    "expected": "قهوه‌ای ایستگاه خیابان باهوش",
+    "reading": "قهوه‌ای ایستگاه خیابان باهوش"
+   },
+   {
+    "number": 412,
+    "group": "numeric",
+    "index": 21,
+    "expected": "۳٫۱۵٪",
+    "reading": "۳٫۱۵٪"
+   },
+   {
+    "number": 414,
+    "group": "phrases",
+    "index": 4,
+    "expected": "ماشین همیشه عکاسی",
+    "reading": "ماشین همیشه عکاسی"
+   },
+   {
+    "number": 417,
+    "group": "sentences",
+    "index": 11,
+    "expected": "گنجشک‌ها روی شاخه درخت آواز می‌خوانند",
+    "reading": "گنجشک‌ها روی شاخه درخت آواز می‌خوانند"
+   },
+   {
+    "number": 418,
+    "group": "phrases",
+    "index": 17,
+    "expected": "ایستگاه بعدها",
+    "reading": "ایستگاه بعدها"
+   },
+   {
+    "number": 420,
+    "group": "phrases",
+    "index": 39,
+    "expected": "خوشحال نزدیک انگور دانا قهوه‌ای",
+    "reading": "خوشحال نزدیک انگور دان قهوه‌ای"
+   },
+   {
+    "number": 421,
+    "group": "numeric",
+    "index": 27,
+    "expected": "۵٬۰۷۷",
+    "reading": "۵٬۰۷۷"
+   },
+   {
+    "number": 424,
+    "group": "phrases",
+    "index": 12,
+    "expected": "میز خواننده گریستن",
+    "reading": "میز خواننده گریستن"
+   },
+   {
+    "number": 427,
+    "group": "phrases",
+    "index": 29,
+    "expected": "خواندن کیف قهوه‌ای",
+    "reading": "خواندن کیف قهوه‌ای"
+   },
+   {
+    "number": 429,
+    "group": "numeric",
+    "index": 12,
+    "expected": "ساعت ۱۰٫۲۹",
+    "reading": "ساعت ۱۰:۲۹"
+   },
+   {
+    "number": 430,
+    "group": "numeric",
+    "index": 1,
+    "expected": "۶۲ تومان",
+    "reading": "۶۲ تومان"
+   },
+   {
+    "number": 433,
+    "group": "phrases",
+    "index": 40,
+    "expected": "تخته کره نانوا",
+    "reading": "تخته کره نانوا"
+   },
+   {
+    "number": 434,
+    "group": "phrases",
+    "index": 10,
+    "expected": "مسابقه خوابیدن",
+    "reading": "مسابقه خوابیدن"
+   },
+   {
+    "number": 435,
+    "group": "numeric",
+    "index": 22,
+    "expected": "آیا ۸۸۹ کافی است؟",
+    "reading": "آیا ۸۸۹ کافی است؟"
+   },
+   {
+    "number": 437,
+    "group": "phrases",
+    "index": 31,
+    "expected": "کوهستان نقاش دانا",
+    "reading": "کوهستان نقاش دان"
+   },
+   {
+    "number": 441,
+    "group": "sentences",
+    "index": 7,
+    "expected": "باران بهاری روی شیشه نقش کشیده بود",
+    "reading": "باران بهاری روی شیشه نقش کشیده بود"
+   },
+   {
+    "number": 444,
+    "group": "phrases",
+    "index": 23,
+    "expected": "پرستار ماشین نانوا دانشمند",
+    "reading": "پرستار ماشین نانوا دانشمند"
+   },
+   {
+    "number": 449,
+    "group": "sentences",
+    "index": 9,
+    "expected": "ظهر جمعه خانواده دور سفره نشستند",
+    "reading": "ظهر جمعه خانواده دور سفره نشستند"
+   },
+   {
+    "number": 455,
+    "group": "numeric",
+    "index": 19,
+    "expected": "۱ نفر",
+    "reading": "۱ نفر"
+   },
+   {
+    "number": 459,
+    "group": "sentences",
+    "index": 15,
+    "expected": "او هر روز صبح ورزش می‌کند",
+    "reading": "او هر روز صبح ورزش می‌کند"
+   },
+   {
+    "number": 461,
+    "group": "sentences",
+    "index": 19,
+    "expected": "ژاله روی گلبرگ‌ها می‌درخشید",
+    "reading": "ژاله روی گلبرگ‌ها می‌درخشید"
+   },
+   {
+    "number": 462,
+    "group": "phrases",
+    "index": 46,
+    "expected": "دایی فوتبال کبوتر کهنه",
+    "reading": "دایی فوتبال کبوتر کهنه"
+   },
+   {
+    "number": 465,
+    "group": "phrases",
+    "index": 16,
+    "expected": "کوهنوردی خاله پختن شاعر",
+    "reading": "کوهنوردی خاله پختن شاعر"
+   },
+   {
+    "number": 468,
+    "group": "numeric",
+    "index": 10,
+    "expected": "۹۹ نفر",
+    "reading": "۹۹ نفر"
+   },
+   {
+    "number": 469,
+    "group": "numeric",
+    "index": 15,
+    "expected": "۴۷۴",
+    "reading": "۴۷۴"
+   },
+   {
+    "number": 471,
+    "group": "numeric",
+    "index": 20,
+    "expected": "۴۷٪",
+    "reading": "۴۷٪"
+   },
+   {
+    "number": 472,
+    "group": "numeric",
+    "index": 18,
+    "expected": "۶۷۶۳ نفر",
+    "reading": "۶۷۶۳ نفر"
+   },
+   {
+    "number": 473,
+    "group": "sentences",
+    "index": 16,
+    "expected": "شهر ما پر از درختان چنار است",
+    "reading": "شهر ما پر از درختان چنار است"
+   },
+   {
+    "number": 476,
+    "group": "phrases",
+    "index": 13,
+    "expected": "شلوار دوچرخه",
+    "reading": "شلوار دوچرخه"
+   },
+   {
+    "number": 480,
+    "group": "phrases",
+    "index": 30,
+    "expected": "کهنه خواندن",
+    "reading": "کهنه خواندن"
+   }
+  ]
+ },
+ {
+  "reader": "g",
+  "seed": 38613,
+  "version": "v99",
+  "summary": {
+   "original": {
+    "literal": 36,
+    "cer": 0.10824742268041238,
+    "wer": 0.22641509433962265,
+    "space_cer": 0.10552763819095477,
+    "exact": 0.75,
+    "n": 48,
+    "char_edits": 21,
+    "ref_chars": 194
+   },
+   "pseudo": {
+    "literal": 4,
+    "cer": 0.5371702637889688,
+    "wer": 0.9625,
+    "space_cer": 0.539568345323741,
+    "exact": 0.05,
+    "n": 80,
+    "char_edits": 224,
+    "ref_chars": 417
+   },
+   "phrases": {
+    "literal": 41,
+    "cer": 0.026004728132387706,
+    "wer": 0.06707317073170732,
+    "space_cer": 0.022916666666666665,
+    "exact": 0.82,
+    "n": 50,
+    "char_edits": 22,
+    "ref_chars": 846
+   },
+   "sentences": {
+    "literal": 20,
+    "cer": 0.0,
+    "wer": 0.0,
+    "space_cer": 0.0,
+    "exact": 1.0,
+    "n": 20,
+    "char_edits": 0,
+    "ref_chars": 485
+   },
+   "numeric": {
+    "literal": 26,
+    "cer": 0.019704433497536946,
+    "wer": 0.07547169811320754,
+    "space_cer": 0.017699115044247787,
+    "exact": 0.8666666666666667,
+    "n": 30,
+    "char_edits": 4,
+    "ref_chars": 203
+   },
+   "contrasts": {
+    "literal": 8,
+    "cer": 0.17307692307692307,
+    "wer": 0.3333333333333333,
+    "space_cer": 0.17307692307692307,
+    "exact": 0.6666666666666666,
+    "n": 12,
+    "char_edits": 9,
+    "ref_chars": 52
+   },
+   "unseen": {
+    "literal": 91,
+    "cer": 0.12813941568426448,
+    "wer": 0.22115384615384615,
+    "space_cer": 0.11476909007773205,
+    "exact": 0.5055555555555555,
+    "n": 180,
+    "char_edits": 250,
+    "ref_chars": 1951
+   }
+  },
+  "rows": [
+   {
+    "number": 1,
+    "group": "pseudo",
+    "index": 30,
+    "expected": "ظجصقذفس",
+    "reading": "ظبعتفرفس"
+   },
+   {
+    "number": 2,
+    "group": "original",
+    "index": 9,
+    "expected": "سلامتی",
+    "reading": "سلامتی"
+   },
+   {
+    "number": 3,
+    "group": "pseudo",
+    "index": 63,
+    "expected": "ترزظظ",
+    "reading": "ترزظاف"
+   },
+   {
+    "number": 9,
+    "group": "pseudo",
+    "index": 36,
+    "expected": "جحکزه",
+    "reading": "کجازه"
+   },
+   {
+    "number": 10,
+    "group": "pseudo",
+    "index": 2,
+    "expected": "ثشجمتح",
+    "reading": "ششجیتع"
+   },
+   {
+    "number": 11,
+    "group": "pseudo",
+    "index": 1,
+    "expected": "تژپجم",
+    "reading": "ترچیم"
+   },
+   {
+    "number": 12,
+    "group": "pseudo",
+    "index": 70,
+    "expected": "پورذض",
+    "reading": "پورذض"
+   },
+   {
+    "number": 14,
+    "group": "original",
+    "index": 33,
+    "expected": "قشنگ",
+    "reading": "تشنگ"
+   },
+   {
+    "number": 15,
+    "group": "pseudo",
+    "index": 33,
+    "expected": "فنفق",
+    "reading": "قضت"
+   },
+   {
+    "number": 20,
+    "group": "pseudo",
+    "index": 35,
+    "expected": "زغژهاه",
+    "reading": "زغرشاه"
+   },
+   {
+    "number": 23,
+    "group": "original",
+    "index": 27,
+    "expected": "گسترده",
+    "reading": "گسترده"
+   },
+   {
+    "number": 24,
+    "group": "original",
+    "index": 44,
+    "expected": "سبت",
+    "reading": "سبت"
+   },
+   {
+    "number": 25,
+    "group": "pseudo",
+    "index": 62,
+    "expected": "لضخپشحذ",
+    "reading": "منخپشخز"
+   },
+   {
+    "number": 26,
+    "group": "pseudo",
+    "index": 69,
+    "expected": "ذتجکطش",
+    "reading": "تزکبطش"
+   },
+   {
+    "number": 28,
+    "group": "pseudo",
+    "index": 75,
+    "expected": "دگپ",
+    "reading": "گپ"
+   },
+   {
+    "number": 29,
+    "group": "pseudo",
+    "index": 4,
+    "expected": "خطل",
+    "reading": "خفل"
+   },
+   {
+    "number": 31,
+    "group": "pseudo",
+    "index": 5,
+    "expected": "حظرچ",
+    "reading": "خفرچ"
+   },
+   {
+    "number": 33,
+    "group": "pseudo",
+    "index": 22,
+    "expected": "گچهگتز",
+    "reading": "گچ‌پز"
+   },
+   {
+    "number": 34,
+    "group": "original",
+    "index": 11,
+    "expected": "سلاح",
+    "reading": "سلح"
+   },
+   {
+    "number": 35,
+    "group": "pseudo",
+    "index": 76,
+    "expected": "بظظسجد",
+    "reading": "ناظسجر"
+   },
+   {
+    "number": 36,
+    "group": "pseudo",
+    "index": 24,
+    "expected": "غتچ",
+    "reading": "غیچ"
+   },
+   {
+    "number": 37,
+    "group": "pseudo",
+    "index": 41,
+    "expected": "خمزژبصژ",
+    "reading": "خزرشبرش"
+   },
+   {
+    "number": 38,
+    "group": "pseudo",
+    "index": 68,
+    "expected": "فتخاثص",
+    "reading": "فتشنص"
+   },
+   {
+    "number": 41,
+    "group": "original",
+    "index": 2,
+    "expected": "کبر",
+    "reading": "کبر"
+   },
+   {
+    "number": 42,
+    "group": "pseudo",
+    "index": 42,
+    "expected": "شعصلخ",
+    "reading": "شعصلخ"
+   },
+   {
+    "number": 46,
+    "group": "original",
+    "index": 15,
+    "expected": "شیخ",
+    "reading": "شیخ"
+   },
+   {
+    "number": 50,
+    "group": "original",
+    "index": 28,
+    "expected": "شکر",
+    "reading": "شکر"
+   },
+   {
+    "number": 51,
+    "group": "pseudo",
+    "index": 13,
+    "expected": "ثتظنطک",
+    "reading": "شتاضفلک"
+   },
+   {
+    "number": 54,
+    "group": "pseudo",
+    "index": 45,
+    "expected": "دهحت",
+    "reading": "رهت"
+   },
+   {
+    "number": 56,
+    "group": "original",
+    "index": 17,
+    "expected": "خوشگل",
+    "reading": "خوشگل"
+   },
+   {
+    "number": 57,
+    "group": "pseudo",
+    "index": 7,
+    "expected": "معووقظش",
+    "reading": "معروفتاش"
+   },
+   {
+    "number": 58,
+    "group": "original",
+    "index": 25,
+    "expected": "مسئله",
+    "reading": "مسئله"
+   },
+   {
+    "number": 59,
+    "group": "pseudo",
+    "index": 31,
+    "expected": "غسزشگسز",
+    "reading": "غسنرشگز"
+   },
+   {
+    "number": 61,
+    "group": "pseudo",
+    "index": 27,
+    "expected": "قهححیوه",
+    "reading": "قهعمیوه"
+   },
+   {
+    "number": 62,
+    "group": "pseudo",
+    "index": 46,
+    "expected": "هچتشز",
+    "reading": "هجپتشز"
+   },
+   {
+    "number": 65,
+    "group": "original",
+    "index": 8,
+    "expected": "سلام",
+    "reading": "سلام"
+   },
+   {
+    "number": 66,
+    "group": "original",
+    "index": 7,
+    "expected": "عیس",
+    "reading": "عیس"
+   },
+   {
+    "number": 67,
+    "group": "original",
+    "index": 1,
+    "expected": "نگین",
+    "reading": "نگین"
+   },
+   {
+    "number": 73,
+    "group": "pseudo",
+    "index": 8,
+    "expected": "شجظی",
+    "reading": "شبطی"
+   },
+   {
+    "number": 75,
+    "group": "pseudo",
+    "index": 29,
+    "expected": "ذبژقدب",
+    "reading": "زریشتب"
+   },
+   {
+    "number": 79,
+    "group": "original",
+    "index": 29,
+    "expected": "تاریخ",
+    "reading": "تاریخ"
+   },
+   {
+    "number": 82,
+    "group": "pseudo",
+    "index": 60,
+    "expected": "جصج",
+    "reading": "صبح"
+   },
+   {
+    "number": 87,
+    "group": "contrasts",
+    "index": 9,
+    "expected": "همایون",
+    "reading": "همایون"
+   },
+   {
+    "number": 89,
+    "group": "pseudo",
+    "index": 78,
+    "expected": "مخبسجبپ",
+    "reading": "مضسجیبپ"
+   },
+   {
+    "number": 90,
+    "group": "original",
+    "index": 37,
+    "expected": "شگین",
+    "reading": "شگین"
+   },
+   {
+    "number": 91,
+    "group": "original",
+    "index": 38,
+    "expected": "ستم",
+    "reading": "ستم"
+   },
+   {
+    "number": 94,
+    "group": "original",
+    "index": 40,
+    "expected": "بگین",
+    "reading": "بگین"
+   },
+   {
+    "number": 95,
+    "group": "original",
+    "index": 10,
+    "expected": "شطرنج",
+    "reading": "شطرنج"
+   },
+   {
+    "number": 96,
+    "group": "pseudo",
+    "index": 11,
+    "expected": "ثعغ",
+    "reading": "شخ"
+   },
+   {
+    "number": 98,
+    "group": "original",
+    "index": 6,
+    "expected": "عشقم",
+    "reading": "عشتعم"
+   },
+   {
+    "number": 101,
+    "group": "pseudo",
+    "index": 18,
+    "expected": "سدجردس",
+    "reading": "سجررس"
+   },
+   {
+    "number": 104,
+    "group": "original",
+    "index": 36,
+    "expected": "شلا",
+    "reading": "شله"
+   },
+   {
+    "number": 105,
+    "group": "pseudo",
+    "index": 59,
+    "expected": "ترمثض",
+    "reading": "ترشص"
+   },
+   {
+    "number": 106,
+    "group": "pseudo",
+    "index": 61,
+    "expected": "سثصحواغ",
+    "reading": "شمهواع"
+   },
+   {
+    "number": 107,
+    "group": "original",
+    "index": 43,
+    "expected": "کثر",
+    "reading": "کش"
+   },
+   {
+    "number": 108,
+    "group": "pseudo",
+    "index": 25,
+    "expected": "دچق",
+    "reading": "دچت"
+   },
+   {
+    "number": 109,
+    "group": "pseudo",
+    "index": 72,
+    "expected": "ظژف",
+    "reading": "ظرف"
+   },
+   {
+    "number": 110,
+    "group": "pseudo",
+    "index": 56,
+    "expected": "طثحسچجص",
+    "reading": "طشکسپجبص"
+   },
+   {
+    "number": 111,
+    "group": "pseudo",
+    "index": 23,
+    "expected": "ژنذ",
+    "reading": "رشد"
+   },
+   {
+    "number": 112,
+    "group": "pseudo",
+    "index": 34,
+    "expected": "سچس",
+    "reading": "سحپس"
+   },
+   {
+    "number": 113,
+    "group": "pseudo",
+    "index": 67,
+    "expected": "گظژسغزخ",
+    "reading": "گظرشقزخ"
+   },
+   {
+    "number": 117,
+    "group": "original",
+    "index": 3,
+    "expected": "کما",
+    "reading": "کما"
+   },
+   {
+    "number": 118,
+    "group": "pseudo",
+    "index": 79,
+    "expected": "قچکن",
+    "reading": "تمکین"
+   },
+   {
+    "number": 124,
+    "group": "pseudo",
+    "index": 51,
+    "expected": "حدقدص",
+    "reading": "حترص"
+   },
+   {
+    "number": 126,
+    "group": "contrasts",
+    "index": 6,
+    "expected": "طرح",
+    "reading": "طرح"
+   },
+   {
+    "number": 127,
+    "group": "pseudo",
+    "index": 12,
+    "expected": "یوثجض",
+    "reading": "یوشجض"
+   },
+   {
+    "number": 129,
+    "group": "pseudo",
+    "index": 50,
+    "expected": "عثشمثژ",
+    "reading": "عششرش"
+   },
+   {
+    "number": 135,
+    "group": "original",
+    "index": 20,
+    "expected": "سلب",
+    "reading": "سلب"
+   },
+   {
+    "number": 142,
+    "group": "original",
+    "index": 5,
+    "expected": "یعنی",
+    "reading": "یعنی"
+   },
+   {
+    "number": 146,
+    "group": "pseudo",
+    "index": 53,
+    "expected": "ذسذمگغ",
+    "reading": "زنشمخگ"
+   },
+   {
+    "number": 147,
+    "group": "original",
+    "index": 12,
+    "expected": "سگ",
+    "reading": "سنگ"
+   },
+   {
+    "number": 152,
+    "group": "original",
+    "index": 13,
+    "expected": "سطح",
+    "reading": "سطح"
+   },
+   {
+    "number": 153,
+    "group": "original",
+    "index": 23,
+    "expected": "سیب",
+    "reading": "سیب"
+   },
+   {
+    "number": 154,
+    "group": "original",
+    "index": 42,
+    "expected": "غبس",
+    "reading": "غبس"
+   },
+   {
+    "number": 155,
+    "group": "contrasts",
+    "index": 3,
+    "expected": "قهرمانان",
+    "reading": "قهرمانان"
+   },
+   {
+    "number": 156,
+    "group": "original",
+    "index": 21,
+    "expected": "شما",
+    "reading": "شما"
+   },
+   {
+    "number": 157,
+    "group": "contrasts",
+    "index": 1,
+    "expected": "تصحیح",
+    "reading": "تصیع"
+   },
+   {
+    "number": 158,
+    "group": "original",
+    "index": 26,
+    "expected": "مستند",
+    "reading": "مشتنر"
+   },
+   {
+    "number": 159,
+    "group": "pseudo",
+    "index": 0,
+    "expected": "دگتثچ",
+    "reading": "گشپح"
+   },
+   {
+    "number": 160,
+    "group": "original",
+    "index": 30,
+    "expected": "شکل",
+    "reading": "شکص"
+   },
+   {
+    "number": 161,
+    "group": "original",
+    "index": 47,
+    "expected": "یک دو سه",
+    "reading": "یک دو سه"
+   },
+   {
+    "number": 162,
+    "group": "pseudo",
+    "index": 9,
+    "expected": "نطثحل",
+    "reading": "ناشص"
+   },
+   {
+    "number": 163,
+    "group": "original",
+    "index": 35,
+    "expected": "شبنم",
+    "reading": "شنیم"
+   },
+   {
+    "number": 164,
+    "group": "contrasts",
+    "index": 0,
+    "expected": "مجهز",
+    "reading": "مهجز"
+   },
+   {
+    "number": 165,
+    "group": "pseudo",
+    "index": 66,
+    "expected": "نچمی",
+    "reading": "کمی"
+   },
+   {
+    "number": 166,
+    "group": "contrasts",
+    "index": 10,
+    "expected": "تگرگ",
+    "reading": "گرب"
+   },
+   {
+    "number": 168,
+    "group": "original",
+    "index": 41,
+    "expected": "عسفم",
+    "reading": "عسفم"
+   },
+   {
+    "number": 172,
+    "group": "original",
+    "index": 39,
+    "expected": "نسترن",
+    "reading": "نسترن"
+   },
+   {
+    "number": 173,
+    "group": "original",
+    "index": 46,
+    "expected": "سلام بر دوستان عزیز",
+    "reading": "سلام بر دوستان عزیز"
+   },
+   {
+    "number": 175,
+    "group": "pseudo",
+    "index": 74,
+    "expected": "ضزشاجص",
+    "reading": "منزشاحب"
+   },
+   {
+    "number": 177,
+    "group": "pseudo",
+    "index": 15,
+    "expected": "تژطخشگ",
+    "reading": "ترطخشگ"
+   },
+   {
+    "number": 178,
+    "group": "pseudo",
+    "index": 58,
+    "expected": "گدیعج",
+    "reading": "گرج"
+   },
+   {
+    "number": 179,
+    "group": "pseudo",
+    "index": 77,
+    "expected": "کعیدطدپ",
+    "reading": "کویر طبپ"
+   },
+   {
+    "number": 184,
+    "group": "original",
+    "index": 16,
+    "expected": "شگفت",
+    "reading": "شگفت"
+   },
+   {
+    "number": 186,
+    "group": "contrasts",
+    "index": 4,
+    "expected": "بچرخ",
+    "reading": "کریخ"
+   },
+   {
+    "number": 189,
+    "group": "contrasts",
+    "index": 8,
+    "expected": "چرخ",
+    "reading": "چرخ"
+   },
+   {
+    "number": 196,
+    "group": "pseudo",
+    "index": 14,
+    "expected": "بوفذح",
+    "reading": "بوقرخ"
+   },
+   {
+    "number": 198,
+    "group": "original",
+    "index": 0,
+    "expected": "هما",
+    "reading": "هما"
+   },
+   {
+    "number": 204,
+    "group": "contrasts",
+    "index": 11,
+    "expected": "شاگرد",
+    "reading": "شاگرد"
+   },
+   {
+    "number": 205,
+    "group": "pseudo",
+    "index": 64,
+    "expected": "ژطنرضفب",
+    "reading": "شظنزضفب"
+   },
+   {
+    "number": 206,
+    "group": "pseudo",
+    "index": 49,
+    "expected": "صزنخلحگ",
+    "reading": "منزگخطب"
+   },
+   {
+    "number": 208,
+    "group": "pseudo",
+    "index": 20,
+    "expected": "ادلقع",
+    "reading": "ادلتع"
+   },
+   {
+    "number": 214,
+    "group": "pseudo",
+    "index": 48,
+    "expected": "عزضنهش",
+    "reading": "غرضنکش"
+   },
+   {
+    "number": 216,
+    "group": "pseudo",
+    "index": 71,
+    "expected": "اصقغعش",
+    "reading": "اصتعفعش"
+   },
+   {
+    "number": 219,
+    "group": "pseudo",
+    "index": 21,
+    "expected": "توگگ",
+    "reading": "تولگ"
+   },
+   {
+    "number": 220,
+    "group": "original",
+    "index": 45,
+    "expected": "سیگنال",
+    "reading": "سنگین"
+   },
+   {
+    "number": 221,
+    "group": "pseudo",
+    "index": 38,
+    "expected": "گجذذخب",
+    "reading": "گبزخب"
+   },
+   {
+    "number": 223,
+    "group": "pseudo",
+    "index": 65,
+    "expected": "پابزه",
+    "reading": "پاره"
+   },
+   {
+    "number": 224,
+    "group": "original",
+    "index": 31,
+    "expected": "کمک",
+    "reading": "کمک"
+   },
+   {
+    "number": 227,
+    "group": "pseudo",
+    "index": 40,
+    "expected": "خباچ",
+    "reading": "ضباچ"
+   },
+   {
+    "number": 231,
+    "group": "pseudo",
+    "index": 57,
+    "expected": "پرضخم",
+    "reading": "رپنخم"
+   },
+   {
+    "number": 232,
+    "group": "contrasts",
+    "index": 5,
+    "expected": "برج",
+    "reading": "برج"
+   },
+   {
+    "number": 235,
+    "group": "pseudo",
+    "index": 39,
+    "expected": "ودهف",
+    "reading": "ودهف"
+   },
+   {
+    "number": 236,
+    "group": "pseudo",
+    "index": 6,
+    "expected": "زقچثتژی",
+    "reading": "زتشپشرژی"
+   },
+   {
+    "number": 238,
+    "group": "pseudo",
+    "index": 10,
+    "expected": "غدیل",
+    "reading": "غریل"
+   },
+   {
+    "number": 242,
+    "group": "pseudo",
+    "index": 73,
+    "expected": "اغکج",
+    "reading": "اعلاجک"
+   },
+   {
+    "number": 243,
+    "group": "pseudo",
+    "index": 47,
+    "expected": "پچنبث",
+    "reading": "چینش"
+   },
+   {
+    "number": 247,
+    "group": "original",
+    "index": 22,
+    "expected": "سید",
+    "reading": "سیر"
+   },
+   {
+    "number": 248,
+    "group": "original",
+    "index": 4,
+    "expected": "که",
+    "reading": "که"
+   },
+   {
+    "number": 249,
+    "group": "pseudo",
+    "index": 16,
+    "expected": "یجذنگض",
+    "reading": "کینبلض"
+   },
+   {
+    "number": 250,
+    "group": "original",
+    "index": 19,
+    "expected": "سی",
+    "reading": "سی"
+   },
+   {
+    "number": 251,
+    "group": "pseudo",
+    "index": 52,
+    "expected": "وسچگ",
+    "reading": "وسپگ"
+   },
+   {
+    "number": 255,
+    "group": "pseudo",
+    "index": 32,
+    "expected": "یفببضهص",
+    "reading": "نیببفقهص"
+   },
+   {
+    "number": 256,
+    "group": "pseudo",
+    "index": 44,
+    "expected": "خدبنراد",
+    "reading": "خربزاد"
+   },
+   {
+    "number": 259,
+    "group": "pseudo",
+    "index": 3,
+    "expected": "تگتس",
+    "reading": "تگلست"
+   },
+   {
+    "number": 260,
+    "group": "original",
+    "index": 18,
+    "expected": "سر",
+    "reading": "سر"
+   },
+   {
+    "number": 261,
+    "group": "original",
+    "index": 32,
+    "expected": "نگینک",
+    "reading": "گنیک"
+   },
+   {
+    "number": 262,
+    "group": "pseudo",
+    "index": 54,
+    "expected": "زفعجقب",
+    "reading": "زقهعبب"
+   },
+   {
+    "number": 263,
+    "group": "original",
+    "index": 34,
+    "expected": "شگرف",
+    "reading": "شگرف"
+   },
+   {
+    "number": 264,
+    "group": "pseudo",
+    "index": 37,
+    "expected": "مغجگ",
+    "reading": "منگب"
+   },
+   {
+    "number": 266,
+    "group": "original",
+    "index": 14,
+    "expected": "سیخ",
+    "reading": "سیخ"
+   },
+   {
+    "number": 268,
+    "group": "original",
+    "index": 24,
+    "expected": "مستقیم",
+    "reading": "مستقیم"
+   },
+   {
+    "number": 271,
+    "group": "pseudo",
+    "index": 28,
+    "expected": "ظجدچغص",
+    "reading": "ظبردچمض"
+   },
+   {
+    "number": 272,
+    "group": "pseudo",
+    "index": 55,
+    "expected": "ونبکغ",
+    "reading": "ونکج"
+   },
+   {
+    "number": 273,
+    "group": "pseudo",
+    "index": 19,
+    "expected": "ایرص",
+    "reading": "اریص"
+   },
+   {
+    "number": 274,
+    "group": "pseudo",
+    "index": 26,
+    "expected": "بثژکدصف",
+    "reading": "بششلارضف"
+   },
+   {
+    "number": 277,
+    "group": "pseudo",
+    "index": 43,
+    "expected": "فول",
+    "reading": "فول"
+   },
+   {
+    "number": 278,
+    "group": "pseudo",
+    "index": 17,
+    "expected": "مضلف",
+    "reading": "مختلف"
+   },
+   {
+    "number": 279,
+    "group": "contrasts",
+    "index": 2,
+    "expected": "تلخیص",
+    "reading": "تلخیص"
+   },
+   {
+    "number": 280,
+    "group": "contrasts",
+    "index": 7,
+    "expected": "دو",
+    "reading": "دو"
+   },
+   {
+    "number": 283,
+    "group": "phrases",
+    "index": 15,
+    "expected": "کبوتر شاگرد",
+    "reading": "کبوتر شاگرد"
+   },
+   {
+    "number": 285,
+    "group": "phrases",
+    "index": 35,
+    "expected": "پزشک دیوار ورزشگاه مداد دانشمند",
+    "reading": "پزشک دیوار ورزشگاه مداد دانشمند"
+   },
+   {
+    "number": 286,
+    "group": "numeric",
+    "index": 6,
+    "expected": "۱۲٬۰۶۴",
+    "reading": "۱۲٬۰۶۴"
+   },
+   {
+    "number": 287,
+    "group": "phrases",
+    "index": 21,
+    "expected": "دویدن خاکستری",
+    "reading": "دویدن خاکستری"
+   },
+   {
+    "number": 288,
+    "group": "numeric",
+    "index": 4,
+    "expected": "۳ نفر",
+    "reading": "۳ نفر"
+   },
+   {
+    "number": 289,
+    "group": "phrases",
+    "index": 14,
+    "expected": "پیراهن نویسنده نوشتن گاهی تولد",
+    "reading": "پیراهن نویسنده نوشتن گاهی تولد"
+   },
+   {
+    "number": 292,
+    "group": "numeric",
+    "index": 12,
+    "expected": "ساعت ۱۰٫۲۹",
+    "reading": "ساعت ۱۰:۲۹"
+   },
+   {
+    "number": 296,
+    "group": "sentences",
+    "index": 16,
+    "expected": "شهر ما پر از درختان چنار است",
+    "reading": "شهر ما پر از درختان چنار است"
+   },
+   {
+    "number": 297,
+    "group": "numeric",
+    "index": 2,
+    "expected": "آیا ۲۳ کافی است؟",
+    "reading": "آیا ۲۳ کافی است؟"
+   },
+   {
+    "number": 298,
+    "group": "phrases",
+    "index": 44,
+    "expected": "ابرها دوچرخه خواندن بیمارستان صبحانه",
+    "reading": "ابرها دوچرخه خواندن بیمارستان صبحانه"
+   },
+   {
+    "number": 300,
+    "group": "numeric",
+    "index": 8,
+    "expected": "ساعت ۱٫۴۰",
+    "reading": "ساعت ۱:۴۰"
+   },
+   {
+    "number": 302,
+    "group": "phrases",
+    "index": 49,
+    "expected": "پرتقال خاله",
+    "reading": "پرتقال خاله"
+   },
+   {
+    "number": 303,
+    "group": "phrases",
+    "index": 29,
+    "expected": "خواندن کیف قهوه‌ای",
+    "reading": "خواندن کیف قهوه‌ای"
+   },
+   {
+    "number": 304,
+    "group": "sentences",
+    "index": 19,
+    "expected": "ژاله روی گلبرگ‌ها می‌درخشید",
+    "reading": "ژاله روی گلبرگ‌ها می‌درخشید"
+   },
+   {
+    "number": 305,
+    "group": "phrases",
+    "index": 43,
+    "expected": "گاو قهوه‌ای فروتن",
+    "reading": "گاو قهوه‌ای فروتن"
+   },
+   {
+    "number": 306,
+    "group": "phrases",
+    "index": 39,
+    "expected": "خوشحال نزدیک انگور دانا قهوه‌ای",
+    "reading": "خوشحال نزدیک انگور دان قهوه‌ای"
+   },
+   {
+    "number": 309,
+    "group": "phrases",
+    "index": 2,
+    "expected": "ترانه پختن دویدن",
+    "reading": "ترانه پختن دویدن"
+   },
+   {
+    "number": 312,
+    "group": "sentences",
+    "index": 18,
+    "expected": "چراغ‌های خیابان یکی یکی روشن شدند",
+    "reading": "چراغ‌های خیابان یکی یکی روشن شدند"
+   },
+   {
+    "number": 313,
+    "group": "sentences",
+    "index": 2,
+    "expected": "توانا بود هر که دانا بود",
+    "reading": "توانا بود هر که دانا بود"
+   },
+   {
+    "number": 316,
+    "group": "sentences",
+    "index": 14,
+    "expected": "در فصل پاییز برگ‌ها زرد می‌شوند",
+    "reading": "در فصل پاییز برگ‌ها زرد می‌شوند"
+   },
+   {
+    "number": 318,
+    "group": "numeric",
+    "index": 16,
+    "expected": "۴٬۷۸۹",
+    "reading": "۴٬۷۸۹"
+   },
+   {
+    "number": 324,
+    "group": "phrases",
+    "index": 0,
+    "expected": "دانا اکنون صبور تقویم مسابقه",
+    "reading": "دان اکنون صبور تقویم مسابقه"
+   },
+   {
+    "number": 325,
+    "group": "numeric",
+    "index": 17,
+    "expected": "۵۹٫۰٪",
+    "reading": "۵۹٫۰٪"
+   },
+   {
+    "number": 331,
+    "group": "sentences",
+    "index": 4,
+    "expected": "امروز هوا آفتابی است و باد خنکی می‌وزد",
+    "reading": "امروز هوا آفتابی است و باد خنکی می‌وزد"
+   },
+   {
+    "number": 333,
+    "group": "phrases",
+    "index": 33,
+    "expected": "صبور ابرها کیف نزدیک هواپیما",
+    "reading": "صبور ابرها کیف نزدیک هواپیما"
+   },
+   {
+    "number": 334,
+    "group": "phrases",
+    "index": 27,
+    "expected": "ترانه خندیدن خورش گاو اکنون",
+    "reading": "ترانه خندیدن خودش گاو اکنون"
+   },
+   {
+    "number": 335,
+    "group": "phrases",
+    "index": 20,
+    "expected": "شیرینی بستنی",
+    "reading": "شیرینی بستنی"
+   },
+   {
+    "number": 338,
+    "group": "sentences",
+    "index": 7,
+    "expected": "باران بهاری روی شیشه نقش کشیده بود",
+    "reading": "باران بهاری روی شیشه نقش کشیده بود"
+   },
+   {
+    "number": 340,
+    "group": "phrases",
+    "index": 48,
+    "expected": "خواننده دیروز خورش تقویم لاک‌پشت",
+    "reading": "خواسته دیروز خودش تقویم لاک‌پشت"
+   },
+   {
+    "number": 341,
+    "group": "sentences",
+    "index": 9,
+    "expected": "ظهر جمعه خانواده دور سفره نشستند",
+    "reading": "ظهر جمعه خانواده دور سفره نشستند"
+   },
+   {
+    "number": 344,
+    "group": "sentences",
+    "index": 15,
+    "expected": "او هر روز صبح ورزش می‌کند",
+    "reading": "او هر روز صبح ورزش می‌کند"
+   },
+   {
+    "number": 346,
+    "group": "phrases",
+    "index": 36,
+    "expected": "قهوه‌ای اتوبوس ماشین بستنی",
+    "reading": "قهوه‌ای اتوبوس ماشین بستنی"
+   },
+   {
+    "number": 347,
+    "group": "phrases",
+    "index": 18,
+    "expected": "تمیز صبحانه",
+    "reading": "تمیز صبحانه"
+   },
+   {
+    "number": 351,
+    "group": "numeric",
+    "index": 21,
+    "expected": "۳٫۱۵٪",
+    "reading": "۳٫۱۵٪"
+   },
+   {
+    "number": 353,
+    "group": "phrases",
+    "index": 41,
+    "expected": "سینما مداد همسایه",
+    "reading": "سینما مداد همسایه"
+   },
+   {
+    "number": 354,
+    "group": "sentences",
+    "index": 0,
+    "expected": "بنی‌آدم اعضای یک پیکرند",
+    "reading": "بنی‌آدم اعضای یک پیکرند"
+   },
+   {
+    "number": 355,
+    "group": "numeric",
+    "index": 24,
+    "expected": "۱۱ نفر",
+    "reading": "۱۱ نفر"
+   },
+   {
+    "number": 356,
+    "group": "numeric",
+    "index": 1,
+    "expected": "۶۲ تومان",
+    "reading": "۶۲ تومان"
+   },
+   {
+    "number": 358,
+    "group": "numeric",
+    "index": 23,
+    "expected": "۱۹۰",
+    "reading": "۱۹۰"
+   },
+   {
+    "number": 359,
+    "group": "phrases",
+    "index": 10,
+    "expected": "مسابقه خوابیدن",
+    "reading": "مسابقه خوابیدن"
+   },
+   {
+    "number": 361,
+    "group": "phrases",
+    "index": 22,
+    "expected": "خواندن اتوبوس بعدها تخته دوغ",
+    "reading": "خواندن اتوبوس بعدها تخته دروغ"
+   },
+   {
+    "number": 362,
+    "group": "phrases",
+    "index": 26,
+    "expected": "دیوار فرودگاه",
+    "reading": "دیوار فرودگاه"
+   },
+   {
+    "number": 363,
+    "group": "phrases",
+    "index": 25,
+    "expected": "انگور همسایه",
+    "reading": "انگور همسایه"
+   },
+   {
+    "number": 368,
+    "group": "sentences",
+    "index": 8,
+    "expected": "پژوهشگران جوان درباره ستاره‌ها گفتگو کردند",
+    "reading": "پژوهشگران جوان درباره ستاره‌ها گفتگو کردند"
+   },
+   {
+    "number": 369,
+    "group": "numeric",
+    "index": 7,
+    "expected": "ساعت ۲٫۴۱",
+    "reading": "ساعت ۲:۴۱"
+   },
+   {
+    "number": 372,
+    "group": "phrases",
+    "index": 23,
+    "expected": "پرستار ماشین نانوا دانشمند",
+    "reading": "پرستار ماشین نانوا دانشمند"
+   },
+   {
+    "number": 374,
+    "group": "numeric",
+    "index": 28,
+    "expected": "۱٬۲۷۵",
+    "reading": "۱٬۲۷۵"
+   },
+   {
+    "number": 375,
+    "group": "phrases",
+    "index": 47,
+    "expected": "خواندن افسانه دقیقه طوفان",
+    "reading": "خواندن افسانه دقیقه طوفان"
+   },
+   {
+    "number": 382,
+    "group": "numeric",
+    "index": 22,
+    "expected": "آیا ۸۸۹ کافی است؟",
+    "reading": "آیا ۸۸۹ کافی است؟"
+   },
+   {
+    "number": 384,
+    "group": "phrases",
+    "index": 45,
+    "expected": "دانشگاه پختن",
+    "reading": "دانشگاه پختن"
+   },
+   {
+    "number": 385,
+    "group": "numeric",
+    "index": 0,
+    "expected": "۳۰٫۱٪",
+    "reading": "۳۰٫۱٪"
+   },
+   {
+    "number": 386,
+    "group": "phrases",
+    "index": 12,
+    "expected": "میز خواننده گریستن",
+    "reading": "میز خواننده گریستن"
+   },
+   {
+    "number": 394,
+    "group": "phrases",
+    "index": 7,
+    "expected": "خوشحال امشب",
+    "reading": "خوشحال امشب"
+   },
+   {
+    "number": 395,
+    "group": "sentences",
+    "index": 5,
+    "expected": "کتابخانه از ساعت هشت صبح باز است",
+    "reading": "کتابخانه از ساعت هشت صبح باز است"
+   },
+   {
+    "number": 398,
+    "group": "phrases",
+    "index": 6,
+    "expected": "پیراهن فوتبال مداد مربا پاک‌کن",
+    "reading": "پیراهن فوتبال مداد مربا پاک‌کن"
+   },
+   {
+    "number": 400,
+    "group": "phrases",
+    "index": 37,
+    "expected": "دیوار طوفان صورتی",
+    "reading": "دیوار طوفان صورتی"
+   },
+   {
+    "number": 401,
+    "group": "numeric",
+    "index": 10,
+    "expected": "۹۹ نفر",
+    "reading": "۹۹ نفر"
+   },
+   {
+    "number": 407,
+    "group": "phrases",
+    "index": 5,
+    "expected": "طوفان کهنه",
+    "reading": "طوفان کهنه"
+   },
+   {
+    "number": 409,
+    "group": "phrases",
+    "index": 19,
+    "expected": "قهوه‌ای ایستگاه خیابان باهوش",
+    "reading": "قهوه‌ای ایستگاه خیابان باهوش"
+   },
+   {
+    "number": 410,
+    "group": "numeric",
+    "index": 27,
+    "expected": "۵٬۰۷۷",
+    "reading": "۵٬۰۷۷"
+   },
+   {
+    "number": 413,
+    "group": "phrases",
+    "index": 16,
+    "expected": "کوهنوردی خاله پختن شاعر",
+    "reading": "کوهنوردی خاله پختن شاعر"
+   },
+   {
+    "number": 415,
+    "group": "sentences",
+    "index": 3,
+    "expected": "ز دانش دل پیر برنا بود",
+    "reading": "ز دانش دل پیر برنا بود"
+   },
+   {
+    "number": 416,
+    "group": "numeric",
+    "index": 14,
+    "expected": "۶۶٫۷٪",
+    "reading": "۶۶٫۷٪"
+   },
+   {
+    "number": 419,
+    "group": "phrases",
+    "index": 13,
+    "expected": "شلوار دوچرخه",
+    "reading": "شلوار دوچرخه"
+   },
+   {
+    "number": 422,
+    "group": "phrases",
+    "index": 3,
+    "expected": "هواپیما شنیدن کشاورز",
+    "reading": "هواپیما شنیدن کشاورز"
+   },
+   {
+    "number": 423,
+    "group": "phrases",
+    "index": 30,
+    "expected": "کهنه خواندن",
+    "reading": "کهنه خواندن"
+   },
+   {
+    "number": 425,
+    "group": "phrases",
+    "index": 28,
+    "expected": "شنیدن پختن ماست",
+    "reading": "شنیدن پختن ماست"
+   },
+   {
+    "number": 426,
+    "group": "sentences",
+    "index": 10,
+    "expected": "قایق کوچک آرام از ساحل دور شد",
+    "reading": "قایق کوچک آرام از ساحل دور شد"
+   },
+   {
+    "number": 428,
+    "group": "phrases",
+    "index": 11,
+    "expected": "دیدن تگرگ مهربان دوغ",
+    "reading": "دیدن گلاب مهربان دروغ"
+   },
+   {
+    "number": 431,
+    "group": "sentences",
+    "index": 17,
+    "expected": "نامه‌ای از دوست قدیمی‌ام رسید",
+    "reading": "نامه‌ای از دوست قدیمی‌ام رسید"
+   },
+   {
+    "number": 432,
+    "group": "numeric",
+    "index": 5,
+    "expected": "ترانه، گریستن؛ دانشمند",
+    "reading": "ترانه، گریستن؛ دانشمند"
+   },
+   {
+    "number": 436,
+    "group": "numeric",
+    "index": 25,
+    "expected": "آیا ۵۸۰۹ کافی است؟",
+    "reading": "آیا ۵۸۰۹ کافی است؟"
+   },
+   {
+    "number": 438,
+    "group": "phrases",
+    "index": 42,
+    "expected": "مربا فوتبال تخته",
+    "reading": "مربا فوتبال تخته"
+   },
+   {
+    "number": 439,
+    "group": "numeric",
+    "index": 18,
+    "expected": "۶۷۶۳ نفر",
+    "reading": "۶۷۶۳ نفر"
+   },
+   {
+    "number": 440,
+    "group": "numeric",
+    "index": 19,
+    "expected": "۱ نفر",
+    "reading": "۱ نفر"
+   },
+   {
+    "number": 442,
+    "group": "phrases",
+    "index": 1,
+    "expected": "شنیدن پختن صبور تگرگ ماست",
+    "reading": "شنیدن پختن صبور گلاب ماست"
+   },
+   {
+    "number": 443,
+    "group": "numeric",
+    "index": 13,
+    "expected": "ساعت ۴٫۱۸",
+    "reading": "ساعت ۴:۱۸"
+   },
+   {
+    "number": 445,
+    "group": "numeric",
+    "index": 29,
+    "expected": "۴۰۷۰",
+    "reading": "۴۰۷۰"
+   },
+   {
+    "number": 446,
+    "group": "phrases",
+    "index": 46,
+    "expected": "دایی فوتبال کبوتر کهنه",
+    "reading": "دایی فوتبال کبوتر کهنه"
+   },
+   {
+    "number": 447,
+    "group": "phrases",
+    "index": 8,
+    "expected": "فرودگاه دانشگاه",
+    "reading": "فرودگاه دانشگاه"
+   },
+   {
+    "number": 448,
+    "group": "numeric",
+    "index": 15,
+    "expected": "۴۷۴",
+    "reading": "۴۷۴"
+   },
+   {
+    "number": 450,
+    "group": "sentences",
+    "index": 12,
+    "expected": "مادربزرگ برای نوه‌هایش قصه گفت",
+    "reading": "مادربزرگ برای نوه‌هایش قصه گفت"
+   },
+   {
+    "number": 451,
+    "group": "numeric",
+    "index": 20,
+    "expected": "۴۷٪",
+    "reading": "۴۷٪"
+   },
+   {
+    "number": 452,
+    "group": "sentences",
+    "index": 1,
+    "expected": "که در آفرینش ز یک گوهرند",
+    "reading": "که در آفرینش ز یک گوهرند"
+   },
+   {
+    "number": 453,
+    "group": "phrases",
+    "index": 34,
+    "expected": "خربزه شیرینی",
+    "reading": "خربزه شیرینی"
+   },
+   {
+    "number": 454,
+    "group": "numeric",
+    "index": 9,
+    "expected": "سال ۵۷۴۱",
+    "reading": "سال ۵۷۴۱"
+   },
+   {
+    "number": 456,
+    "group": "phrases",
+    "index": 40,
+    "expected": "تخته کره نانوا",
+    "reading": "تخته کره نانوا"
+   },
+   {
+    "number": 457,
+    "group": "numeric",
+    "index": 11,
+    "expected": "۱۵",
+    "reading": "۱۵"
+   },
+   {
+    "number": 458,
+    "group": "phrases",
+    "index": 31,
+    "expected": "کوهستان نقاش دانا",
+    "reading": "کوهستان نقاش دان"
+   },
+   {
+    "number": 460,
+    "group": "phrases",
+    "index": 32,
+    "expected": "راستگو خیابان بستنی کباب",
+    "reading": "راستگو خیابان بستنی کباب"
+   },
+   {
+    "number": 463,
+    "group": "phrases",
+    "index": 38,
+    "expected": "پاک‌کن گفتن پرتقال تگرگ",
+    "reading": "پاک‌کن گفتن پرتقال گلاب"
+   },
+   {
+    "number": 464,
+    "group": "phrases",
+    "index": 24,
+    "expected": "نوشتن کوهنوردی",
+    "reading": "نوشتن کوهنوردی"
+   },
+   {
+    "number": 466,
+    "group": "numeric",
+    "index": 3,
+    "expected": "۵۴۷٪",
+    "reading": "۵۴۷٪"
+   },
+   {
+    "number": 467,
+    "group": "phrases",
+    "index": 17,
+    "expected": "ایستگاه بعدها",
+    "reading": "ایستگاه بعدها"
+   },
+   {
+    "number": 470,
+    "group": "sentences",
+    "index": 13,
+    "expected": "دانش‌آموزان با شوق به مدرسه رفتند",
+    "reading": "دانش‌آموزان با شوق به مدرسه رفتند"
+   },
+   {
+    "number": 474,
+    "group": "numeric",
+    "index": 26,
+    "expected": "۵۷۷۱ تومان",
+    "reading": "۵۷۷۱ تومان"
+   },
+   {
+    "number": 475,
+    "group": "phrases",
+    "index": 9,
+    "expected": "فروتن دایی طوفان",
+    "reading": "فروتن دایی طوفان"
+   },
+   {
+    "number": 477,
+    "group": "phrases",
+    "index": 4,
+    "expected": "ماشین همیشه عکاسی",
+    "reading": "ماشین همیشه عکاسی"
+   },
+   {
+    "number": 478,
+    "group": "sentences",
+    "index": 11,
+    "expected": "گنجشک‌ها روی شاخه درخت آواز می‌خوانند",
+    "reading": "گنجشک‌ها روی شاخه درخت آواز می‌خوانند"
+   },
+   {
+    "number": 479,
+    "group": "sentences",
+    "index": 6,
+    "expected": "خوشنویسی هنری کهن و زیباست",
+    "reading": "خوشنویسی هنری کهن و زیباست"
+   }
+  ]
+ },
+ {
+  "reader": "h",
+  "seed": 51803,
+  "version": "v43",
+  "summary": {
+   "original": {
+    "literal": 41,
+    "cer": 0.05154639175257732,
+    "wer": 0.1320754716981132,
+    "space_cer": 0.05025125628140704,
+    "exact": 0.8541666666666666,
+    "n": 48,
+    "char_edits": 10,
+    "ref_chars": 194
+   },
+   "pseudo": {
+    "literal": 16,
+    "cer": 0.41007194244604317,
+    "wer": 0.8125,
+    "space_cer": 0.41247002398081534,
+    "exact": 0.2,
+    "n": 80,
+    "char_edits": 171,
+    "ref_chars": 417
+   },
+   "phrases": {
+    "literal": 45,
+    "cer": 0.010638297872340425,
+    "wer": 0.03048780487804878,
+    "space_cer": 0.009375,
+    "exact": 0.9,
+    "n": 50,
+    "char_edits": 9,
+    "ref_chars": 846
+   },
+   "sentences": {
+    "literal": 19,
+    "cer": 0.002061855670103093,
+    "wer": 0.008403361344537815,
+    "space_cer": 0.0017123287671232876,
+    "exact": 0.95,
+    "n": 20,
+    "char_edits": 1,
+    "ref_chars": 485
+   },
+   "numeric": {
+    "literal": 30,
+    "cer": 0.0,
+    "wer": 0.0,
+    "space_cer": 0.0,
+    "exact": 1.0,
+    "n": 30,
+    "char_edits": 0,
+    "ref_chars": 203
+   },
+   "contrasts": {
+    "literal": 9,
+    "cer": 0.1346153846153846,
+    "wer": 0.25,
+    "space_cer": 0.1346153846153846,
+    "exact": 0.75,
+    "n": 12,
+    "char_edits": 7,
+    "ref_chars": 52
+   },
+   "unseen": {
+    "literal": 110,
+    "cer": 0.09277293695540749,
+    "wer": 0.17067307692307693,
+    "space_cer": 0.08321902149062643,
+    "exact": 0.6111111111111112,
+    "n": 180,
+    "char_edits": 181,
+    "ref_chars": 1951
+   }
+  },
+  "rows": [
+   {
+    "number": 1,
+    "group": "pseudo",
+    "index": 63,
+    "expected": "ترزظظ",
+    "reading": "ترزظظ"
+   },
+   {
+    "number": 2,
+    "group": "pseudo",
+    "index": 21,
+    "expected": "توگگ",
+    "reading": "تولگ"
+   },
+   {
+    "number": 3,
+    "group": "original",
+    "index": 37,
+    "expected": "شگین",
+    "reading": "شگین"
+   },
+   {
+    "number": 5,
+    "group": "pseudo",
+    "index": 47,
+    "expected": "پچنبث",
+    "reading": "پخنبش"
+   },
+   {
+    "number": 8,
+    "group": "original",
+    "index": 36,
+    "expected": "شلا",
+    "reading": "شله"
+   },
+   {
+    "number": 12,
+    "group": "pseudo",
+    "index": 69,
+    "expected": "ذتجکطش",
+    "reading": "زتکبطش"
+   },
+   {
+    "number": 13,
+    "group": "pseudo",
+    "index": 76,
+    "expected": "بظظسجد",
+    "reading": "نبضطسجد"
+   },
+   {
+    "number": 14,
+    "group": "original",
+    "index": 2,
+    "expected": "کبر",
+    "reading": "کبر"
+   },
+   {
+    "number": 15,
+    "group": "original",
+    "index": 28,
+    "expected": "شکر",
+    "reading": "شکم"
+   },
+   {
+    "number": 16,
+    "group": "original",
+    "index": 42,
+    "expected": "غبس",
+    "reading": "غبس"
+   },
+   {
+    "number": 19,
+    "group": "original",
+    "index": 33,
+    "expected": "قشنگ",
+    "reading": "قشنگ"
+   },
+   {
+    "number": 20,
+    "group": "original",
+    "index": 26,
+    "expected": "مستند",
+    "reading": "مستند"
+   },
+   {
+    "number": 22,
+    "group": "original",
+    "index": 44,
+    "expected": "سبت",
+    "reading": "سبت"
+   },
+   {
+    "number": 27,
+    "group": "pseudo",
+    "index": 65,
+    "expected": "پابزه",
+    "reading": "پنجره"
+   },
+   {
+    "number": 28,
+    "group": "original",
+    "index": 7,
+    "expected": "عیس",
+    "reading": "عیس"
+   },
+   {
+    "number": 29,
+    "group": "pseudo",
+    "index": 64,
+    "expected": "ژطنرضفب",
+    "reading": "ژطنرضفب"
+   },
+   {
+    "number": 32,
+    "group": "pseudo",
+    "index": 62,
+    "expected": "لضخپشحذ",
+    "reading": "مضخپشجد"
+   },
+   {
+    "number": 34,
+    "group": "original",
+    "index": 32,
+    "expected": "نگینک",
+    "reading": "نگینک"
+   },
+   {
+    "number": 35,
+    "group": "pseudo",
+    "index": 9,
+    "expected": "نطثحل",
+    "reading": "نطشص"
+   },
+   {
+    "number": 37,
+    "group": "pseudo",
+    "index": 35,
+    "expected": "زغژهاه",
+    "reading": "زغژهاه"
+   },
+   {
+    "number": 41,
+    "group": "original",
+    "index": 23,
+    "expected": "سیب",
+    "reading": "سیب"
+   },
+   {
+    "number": 46,
+    "group": "pseudo",
+    "index": 28,
+    "expected": "ظجدچغص",
+    "reading": "ظبرچخص"
+   },
+   {
+    "number": 48,
+    "group": "pseudo",
+    "index": 79,
+    "expected": "قچکن",
+    "reading": "پکنت"
+   },
+   {
+    "number": 52,
+    "group": "original",
+    "index": 13,
+    "expected": "سطح",
+    "reading": "سطح"
+   },
+   {
+    "number": 53,
+    "group": "contrasts",
+    "index": 0,
+    "expected": "مجهز",
+    "reading": "خبر"
+   },
+   {
+    "number": 55,
+    "group": "original",
+    "index": 1,
+    "expected": "نگین",
+    "reading": "نگین"
+   },
+   {
+    "number": 57,
+    "group": "pseudo",
+    "index": 66,
+    "expected": "نچمی",
+    "reading": "خپی"
+   },
+   {
+    "number": 58,
+    "group": "pseudo",
+    "index": 19,
+    "expected": "ایرص",
+    "reading": "ایرض"
+   },
+   {
+    "number": 59,
+    "group": "pseudo",
+    "index": 61,
+    "expected": "سثصحواغ",
+    "reading": "شمعاغ"
+   },
+   {
+    "number": 60,
+    "group": "pseudo",
+    "index": 72,
+    "expected": "ظژف",
+    "reading": "ظژرف"
+   },
+   {
+    "number": 61,
+    "group": "original",
+    "index": 40,
+    "expected": "بگین",
+    "reading": "بگین"
+   },
+   {
+    "number": 64,
+    "group": "contrasts",
+    "index": 5,
+    "expected": "برج",
+    "reading": "برج"
+   },
+   {
+    "number": 65,
+    "group": "original",
+    "index": 21,
+    "expected": "شما",
+    "reading": "شما"
+   },
+   {
+    "number": 66,
+    "group": "pseudo",
+    "index": 17,
+    "expected": "مضلف",
+    "reading": "مختلف"
+   },
+   {
+    "number": 67,
+    "group": "original",
+    "index": 39,
+    "expected": "نسترن",
+    "reading": "نسترن"
+   },
+   {
+    "number": 71,
+    "group": "original",
+    "index": 17,
+    "expected": "خوشگل",
+    "reading": "خوشگل"
+   },
+   {
+    "number": 74,
+    "group": "pseudo",
+    "index": 46,
+    "expected": "هچتشز",
+    "reading": "تپشنر"
+   },
+   {
+    "number": 78,
+    "group": "original",
+    "index": 15,
+    "expected": "شیخ",
+    "reading": "شیخ"
+   },
+   {
+    "number": 79,
+    "group": "original",
+    "index": 16,
+    "expected": "شگفت",
+    "reading": "شگفت"
+   },
+   {
+    "number": 82,
+    "group": "pseudo",
+    "index": 38,
+    "expected": "گجذذخب",
+    "reading": "گبنزخب"
+   },
+   {
+    "number": 84,
+    "group": "pseudo",
+    "index": 7,
+    "expected": "معووقظش",
+    "reading": "معروضاتش"
+   },
+   {
+    "number": 85,
+    "group": "pseudo",
+    "index": 11,
+    "expected": "ثعغ",
+    "reading": "شعخ"
+   },
+   {
+    "number": 87,
+    "group": "pseudo",
+    "index": 18,
+    "expected": "سدجردس",
+    "reading": "سرجرس"
+   },
+   {
+    "number": 88,
+    "group": "pseudo",
+    "index": 45,
+    "expected": "دهحت",
+    "reading": "دعوت"
+   },
+   {
+    "number": 89,
+    "group": "original",
+    "index": 20,
+    "expected": "سلب",
+    "reading": "سلب"
+   },
+   {
+    "number": 90,
+    "group": "pseudo",
+    "index": 15,
+    "expected": "تژطخشگ",
+    "reading": "تژطخشگ"
+   },
+   {
+    "number": 92,
+    "group": "pseudo",
+    "index": 54,
+    "expected": "زفعجقب",
+    "reading": "زنعجتب"
+   },
+   {
+    "number": 98,
+    "group": "pseudo",
+    "index": 12,
+    "expected": "یوثجض",
+    "reading": "یوکجض"
+   },
+   {
+    "number": 100,
+    "group": "pseudo",
+    "index": 1,
+    "expected": "تژپجم",
+    "reading": "تژچم"
+   },
+   {
+    "number": 103,
+    "group": "original",
+    "index": 5,
+    "expected": "یعنی",
+    "reading": "یعنی"
+   },
+   {
+    "number": 105,
+    "group": "pseudo",
+    "index": 33,
+    "expected": "فنفق",
+    "reading": "قضوت"
+   },
+   {
+    "number": 106,
+    "group": "contrasts",
+    "index": 9,
+    "expected": "همایون",
+    "reading": "همایون"
+   },
+   {
+    "number": 109,
+    "group": "contrasts",
+    "index": 4,
+    "expected": "بچرخ",
+    "reading": "چرخ"
+   },
+   {
+    "number": 111,
+    "group": "pseudo",
+    "index": 3,
+    "expected": "تگتس",
+    "reading": "تگتس"
+   },
+   {
+    "number": 115,
+    "group": "contrasts",
+    "index": 1,
+    "expected": "تصحیح",
+    "reading": "تصحیح"
+   },
+   {
+    "number": 116,
+    "group": "pseudo",
+    "index": 32,
+    "expected": "یفببضهص",
+    "reading": "نینبفمص"
+   },
+   {
+    "number": 118,
+    "group": "pseudo",
+    "index": 43,
+    "expected": "فول",
+    "reading": "فول"
+   },
+   {
+    "number": 120,
+    "group": "original",
+    "index": 6,
+    "expected": "عشقم",
+    "reading": "عشتعم"
+   },
+   {
+    "number": 121,
+    "group": "pseudo",
+    "index": 26,
+    "expected": "بثژکدصف",
+    "reading": "بشژکلرضف"
+   },
+   {
+    "number": 122,
+    "group": "original",
+    "index": 34,
+    "expected": "شگرف",
+    "reading": "شگرف"
+   },
+   {
+    "number": 123,
+    "group": "pseudo",
+    "index": 70,
+    "expected": "پورذض",
+    "reading": "پرزض"
+   },
+   {
+    "number": 124,
+    "group": "pseudo",
+    "index": 58,
+    "expected": "گدیعج",
+    "reading": "گروچ"
+   },
+   {
+    "number": 127,
+    "group": "pseudo",
+    "index": 25,
+    "expected": "دچق",
+    "reading": "دپوت"
+   },
+   {
+    "number": 128,
+    "group": "original",
+    "index": 47,
+    "expected": "یک دو سه",
+    "reading": "یک دو سه"
+   },
+   {
+    "number": 129,
+    "group": "original",
+    "index": 29,
+    "expected": "تاریخ",
+    "reading": "تاریخ"
+   },
+   {
+    "number": 130,
+    "group": "contrasts",
+    "index": 6,
+    "expected": "طرح",
+    "reading": "طرح"
+   },
+   {
+    "number": 131,
+    "group": "original",
+    "index": 14,
+    "expected": "سیخ",
+    "reading": "سیخ"
+   },
+   {
+    "number": 134,
+    "group": "contrasts",
+    "index": 11,
+    "expected": "شاگرد",
+    "reading": "شاگرد"
+   },
+   {
+    "number": 135,
+    "group": "original",
+    "index": 18,
+    "expected": "سر",
+    "reading": "سر"
+   },
+   {
+    "number": 137,
+    "group": "pseudo",
+    "index": 56,
+    "expected": "طثحسچجص",
+    "reading": "طشخسپص"
+   },
+   {
+    "number": 138,
+    "group": "pseudo",
+    "index": 5,
+    "expected": "حظرچ",
+    "reading": "خطرچ"
+   },
+   {
+    "number": 141,
+    "group": "original",
+    "index": 25,
+    "expected": "مسئله",
+    "reading": "مسئله"
+   },
+   {
+    "number": 144,
+    "group": "pseudo",
+    "index": 57,
+    "expected": "پرضخم",
+    "reading": "پرضنخم"
+   },
+   {
+    "number": 149,
+    "group": "pseudo",
+    "index": 39,
+    "expected": "ودهف",
+    "reading": "ودهف"
+   },
+   {
+    "number": 151,
+    "group": "pseudo",
+    "index": 10,
+    "expected": "غدیل",
+    "reading": "غدیل"
+   },
+   {
+    "number": 152,
+    "group": "original",
+    "index": 0,
+    "expected": "هما",
+    "reading": "حما"
+   },
+   {
+    "number": 154,
+    "group": "pseudo",
+    "index": 49,
+    "expected": "صزنخلحگ",
+    "reading": "ضزکلحگ"
+   },
+   {
+    "number": 160,
+    "group": "pseudo",
+    "index": 23,
+    "expected": "ژنذ",
+    "reading": "ژند"
+   },
+   {
+    "number": 163,
+    "group": "pseudo",
+    "index": 71,
+    "expected": "اصقغعش",
+    "reading": "اضتغغعش"
+   },
+   {
+    "number": 164,
+    "group": "original",
+    "index": 3,
+    "expected": "کما",
+    "reading": "کما"
+   },
+   {
+    "number": 166,
+    "group": "pseudo",
+    "index": 68,
+    "expected": "فتخاثص",
+    "reading": "فتخاشص"
+   },
+   {
+    "number": 169,
+    "group": "pseudo",
+    "index": 14,
+    "expected": "بوفذح",
+    "reading": "بوفخ"
+   },
+   {
+    "number": 170,
+    "group": "original",
+    "index": 31,
+    "expected": "کمک",
+    "reading": "کمک"
+   },
+   {
+    "number": 171,
+    "group": "pseudo",
+    "index": 24,
+    "expected": "غتچ",
+    "reading": "غتچ"
+   },
+   {
+    "number": 173,
+    "group": "pseudo",
+    "index": 60,
+    "expected": "جصج",
+    "reading": "جمع"
+   },
+   {
+    "number": 174,
+    "group": "pseudo",
+    "index": 2,
+    "expected": "ثشجمتح",
+    "reading": "شُجمتع"
+   },
+   {
+    "number": 176,
+    "group": "pseudo",
+    "index": 22,
+    "expected": "گچهگتز",
+    "reading": "گچگلقر"
+   },
+   {
+    "number": 180,
+    "group": "original",
+    "index": 24,
+    "expected": "مستقیم",
+    "reading": "مستقیم"
+   },
+   {
+    "number": 181,
+    "group": "original",
+    "index": 43,
+    "expected": "کثر",
+    "reading": "کشر"
+   },
+   {
+    "number": 183,
+    "group": "pseudo",
+    "index": 67,
+    "expected": "گظژسغزخ",
+    "reading": "گظرشغرخ"
+   },
+   {
+    "number": 194,
+    "group": "pseudo",
+    "index": 37,
+    "expected": "مغجگ",
+    "reading": "مغبگ"
+   },
+   {
+    "number": 196,
+    "group": "pseudo",
+    "index": 74,
+    "expected": "ضزشاجص",
+    "reading": "ضزرشاجص"
+   },
+   {
+    "number": 197,
+    "group": "original",
+    "index": 9,
+    "expected": "سلامتی",
+    "reading": "سلامتی"
+   },
+   {
+    "number": 198,
+    "group": "pseudo",
+    "index": 42,
+    "expected": "شعصلخ",
+    "reading": "شجصلخ"
+   },
+   {
+    "number": 199,
+    "group": "pseudo",
+    "index": 36,
+    "expected": "جحکزه",
+    "reading": "کبنره"
+   },
+   {
+    "number": 200,
+    "group": "pseudo",
+    "index": 73,
+    "expected": "اغکج",
+    "reading": "اکژج"
+   },
+   {
+    "number": 203,
+    "group": "pseudo",
+    "index": 59,
+    "expected": "ترمثض",
+    "reading": "ترشض"
+   },
+   {
+    "number": 204,
+    "group": "pseudo",
+    "index": 30,
+    "expected": "ظجصقذفس",
+    "reading": "ظبصتقرفس"
+   },
+   {
+    "number": 206,
+    "group": "pseudo",
+    "index": 0,
+    "expected": "دگتثچ",
+    "reading": "دگشتج"
+   },
+   {
+    "number": 207,
+    "group": "pseudo",
+    "index": 20,
+    "expected": "ادلقع",
+    "reading": "ادلع"
+   },
+   {
+    "number": 208,
+    "group": "contrasts",
+    "index": 10,
+    "expected": "تگرگ",
+    "reading": "تگرگ"
+   },
+   {
+    "number": 209,
+    "group": "pseudo",
+    "index": 40,
+    "expected": "خباچ",
+    "reading": "خباچ"
+   },
+   {
+    "number": 210,
+    "group": "contrasts",
+    "index": 2,
+    "expected": "تلخیص",
+    "reading": "تقیص"
+   },
+   {
+    "number": 216,
+    "group": "original",
+    "index": 4,
+    "expected": "که",
+    "reading": "که"
+   },
+   {
+    "number": 217,
+    "group": "pseudo",
+    "index": 50,
+    "expected": "عثشمثژ",
+    "reading": "عُشُژ"
+   },
+   {
+    "number": 219,
+    "group": "original",
+    "index": 41,
+    "expected": "عسفم",
+    "reading": "عسفم"
+   },
+   {
+    "number": 220,
+    "group": "pseudo",
+    "index": 16,
+    "expected": "یجذنگض",
+    "reading": "یخزنگض"
+   },
+   {
+    "number": 222,
+    "group": "pseudo",
+    "index": 48,
+    "expected": "عزضنهش",
+    "reading": "غرضنمش"
+   },
+   {
+    "number": 224,
+    "group": "pseudo",
+    "index": 34,
+    "expected": "سچس",
+    "reading": "سچس"
+   },
+   {
+    "number": 225,
+    "group": "original",
+    "index": 11,
+    "expected": "سلاح",
+    "reading": "سلاح"
+   },
+   {
+    "number": 228,
+    "group": "pseudo",
+    "index": 41,
+    "expected": "خمزژبصژ",
+    "reading": "خنرژبصژ"
+   },
+   {
+    "number": 230,
+    "group": "pseudo",
+    "index": 78,
+    "expected": "مخبسجبپ",
+    "reading": "مخبسجبپ"
+   },
+   {
+    "number": 233,
+    "group": "pseudo",
+    "index": 44,
+    "expected": "خدبنراد",
+    "reading": "خدنبراد"
+   },
+   {
+    "number": 235,
+    "group": "original",
+    "index": 12,
+    "expected": "سگ",
+    "reading": "سگ"
+   },
+   {
+    "number": 237,
+    "group": "pseudo",
+    "index": 75,
+    "expected": "دگپ",
+    "reading": "دگپ"
+   },
+   {
+    "number": 241,
+    "group": "original",
+    "index": 30,
+    "expected": "شکل",
+    "reading": "شکص"
+   },
+   {
+    "number": 243,
+    "group": "original",
+    "index": 46,
+    "expected": "سلام بر دوستان عزیز",
+    "reading": "سلام بر دوستان عزیز"
+   },
+   {
+    "number": 244,
+    "group": "original",
+    "index": 45,
+    "expected": "سیگنال",
+    "reading": "سگیان"
+   },
+   {
+    "number": 245,
+    "group": "original",
+    "index": 35,
+    "expected": "شبنم",
+    "reading": "شبنم"
+   },
+   {
+    "number": 249,
+    "group": "pseudo",
+    "index": 55,
+    "expected": "ونبکغ",
+    "reading": "وکنجخ"
+   },
+   {
+    "number": 250,
+    "group": "pseudo",
+    "index": 4,
+    "expected": "خطل",
+    "reading": "خطل"
+   },
+   {
+    "number": 252,
+    "group": "contrasts",
+    "index": 3,
+    "expected": "قهرمانان",
+    "reading": "قهرمانان"
+   },
+   {
+    "number": 253,
+    "group": "pseudo",
+    "index": 6,
+    "expected": "زقچثتژی",
+    "reading": "زتغشپتژی"
+   },
+   {
+    "number": 254,
+    "group": "original",
+    "index": 38,
+    "expected": "ستم",
+    "reading": "ستم"
+   },
+   {
+    "number": 255,
+    "group": "pseudo",
+    "index": 8,
+    "expected": "شجظی",
+    "reading": "شجظی"
+   },
+   {
+    "number": 256,
+    "group": "original",
+    "index": 27,
+    "expected": "گسترده",
+    "reading": "گسترده"
+   },
+   {
+    "number": 257,
+    "group": "pseudo",
+    "index": 27,
+    "expected": "قهححیوه",
+    "reading": "تحعیه"
+   },
+   {
+    "number": 258,
+    "group": "original",
+    "index": 19,
+    "expected": "سی",
+    "reading": "سی"
+   },
+   {
+    "number": 259,
+    "group": "original",
+    "index": 22,
+    "expected": "سید",
+    "reading": "سید"
+   },
+   {
+    "number": 260,
+    "group": "pseudo",
+    "index": 13,
+    "expected": "ثتظنطک",
+    "reading": "سُتظظلک"
+   },
+   {
+    "number": 262,
+    "group": "pseudo",
+    "index": 31,
+    "expected": "غسزشگسز",
+    "reading": "غسنرشگسنر"
+   },
+   {
+    "number": 263,
+    "group": "original",
+    "index": 10,
+    "expected": "شطرنج",
+    "reading": "شطرنج"
+   },
+   {
+    "number": 265,
+    "group": "pseudo",
+    "index": 77,
+    "expected": "کعیدطدپ",
+    "reading": "کعید طلب"
+   },
+   {
+    "number": 267,
+    "group": "pseudo",
+    "index": 51,
+    "expected": "حدقدص",
+    "reading": "حدودص"
+   },
+   {
+    "number": 269,
+    "group": "original",
+    "index": 8,
+    "expected": "سلام",
+    "reading": "سلام"
+   },
+   {
+    "number": 271,
+    "group": "contrasts",
+    "index": 7,
+    "expected": "دو",
+    "reading": "دو"
+   },
+   {
+    "number": 272,
+    "group": "contrasts",
+    "index": 8,
+    "expected": "چرخ",
+    "reading": "چرخ"
+   },
+   {
+    "number": 273,
+    "group": "pseudo",
+    "index": 53,
+    "expected": "ذسذمگغ",
+    "reading": "زسنگصخ"
+   },
+   {
+    "number": 274,
+    "group": "pseudo",
+    "index": 29,
+    "expected": "ذبژقدب",
+    "reading": "زژبوتب"
+   },
+   {
+    "number": 275,
+    "group": "pseudo",
+    "index": 52,
+    "expected": "وسچگ",
+    "reading": "وسچگ"
+   },
+   {
+    "number": 285,
+    "group": "phrases",
+    "index": 33,
+    "expected": "صبور ابرها کیف نزدیک هواپیما",
+    "reading": "صبور ابرها کیف نزدیک هواپیما"
+   },
+   {
+    "number": 286,
+    "group": "numeric",
+    "index": 29,
+    "expected": "۴۰۷۰",
+    "reading": "۴۰۷۰"
+   },
+   {
+    "number": 287,
+    "group": "numeric",
+    "index": 9,
+    "expected": "سال ۵۷۴۱",
+    "reading": "سال ۵۷۴۱"
+   },
+   {
+    "number": 289,
+    "group": "phrases",
+    "index": 22,
+    "expected": "خواندن اتوبوس بعدها تخته دوغ",
+    "reading": "خواندن اتوبوس بعدها تخته دوغ"
+   },
+   {
+    "number": 290,
+    "group": "phrases",
+    "index": 13,
+    "expected": "شلوار دوچرخه",
+    "reading": "شلوار دوچرخه"
+   },
+   {
+    "number": 293,
+    "group": "phrases",
+    "index": 31,
+    "expected": "کوهستان نقاش دانا",
+    "reading": "کوهستان نقاش دانا"
+   },
+   {
+    "number": 294,
+    "group": "phrases",
+    "index": 47,
+    "expected": "خواندن افسانه دقیقه طوفان",
+    "reading": "خواندن افسانه دقیقه طوفان"
+   },
+   {
+    "number": 298,
+    "group": "numeric",
+    "index": 24,
+    "expected": "۱۱ نفر",
+    "reading": "۱۱ نفر"
+   },
+   {
+    "number": 299,
+    "group": "numeric",
+    "index": 17,
+    "expected": "۵۹٫۰٪",
+    "reading": "۵۹٫۰٪"
+   },
+   {
+    "number": 300,
+    "group": "phrases",
+    "index": 48,
+    "expected": "خواننده دیروز خورش تقویم لاک‌پشت",
+    "reading": "خواسته دیروز خورش تقویم لاک‌پشت"
+   },
+   {
+    "number": 302,
+    "group": "phrases",
+    "index": 37,
+    "expected": "دیوار طوفان صورتی",
+    "reading": "دیوار طوفان صورتی"
+   },
+   {
+    "number": 308,
+    "group": "phrases",
+    "index": 23,
+    "expected": "پرستار ماشین نانوا دانشمند",
+    "reading": "پرستار ماشین نانوا دانشمند"
+   },
+   {
+    "number": 311,
+    "group": "sentences",
+    "index": 12,
+    "expected": "مادربزرگ برای نوه‌هایش قصه گفت",
+    "reading": "مادربزرگ برای نوه‌هایش قصه گفت"
+   },
+   {
+    "number": 312,
+    "group": "phrases",
+    "index": 29,
+    "expected": "خواندن کیف قهوه‌ای",
+    "reading": "خواندن کیف قهوه‌ای"
+   },
+   {
+    "number": 313,
+    "group": "numeric",
+    "index": 22,
+    "expected": "آیا ۸۸۹ کافی است؟",
+    "reading": "آیا ۸۸۹ کافی است؟"
+   },
+   {
+    "number": 315,
+    "group": "phrases",
+    "index": 18,
+    "expected": "تمیز صبحانه",
+    "reading": "تمیز صبحانه"
+   },
+   {
+    "number": 317,
+    "group": "numeric",
+    "index": 20,
+    "expected": "۴۷٪",
+    "reading": "۴۷٪"
+   },
+   {
+    "number": 319,
+    "group": "phrases",
+    "index": 0,
+    "expected": "دانا اکنون صبور تقویم مسابقه",
+    "reading": "دانا اکنون صبور تقویم مسابقه"
+   },
+   {
+    "number": 320,
+    "group": "numeric",
+    "index": 15,
+    "expected": "۴۷۴",
+    "reading": "۴۷۴"
+   },
+   {
+    "number": 321,
+    "group": "sentences",
+    "index": 1,
+    "expected": "که در آفرینش ز یک گوهرند",
+    "reading": "که در آفرینش ز یک گوهرند"
+   },
+   {
+    "number": 322,
+    "group": "phrases",
+    "index": 2,
+    "expected": "ترانه پختن دویدن",
+    "reading": "ترانه پختن دویدن"
+   },
+   {
+    "number": 323,
+    "group": "numeric",
+    "index": 3,
+    "expected": "۵۴۷٪",
+    "reading": "۵۴۷٪"
+   },
+   {
+    "number": 325,
+    "group": "phrases",
+    "index": 6,
+    "expected": "پیراهن فوتبال مداد مربا پاک‌کن",
+    "reading": "پیراهن فوتبال مداد مربا پاک‌کن"
+   },
+   {
+    "number": 326,
+    "group": "numeric",
+    "index": 12,
+    "expected": "ساعت ۱۰٫۲۹",
+    "reading": "ساعت ۱۰٫۲۹"
+   },
+   {
+    "number": 328,
+    "group": "phrases",
+    "index": 26,
+    "expected": "دیوار فرودگاه",
+    "reading": "دیوار فرودگاه"
+   },
+   {
+    "number": 333,
+    "group": "phrases",
+    "index": 35,
+    "expected": "پزشک دیوار ورزشگاه مداد دانشمند",
+    "reading": "پزشک دیوار ورزشگاه مداد دانشمند"
+   },
+   {
+    "number": 334,
+    "group": "sentences",
+    "index": 3,
+    "expected": "ز دانش دل پیر برنا بود",
+    "reading": "ز دانش دل پیر برنا بود"
+   },
+   {
+    "number": 335,
+    "group": "phrases",
+    "index": 27,
+    "expected": "ترانه خندیدن خورش گاو اکنون",
+    "reading": "ترانه خندیدن خورش گاو اکنون"
+   },
+   {
+    "number": 339,
+    "group": "sentences",
+    "index": 4,
+    "expected": "امروز هوا آفتابی است و باد خنکی می‌وزد",
+    "reading": "امروز هوا آفتابی است و باد خنکی می‌وزد"
+   },
+   {
+    "number": 343,
+    "group": "phrases",
+    "index": 30,
+    "expected": "کهنه خواندن",
+    "reading": "کهنه خواندن"
+   },
+   {
+    "number": 347,
+    "group": "numeric",
+    "index": 25,
+    "expected": "آیا ۵۸۰۹ کافی است؟",
+    "reading": "آیا ۵۸۰۹ کافی است؟"
+   },
+   {
+    "number": 348,
+    "group": "numeric",
+    "index": 6,
+    "expected": "۱۲٬۰۶۴",
+    "reading": "۱۲٬۰۶۴"
+   },
+   {
+    "number": 349,
+    "group": "numeric",
+    "index": 10,
+    "expected": "۹۹ نفر",
+    "reading": "۹۹ نفر"
+   },
+   {
+    "number": 350,
+    "group": "sentences",
+    "index": 10,
+    "expected": "قایق کوچک آرام از ساحل دور شد",
+    "reading": "قایق کوچک آرام از ساحل دور شد"
+   },
+   {
+    "number": 354,
+    "group": "phrases",
+    "index": 46,
+    "expected": "دایی فوتبال کبوتر کهنه",
+    "reading": "دایی فوتبال کبوتر کهنه"
+   },
+   {
+    "number": 356,
+    "group": "numeric",
+    "index": 16,
+    "expected": "۴٬۷۸۹",
+    "reading": "۴٬۷۸۹"
+   },
+   {
+    "number": 357,
+    "group": "phrases",
+    "index": 44,
+    "expected": "ابرها دوچرخه خواندن بیمارستان صبحانه",
+    "reading": "ابرها دوچرخه خواندن بیمارستان صبحانه"
+   },
+   {
+    "number": 358,
+    "group": "numeric",
+    "index": 28,
+    "expected": "۱٬۲۷۵",
+    "reading": "۱٬۲۷۵"
+   },
+   {
+    "number": 361,
+    "group": "numeric",
+    "index": 18,
+    "expected": "۶۷۶۳ نفر",
+    "reading": "۶۷۶۳ نفر"
+   },
+   {
+    "number": 366,
+    "group": "numeric",
+    "index": 26,
+    "expected": "۵۷۷۱ تومان",
+    "reading": "۵۷۷۱ تومان"
+   },
+   {
+    "number": 368,
+    "group": "sentences",
+    "index": 11,
+    "expected": "گنجشک‌ها روی شاخه درخت آواز می‌خوانند",
+    "reading": "گنجشک‌ها روی شاخه درخت آواز می‌خوانند"
+   },
+   {
+    "number": 371,
+    "group": "numeric",
+    "index": 13,
+    "expected": "ساعت ۴٫۱۸",
+    "reading": "ساعت ۴٫۱۸"
+   },
+   {
+    "number": 373,
+    "group": "numeric",
+    "index": 1,
+    "expected": "۶۲ تومان",
+    "reading": "۶۲ تومان"
+   },
+   {
+    "number": 374,
+    "group": "phrases",
+    "index": 19,
+    "expected": "قهوه‌ای ایستگاه خیابان باهوش",
+    "reading": "قهوه‌ای ایستگاه خیابان باهوش"
+   },
+   {
+    "number": 375,
+    "group": "phrases",
+    "index": 21,
+    "expected": "دویدن خاکستری",
+    "reading": "دویدن خاکستری"
+   },
+   {
+    "number": 377,
+    "group": "phrases",
+    "index": 38,
+    "expected": "پاک‌کن گفتن پرتقال تگرگ",
+    "reading": "پاک‌کن گفتن پرتقال تگرگ"
+   },
+   {
+    "number": 379,
+    "group": "sentences",
+    "index": 14,
+    "expected": "در فصل پاییز برگ‌ها زرد می‌شوند",
+    "reading": "در فصل پاییز برگ‌ها زرد می‌شوند"
+   },
+   {
+    "number": 382,
+    "group": "phrases",
+    "index": 20,
+    "expected": "شیرینی بستنی",
+    "reading": "شیرینی بستنی"
+   },
+   {
+    "number": 384,
+    "group": "phrases",
+    "index": 17,
+    "expected": "ایستگاه بعدها",
+    "reading": "ایستگاه بعدها"
+   },
+   {
+    "number": 385,
+    "group": "numeric",
+    "index": 7,
+    "expected": "ساعت ۲٫۴۱",
+    "reading": "ساعت ۲٫۴۱"
+   },
+   {
+    "number": 386,
+    "group": "numeric",
+    "index": 0,
+    "expected": "۳۰٫۱٪",
+    "reading": "۳۰٫۱٪"
+   },
+   {
+    "number": 388,
+    "group": "phrases",
+    "index": 25,
+    "expected": "انگور همسایه",
+    "reading": "انگور همسایه"
+   },
+   {
+    "number": 389,
+    "group": "sentences",
+    "index": 9,
+    "expected": "ظهر جمعه خانواده دور سفره نشستند",
+    "reading": "ظهر جمعه خانواده دور سفره نشستند"
+   },
+   {
+    "number": 390,
+    "group": "phrases",
+    "index": 45,
+    "expected": "دانشگاه پختن",
+    "reading": "دانشگاه پختن"
+   },
+   {
+    "number": 392,
+    "group": "phrases",
+    "index": 8,
+    "expected": "فرودگاه دانشگاه",
+    "reading": "فرودگاه دانشگاه"
+   },
+   {
+    "number": 395,
+    "group": "numeric",
+    "index": 2,
+    "expected": "آیا ۲۳ کافی است؟",
+    "reading": "آیا ۲۳ کافی است؟"
+   },
+   {
+    "number": 396,
+    "group": "phrases",
+    "index": 7,
+    "expected": "خوشحال امشب",
+    "reading": "خوشحال امشب"
+   },
+   {
+    "number": 398,
+    "group": "sentences",
+    "index": 7,
+    "expected": "باران بهاری روی شیشه نقش کشیده بود",
+    "reading": "باران بهاری روی شیشه نقش کشیده بود"
+   },
+   {
+    "number": 399,
+    "group": "numeric",
+    "index": 4,
+    "expected": "۳ نفر",
+    "reading": "۳ نفر"
+   },
+   {
+    "number": 400,
+    "group": "phrases",
+    "index": 34,
+    "expected": "خربزه شیرینی",
+    "reading": "خربزه شیرینی"
+   },
+   {
+    "number": 401,
+    "group": "sentences",
+    "index": 15,
+    "expected": "او هر روز صبح ورزش می‌کند",
+    "reading": "او هر روز صبح ورزش می‌کند"
+   },
+   {
+    "number": 403,
+    "group": "phrases",
+    "index": 28,
+    "expected": "شنیدن پختن ماست",
+    "reading": "شنیدن پختن ماست"
+   },
+   {
+    "number": 407,
+    "group": "phrases",
+    "index": 4,
+    "expected": "ماشین همیشه عکاسی",
+    "reading": "ماشین همیشه عکاسی"
+   },
+   {
+    "number": 409,
+    "group": "sentences",
+    "index": 18,
+    "expected": "چراغ‌های خیابان یکی یکی روشن شدند",
+    "reading": "چراغ‌های خیابان یکی یکی روشن شدند"
+   },
+   {
+    "number": 412,
+    "group": "numeric",
+    "index": 5,
+    "expected": "ترانه، گریستن؛ دانشمند",
+    "reading": "ترانه، گریستن؛ دانشمند"
+   },
+   {
+    "number": 413,
+    "group": "phrases",
+    "index": 43,
+    "expected": "گاو قهوه‌ای فروتن",
+    "reading": "گاو قهوه‌ای فروتن"
+   },
+   {
+    "number": 418,
+    "group": "sentences",
+    "index": 6,
+    "expected": "خوشنویسی هنری کهن و زیباست",
+    "reading": "خوشنویسی هنری کهن و زیباست"
+   },
+   {
+    "number": 419,
+    "group": "sentences",
+    "index": 0,
+    "expected": "بنی‌آدم اعضای یک پیکرند",
+    "reading": "بنی‌آدم اعضای یک پیکرند"
+   },
+   {
+    "number": 420,
+    "group": "phrases",
+    "index": 40,
+    "expected": "تخته کره نانوا",
+    "reading": "تخته کره نانوا"
+   },
+   {
+    "number": 421,
+    "group": "phrases",
+    "index": 9,
+    "expected": "فروتن دایی طوفان",
+    "reading": "فروتن دایی طوفان"
+   },
+   {
+    "number": 422,
+    "group": "sentences",
+    "index": 13,
+    "expected": "دانش‌آموزان با شوق به مدرسه رفتند",
+    "reading": "دانش‌آموزان با شوق به مدرسه رفتند"
+   },
+   {
+    "number": 424,
+    "group": "numeric",
+    "index": 23,
+    "expected": "۱۹۰",
+    "reading": "۱۹۰"
+   },
+   {
+    "number": 427,
+    "group": "sentences",
+    "index": 16,
+    "expected": "شهر ما پر از درختان چنار است",
+    "reading": "شهر ما پر از درختان چنار است"
+   },
+   {
+    "number": 428,
+    "group": "sentences",
+    "index": 19,
+    "expected": "ژاله روی گلبرگ‌ها می‌درخشید",
+    "reading": "ژاله روی گلبرگ‌ها می‌درخشید"
+   },
+   {
+    "number": 429,
+    "group": "sentences",
+    "index": 2,
+    "expected": "توانا بود هر که دانا بود",
+    "reading": "توانا بود هر که دانا بود"
+   },
+   {
+    "number": 431,
+    "group": "phrases",
+    "index": 32,
+    "expected": "راستگو خیابان بستنی کباب",
+    "reading": "راستگو خیابان بستنی کتاب"
+   },
+   {
+    "number": 434,
+    "group": "phrases",
+    "index": 15,
+    "expected": "کبوتر شاگرد",
+    "reading": "کبوتر شاگرد"
+   },
+   {
+    "number": 436,
+    "group": "phrases",
+    "index": 10,
+    "expected": "مسابقه خوابیدن",
+    "reading": "مسابقه خوابیدن"
+   },
+   {
+    "number": 438,
+    "group": "phrases",
+    "index": 1,
+    "expected": "شنیدن پختن صبور تگرگ ماست",
+    "reading": "شنیدن پختن صبور تگرگ ماست"
+   },
+   {
+    "number": 442,
+    "group": "sentences",
+    "index": 17,
+    "expected": "نامه‌ای از دوست قدیمی‌ام رسید",
+    "reading": "نامه‌ای از دوست قدیمی‌ام رسید"
+   },
+   {
+    "number": 444,
+    "group": "phrases",
+    "index": 11,
+    "expected": "دیدن تگرگ مهربان دوغ",
+    "reading": "دیدن تگرگ مهربان دوغ"
+   },
+   {
+    "number": 446,
+    "group": "phrases",
+    "index": 42,
+    "expected": "مربا فوتبال تخته",
+    "reading": "مربا فوتبال تخته"
+   },
+   {
+    "number": 448,
+    "group": "numeric",
+    "index": 8,
+    "expected": "ساعت ۱٫۴۰",
+    "reading": "ساعت ۱٫۴۰"
+   },
+   {
+    "number": 453,
+    "group": "numeric",
+    "index": 14,
+    "expected": "۶۶٫۷٪",
+    "reading": "۶۶٫۷٪"
+   },
+   {
+    "number": 454,
+    "group": "phrases",
+    "index": 12,
+    "expected": "میز خواننده گریستن",
+    "reading": "میز خواسته گریستن"
+   },
+   {
+    "number": 458,
+    "group": "numeric",
+    "index": 11,
+    "expected": "۱۵",
+    "reading": "۱۵"
+   },
+   {
+    "number": 459,
+    "group": "phrases",
+    "index": 41,
+    "expected": "سینما مداد همسایه",
+    "reading": "سینما مداد همسایه"
+   },
+   {
+    "number": 460,
+    "group": "phrases",
+    "index": 16,
+    "expected": "کوهنوردی خاله پختن شاعر",
+    "reading": "کوهنوردی خانه پختن شاعر"
+   },
+   {
+    "number": 462,
+    "group": "phrases",
+    "index": 39,
+    "expected": "خوشحال نزدیک انگور دانا قهوه‌ای",
+    "reading": "خوشحال نزدیک انگور دانا قهوه‌ای"
+   },
+   {
+    "number": 464,
+    "group": "phrases",
+    "index": 3,
+    "expected": "هواپیما شنیدن کشاورز",
+    "reading": "هواپیما شنیدن کشاورز"
+   },
+   {
+    "number": 465,
+    "group": "phrases",
+    "index": 14,
+    "expected": "پیراهن نویسنده نوشتن گاهی تولد",
+    "reading": "پیراهن نویسنده نوشتن گاهی تولد"
+   },
+   {
+    "number": 467,
+    "group": "sentences",
+    "index": 8,
+    "expected": "پژوهشگران جوان درباره ستاره‌ها گفتگو کردند",
+    "reading": "پژوهشگران جوان درباره ستاره‌ها گفت‌وگو کردند"
+   },
+   {
+    "number": 468,
+    "group": "phrases",
+    "index": 5,
+    "expected": "طوفان کهنه",
+    "reading": "طوفان کهنه"
+   },
+   {
+    "number": 472,
+    "group": "phrases",
+    "index": 24,
+    "expected": "نوشتن کوهنوردی",
+    "reading": "نوشتن کوهنوردی"
+   },
+   {
+    "number": 473,
+    "group": "phrases",
+    "index": 49,
+    "expected": "پرتقال خاله",
+    "reading": "پرتقال خانه"
+   },
+   {
+    "number": 474,
+    "group": "numeric",
+    "index": 19,
+    "expected": "۱ نفر",
+    "reading": "۱ نفر"
+   },
+   {
+    "number": 475,
+    "group": "phrases",
+    "index": 36,
+    "expected": "قهوه‌ای اتوبوس ماشین بستنی",
+    "reading": "قهوه‌ای اتوبوس ماشین بستنی"
+   },
+   {
+    "number": 476,
+    "group": "numeric",
+    "index": 27,
+    "expected": "۵٬۰۷۷",
+    "reading": "۵٬۰۷۷"
+   },
+   {
+    "number": 477,
+    "group": "numeric",
+    "index": 21,
+    "expected": "۳٫۱۵٪",
+    "reading": "۳٫۱۵٪"
+   },
+   {
+    "number": 480,
+    "group": "sentences",
+    "index": 5,
+    "expected": "کتابخانه از ساعت هشت صبح باز است",
+    "reading": "کتابخانه از ساعت هشت صبح باز است"
+   }
+  ]
+ },
+ {
+  "reader": "h",
+  "seed": 51803,
+  "version": "v99",
+  "summary": {
+   "original": {
+    "literal": 42,
+    "cer": 0.04639175257731959,
+    "wer": 0.11320754716981132,
+    "space_cer": 0.04522613065326633,
+    "exact": 0.875,
+    "n": 48,
+    "char_edits": 9,
+    "ref_chars": 194
+   },
+   "pseudo": {
+    "literal": 16,
+    "cer": 0.41007194244604317,
+    "wer": 0.8125,
+    "space_cer": 0.41247002398081534,
+    "exact": 0.2,
+    "n": 80,
+    "char_edits": 171,
+    "ref_chars": 417
+   },
+   "phrases": {
+    "literal": 45,
+    "cer": 0.010638297872340425,
+    "wer": 0.03048780487804878,
+    "space_cer": 0.009375,
+    "exact": 0.9,
+    "n": 50,
+    "char_edits": 9,
+    "ref_chars": 846
+   },
+   "sentences": {
+    "literal": 19,
+    "cer": 0.002061855670103093,
+    "wer": 0.008403361344537815,
+    "space_cer": 0.0017123287671232876,
+    "exact": 0.95,
+    "n": 20,
+    "char_edits": 1,
+    "ref_chars": 485
+   },
+   "numeric": {
+    "literal": 30,
+    "cer": 0.0,
+    "wer": 0.0,
+    "space_cer": 0.0,
+    "exact": 1.0,
+    "n": 30,
+    "char_edits": 0,
+    "ref_chars": 203
+   },
+   "contrasts": {
+    "literal": 8,
+    "cer": 0.11538461538461539,
+    "wer": 0.3333333333333333,
+    "space_cer": 0.11538461538461539,
+    "exact": 0.6666666666666666,
+    "n": 12,
+    "char_edits": 6,
+    "ref_chars": 52
+   },
+   "unseen": {
+    "literal": 110,
+    "cer": 0.09277293695540749,
+    "wer": 0.17067307692307693,
+    "space_cer": 0.08321902149062643,
+    "exact": 0.6111111111111112,
+    "n": 180,
+    "char_edits": 181,
+    "ref_chars": 1951
+   }
+  },
+  "rows": [
+   {
+    "number": 4,
+    "group": "original",
+    "index": 26,
+    "expected": "مستند",
+    "reading": "مستند"
+   },
+   {
+    "number": 6,
+    "group": "original",
+    "index": 42,
+    "expected": "غبس",
+    "reading": "غبس"
+   },
+   {
+    "number": 7,
+    "group": "pseudo",
+    "index": 3,
+    "expected": "تگتس",
+    "reading": "تگتس"
+   },
+   {
+    "number": 9,
+    "group": "original",
+    "index": 39,
+    "expected": "نسترن",
+    "reading": "نسترن"
+   },
+   {
+    "number": 10,
+    "group": "original",
+    "index": 44,
+    "expected": "سبت",
+    "reading": "سبت"
+   },
+   {
+    "number": 11,
+    "group": "original",
+    "index": 14,
+    "expected": "سیخ",
+    "reading": "سیخ"
+   },
+   {
+    "number": 17,
+    "group": "pseudo",
+    "index": 39,
+    "expected": "ودهف",
+    "reading": "ودهف"
+   },
+   {
+    "number": 18,
+    "group": "contrasts",
+    "index": 10,
+    "expected": "تگرگ",
+    "reading": "تگرگ"
+   },
+   {
+    "number": 21,
+    "group": "pseudo",
+    "index": 37,
+    "expected": "مغجگ",
+    "reading": "مغبگ"
+   },
+   {
+    "number": 23,
+    "group": "contrasts",
+    "index": 2,
+    "expected": "تلخیص",
+    "reading": "تلغیص"
+   },
+   {
+    "number": 24,
+    "group": "original",
+    "index": 17,
+    "expected": "خوشگل",
+    "reading": "خوشگل"
+   },
+   {
+    "number": 25,
+    "group": "pseudo",
+    "index": 48,
+    "expected": "عزضنهش",
+    "reading": "غرضنمش"
+   },
+   {
+    "number": 26,
+    "group": "pseudo",
+    "index": 69,
+    "expected": "ذتجکطش",
+    "reading": "زتکبطش"
+   },
+   {
+    "number": 30,
+    "group": "pseudo",
+    "index": 18,
+    "expected": "سدجردس",
+    "reading": "سرجرس"
+   },
+   {
+    "number": 31,
+    "group": "pseudo",
+    "index": 60,
+    "expected": "جصج",
+    "reading": "جمع"
+   },
+   {
+    "number": 33,
+    "group": "pseudo",
+    "index": 7,
+    "expected": "معووقظش",
+    "reading": "معروضاتش"
+   },
+   {
+    "number": 36,
+    "group": "pseudo",
+    "index": 31,
+    "expected": "غسزشگسز",
+    "reading": "غسنرشگسنر"
+   },
+   {
+    "number": 38,
+    "group": "pseudo",
+    "index": 20,
+    "expected": "ادلقع",
+    "reading": "ادلع"
+   },
+   {
+    "number": 39,
+    "group": "pseudo",
+    "index": 0,
+    "expected": "دگتثچ",
+    "reading": "دگشتج"
+   },
+   {
+    "number": 40,
+    "group": "original",
+    "index": 33,
+    "expected": "قشنگ",
+    "reading": "قشنگ"
+   },
+   {
+    "number": 42,
+    "group": "contrasts",
+    "index": 11,
+    "expected": "شاگرد",
+    "reading": "شاگرد"
+   },
+   {
+    "number": 43,
+    "group": "pseudo",
+    "index": 42,
+    "expected": "شعصلخ",
+    "reading": "شجصلخ"
+   },
+   {
+    "number": 44,
+    "group": "pseudo",
+    "index": 63,
+    "expected": "ترزظظ",
+    "reading": "ترزظظ"
+   },
+   {
+    "number": 45,
+    "group": "original",
+    "index": 0,
+    "expected": "هما",
+    "reading": "هما"
+   },
+   {
+    "number": 47,
+    "group": "original",
+    "index": 9,
+    "expected": "سلامتی",
+    "reading": "سلامتی"
+   },
+   {
+    "number": 49,
+    "group": "contrasts",
+    "index": 3,
+    "expected": "قهرمانان",
+    "reading": "قهرمانان"
+   },
+   {
+    "number": 50,
+    "group": "original",
+    "index": 19,
+    "expected": "سی",
+    "reading": "سی"
+   },
+   {
+    "number": 51,
+    "group": "pseudo",
+    "index": 30,
+    "expected": "ظجصقذفس",
+    "reading": "ظبصتقرفس"
+   },
+   {
+    "number": 54,
+    "group": "pseudo",
+    "index": 9,
+    "expected": "نطثحل",
+    "reading": "نطشص"
+   },
+   {
+    "number": 56,
+    "group": "pseudo",
+    "index": 33,
+    "expected": "فنفق",
+    "reading": "قضوت"
+   },
+   {
+    "number": 62,
+    "group": "pseudo",
+    "index": 8,
+    "expected": "شجظی",
+    "reading": "شجظی"
+   },
+   {
+    "number": 63,
+    "group": "original",
+    "index": 5,
+    "expected": "یعنی",
+    "reading": "یعنی"
+   },
+   {
+    "number": 68,
+    "group": "original",
+    "index": 20,
+    "expected": "سلب",
+    "reading": "سلب"
+   },
+   {
+    "number": 69,
+    "group": "pseudo",
+    "index": 51,
+    "expected": "حدقدص",
+    "reading": "حدودص"
+   },
+   {
+    "number": 70,
+    "group": "pseudo",
+    "index": 35,
+    "expected": "زغژهاه",
+    "reading": "زغژهاه"
+   },
+   {
+    "number": 72,
+    "group": "contrasts",
+    "index": 6,
+    "expected": "طرح",
+    "reading": "طرح"
+   },
+   {
+    "number": 73,
+    "group": "pseudo",
+    "index": 61,
+    "expected": "سثصحواغ",
+    "reading": "شمعاغ"
+   },
+   {
+    "number": 75,
+    "group": "pseudo",
+    "index": 68,
+    "expected": "فتخاثص",
+    "reading": "فتخاشص"
+   },
+   {
+    "number": 76,
+    "group": "contrasts",
+    "index": 1,
+    "expected": "تصحیح",
+    "reading": "تصبیح"
+   },
+   {
+    "number": 77,
+    "group": "pseudo",
+    "index": 41,
+    "expected": "خمزژبصژ",
+    "reading": "خنرژبصژ"
+   },
+   {
+    "number": 80,
+    "group": "contrasts",
+    "index": 5,
+    "expected": "برج",
+    "reading": "برج"
+   },
+   {
+    "number": 81,
+    "group": "pseudo",
+    "index": 70,
+    "expected": "پورذض",
+    "reading": "پرزض"
+   },
+   {
+    "number": 83,
+    "group": "original",
+    "index": 13,
+    "expected": "سطح",
+    "reading": "سطح"
+   },
+   {
+    "number": 86,
+    "group": "pseudo",
+    "index": 73,
+    "expected": "اغکج",
+    "reading": "اکژج"
+   },
+   {
+    "number": 91,
+    "group": "pseudo",
+    "index": 53,
+    "expected": "ذسذمگغ",
+    "reading": "زسنگصخ"
+   },
+   {
+    "number": 93,
+    "group": "original",
+    "index": 37,
+    "expected": "شگین",
+    "reading": "شگین"
+   },
+   {
+    "number": 94,
+    "group": "original",
+    "index": 47,
+    "expected": "یک دو سه",
+    "reading": "یک دو سه"
+   },
+   {
+    "number": 95,
+    "group": "contrasts",
+    "index": 0,
+    "expected": "مجهز",
+    "reading": "مخبر"
+   },
+   {
+    "number": 96,
+    "group": "pseudo",
+    "index": 6,
+    "expected": "زقچثتژی",
+    "reading": "زتغشپتژی"
+   },
+   {
+    "number": 97,
+    "group": "original",
+    "index": 22,
+    "expected": "سید",
+    "reading": "سید"
+   },
+   {
+    "number": 99,
+    "group": "pseudo",
+    "index": 59,
+    "expected": "ترمثض",
+    "reading": "ترشض"
+   },
+   {
+    "number": 101,
+    "group": "original",
+    "index": 2,
+    "expected": "کبر",
+    "reading": "کبر"
+   },
+   {
+    "number": 102,
+    "group": "original",
+    "index": 34,
+    "expected": "شگرف",
+    "reading": "شگرف"
+   },
+   {
+    "number": 104,
+    "group": "pseudo",
+    "index": 16,
+    "expected": "یجذنگض",
+    "reading": "یخزنگض"
+   },
+   {
+    "number": 107,
+    "group": "original",
+    "index": 41,
+    "expected": "عسفم",
+    "reading": "عسفم"
+   },
+   {
+    "number": 108,
+    "group": "original",
+    "index": 11,
+    "expected": "سلاح",
+    "reading": "سلاح"
+   },
+   {
+    "number": 110,
+    "group": "pseudo",
+    "index": 28,
+    "expected": "ظجدچغص",
+    "reading": "ظبرچخص"
+   },
+   {
+    "number": 112,
+    "group": "contrasts",
+    "index": 4,
+    "expected": "بچرخ",
+    "reading": "چرخ"
+   },
+   {
+    "number": 113,
+    "group": "contrasts",
+    "index": 7,
+    "expected": "دو",
+    "reading": "دو"
+   },
+   {
+    "number": 114,
+    "group": "original",
+    "index": 29,
+    "expected": "تاریخ",
+    "reading": "تاریخ"
+   },
+   {
+    "number": 117,
+    "group": "original",
+    "index": 23,
+    "expected": "سیب",
+    "reading": "سیب"
+   },
+   {
+    "number": 119,
+    "group": "original",
+    "index": 12,
+    "expected": "سگ",
+    "reading": "سگ"
+   },
+   {
+    "number": 125,
+    "group": "pseudo",
+    "index": 1,
+    "expected": "تژپجم",
+    "reading": "تژچم"
+   },
+   {
+    "number": 126,
+    "group": "pseudo",
+    "index": 4,
+    "expected": "خطل",
+    "reading": "خطل"
+   },
+   {
+    "number": 132,
+    "group": "pseudo",
+    "index": 5,
+    "expected": "حظرچ",
+    "reading": "خطرچ"
+   },
+   {
+    "number": 133,
+    "group": "original",
+    "index": 8,
+    "expected": "سلام",
+    "reading": "سلام"
+   },
+   {
+    "number": 136,
+    "group": "original",
+    "index": 18,
+    "expected": "سر",
+    "reading": "سر"
+   },
+   {
+    "number": 139,
+    "group": "original",
+    "index": 1,
+    "expected": "نگین",
+    "reading": "نگین"
+   },
+   {
+    "number": 140,
+    "group": "pseudo",
+    "index": 43,
+    "expected": "فول",
+    "reading": "فول"
+   },
+   {
+    "number": 142,
+    "group": "pseudo",
+    "index": 21,
+    "expected": "توگگ",
+    "reading": "تولگ"
+   },
+   {
+    "number": 143,
+    "group": "pseudo",
+    "index": 52,
+    "expected": "وسچگ",
+    "reading": "وسچگ"
+   },
+   {
+    "number": 145,
+    "group": "pseudo",
+    "index": 23,
+    "expected": "ژنذ",
+    "reading": "ژند"
+   },
+   {
+    "number": 146,
+    "group": "pseudo",
+    "index": 15,
+    "expected": "تژطخشگ",
+    "reading": "تژطخشگ"
+   },
+   {
+    "number": 147,
+    "group": "original",
+    "index": 45,
+    "expected": "سیگنال",
+    "reading": "سگیان"
+   },
+   {
+    "number": 148,
+    "group": "pseudo",
+    "index": 38,
+    "expected": "گجذذخب",
+    "reading": "گبنزخب"
+   },
+   {
+    "number": 150,
+    "group": "pseudo",
+    "index": 47,
+    "expected": "پچنبث",
+    "reading": "پخنبش"
+   },
+   {
+    "number": 153,
+    "group": "pseudo",
+    "index": 2,
+    "expected": "ثشجمتح",
+    "reading": "شُجمتع"
+   },
+   {
+    "number": 155,
+    "group": "pseudo",
+    "index": 76,
+    "expected": "بظظسجد",
+    "reading": "نبضطسجد"
+   },
+   {
+    "number": 156,
+    "group": "pseudo",
+    "index": 36,
+    "expected": "جحکزه",
+    "reading": "کبنره"
+   },
+   {
+    "number": 157,
+    "group": "pseudo",
+    "index": 10,
+    "expected": "غدیل",
+    "reading": "غدیل"
+   },
+   {
+    "number": 158,
+    "group": "pseudo",
+    "index": 74,
+    "expected": "ضزشاجص",
+    "reading": "ضزرشاجص"
+   },
+   {
+    "number": 159,
+    "group": "pseudo",
+    "index": 79,
+    "expected": "قچکن",
+    "reading": "پکنت"
+   },
+   {
+    "number": 161,
+    "group": "original",
+    "index": 32,
+    "expected": "نگینک",
+    "reading": "نگینک"
+   },
+   {
+    "number": 162,
+    "group": "original",
+    "index": 10,
+    "expected": "شطرنج",
+    "reading": "شطرنج"
+   },
+   {
+    "number": 165,
+    "group": "pseudo",
+    "index": 46,
+    "expected": "هچتشز",
+    "reading": "تپشنر"
+   },
+   {
+    "number": 167,
+    "group": "pseudo",
+    "index": 75,
+    "expected": "دگپ",
+    "reading": "دگپ"
+   },
+   {
+    "number": 168,
+    "group": "original",
+    "index": 15,
+    "expected": "شیخ",
+    "reading": "شیخ"
+   },
+   {
+    "number": 172,
+    "group": "pseudo",
+    "index": 26,
+    "expected": "بثژکدصف",
+    "reading": "بشژکلرضف"
+   },
+   {
+    "number": 175,
+    "group": "pseudo",
+    "index": 22,
+    "expected": "گچهگتز",
+    "reading": "گچگلقر"
+   },
+   {
+    "number": 177,
+    "group": "pseudo",
+    "index": 64,
+    "expected": "ژطنرضفب",
+    "reading": "ژطنرضفب"
+   },
+   {
+    "number": 178,
+    "group": "pseudo",
+    "index": 77,
+    "expected": "کعیدطدپ",
+    "reading": "کعید طلب"
+   },
+   {
+    "number": 179,
+    "group": "pseudo",
+    "index": 11,
+    "expected": "ثعغ",
+    "reading": "شعخ"
+   },
+   {
+    "number": 182,
+    "group": "original",
+    "index": 28,
+    "expected": "شکر",
+    "reading": "شکم"
+   },
+   {
+    "number": 184,
+    "group": "pseudo",
+    "index": 56,
+    "expected": "طثحسچجص",
+    "reading": "طشخسپص"
+   },
+   {
+    "number": 185,
+    "group": "pseudo",
+    "index": 12,
+    "expected": "یوثجض",
+    "reading": "یوکجض"
+   },
+   {
+    "number": 186,
+    "group": "pseudo",
+    "index": 57,
+    "expected": "پرضخم",
+    "reading": "پرضنخم"
+   },
+   {
+    "number": 187,
+    "group": "pseudo",
+    "index": 54,
+    "expected": "زفعجقب",
+    "reading": "زنعجتب"
+   },
+   {
+    "number": 188,
+    "group": "original",
+    "index": 24,
+    "expected": "مستقیم",
+    "reading": "مستقیم"
+   },
+   {
+    "number": 189,
+    "group": "original",
+    "index": 35,
+    "expected": "شبنم",
+    "reading": "شبنم"
+   },
+   {
+    "number": 190,
+    "group": "original",
+    "index": 40,
+    "expected": "بگین",
+    "reading": "بگین"
+   },
+   {
+    "number": 191,
+    "group": "original",
+    "index": 7,
+    "expected": "عیس",
+    "reading": "عیس"
+   },
+   {
+    "number": 192,
+    "group": "original",
+    "index": 21,
+    "expected": "شما",
+    "reading": "شما"
+   },
+   {
+    "number": 193,
+    "group": "original",
+    "index": 38,
+    "expected": "ستم",
+    "reading": "ستم"
+   },
+   {
+    "number": 195,
+    "group": "pseudo",
+    "index": 13,
+    "expected": "ثتظنطک",
+    "reading": "سُتظظلک"
+   },
+   {
+    "number": 201,
+    "group": "original",
+    "index": 36,
+    "expected": "شلا",
+    "reading": "شله"
+   },
+   {
+    "number": 202,
+    "group": "pseudo",
+    "index": 49,
+    "expected": "صزنخلحگ",
+    "reading": "ضزکلحگ"
+   },
+   {
+    "number": 205,
+    "group": "pseudo",
+    "index": 27,
+    "expected": "قهححیوه",
+    "reading": "تحمعیوه"
+   },
+   {
+    "number": 211,
+    "group": "pseudo",
+    "index": 50,
+    "expected": "عثشمثژ",
+    "reading": "عُشُژ"
+   },
+   {
+    "number": 212,
+    "group": "pseudo",
+    "index": 32,
+    "expected": "یفببضهص",
+    "reading": "نینبفمص"
+   },
+   {
+    "number": 213,
+    "group": "original",
+    "index": 25,
+    "expected": "مسئله",
+    "reading": "مسئله"
+   },
+   {
+    "number": 214,
+    "group": "pseudo",
+    "index": 34,
+    "expected": "سچس",
+    "reading": "سچس"
+   },
+   {
+    "number": 215,
+    "group": "original",
+    "index": 43,
+    "expected": "کثر",
+    "reading": "کشر"
+   },
+   {
+    "number": 218,
+    "group": "pseudo",
+    "index": 45,
+    "expected": "دهحت",
+    "reading": "دعوت"
+   },
+   {
+    "number": 221,
+    "group": "pseudo",
+    "index": 71,
+    "expected": "اصقغعش",
+    "reading": "اضتغغعش"
+   },
+   {
+    "number": 223,
+    "group": "contrasts",
+    "index": 9,
+    "expected": "همایون",
+    "reading": "همایون"
+   },
+   {
+    "number": 226,
+    "group": "pseudo",
+    "index": 40,
+    "expected": "خباچ",
+    "reading": "خباچ"
+   },
+   {
+    "number": 227,
+    "group": "original",
+    "index": 31,
+    "expected": "کمک",
+    "reading": "کمک"
+   },
+   {
+    "number": 229,
+    "group": "original",
+    "index": 16,
+    "expected": "شگفت",
+    "reading": "شگفت"
+   },
+   {
+    "number": 231,
+    "group": "pseudo",
+    "index": 67,
+    "expected": "گظژسغزخ",
+    "reading": "گظرشغرخ"
+   },
+   {
+    "number": 232,
+    "group": "original",
+    "index": 4,
+    "expected": "که",
+    "reading": "که"
+   },
+   {
+    "number": 234,
+    "group": "contrasts",
+    "index": 8,
+    "expected": "چرخ",
+    "reading": "چرخ"
+   },
+   {
+    "number": 236,
+    "group": "pseudo",
+    "index": 25,
+    "expected": "دچق",
+    "reading": "دپوت"
+   },
+   {
+    "number": 238,
+    "group": "pseudo",
+    "index": 65,
+    "expected": "پابزه",
+    "reading": "پنجره"
+   },
+   {
+    "number": 239,
+    "group": "pseudo",
+    "index": 19,
+    "expected": "ایرص",
+    "reading": "ایرض"
+   },
+   {
+    "number": 240,
+    "group": "pseudo",
+    "index": 66,
+    "expected": "نچمی",
+    "reading": "خپی"
+   },
+   {
+    "number": 242,
+    "group": "pseudo",
+    "index": 58,
+    "expected": "گدیعج",
+    "reading": "گروچ"
+   },
+   {
+    "number": 246,
+    "group": "pseudo",
+    "index": 44,
+    "expected": "خدبنراد",
+    "reading": "خدنبراد"
+   },
+   {
+    "number": 247,
+    "group": "pseudo",
+    "index": 29,
+    "expected": "ذبژقدب",
+    "reading": "زژبوتب"
+   },
+   {
+    "number": 248,
+    "group": "original",
+    "index": 3,
+    "expected": "کما",
+    "reading": "کما"
+   },
+   {
+    "number": 251,
+    "group": "pseudo",
+    "index": 62,
+    "expected": "لضخپشحذ",
+    "reading": "مضخپشجد"
+   },
+   {
+    "number": 261,
+    "group": "original",
+    "index": 27,
+    "expected": "گسترده",
+    "reading": "گسترده"
+   },
+   {
+    "number": 264,
+    "group": "pseudo",
+    "index": 72,
+    "expected": "ظژف",
+    "reading": "ظژرف"
+   },
+   {
+    "number": 266,
+    "group": "original",
+    "index": 46,
+    "expected": "سلام بر دوستان عزیز",
+    "reading": "سلام بر دوستان عزیز"
+   },
+   {
+    "number": 268,
+    "group": "pseudo",
+    "index": 17,
+    "expected": "مضلف",
+    "reading": "مختلف"
+   },
+   {
+    "number": 270,
+    "group": "pseudo",
+    "index": 55,
+    "expected": "ونبکغ",
+    "reading": "وکنجخ"
+   },
+   {
+    "number": 276,
+    "group": "pseudo",
+    "index": 24,
+    "expected": "غتچ",
+    "reading": "غتچ"
+   },
+   {
+    "number": 277,
+    "group": "pseudo",
+    "index": 78,
+    "expected": "مخبسجبپ",
+    "reading": "مخبسجبپ"
+   },
+   {
+    "number": 278,
+    "group": "original",
+    "index": 30,
+    "expected": "شکل",
+    "reading": "شکص"
+   },
+   {
+    "number": 279,
+    "group": "original",
+    "index": 6,
+    "expected": "عشقم",
+    "reading": "عشتعم"
+   },
+   {
+    "number": 280,
+    "group": "pseudo",
+    "index": 14,
+    "expected": "بوفذح",
+    "reading": "بوفخ"
+   },
+   {
+    "number": 281,
+    "group": "numeric",
+    "index": 16,
+    "expected": "۴٬۷۸۹",
+    "reading": "۴٬۷۸۹"
+   },
+   {
+    "number": 282,
+    "group": "phrases",
+    "index": 4,
+    "expected": "ماشین همیشه عکاسی",
+    "reading": "ماشین همیشه عکاسی"
+   },
+   {
+    "number": 283,
+    "group": "sentences",
+    "index": 12,
+    "expected": "مادربزرگ برای نوه‌هایش قصه گفت",
+    "reading": "مادربزرگ برای نوه‌هایش قصه گفت"
+   },
+   {
+    "number": 284,
+    "group": "numeric",
+    "index": 20,
+    "expected": "۴۷٪",
+    "reading": "۴۷٪"
+   },
+   {
+    "number": 288,
+    "group": "phrases",
+    "index": 6,
+    "expected": "پیراهن فوتبال مداد مربا پاک‌کن",
+    "reading": "پیراهن فوتبال مداد مربا پاک‌کن"
+   },
+   {
+    "number": 291,
+    "group": "numeric",
+    "index": 14,
+    "expected": "۶۶٫۷٪",
+    "reading": "۶۶٫۷٪"
+   },
+   {
+    "number": 292,
+    "group": "phrases",
+    "index": 37,
+    "expected": "دیوار طوفان صورتی",
+    "reading": "دیوار طوفان صورتی"
+   },
+   {
+    "number": 295,
+    "group": "sentences",
+    "index": 6,
+    "expected": "خوشنویسی هنری کهن و زیباست",
+    "reading": "خوشنویسی هنری کهن و زیباست"
+   },
+   {
+    "number": 296,
+    "group": "phrases",
+    "index": 38,
+    "expected": "پاک‌کن گفتن پرتقال تگرگ",
+    "reading": "پاک‌کن گفتن پرتقال تگرگ"
+   },
+   {
+    "number": 297,
+    "group": "sentences",
+    "index": 16,
+    "expected": "شهر ما پر از درختان چنار است",
+    "reading": "شهر ما پر از درختان چنار است"
+   },
+   {
+    "number": 301,
+    "group": "numeric",
+    "index": 24,
+    "expected": "۱۱ نفر",
+    "reading": "۱۱ نفر"
+   },
+   {
+    "number": 303,
+    "group": "numeric",
+    "index": 1,
+    "expected": "۶۲ تومان",
+    "reading": "۶۲ تومان"
+   },
+   {
+    "number": 304,
+    "group": "phrases",
+    "index": 3,
+    "expected": "هواپیما شنیدن کشاورز",
+    "reading": "هواپیما شنیدن کشاورز"
+   },
+   {
+    "number": 305,
+    "group": "sentences",
+    "index": 13,
+    "expected": "دانش‌آموزان با شوق به مدرسه رفتند",
+    "reading": "دانش‌آموزان با شوق به مدرسه رفتند"
+   },
+   {
+    "number": 306,
+    "group": "phrases",
+    "index": 10,
+    "expected": "مسابقه خوابیدن",
+    "reading": "مسابقه خوابیدن"
+   },
+   {
+    "number": 307,
+    "group": "sentences",
+    "index": 10,
+    "expected": "قایق کوچک آرام از ساحل دور شد",
+    "reading": "قایق کوچک آرام از ساحل دور شد"
+   },
+   {
+    "number": 309,
+    "group": "phrases",
+    "index": 44,
+    "expected": "ابرها دوچرخه خواندن بیمارستان صبحانه",
+    "reading": "ابرها دوچرخه خواندن بیمارستان صبحانه"
+   },
+   {
+    "number": 310,
+    "group": "phrases",
+    "index": 9,
+    "expected": "فروتن دایی طوفان",
+    "reading": "فروتن دایی طوفان"
+   },
+   {
+    "number": 314,
+    "group": "numeric",
+    "index": 2,
+    "expected": "آیا ۲۳ کافی است؟",
+    "reading": "آیا ۲۳ کافی است؟"
+   },
+   {
+    "number": 316,
+    "group": "numeric",
+    "index": 19,
+    "expected": "۱ نفر",
+    "reading": "۱ نفر"
+   },
+   {
+    "number": 318,
+    "group": "phrases",
+    "index": 22,
+    "expected": "خواندن اتوبوس بعدها تخته دوغ",
+    "reading": "خواندن اتوبوس بعدها تخته دوغ"
+   },
+   {
+    "number": 324,
+    "group": "phrases",
+    "index": 25,
+    "expected": "انگور همسایه",
+    "reading": "انگور همسایه"
+   },
+   {
+    "number": 327,
+    "group": "phrases",
+    "index": 23,
+    "expected": "پرستار ماشین نانوا دانشمند",
+    "reading": "پرستار ماشین نانوا دانشمند"
+   },
+   {
+    "number": 329,
+    "group": "numeric",
+    "index": 9,
+    "expected": "سال ۵۷۴۱",
+    "reading": "سال ۵۷۴۱"
+   },
+   {
+    "number": 330,
+    "group": "sentences",
+    "index": 7,
+    "expected": "باران بهاری روی شیشه نقش کشیده بود",
+    "reading": "باران بهاری روی شیشه نقش کشیده بود"
+   },
+   {
+    "number": 331,
+    "group": "phrases",
+    "index": 48,
+    "expected": "خواننده دیروز خورش تقویم لاک‌پشت",
+    "reading": "خواسته دیروز خورش تقویم لاک‌پشت"
+   },
+   {
+    "number": 332,
+    "group": "phrases",
+    "index": 17,
+    "expected": "ایستگاه بعدها",
+    "reading": "ایستگاه بعدها"
+   },
+   {
+    "number": 336,
+    "group": "phrases",
+    "index": 18,
+    "expected": "تمیز صبحانه",
+    "reading": "تمیز صبحانه"
+   },
+   {
+    "number": 337,
+    "group": "sentences",
+    "index": 3,
+    "expected": "ز دانش دل پیر برنا بود",
+    "reading": "ز دانش دل پیر برنا بود"
+   },
+   {
+    "number": 338,
+    "group": "phrases",
+    "index": 12,
+    "expected": "میز خواننده گریستن",
+    "reading": "میز خواسته گریستن"
+   },
+   {
+    "number": 340,
+    "group": "phrases",
+    "index": 5,
+    "expected": "طوفان کهنه",
+    "reading": "طوفان کهنه"
+   },
+   {
+    "number": 341,
+    "group": "phrases",
+    "index": 31,
+    "expected": "کوهستان نقاش دانا",
+    "reading": "کوهستان نقاش دانا"
+   },
+   {
+    "number": 342,
+    "group": "numeric",
+    "index": 7,
+    "expected": "ساعت ۲٫۴۱",
+    "reading": "ساعت ۲٫۴۱"
+   },
+   {
+    "number": 344,
+    "group": "phrases",
+    "index": 41,
+    "expected": "سینما مداد همسایه",
+    "reading": "سینما مداد همسایه"
+   },
+   {
+    "number": 345,
+    "group": "phrases",
+    "index": 1,
+    "expected": "شنیدن پختن صبور تگرگ ماست",
+    "reading": "شنیدن پختن صبور تگرگ ماست"
+   },
+   {
+    "number": 346,
+    "group": "phrases",
+    "index": 32,
+    "expected": "راستگو خیابان بستنی کباب",
+    "reading": "راستگو خیابان بستنی کتاب"
+   },
+   {
+    "number": 351,
+    "group": "sentences",
+    "index": 9,
+    "expected": "ظهر جمعه خانواده دور سفره نشستند",
+    "reading": "ظهر جمعه خانواده دور سفره نشستند"
+   },
+   {
+    "number": 352,
+    "group": "phrases",
+    "index": 40,
+    "expected": "تخته کره نانوا",
+    "reading": "تخته کره نانوا"
+   },
+   {
+    "number": 353,
+    "group": "numeric",
+    "index": 23,
+    "expected": "۱۹۰",
+    "reading": "۱۹۰"
+   },
+   {
+    "number": 355,
+    "group": "phrases",
+    "index": 11,
+    "expected": "دیدن تگرگ مهربان دوغ",
+    "reading": "دیدن تگرگ مهربان دوغ"
+   },
+   {
+    "number": 359,
+    "group": "sentences",
+    "index": 18,
+    "expected": "چراغ‌های خیابان یکی یکی روشن شدند",
+    "reading": "چراغ‌های خیابان یکی یکی روشن شدند"
+   },
+   {
+    "number": 360,
+    "group": "phrases",
+    "index": 7,
+    "expected": "خوشحال امشب",
+    "reading": "خوشحال امشب"
+   },
+   {
+    "number": 362,
+    "group": "phrases",
+    "index": 33,
+    "expected": "صبور ابرها کیف نزدیک هواپیما",
+    "reading": "صبور ابرها کیف نزدیک هواپیما"
+   },
+   {
+    "number": 363,
+    "group": "sentences",
+    "index": 1,
+    "expected": "که در آفرینش ز یک گوهرند",
+    "reading": "که در آفرینش ز یک گوهرند"
+   },
+   {
+    "number": 364,
+    "group": "phrases",
+    "index": 27,
+    "expected": "ترانه خندیدن خورش گاو اکنون",
+    "reading": "ترانه خندیدن خورش گاو اکنون"
+   },
+   {
+    "number": 365,
+    "group": "phrases",
+    "index": 47,
+    "expected": "خواندن افسانه دقیقه طوفان",
+    "reading": "خواندن افسانه دقیقه طوفان"
+   },
+   {
+    "number": 367,
+    "group": "numeric",
+    "index": 0,
+    "expected": "۳۰٫۱٪",
+    "reading": "۳۰٫۱٪"
+   },
+   {
+    "number": 369,
+    "group": "phrases",
+    "index": 30,
+    "expected": "کهنه خواندن",
+    "reading": "کهنه خواندن"
+   },
+   {
+    "number": 370,
+    "group": "phrases",
+    "index": 14,
+    "expected": "پیراهن نویسنده نوشتن گاهی تولد",
+    "reading": "پیراهن نویسنده نوشتن گاهی تولد"
+   },
+   {
+    "number": 372,
+    "group": "phrases",
+    "index": 26,
+    "expected": "دیوار فرودگاه",
+    "reading": "دیوار فرودگاه"
+   },
+   {
+    "number": 376,
+    "group": "phrases",
+    "index": 35,
+    "expected": "پزشک دیوار ورزشگاه مداد دانشمند",
+    "reading": "پزشک دیوار ورزشگاه مداد دانشمند"
+   },
+   {
+    "number": 378,
+    "group": "numeric",
+    "index": 3,
+    "expected": "۵۴۷٪",
+    "reading": "۵۴۷٪"
+   },
+   {
+    "number": 380,
+    "group": "numeric",
+    "index": 15,
+    "expected": "۴۷۴",
+    "reading": "۴۷۴"
+   },
+   {
+    "number": 381,
+    "group": "numeric",
+    "index": 26,
+    "expected": "۵۷۷۱ تومان",
+    "reading": "۵۷۷۱ تومان"
+   },
+   {
+    "number": 383,
+    "group": "phrases",
+    "index": 20,
+    "expected": "شیرینی بستنی",
+    "reading": "شیرینی بستنی"
+   },
+   {
+    "number": 387,
+    "group": "phrases",
+    "index": 36,
+    "expected": "قهوه‌ای اتوبوس ماشین بستنی",
+    "reading": "قهوه‌ای اتوبوس ماشین بستنی"
+   },
+   {
+    "number": 391,
+    "group": "numeric",
+    "index": 22,
+    "expected": "آیا ۸۸۹ کافی است؟",
+    "reading": "آیا ۸۸۹ کافی است؟"
+   },
+   {
+    "number": 393,
+    "group": "numeric",
+    "index": 10,
+    "expected": "۹۹ نفر",
+    "reading": "۹۹ نفر"
+   },
+   {
+    "number": 394,
+    "group": "phrases",
+    "index": 39,
+    "expected": "خوشحال نزدیک انگور دانا قهوه‌ای",
+    "reading": "خوشحال نزدیک انگور دانا قهوه‌ای"
+   },
+   {
+    "number": 397,
+    "group": "phrases",
+    "index": 2,
+    "expected": "ترانه پختن دویدن",
+    "reading": "ترانه پختن دویدن"
+   },
+   {
+    "number": 402,
+    "group": "sentences",
+    "index": 19,
+    "expected": "ژاله روی گلبرگ‌ها می‌درخشید",
+    "reading": "ژاله روی گلبرگ‌ها می‌درخشید"
+   },
+   {
+    "number": 404,
+    "group": "numeric",
+    "index": 27,
+    "expected": "۵٬۰۷۷",
+    "reading": "۵٬۰۷۷"
+   },
+   {
+    "number": 405,
+    "group": "phrases",
+    "index": 21,
+    "expected": "دویدن خاکستری",
+    "reading": "دویدن خاکستری"
+   },
+   {
+    "number": 406,
+    "group": "phrases",
+    "index": 46,
+    "expected": "دایی فوتبال کبوتر کهنه",
+    "reading": "دایی فوتبال کبوتر کهنه"
+   },
+   {
+    "number": 408,
+    "group": "phrases",
+    "index": 0,
+    "expected": "دانا اکنون صبور تقویم مسابقه",
+    "reading": "دانا اکنون صبور تقویم مسابقه"
+   },
+   {
+    "number": 410,
+    "group": "numeric",
+    "index": 12,
+    "expected": "ساعت ۱۰٫۲۹",
+    "reading": "ساعت ۱۰٫۲۹"
+   },
+   {
+    "number": 411,
+    "group": "numeric",
+    "index": 6,
+    "expected": "۱۲٬۰۶۴",
+    "reading": "۱۲٬۰۶۴"
+   },
+   {
+    "number": 414,
+    "group": "numeric",
+    "index": 29,
+    "expected": "۴۰۷۰",
+    "reading": "۴۰۷۰"
+   },
+   {
+    "number": 415,
+    "group": "phrases",
+    "index": 16,
+    "expected": "کوهنوردی خاله پختن شاعر",
+    "reading": "کوهنوردی خانه پختن شاعر"
+   },
+   {
+    "number": 416,
+    "group": "phrases",
+    "index": 49,
+    "expected": "پرتقال خاله",
+    "reading": "پرتقال خانه"
+   },
+   {
+    "number": 417,
+    "group": "numeric",
+    "index": 4,
+    "expected": "۳ نفر",
+    "reading": "۳ نفر"
+   },
+   {
+    "number": 423,
+    "group": "phrases",
+    "index": 28,
+    "expected": "شنیدن پختن ماست",
+    "reading": "شنیدن پختن ماست"
+   },
+   {
+    "number": 425,
+    "group": "phrases",
+    "index": 8,
+    "expected": "فرودگاه دانشگاه",
+    "reading": "فرودگاه دانشگاه"
+   },
+   {
+    "number": 426,
+    "group": "phrases",
+    "index": 42,
+    "expected": "مربا فوتبال تخته",
+    "reading": "مربا فوتبال تخته"
+   },
+   {
+    "number": 430,
+    "group": "numeric",
+    "index": 25,
+    "expected": "آیا ۵۸۰۹ کافی است؟",
+    "reading": "آیا ۵۸۰۹ کافی است؟"
+   },
+   {
+    "number": 432,
+    "group": "numeric",
+    "index": 8,
+    "expected": "ساعت ۱٫۴۰",
+    "reading": "ساعت ۱٫۴۰"
+   },
+   {
+    "number": 433,
+    "group": "sentences",
+    "index": 8,
+    "expected": "پژوهشگران جوان درباره ستاره‌ها گفتگو کردند",
+    "reading": "پژوهشگران جوان درباره ستاره‌ها گفت‌وگو کردند"
+   },
+   {
+    "number": 435,
+    "group": "phrases",
+    "index": 34,
+    "expected": "خربزه شیرینی",
+    "reading": "خربزه شیرینی"
+   },
+   {
+    "number": 437,
+    "group": "sentences",
+    "index": 14,
+    "expected": "در فصل پاییز برگ‌ها زرد می‌شوند",
+    "reading": "در فصل پاییز برگ‌ها زرد می‌شوند"
+   },
+   {
+    "number": 439,
+    "group": "phrases",
+    "index": 19,
+    "expected": "قهوه‌ای ایستگاه خیابان باهوش",
+    "reading": "قهوه‌ای ایستگاه خیابان باهوش"
+   },
+   {
+    "number": 440,
+    "group": "phrases",
+    "index": 43,
+    "expected": "گاو قهوه‌ای فروتن",
+    "reading": "گاو قهوه‌ای فروتن"
+   },
+   {
+    "number": 441,
+    "group": "sentences",
+    "index": 5,
+    "expected": "کتابخانه از ساعت هشت صبح باز است",
+    "reading": "کتابخانه از ساعت هشت صبح باز است"
+   },
+   {
+    "number": 443,
+    "group": "sentences",
+    "index": 2,
+    "expected": "توانا بود هر که دانا بود",
+    "reading": "توانا بود هر که دانا بود"
+   },
+   {
+    "number": 445,
+    "group": "sentences",
+    "index": 15,
+    "expected": "او هر روز صبح ورزش می‌کند",
+    "reading": "او هر روز صبح ورزش می‌کند"
+   },
+   {
+    "number": 447,
+    "group": "phrases",
+    "index": 45,
+    "expected": "دانشگاه پختن",
+    "reading": "دانشگاه پختن"
+   },
+   {
+    "number": 449,
+    "group": "numeric",
+    "index": 11,
+    "expected": "۱۵",
+    "reading": "۱۵"
+   },
+   {
+    "number": 450,
+    "group": "numeric",
+    "index": 5,
+    "expected": "ترانه، گریستن؛ دانشمند",
+    "reading": "ترانه، گریستن؛ دانشمند"
+   },
+   {
+    "number": 451,
+    "group": "numeric",
+    "index": 13,
+    "expected": "ساعت ۴٫۱۸",
+    "reading": "ساعت ۴٫۱۸"
+   },
+   {
+    "number": 452,
+    "group": "phrases",
+    "index": 13,
+    "expected": "شلوار دوچرخه",
+    "reading": "شلوار دوچرخه"
+   },
+   {
+    "number": 455,
+    "group": "sentences",
+    "index": 17,
+    "expected": "نامه‌ای از دوست قدیمی‌ام رسید",
+    "reading": "نامه‌ای از دوست قدیمی‌ام رسید"
+   },
+   {
+    "number": 456,
+    "group": "phrases",
+    "index": 29,
+    "expected": "خواندن کیف قهوه‌ای",
+    "reading": "خواندن کیف قهوه‌ای"
+   },
+   {
+    "number": 457,
+    "group": "phrases",
+    "index": 15,
+    "expected": "کبوتر شاگرد",
+    "reading": "کبوتر شاگرد"
+   },
+   {
+    "number": 461,
+    "group": "sentences",
+    "index": 11,
+    "expected": "گنجشک‌ها روی شاخه درخت آواز می‌خوانند",
+    "reading": "گنجشک‌ها روی شاخه درخت آواز می‌خوانند"
+   },
+   {
+    "number": 463,
+    "group": "numeric",
+    "index": 17,
+    "expected": "۵۹٫۰٪",
+    "reading": "۵۹٫۰٪"
+   },
+   {
+    "number": 466,
+    "group": "phrases",
+    "index": 24,
+    "expected": "نوشتن کوهنوردی",
+    "reading": "نوشتن کوهنوردی"
+   },
+   {
+    "number": 469,
+    "group": "sentences",
+    "index": 4,
+    "expected": "امروز هوا آفتابی است و باد خنکی می‌وزد",
+    "reading": "امروز هوا آفتابی است و باد خنکی می‌وزد"
+   },
+   {
+    "number": 470,
+    "group": "sentences",
+    "index": 0,
+    "expected": "بنی‌آدم اعضای یک پیکرند",
+    "reading": "بنی‌آدم اعضای یک پیکرند"
+   },
+   {
+    "number": 471,
+    "group": "numeric",
+    "index": 28,
+    "expected": "۱٬۲۷۵",
+    "reading": "۱٬۲۷۵"
+   },
+   {
+    "number": 478,
+    "group": "numeric",
+    "index": 21,
+    "expected": "۳٫۱۵٪",
+    "reading": "۳٫۱۵٪"
+   },
+   {
+    "number": 479,
+    "group": "numeric",
+    "index": 18,
+    "expected": "۶۷۶۳ نفر",
+    "reading": "۶۷۶۳ نفر"
+   }
+  ]
+ }
+]

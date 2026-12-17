@@ -336,7 +336,7 @@ def make_model(lib, P, cfg) -> Model:
         M.variants[(g, cls)] = bid
     if cfg.get("review"):
         from .curate import revise
-        revise(M, lib, cfg["review"])
+        revise(M, lib, cfg["review"], cfg.get("refinement"))
     return M
 
 
@@ -426,6 +426,11 @@ def tokens(text, M: Model):
             if cls and (tok["group"], cls) in M.variants:
                 tok["id"] = M.variants[(tok["group"], cls)]
         out += toks
+    if "ـ.repeat" in M.other:
+        for prev, tok in zip(out, out[1:]):
+            if (tok["id"] == "ـ.medi" and prev["id"] in ("ـ.medi", "ـ.repeat")
+                    and units[prev["units"][0]].word == units[tok["units"][0]].word):
+                tok["id"] = "ـ.repeat"
     # Like the JOINED lookup, read directly adjacent glyphs even across
     # non-joining letters (e.g. أث in تأثیر). HarfBuzz skips ZWNJ in
     # contextual backtrack/lookahead, but still breaks the joining forms.
@@ -459,7 +464,7 @@ def token_strokes(tok, units, M: Model):
             if m is None:
                 continue
             comp = b.comps[min(k + ci, len(b.comps) - 1)]
-            strokes += [s + comp[m.kind] for s in m.strokes]
+            strokes += [s + comp.get(name, comp[m.kind]) for s in m.strokes]
     return strokes, b.advance
 
 
@@ -563,7 +568,8 @@ def build(M: Model, out_path, version="6.16", woff2=True) -> dict:
     # symbols, digits, punctuation, kashida
     for key, g in M.other.items():
         text, form = key.rsplit(".", 1)
-        add("uni0640" if text == "\u0640" else gname(text, form), outline(g.strokes, P.pen), g.advance)
+        name = ("uni0640.repeat" if form == "repeat" else "uni0640") if text == "ـ" else gname(text, form)
+        add(name, outline(g.strokes, P.pen), g.advance)
     # bodies and marks
     for bid, b in M.bodies.items():
         add(bid, outline(b.strokes, P.pen), b.advance)
@@ -630,6 +636,8 @@ def build(M: Model, out_path, version="6.16", woff2=True) -> dict:
     rl = ["feature rlig {",
           "  lookup DECOMP1 {\n" + "\n".join(single_rules) + "\n  } DECOMP1;",
           "  lookup DECOMPM {\n" + "\n".join(multi_rules) + "\n  } DECOMPM;"]
+    if "ـ.repeat" in M.other:
+        rl.append("  sub [uni0640 uni0640.repeat] uni0640' by uni0640.repeat;")
     la = []
     for lam_form, out_form in (("init", "isol"), ("medi", "fina")):
         lam = M.single.get(f"ل.{lam_form}")
@@ -691,21 +699,37 @@ def build(M: Model, out_path, version="6.16", woff2=True) -> dict:
                    "\n".join(rules) + "\n  } JOINED;\n} calt;")
 
     # ---------------- GPOS mark attachment
-    fea.append("markClass [" + " ".join(n for n, m in M.marks.items() if m.kind == "above") + "] <anchor 0 0> @ABOVE;")
+    # An unusually tall mark may need its own anchor on one component.
+    # Other bodies use the same above anchor as before.
+    special = sorted({key for b in M.bodies.values() for c in b.comps for key in c if key in M.marks})
+    above = [n for n, m in M.marks.items() if m.kind == "above" and n not in special]
+    fea.append("markClass [" + " ".join(above) + "] <anchor 0 0> @ABOVE;")
+    for i, name in enumerate(special):
+        fea.append(f"markClass {name} <anchor 0 0> @SPECIAL{i};")
     below = [n for n, m in M.marks.items() if m.kind == "below"]
     if below:
         fea.append("markClass [" + " ".join(below) + "] <anchor 0 0> @BELOW;")
-    A = lambda xy: f"<anchor {int(round(xy[0]))} {int(round(xy[1]))}>"
+    def A(xy):
+        return f"<anchor {int(round(xy[0]))} {int(round(xy[1]))}>"
+
+    def attachment(c):
+        anchors = f"{A(c['above'])} mark @ABOVE"
+        if below:
+            anchors += f" {A(c['below'])} mark @BELOW"
+        for i, name in enumerate(special):
+            anchors += f" {A(c.get(name, c['above']))} mark @SPECIAL{i}"
+        return anchors
+
     lines = []
     ligs = set(M.ngrams.values()) | {M.single[g] for g in M.single if g.startswith(("LAMALEF.", "لآ."))}
     ligs.update(alt for _, target, _, alt in M.contexts if target in ligs)
     for bid, b in M.bodies.items():
         if bid in ligs:
-            parts = [f"{A(c['above'])} mark @ABOVE" + (f" {A(c['below'])} mark @BELOW" if below else "") for c in b.comps]
+            parts = [attachment(c) for c in b.comps]
             lines.append(f"  pos ligature {bid} " + " ligComponent ".join(parts) + ";")
         else:
             c = b.comps[0]
-            lines.append(f"  pos base {bid} {A(c['above'])} mark @ABOVE" + (f" {A(c['below'])} mark @BELOW;" if below else ";"))
+            lines.append(f"  pos base {bid} {attachment(c)};")
     fea.append("feature mark {\n" + "\n".join(lines) + "\n} mark;")
     marks_all = list(M.marks)
     bases = [n for n in order if n not in marks_all and n not in ligs and n not in (".notdef", "space", "uni200C")]

@@ -3327,5 +3327,137 @@
   "fill_notes": [],
   "notes": "Keep the upper dot outside the zhe loop before an isolated alef. Recheck all shared joins and contextual alternates.",
   "seconds": 1.8
+ },
+ "v69": {
+  "description": "Refine shared bowls, loops, mark clearance, spacing and numerals",
+  "visual": {
+   "similarity": 0.69055552196988,
+   "chamfer_px": 2.147486896899154,
+   "iou": 0.5649818088871033
+  },
+  "visual_by_dataset": {
+   "v1": {
+    "similarity": 0.7085633808895478,
+    "chamfer_px": 1.9003620870309148,
+    "iou": 0.584466400443944
+   },
+   "v2": {
+    "similarity": 0.672547663050212,
+    "chamfer_px": 2.3946117067673924,
+    "iou": 0.5454972173302624
+   }
+  },
+  "visual_by_category": {
+   "expressions": 0.713038910160029,
+   "forms": 0.6410310527009827,
+   "numerals": 0.740616916120314,
+   "punctuation": 0.6646941924795913,
+   "repetitions": 0.726232091648521,
+   "sentences": 0.6213142362695959,
+   "tatweel": 0.6263219922847475,
+   "warmup": 0.6416210341934719,
+   "words": 0.7085633808895478
+  },
+  "build": {
+   "glyphs": 932,
+   "cmap": 215,
+   "ascent": 3025,
+   "descent": -1868,
+   "bodies": 112,
+   "ngrams": 573,
+   "variants": 66,
+   "marks": 73
+  },
+  "fill_notes": [],
+  "notes": "Keep both strokes of the angular ending in تاریخ. Separate the marks inside ساندویچ. See the refinement report for all harvest trials v44–v69.",
+  "seconds": 53.9
+ },
+ "v71": {
+  "description": "Use local mark adjustments for crowded joins and preserve the ordinary teh bar",
+  "visual": {
+   "similarity": 0.6904134122141088,
+   "chamfer_px": 2.1501566510743837,
+   "iou": 0.5650177003372571
+  },
+  "visual_by_dataset": {
+   "v1": {
+    "similarity": 0.7085507379386314,
+    "chamfer_px": 1.9024083723232292,
+    "iou": 0.5847452252950484
+   },
+   "v2": {
+    "similarity": 0.6722760864895859,
+    "chamfer_px": 2.3979049298255384,
+    "iou": 0.5452901753794659
+   }
+  },
+  "visual_by_category": {
+   "expressions": 0.7122253660796313,
+   "forms": 0.6391569518734762,
+   "numerals": 0.7406787236949047,
+   "punctuation": 0.6646596612986301,
+   "repetitions": 0.7253604372625198,
+   "sentences": 0.6212759246523448,
+   "tatweel": 0.6278690124060186,
+   "warmup": 0.6416210341934719,
+   "words": 0.7085507379386314
+  },
+  "build": {
+   "glyphs": 934,
+   "cmap": 215,
+   "ascent": 3025,
+   "descent": -1868,
+   "bodies": 112,
+   "ngrams": 573,
+   "variants": 68,
+   "marks": 73
+  },
+  "fill_notes": [],
+  "notes": "Recheck the paired blind readings, all six sizes and all shared bodies. See the report for the full v44–v71 harvest experiments.",
+  "seconds": 52.5
+ },
+ "v99": {
+  "description": "Separate medial heads and balance Persian curves, marks and repeated kashida",
+  "visual": {
+   "similarity": 0.6923666286725021,
+   "chamfer_px": 2.121431392875044,
+   "iou": 0.5657503712780773
+  },
+  "visual_by_dataset": {
+   "v1": {
+    "similarity": 0.7083204519247653,
+    "chamfer_px": 1.906301653828059,
+    "iou": 0.5845439267112902
+   },
+   "v2": {
+    "similarity": 0.6764128054202385,
+    "chamfer_px": 2.3365611319220285,
+    "iou": 0.5469568158448643
+   }
+  },
+  "visual_by_category": {
+   "expressions": 0.7125161586983656,
+   "forms": 0.6508189826699902,
+   "numerals": 0.7417573435182069,
+   "punctuation": 0.6677430216667588,
+   "repetitions": 0.7237571308132497,
+   "sentences": 0.6294791739830395,
+   "tatweel": 0.6380775137422983,
+   "warmup": 0.641953504513986,
+   "words": 0.7083204519247653
+  },
+  "build": {
+   "glyphs": 936,
+   "cmap": 215,
+   "ascent": 3025,
+   "descent": -1868,
+   "bodies": 112,
+   "ngrams": 573,
+   "variants": 69,
+   "marks": 73
+  },
+  "fill_notes": [],
+  "notes": "Compare the release with the v43 archive and the v71 checkpoint in REPORT.md. The refinement ledger covers v44–v99.",
+  "seconds": 56.8
  }
 }

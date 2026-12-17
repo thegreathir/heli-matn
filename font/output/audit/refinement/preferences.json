@@ -1,0 +1,602 @@
+{
+ "v2:883": {
+  "row": 1,
+  "middle": "v71",
+  "choice": "A",
+  "preference": "v71",
+  "second": "A",
+  "second_preference": "v71"
+ },
+ "v2:753": {
+  "row": 2,
+  "middle": "v71",
+  "choice": "A",
+  "preference": "v71",
+  "second": "A",
+  "second_preference": "v71"
+ },
+ "v1:85": {
+  "row": 3,
+  "middle": "v43",
+  "choice": "B",
+  "preference": "v71",
+  "second": "B",
+  "second_preference": "v71"
+ },
+ "v2:32": {
+  "row": 4,
+  "middle": "v43",
+  "choice": "T",
+  "preference": "Tie",
+  "second": "T",
+  "second_preference": "Tie"
+ },
+ "v1:487": {
+  "row": 5,
+  "middle": "v43",
+  "choice": "T",
+  "preference": "Tie",
+  "second": "T",
+  "second_preference": "Tie"
+ },
+ "v1:939": {
+  "row": 6,
+  "middle": "v71",
+  "choice": "A",
+  "preference": "v71",
+  "second": "A",
+  "second_preference": "v71"
+ },
+ "v1:608": {
+  "row": 7,
+  "middle": "v71",
+  "choice": "T",
+  "preference": "Tie",
+  "second": "T",
+  "second_preference": "Tie"
+ },
+ "v1:467": {
+  "row": 8,
+  "middle": "v43",
+  "choice": "A",
+  "preference": "v43",
+  "second": "A",
+  "second_preference": "v43"
+ },
+ "v2:573": {
+  "row": 9,
+  "middle": "v43",
+  "choice": "A",
+  "preference": "v43",
+  "second": "B",
+  "second_preference": "v71"
+ },
+ "v2:521": {
+  "row": 10,
+  "middle": "v43",
+  "choice": "A",
+  "preference": "v43",
+  "second": "T",
+  "second_preference": "Tie"
+ },
+ "v2:498": {
+  "row": 11,
+  "middle": "v71",
+  "choice": "B",
+  "preference": "v43",
+  "second": "B",
+  "second_preference": "v43"
+ },
+ "v2:1036": {
+  "row": 12,
+  "middle": "v71",
+  "choice": "T",
+  "preference": "Tie",
+  "second": "A",
+  "second_preference": "v71"
+ },
+ "v2:544": {
+  "row": 13,
+  "middle": "v71",
+  "choice": "A",
+  "preference": "v71",
+  "second": "T",
+  "second_preference": "Tie"
+ },
+ "v1:333": {
+  "row": 14,
+  "middle": "v71",
+  "choice": "A",
+  "preference": "v71",
+  "second": "T",
+  "second_preference": "Tie"
+ },
+ "v1:631": {
+  "row": 15,
+  "middle": "v71",
+  "choice": "T",
+  "preference": "Tie",
+  "second": "A",
+  "second_preference": "v71"
+ },
+ "v1:671": {
+  "row": 16,
+  "middle": "v71",
+  "choice": "A",
+  "preference": "v71",
+  "second": "B",
+  "second_preference": "v43"
+ },
+ "v2:13": {
+  "row": 17,
+  "middle": "v43",
+  "choice": "A",
+  "preference": "v43",
+  "second": "A",
+  "second_preference": "v43"
+ },
+ "v1:705": {
+  "row": 18,
+  "middle": "v43",
+  "choice": "T",
+  "preference": "Tie",
+  "second": "T",
+  "second_preference": "Tie"
+ },
+ "v1:392": {
+  "row": 19,
+  "middle": "v71",
+  "choice": "A",
+  "preference": "v71",
+  "second": "T",
+  "second_preference": "Tie"
+ },
+ "v1:875": {
+  "row": 20,
+  "middle": "v43",
+  "choice": "T",
+  "preference": "Tie",
+  "second": "T",
+  "second_preference": "Tie"
+ },
+ "v2:1017": {
+  "row": 21,
+  "middle": "v71",
+  "choice": "T",
+  "preference": "Tie",
+  "second": "T",
+  "second_preference": "Tie"
+ },
+ "v2:659": {
+  "row": 22,
+  "middle": "v71",
+  "choice": "T",
+  "preference": "Tie",
+  "second": "A",
+  "second_preference": "v71"
+ },
+ "v1:47": {
+  "row": 23,
+  "middle": "v43",
+  "choice": "B",
+  "preference": "v71",
+  "second": "B",
+  "second_preference": "v71"
+ },
+ "v1:268": {
+  "row": 24,
+  "middle": "v43",
+  "choice": "B",
+  "preference": "v71",
+  "second": "B",
+  "second_preference": "v71"
+ },
+ "v2:708": {
+  "row": 25,
+  "middle": "v43",
+  "choice": "A",
+  "preference": "v43",
+  "second": "A",
+  "second_preference": "v43"
+ },
+ "v2:467": {
+  "row": 26,
+  "middle": "v43",
+  "choice": "A",
+  "preference": "v43",
+  "second": "B",
+  "second_preference": "v71"
+ },
+ "v2:425": {
+  "row": 27,
+  "middle": "v71",
+  "choice": "B",
+  "preference": "v43",
+  "second": "B",
+  "second_preference": "v43"
+ },
+ "v2:963": {
+  "row": 28,
+  "middle": "v71",
+  "choice": "B",
+  "preference": "v43",
+  "second": "B",
+  "second_preference": "v43"
+ },
+ "v1:710": {
+  "row": 29,
+  "middle": "v43",
+  "choice": "B",
+  "preference": "v71",
+  "second": "B",
+  "second_preference": "v71"
+ },
+ "v2:30": {
+  "row": 30,
+  "middle": "v71",
+  "choice": "T",
+  "preference": "Tie",
+  "second": "A",
+  "second_preference": "v71"
+ },
+ "v1:187": {
+  "row": 31,
+  "middle": "v71",
+  "choice": "B",
+  "preference": "v43",
+  "second": "B",
+  "second_preference": "v43"
+ },
+ "v1:157": {
+  "row": 32,
+  "middle": "v71",
+  "choice": "T",
+  "preference": "Tie",
+  "second": "T",
+  "second_preference": "Tie"
+ },
+ "v1:481": {
+  "row": 33,
+  "middle": "v71",
+  "choice": "B",
+  "preference": "v43",
+  "second": "B",
+  "second_preference": "v43"
+ },
+ "v1:571": {
+  "row": 34,
+  "middle": "v71",
+  "choice": "A",
+  "preference": "v71",
+  "second": "A",
+  "second_preference": "v71"
+ },
+ "v1:384": {
+  "row": 35,
+  "middle": "v71",
+  "choice": "B",
+  "preference": "v43",
+  "second": "T",
+  "second_preference": "Tie"
+ },
+ "v2:697": {
+  "row": 36,
+  "middle": "v43",
+  "choice": "B",
+  "preference": "v71",
+  "second": "B",
+  "second_preference": "v71"
+ },
+ "v1:188": {
+  "row": 37,
+  "middle": "v43",
+  "choice": "T",
+  "preference": "Tie",
+  "second": "A",
+  "second_preference": "v43"
+ },
+ "v2:717": {
+  "row": 38,
+  "middle": "v43",
+  "choice": "B",
+  "preference": "v71",
+  "second": "A",
+  "second_preference": "v43"
+ },
+ "v2:902": {
+  "row": 39,
+  "middle": "v43",
+  "choice": "T",
+  "preference": "Tie",
+  "second": "T",
+  "second_preference": "Tie"
+ },
+ "v2:599": {
+  "row": 40,
+  "middle": "v71",
+  "choice": "T",
+  "preference": "Tie",
+  "second": "T",
+  "second_preference": "Tie"
+ },
+ "v1:725": {
+  "row": 41,
+  "middle": "v71",
+  "choice": "T",
+  "preference": "Tie",
+  "second": "T",
+  "second_preference": "Tie"
+ },
+ "v2:1": {
+  "row": 42,
+  "middle": "v71",
+  "choice": "B",
+  "preference": "v43",
+  "second": "B",
+  "second_preference": "v43"
+ },
+ "v1:300": {
+  "row": 43,
+  "middle": "v71",
+  "choice": "A",
+  "preference": "v71",
+  "second": "A",
+  "second_preference": "v71"
+ },
+ "v1:306": {
+  "row": 44,
+  "middle": "v43",
+  "choice": "B",
+  "preference": "v71",
+  "second": "B",
+  "second_preference": "v71"
+ },
+ "v2:361": {
+  "row": 45,
+  "middle": "v43",
+  "choice": "B",
+  "preference": "v71",
+  "second": "B",
+  "second_preference": "v71"
+ },
+ "v1:927": {
+  "row": 46,
+  "middle": "v71",
+  "choice": "B",
+  "preference": "v43",
+  "second": "B",
+  "second_preference": "v43"
+ },
+ "v2:320": {
+  "row": 47,
+  "middle": "v43",
+  "choice": "A",
+  "preference": "v43",
+  "second": "B",
+  "second_preference": "v71"
+ },
+ "v2:1060": {
+  "row": 48,
+  "middle": "v71",
+  "choice": "T",
+  "preference": "Tie",
+  "second": "T",
+  "second_preference": "Tie"
+ },
+ "v2:187": {
+  "row": 49,
+  "middle": "v43",
+  "choice": "A",
+  "preference": "v43",
+  "second": "A",
+  "second_preference": "v43"
+ },
+ "v2:701": {
+  "row": 50,
+  "middle": "v71",
+  "choice": "B",
+  "preference": "v43",
+  "second": "B",
+  "second_preference": "v43"
+ },
+ "v2:209": {
+  "row": 51,
+  "middle": "v43",
+  "choice": "B",
+  "preference": "v71",
+  "second": "B",
+  "second_preference": "v71"
+ },
+ "v2:710": {
+  "row": 52,
+  "middle": "v43",
+  "choice": "B",
+  "preference": "v71",
+  "second": "B",
+  "second_preference": "v71"
+ },
+ "v1:101": {
+  "row": 53,
+  "middle": "v43",
+  "choice": "B",
+  "preference": "v71",
+  "second": "B",
+  "second_preference": "v71"
+ },
+ "v1:429": {
+  "row": 54,
+  "middle": "v43",
+  "choice": "B",
+  "preference": "v71",
+  "second": "B",
+  "second_preference": "v71"
+ },
+ "v2:827": {
+  "row": 55,
+  "middle": "v71",
+  "choice": "T",
+  "preference": "Tie",
+  "second": "B",
+  "second_preference": "v43"
+ },
+ "v2:438": {
+  "row": 56,
+  "middle": "v71",
+  "choice": "A",
+  "preference": "v71",
+  "second": "A",
+  "second_preference": "v71"
+ },
+ "v2:949": {
+  "row": 57,
+  "middle": "v43",
+  "choice": "A",
+  "preference": "v43",
+  "second": "A",
+  "second_preference": "v43"
+ },
+ "v1:28": {
+  "row": 58,
+  "middle": "v43",
+  "choice": "A",
+  "preference": "v43",
+  "second": "A",
+  "second_preference": "v43"
+ },
+ "v2:417": {
+  "row": 59,
+  "middle": "v43",
+  "choice": "B",
+  "preference": "v71",
+  "second": "B",
+  "second_preference": "v71"
+ },
+ "v1:45": {
+  "row": 60,
+  "middle": "v71",
+  "choice": "A",
+  "preference": "v71",
+  "second": "A",
+  "second_preference": "v71"
+ },
+ "v2:493": {
+  "row": 61,
+  "middle": "v71",
+  "choice": "B",
+  "preference": "v43",
+  "second": "B",
+  "second_preference": "v43"
+ },
+ "v1:651": {
+  "row": 62,
+  "middle": "v71",
+  "choice": "T",
+  "preference": "Tie",
+  "second": "T",
+  "second_preference": "Tie"
+ },
+ "v1:172": {
+  "row": 63,
+  "middle": "v43",
+  "choice": "B",
+  "preference": "v71",
+  "second": "T",
+  "second_preference": "Tie"
+ },
+ "v1:574": {
+  "row": 64,
+  "middle": "v71",
+  "choice": "A",
+  "preference": "v71",
+  "second": "B",
+  "second_preference": "v43"
+ },
+ "v2:17": {
+  "row": 65,
+  "middle": "v71",
+  "choice": "B",
+  "preference": "v43",
+  "second": "B",
+  "second_preference": "v43"
+ },
+ "v1:793": {
+  "row": 66,
+  "middle": "v71",
+  "choice": "T",
+  "preference": "Tie",
+  "second": "T",
+  "second_preference": "Tie"
+ },
+ "v2:19": {
+  "row": 67,
+  "middle": "v71",
+  "choice": "B",
+  "preference": "v43",
+  "second": "B",
+  "second_preference": "v43"
+ },
+ "v1:1061": {
+  "row": 68,
+  "middle": "v71",
+  "choice": "T",
+  "preference": "Tie",
+  "second": "T",
+  "second_preference": "Tie"
+ },
+ "v2:973": {
+  "row": 69,
+  "middle": "v71",
+  "choice": "T",
+  "preference": "Tie",
+  "second": "B",
+  "second_preference": "v43"
+ },
+ "v2:716": {
+  "row": 70,
+  "middle": "v71",
+  "choice": "B",
+  "preference": "v43",
+  "second": "B",
+  "second_preference": "v43"
+ },
+ "v1:121": {
+  "row": 71,
+  "middle": "v43",
+  "choice": "B",
+  "preference": "v71",
+  "second": "B",
+  "second_preference": "v71"
+ },
+ "v2:507": {
+  "row": 72,
+  "middle": "v43",
+  "choice": "A",
+  "preference": "v43",
+  "second": "A",
+  "second_preference": "v43"
+ },
+ "v2:732": {
+  "row": 73,
+  "middle": "v43",
+  "choice": "A",
+  "preference": "v43",
+  "second": "A",
+  "second_preference": "v43"
+ },
+ "v2:914": {
+  "row": 74,
+  "middle": "v71",
+  "choice": "B",
+  "preference": "v43",
+  "second": "B",
+  "second_preference": "v43"
+ },
+ "v1:326": {
+  "row": 75,
+  "middle": "v71",
+  "choice": "A",
+  "preference": "v71",
+  "second": "A",
+  "second_preference": "v71"
+ }
+}

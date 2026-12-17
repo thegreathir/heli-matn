@@ -22,8 +22,8 @@ def _pad_to(m, H, W, oy, ox):
     return out
 
 
-def compare(hand: Image.Image, font: Image.Image, search=12):
-    """Similarity components; both images must share the same px scale."""
+def aligned_ink(hand: Image.Image, font: Image.Image, search=12):
+    """Translation-only alignment shared by scores and diagnostic overlays."""
     A, B = ink_mask(hand), ink_mask(font)
     H = max(A.shape[0], B.shape[0]) + 2 * search + 4
     W = max(A.shape[1], B.shape[1]) + 2 * search + 4
@@ -41,14 +41,20 @@ def compare(hand: Image.Image, font: Image.Image, search=12):
             if v > best[0]:
                 best = (v, oy, ox)
     Bm = _pad_to(B, H, W, best[1], best[2])
+    return Am, Bm, A.shape, B.shape
+
+
+def compare(hand: Image.Image, font: Image.Image, search=12):
+    """Similarity components at the same pixel scale."""
+    Am, Bm, (ah, aw), (bh, bw) = aligned_ink(hand, font, search)
     dA = ndimage.distance_transform_edt(~Am)
     dB = ndimage.distance_transform_edt(~Bm)
     chamfer = 0.5 * (dB[Am].mean() + dA[Bm].mean())
     k = np.ones((7, 7), bool)
     Ad, Bd = ndimage.binary_dilation(Am, k), ndimage.binary_dilation(Bm, k)
     iou = (Ad & Bd).sum() / max(1, (Ad | Bd).sum())
-    wr = B.shape[1] / max(1, A.shape[1])
-    hr = B.shape[0] / max(1, A.shape[0])
+    wr = bw / max(1, aw)
+    hr = bh / max(1, ah)
     prop = min(wr, 1 / wr) * min(hr, 1 / hr)
     sim = 0.5 * np.exp(-chamfer / 6.0) + 0.3 * iou + 0.2 * prop
     return {"similarity": float(sim), "chamfer_px": float(chamfer), "iou": float(iou),
