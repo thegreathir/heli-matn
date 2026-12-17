@@ -1,0 +1,7396 @@
+{
+ "stats": {
+  "bodies": 710,
+  "exercised": 710,
+  "checked": 54,
+  "mismatches": [],
+  "harvest": 1980,
+  "ppem": 40,
+  "pairs": 0,
+  "flagged": 0
+ },
+ "bodies": [
+  {
+   "id": "body.AIN.fina",
+   "source": "v1:529",
+   "groups": [
+    "AIN.fina"
+   ],
+   "harvest": 22,
+   "probe": "مغ"
+  },
+  {
+   "id": "body.AIN.init",
+   "source": "v1:821",
+   "groups": [
+    "AIN.init"
+   ],
+   "harvest": 12,
+   "probe": "عج"
+  },
+  {
+   "id": "body.AIN.isol",
+   "source": "v1:815",
+   "groups": [
+    "AIN.isol"
+   ],
+   "harvest": 43,
+   "probe": "ع"
+  },
+  {
+   "id": "body.AIN.medi",
+   "source": "v2:836",
+   "groups": [
+    "AIN.medi"
+   ],
+   "harvest": 1,
+   "probe": "ـعـ"
+  },
+  {
+   "id": "body.ALEF.fina",
+   "source": "v1:21",
+   "groups": [
+    "ALEF.fina"
+   ],
+   "harvest": 87,
+   "probe": "ـا",
+   "expected": 1,
+   "observed": 1
+  },
+  {
+   "id": "body.ALEF.isol",
+   "source": "v2:1076",
+   "groups": [
+    "ALEF.isol"
+   ],
+   "harvest": 459,
+   "probe": "ا"
+  },
+  {
+   "id": "body.BEH.init",
+   "source": "v2:648",
+   "groups": [
+    "BEH.init"
+   ],
+   "harvest": 41,
+   "probe": "بص",
+   "expected": 1,
+   "observed": 1
+  },
+  {
+   "id": "body.BEH.init.ctx41",
+   "source": "v2:648",
+   "groups": [
+    "BEH.init"
+   ],
+   "harvest": 1,
+   "probe": "آتشفشان",
+   "expected": 1,
+   "observed": 1
+  },
+  {
+   "id": "body.BEH.init.ctx46",
+   "source": "v2:648",
+   "groups": [
+    "BEH.init"
+   ],
+   "harvest": 32,
+   "probe": "بساط",
+   "expected": 1,
+   "observed": 1
+  },
+  {
+   "id": "body.BEH.medi",
+   "source": "v1:767",
+   "groups": [
+    "BEH.medi"
+   ],
+   "harvest": 5,
+   "probe": "ـبـ",
+   "expected": 1,
+   "observed": 1
+  },
+  {
+   "id": "body.BEHF.fina",
+   "source": "v2:122",
+   "groups": [
+    "BEHF.fina"
+   ],
+   "harvest": 41,
+   "probe": "گپ"
+  },
+  {
+   "id": "body.BEHF.isol",
+   "source": "v1:800",
+   "groups": [
+    "BEHF.isol"
+   ],
+   "harvest": 129,
+   "probe": "ب"
+  },
+  {
+   "id": "body.DAL.fina",
+   "source": "v2:886",
+   "groups": [
+    "DAL.fina"
+   ],
+   "harvest": 35,
+   "probe": "ـد"
+  },
+  {
+   "id": "body.DAL.isol",
+   "source": "v2:113",
+   "groups": [
+    "DAL.isol"
+   ],
+   "harvest": 342,
+   "probe": "د"
+  },
+  {
+   "id": "body.FEH.init",
+   "source": "v1:518",
+   "groups": [
+    "FEH.init"
+   ],
+   "harvest": 16,
+   "probe": "فج"
+  },
+  {
+   "id": "body.FEH.init.FEH",
+   "source": "v2:535",
+   "groups": [
+    "FEH.init"
+   ],
+   "harvest": 1,
+   "probe": "فف"
+  },
+  {
+   "id": "body.FEH.init.ctx42",
+   "source": "v1:518",
+   "groups": [
+    "FEH.init"
+   ],
+   "harvest": 1,
+   "probe": "فک"
+  },
+  {
+   "id": "body.FEH.init.ctx43",
+   "source": "v1:518",
+   "groups": [
+    "FEH.init"
+   ],
+   "harvest": 2,
+   "probe": "هم‌فکر"
+  },
+  {
+   "id": "body.FEH.medi",
+   "source": "v1:314",
+   "groups": [
+    "FEH.medi"
+   ],
+   "harvest": 0,
+   "probe": "ـفـ"
+  },
+  {
+   "id": "body.FEH.medi.ctx4",
+   "source": "v1:314",
+   "groups": [
+    "FEH.medi"
+   ],
+   "harvest": 0,
+   "probe": "عشقم"
+  },
+  {
+   "id": "body.JIM.fina",
+   "source": "v2:216",
+   "groups": [
+    "JIM.fina"
+   ],
+   "harvest": 8,
+   "probe": "کج"
+  },
+  {
+   "id": "body.JIM.fina.ALEFLAM",
+   "source": "v2:946",
+   "groups": [
+    "JIM.fina"
+   ],
+   "harvest": 7,
+   "probe": "لج"
+  },
+  {
+   "id": "body.JIM.fina.TOOTH",
+   "source": "v2:202",
+   "groups": [
+    "JIM.fina"
+   ],
+   "harvest": 9,
+   "probe": "گنج"
+  },
+  {
+   "id": "body.JIM.fina.ctx39",
+   "source": "v1:189",
+   "groups": [
+    "JIM.fina"
+   ],
+   "harvest": 1,
+   "probe": "حج"
+  },
+  {
+   "id": "body.JIM.fina.ctx40",
+   "source": "v1:189",
+   "groups": [
+    "JIM.fina"
+   ],
+   "harvest": 2,
+   "probe": "حجج"
+  },
+  {
+   "id": "body.JIM.init",
+   "source": "v2:817",
+   "groups": [
+    "JIM.init"
+   ],
+   "harvest": 28,
+   "probe": "حق"
+  },
+  {
+   "id": "body.JIM.isol",
+   "source": "v2:974",
+   "groups": [
+    "JIM.isol"
+   ],
+   "harvest": 35,
+   "probe": "ج"
+  },
+  {
+   "id": "body.JIM.isol.ctx16",
+   "source": "v1:683",
+   "groups": [
+    "JIM.isol"
+   ],
+   "harvest": 10,
+   "probe": "موج"
+  },
+  {
+   "id": "body.JIM.isol.ctx17",
+   "source": "v1:683",
+   "groups": [
+    "JIM.isol"
+   ],
+   "harvest": 4,
+   "probe": "وج"
+  },
+  {
+   "id": "body.JIM.isol.ctx34",
+   "source": "v2:974",
+   "groups": [
+    "JIM.isol"
+   ],
+   "harvest": 18,
+   "probe": "طرح"
+  },
+  {
+   "id": "body.JIM.medi",
+   "source": "v1:499",
+   "groups": [
+    "JIM.medi"
+   ],
+   "harvest": 4,
+   "probe": "ـجـ"
+  },
+  {
+   "id": "body.LAMALEF.fina",
+   "source": "v1:452",
+   "groups": [
+    "LAMALEF.fina"
+   ],
+   "harvest": 39,
+   "probe": "ملا"
+  },
+  {
+   "id": "body.LAMALEF.fina.JIM",
+   "source": "v1:12",
+   "groups": [
+    "LAMALEF.fina"
+   ],
+   "harvest": 11,
+   "probe": "خلأ"
+  },
+  {
+   "id": "body.LAMALEF.fina.TOOTH",
+   "source": "v2:53",
+   "groups": [
+    "LAMALEF.fina"
+   ],
+   "harvest": 22,
+   "probe": "پلاک"
+  },
+  {
+   "id": "body.LAMALEF.isol",
+   "source": "v2:113",
+   "groups": [
+    "LAMALEF.isol"
+   ],
+   "harvest": 33,
+   "probe": "لا"
+  },
+  {
+   "id": "body.RA.fina",
+   "source": "v1:377",
+   "groups": [
+    "RA.fina"
+   ],
+   "harvest": 40,
+   "probe": "ـر",
+   "expected": 0,
+   "observed": 0
+  },
+  {
+   "id": "body.RA.fina.AIN",
+   "source": "v2:294",
+   "groups": [
+    "RA.fina"
+   ],
+   "harvest": 1,
+   "probe": "جغرافیایی",
+   "expected": 0,
+   "observed": 0
+  },
+  {
+   "id": "body.RA.fina.KAF",
+   "source": "v1:828",
+   "groups": [
+    "RA.fina"
+   ],
+   "harvest": 3,
+   "probe": "شکر",
+   "expected": 0,
+   "observed": 0
+  },
+  {
+   "id": "body.RA.isol",
+   "source": "v2:185",
+   "groups": [
+    "RA.isol"
+   ],
+   "harvest": 528,
+   "probe": "ر"
+  },
+  {
+   "id": "body.SAD.fina",
+   "source": "v1:994",
+   "groups": [
+    "SAD.fina"
+   ],
+   "harvest": 14,
+   "probe": "بص"
+  },
+  {
+   "id": "body.SAD.init",
+   "source": "v2:202",
+   "groups": [
+    "SAD.init"
+   ],
+   "harvest": 20,
+   "probe": "صف"
+  },
+  {
+   "id": "body.SAD.isol",
+   "source": "v1:351",
+   "groups": [
+    "SAD.isol"
+   ],
+   "harvest": 26,
+   "probe": "ص"
+  },
+  {
+   "id": "body.SAD.medi",
+   "source": "v1:794",
+   "groups": [
+    "SAD.medi"
+   ],
+   "harvest": 3,
+   "probe": "هضم"
+  },
+  {
+   "id": "body.SIN.fina",
+   "source": "v1:302",
+   "groups": [
+    "SIN.fina"
+   ],
+   "harvest": 22,
+   "probe": "ـس"
+  },
+  {
+   "id": "body.SIN.fina.JIM",
+   "source": "v1:426",
+   "groups": [
+    "SIN.fina"
+   ],
+   "harvest": 4,
+   "probe": "حس"
+  },
+  {
+   "id": "body.SIN.init",
+   "source": "v1:67",
+   "groups": [
+    "SIN.init"
+   ],
+   "harvest": 101,
+   "probe": "سی",
+   "expected": 3,
+   "observed": 3
+  },
+  {
+   "id": "body.SIN.init.ctx11",
+   "source": "v1:67",
+   "groups": [
+    "SIN.init"
+   ],
+   "harvest": 2,
+   "probe": "شگفت",
+   "expected": 3,
+   "observed": 3
+  },
+  {
+   "id": "body.SIN.init.ctx13",
+   "source": "v1:67",
+   "groups": [
+    "SIN.init"
+   ],
+   "harvest": 2,
+   "probe": "سگ",
+   "expected": 3,
+   "observed": 3
+  },
+  {
+   "id": "body.SIN.init.ctx15",
+   "source": "v1:67",
+   "groups": [
+    "SIN.init"
+   ],
+   "harvest": 1,
+   "probe": "سک",
+   "expected": 3,
+   "observed": 3
+  },
+  {
+   "id": "body.SIN.isol",
+   "source": "v1:659",
+   "groups": [
+    "SIN.isol"
+   ],
+   "harvest": 71,
+   "probe": "س"
+  },
+  {
+   "id": "body.SIN.isol.ctx45",
+   "source": "v1:659",
+   "groups": [
+    "SIN.isol"
+   ],
+   "harvest": 1,
+   "probe": "ارزش‌گذاری"
+  },
+  {
+   "id": "body.SIN.medi",
+   "source": "v2:1010",
+   "groups": [
+    "SIN.medi"
+   ],
+   "harvest": 49,
+   "probe": "ـسـ",
+   "expected": 3,
+   "observed": 3
+  },
+  {
+   "id": "body.TA.fina",
+   "source": "v2:186",
+   "groups": [
+    "TA.fina"
+   ],
+   "harvest": 12,
+   "probe": "بط"
+  },
+  {
+   "id": "body.TA.fina.FEH",
+   "source": "v1:1022",
+   "groups": [
+    "TA.fina"
+   ],
+   "harvest": 2,
+   "probe": "فقط"
+  },
+  {
+   "id": "body.TA.init",
+   "source": "v2:1010",
+   "groups": [
+    "TA.init"
+   ],
+   "harvest": 13,
+   "probe": "طب"
+  },
+  {
+   "id": "body.TA.init.ALEFLAM",
+   "source": "v1:501",
+   "groups": [
+    "TA.init"
+   ],
+   "harvest": 5,
+   "probe": "طل"
+  },
+  {
+   "id": "body.TA.isol",
+   "source": "v1:658",
+   "groups": [
+    "TA.isol"
+   ],
+   "harvest": 28,
+   "probe": "ط"
+  },
+  {
+   "id": "body.TA.medi",
+   "source": "v1:619",
+   "groups": [
+    "TA.medi"
+   ],
+   "harvest": 6,
+   "probe": "ـطـ"
+  },
+  {
+   "id": "body.WAW.fina",
+   "source": "v1:751",
+   "groups": [
+    "WAW.fina"
+   ],
+   "harvest": 42,
+   "probe": "صو"
+  },
+  {
+   "id": "body.WAW.fina.ALEFLAM",
+   "source": "v1:701",
+   "groups": [
+    "WAW.fina"
+   ],
+   "harvest": 10,
+   "probe": "کلوپ"
+  },
+  {
+   "id": "body.WAW.isol",
+   "source": "v2:828",
+   "groups": [
+    "WAW.isol"
+   ],
+   "harvest": 262,
+   "probe": "و"
+  },
+  {
+   "id": "body.YEH.fina",
+   "source": "v2:701",
+   "groups": [
+    "YEH.fina"
+   ],
+   "harvest": 53,
+   "probe": "کی"
+  },
+  {
+   "id": "body.YEH.fina.MIM",
+   "source": "v2:1086",
+   "groups": [
+    "YEH.fina"
+   ],
+   "harvest": 0,
+   "probe": "همی"
+  },
+  {
+   "id": "body.YEH.isol",
+   "source": "v1:1088",
+   "groups": [
+    "YEH.isol"
+   ],
+   "harvest": 79,
+   "probe": "ی"
+  },
+  {
+   "id": "body.YEH.isol.ctx37",
+   "source": "v1:1088",
+   "groups": [
+    "YEH.isol"
+   ],
+   "harvest": 13,
+   "probe": "ای"
+  },
+  {
+   "id": "body.YEH.isol.ctx38",
+   "source": "v1:1088",
+   "groups": [
+    "YEH.isol"
+   ],
+   "harvest": 15,
+   "probe": "چای داغ"
+  },
+  {
+   "id": "body.uni0621.isol",
+   "source": "v2:110",
+   "groups": [
+    "ء.isol"
+   ],
+   "harvest": 20,
+   "probe": "جزء"
+  },
+  {
+   "id": "body.uni0622.fina",
+   "source": "v1:657",
+   "groups": [
+    "آ.fina"
+   ],
+   "harvest": 0,
+   "probe": "ـآ"
+  },
+  {
+   "id": "body.uni0622.isol",
+   "source": "v1:820",
+   "groups": [
+    "آ.isol"
+   ],
+   "harvest": 107,
+   "probe": "آس"
+  },
+  {
+   "id": "body.uni0622.isol.ctx24",
+   "source": "v2:1091",
+   "groups": [
+    "آ.isol"
+   ],
+   "harvest": 2,
+   "probe": "دانش‌آموز"
+  },
+  {
+   "id": "body.uni0641.fina",
+   "source": "v1:147",
+   "groups": [
+    "ف.fina"
+   ],
+   "harvest": 18,
+   "probe": "صف"
+  },
+  {
+   "id": "body.uni0641.isol",
+   "source": "v2:791",
+   "groups": [
+    "ف.isol"
+   ],
+   "harvest": 35,
+   "probe": "ف"
+  },
+  {
+   "id": "body.uni0642.fina",
+   "source": "v1:611",
+   "groups": [
+    "ق.fina"
+   ],
+   "harvest": 21,
+   "probe": "حق"
+  },
+  {
+   "id": "body.uni0642.isol",
+   "source": "v2:953",
+   "groups": [
+    "ق.isol"
+   ],
+   "harvest": 28,
+   "probe": "ق"
+  },
+  {
+   "id": "body.uni0644.fina",
+   "source": "v1:792",
+   "groups": [
+    "ل.fina"
+   ],
+   "harvest": 29,
+   "probe": "سل"
+  },
+  {
+   "id": "body.uni0644.init",
+   "source": "v1:790",
+   "groups": [
+    "ل.init"
+   ],
+   "harvest": 14,
+   "probe": "لج",
+   "expected": 1,
+   "observed": 1
+  },
+  {
+   "id": "body.uni0644.isol",
+   "source": "v2:89",
+   "groups": [
+    "ل.isol"
+   ],
+   "harvest": 47,
+   "probe": "ل"
+  },
+  {
+   "id": "body.uni0644.medi",
+   "source": "v1:882",
+   "groups": [
+    "ل.medi"
+   ],
+   "harvest": 6,
+   "probe": "ـلـ",
+   "expected": 1,
+   "observed": 1
+  },
+  {
+   "id": "body.uni0644uni0622.fina",
+   "source": "v2:56",
+   "groups": [
+    "لآ.fina"
+   ],
+   "harvest": 2,
+   "probe": "ملآن"
+  },
+  {
+   "id": "body.uni0644uni0622.isol",
+   "source": "v2:62",
+   "groups": [
+    "لآ.isol"
+   ],
+   "harvest": 10,
+   "probe": "الآن"
+  },
+  {
+   "id": "body.uni0645.fina",
+   "source": "v1:697",
+   "groups": [
+    "م.fina"
+   ],
+   "harvest": 15,
+   "probe": "صم"
+  },
+  {
+   "id": "body.uni0645.fina.ALEFLAM",
+   "source": "v2:1040",
+   "groups": [
+    "م.fina"
+   ],
+   "harvest": 4,
+   "probe": "لم"
+  },
+  {
+   "id": "body.uni0645.fina.SIN",
+   "source": "v2:218",
+   "groups": [
+    "م.fina"
+   ],
+   "harvest": 3,
+   "probe": "سم"
+  },
+  {
+   "id": "body.uni0645.fina.TOOTH",
+   "source": "v1:827",
+   "groups": [
+    "م.fina"
+   ],
+   "harvest": 9,
+   "probe": "چپم"
+  },
+  {
+   "id": "body.uni0645.init",
+   "source": "v1:549",
+   "groups": [
+    "م.init"
+   ],
+   "harvest": 48,
+   "probe": "مغ"
+  },
+  {
+   "id": "body.uni0645.isol",
+   "source": "v1:442",
+   "groups": [
+    "م.isol"
+   ],
+   "harvest": 37,
+   "probe": "م"
+  },
+  {
+   "id": "body.uni0645.isol.ctx26",
+   "source": "v1:67",
+   "groups": [
+    "م.isol"
+   ],
+   "harvest": 3,
+   "probe": "سلام"
+  },
+  {
+   "id": "body.uni0645.isol.ctx28",
+   "source": "v1:642",
+   "groups": [
+    "م.isol"
+   ],
+   "harvest": 13,
+   "probe": "ام"
+  },
+  {
+   "id": "body.uni0645.isol.ctx29",
+   "source": "v1:642",
+   "groups": [
+    "م.isol"
+   ],
+   "harvest": 10,
+   "probe": "نام"
+  },
+  {
+   "id": "body.uni0645.medi",
+   "source": "v1:534",
+   "groups": [
+    "م.medi"
+   ],
+   "harvest": 6,
+   "probe": "لمس"
+  },
+  {
+   "id": "body.uni0646.fina",
+   "source": "v1:342",
+   "groups": [
+    "ن.fina"
+   ],
+   "harvest": 20,
+   "probe": "جن"
+  },
+  {
+   "id": "body.uni0646.fina.HEH",
+   "source": "v1:786",
+   "groups": [
+    "ن.fina"
+   ],
+   "harvest": 2,
+   "probe": "هن"
+  },
+  {
+   "id": "body.uni0646.isol",
+   "source": "v2:684",
+   "groups": [
+    "ن.isol"
+   ],
+   "harvest": 99,
+   "probe": "ن"
+  },
+  {
+   "id": "body.uni0646.isol.ctx44",
+   "source": "v2:684",
+   "groups": [
+    "ن.isol"
+   ],
+   "harvest": 1,
+   "probe": "خون‌گرم"
+  },
+  {
+   "id": "body.uni0647.fina",
+   "source": "v2:836",
+   "groups": [
+    "ه.fina"
+   ],
+   "harvest": 30,
+   "probe": "طه"
+  },
+  {
+   "id": "body.uni0647.fina.ALEFLAM",
+   "source": "v1:489",
+   "groups": [
+    "ه.fina"
+   ],
+   "harvest": 1,
+   "probe": "کتاب، مجله و دفتر"
+  },
+  {
+   "id": "body.uni0647.fina.JIM",
+   "source": "v2:741",
+   "groups": [
+    "ه.fina"
+   ],
+   "harvest": 6,
+   "probe": "نسخه"
+  },
+  {
+   "id": "body.uni0647.init",
+   "source": "v1:1049",
+   "groups": [
+    "ه.init"
+   ],
+   "harvest": 14,
+   "probe": "هب"
+  },
+  {
+   "id": "body.uni0647.isol",
+   "source": "v1:350",
+   "groups": [
+    "ه.isol"
+   ],
+   "harvest": 111,
+   "probe": "ه"
+  },
+  {
+   "id": "body.uni0647.medi",
+   "source": "v2:483",
+   "groups": [
+    "ه.medi"
+   ],
+   "harvest": 3,
+   "probe": "ـهـ"
+  },
+  {
+   "id": "body.uni06A9.fina",
+   "source": "v1:374",
+   "groups": [
+    "ک.fina"
+   ],
+   "harvest": 10,
+   "probe": "کک"
+  },
+  {
+   "id": "body.uni06A9.fina.TOOTH",
+   "source": "v2:882",
+   "groups": [
+    "ک.fina"
+   ],
+   "harvest": 4,
+   "probe": "غلتک"
+  },
+  {
+   "id": "body.uni06A9.fina.ctx32",
+   "source": "v1:374",
+   "groups": [
+    "ک.fina"
+   ],
+   "harvest": 3,
+   "probe": "شاخ‌خشک"
+  },
+  {
+   "id": "body.uni06A9.init",
+   "source": "v1:450",
+   "groups": [
+    "ک.init"
+   ],
+   "harvest": 13,
+   "probe": "کی"
+  },
+  {
+   "id": "body.uni06A9.isol",
+   "source": "v2:300",
+   "groups": [
+    "ک.isol"
+   ],
+   "harvest": 24,
+   "probe": "ک"
+  },
+  {
+   "id": "body.uni06A9.medi",
+   "source": "v1:512",
+   "groups": [
+    "ک.medi"
+   ],
+   "harvest": 1,
+   "probe": "ـکـ"
+  },
+  {
+   "id": "body.uni06AF.fina",
+   "source": "v1:759",
+   "groups": [
+    "گ.fina"
+   ],
+   "harvest": 4,
+   "probe": "جگ"
+  },
+  {
+   "id": "body.uni06AF.fina.ctx14",
+   "source": "v1:759",
+   "groups": [
+    "گ.fina"
+   ],
+   "harvest": 2,
+   "probe": "سگ"
+  },
+  {
+   "id": "body.uni06AF.init",
+   "source": "v1:586",
+   "groups": [
+    "گ.init"
+   ],
+   "harvest": 12,
+   "probe": "گپ"
+  },
+  {
+   "id": "body.uni06AF.isol",
+   "source": "v1:662",
+   "groups": [
+    "گ.isol"
+   ],
+   "harvest": 20,
+   "probe": "گ"
+  },
+  {
+   "id": "body.uni06AF.medi",
+   "source": "v2:640",
+   "groups": [
+    "گ.medi"
+   ],
+   "harvest": 5,
+   "probe": "مگس"
+  },
+  {
+   "id": "body.uni06AF.medi.ctx12",
+   "source": "v2:640",
+   "groups": [
+    "گ.medi"
+   ],
+   "harvest": 1,
+   "probe": "شگفت"
+  },
+  {
+   "id": "ng.0001",
+   "source": "v2:520+v1:844+v1:767+v2:709",
+   "groups": [
+    "BEH.init",
+    "AIN.medi",
+    "BEH.medi",
+    "BEH.medi",
+    "RA.fina"
+   ],
+   "harvest": 3,
+   "probe": "تغییر"
+  },
+  {
+   "id": "ng.0002",
+   "source": "v2:644",
+   "groups": [
+    "BEH.init",
+    "BEH.medi",
+    "JIM.medi",
+    "SIN.medi",
+    "BEH.medi"
+   ],
+   "harvest": 4,
+   "probe": "ببخشید"
+  },
+  {
+   "id": "ng.0005",
+   "source": "v1:152",
+   "groups": [
+    "م.init",
+    "TA.medi",
+    "م.medi",
+    "BEH.medi",
+    "ن.fina"
+   ],
+   "harvest": 3,
+   "probe": "مطمئن"
+  },
+  {
+   "id": "ng.0006",
+   "source": "v1:301",
+   "groups": [
+    "AIN.init",
+    "JIM.medi",
+    "BEH.medi",
+    "BEHF.fina"
+   ],
+   "harvest": 3,
+   "probe": "عجیب"
+  },
+  {
+   "id": "ng.0007",
+   "source": "v1:1077",
+   "groups": [
+    "AIN.init",
+    "ل.medi",
+    "BEH.medi",
+    "TA.fina"
+   ],
+   "harvest": 5,
+   "probe": "غلیظ"
+  },
+  {
+   "id": "ng.0008",
+   "source": "v1:806",
+   "groups": [
+    "AIN.medi",
+    "BEH.medi",
+    "BEH.medi",
+    "RA.fina"
+   ],
+   "harvest": 0,
+   "probe": "ـعببر"
+  },
+  {
+   "id": "ng.0009",
+   "source": "v1:806",
+   "groups": [
+    "BEH.init",
+    "AIN.medi",
+    "BEH.medi",
+    "BEH.medi"
+   ],
+   "harvest": 1,
+   "probe": "تعیین"
+  },
+  {
+   "id": "ng.0010",
+   "source": "v1:368",
+   "groups": [
+    "BEH.init",
+    "BEH.medi",
+    "BEH.medi",
+    "BEH.medi"
+   ],
+   "harvest": 4,
+   "probe": "ببینی",
+   "expected": 4,
+   "observed": 4
+  },
+  {
+   "id": "ng.0011",
+   "source": "v1:684",
+   "groups": [
+    "BEH.init",
+    "BEH.medi",
+    "BEH.medi",
+    "DAL.fina"
+   ],
+   "harvest": 4,
+   "probe": "بببد"
+  },
+  {
+   "id": "ng.0012",
+   "source": "v2:16",
+   "groups": [
+    "BEH.init",
+    "BEH.medi",
+    "BEH.medi",
+    "RA.fina"
+   ],
+   "harvest": 3,
+   "probe": "بببر",
+   "expected": 3,
+   "observed": 3
+  },
+  {
+   "id": "ng.0015",
+   "source": "v1:1095",
+   "groups": [
+    "BEH.init",
+    "BEH.medi",
+    "SIN.medi",
+    "BEH.medi"
+   ],
+   "harvest": 4,
+   "probe": "ببسبـ",
+   "expected": 6,
+   "observed": 6
+  },
+  {
+   "id": "ng.0017",
+   "source": "v1:771",
+   "groups": [
+    "BEH.init",
+    "JIM.medi",
+    "BEH.medi",
+    "گ.medi"
+   ],
+   "harvest": 3,
+   "probe": "بجنگم"
+  },
+  {
+   "id": "ng.0018",
+   "source": "v1:799",
+   "groups": [
+    "BEH.init",
+    "JIM.medi",
+    "SIN.medi",
+    "SIN.fina"
+   ],
+   "harvest": 3,
+   "probe": "بخشش"
+  },
+  {
+   "id": "ng.0020",
+   "source": "v2:1024",
+   "groups": [
+    "BEH.init",
+    "SIN.medi",
+    "SIN.medi",
+    "BEHF.fina"
+   ],
+   "harvest": 3,
+   "probe": "بسسب"
+  },
+  {
+   "id": "ng.0021",
+   "source": "v2:974",
+   "groups": [
+    "BEH.init",
+    "ل.medi",
+    "BEH.medi",
+    "DAL.fina"
+   ],
+   "harvest": 6,
+   "probe": "بلند"
+  },
+  {
+   "id": "ng.0023",
+   "source": "v1:295",
+   "groups": [
+    "BEH.init",
+    "گ.medi",
+    "BEH.medi",
+    "RA.fina"
+   ],
+   "harvest": 3,
+   "probe": "بگبر"
+  },
+  {
+   "id": "ng.0024",
+   "source": "v1:957",
+   "groups": [
+    "BEH.medi",
+    "JIM.medi",
+    "BEH.medi",
+    "DAL.fina"
+   ],
+   "harvest": 0,
+   "probe": "ـبجبد"
+  },
+  {
+   "id": "ng.0025",
+   "source": "v2:518",
+   "groups": [
+    "BEH.medi",
+    "JIM.medi",
+    "SIN.medi",
+    "BEH.medi"
+   ],
+   "harvest": 0,
+   "probe": "ـبجسبـ"
+  },
+  {
+   "id": "ng.0027",
+   "source": "v2:1051",
+   "groups": [
+    "FEH.init",
+    "BEH.medi",
+    "م.medi",
+    "BEHF.fina"
+   ],
+   "harvest": 3,
+   "probe": "فبمب"
+  },
+  {
+   "id": "ng.0028",
+   "source": "v2:522",
+   "groups": [
+    "JIM.init",
+    "BEH.medi",
+    "SIN.medi",
+    "BEHF.fina"
+   ],
+   "harvest": 3,
+   "probe": "جبسب"
+  },
+  {
+   "id": "ng.0029",
+   "source": "v2:213",
+   "groups": [
+    "JIM.init",
+    "BEH.medi",
+    "گ.medi",
+    "ل.fina"
+   ],
+   "harvest": 3,
+   "probe": "جبگل"
+  },
+  {
+   "id": "ng.0032",
+   "source": "v1:1095",
+   "groups": [
+    "SIN.medi",
+    "BEH.medi",
+    "BEH.medi",
+    "ه.fina"
+   ],
+   "harvest": 1,
+   "probe": "ـسببه"
+  },
+  {
+   "id": "ng.0034",
+   "source": "v2:471",
+   "groups": [
+    "TA.init",
+    "BEH.medi",
+    "FEH.medi",
+    "ه.fina"
+   ],
+   "harvest": 3,
+   "probe": "طبفه"
+  },
+  {
+   "id": "ng.0035",
+   "source": "v2:629",
+   "groups": [
+    "TA.medi",
+    "م.medi",
+    "BEH.medi",
+    "ن.fina"
+   ],
+   "harvest": 0,
+   "probe": "ـطمبن"
+  },
+  {
+   "id": "ng.0036",
+   "source": "v2:177",
+   "groups": [
+    "ل.init",
+    "JIM.medi",
+    "TA.medi",
+    "ه.fina"
+   ],
+   "harvest": 3,
+   "probe": "لجطه"
+  },
+  {
+   "id": "ng.0037",
+   "source": "v2:159",
+   "groups": [
+    "م.init",
+    "BEH.medi",
+    "BEH.medi",
+    "ALEF.fina"
+   ],
+   "harvest": 3,
+   "probe": "مببا"
+  },
+  {
+   "id": "ng.0038",
+   "source": "v1:34",
+   "groups": [
+    "م.init",
+    "BEH.medi",
+    "ل.medi",
+    "BEHF.fina"
+   ],
+   "harvest": 4,
+   "probe": "مثلث"
+  },
+  {
+   "id": "ng.0039",
+   "source": "v2:172",
+   "groups": [
+    "م.init",
+    "JIM.medi",
+    "FEH.medi",
+    "WAW.fina"
+   ],
+   "harvest": 3,
+   "probe": "مجفو"
+  },
+  {
+   "id": "ng.0040",
+   "source": "v1:1007",
+   "groups": [
+    "م.init",
+    "SIN.medi",
+    "BEH.medi",
+    "ALEF.fina"
+   ],
+   "harvest": 3,
+   "probe": "مسبا"
+  },
+  {
+   "id": "ng.0043",
+   "source": "v2:45",
+   "groups": [
+    "م.init",
+    "TA.medi",
+    "م.medi",
+    "BEH.medi"
+   ],
+   "harvest": 1,
+   "probe": "مطمبـ"
+  },
+  {
+   "id": "ng.0044",
+   "source": "v2:20",
+   "groups": [
+    "م.init",
+    "م.medi",
+    "BEH.medi",
+    "WAW.fina"
+   ],
+   "harvest": 3,
+   "probe": "ممبو"
+  },
+  {
+   "id": "ng.0045",
+   "source": "v2:645",
+   "groups": [
+    "م.init",
+    "م.medi",
+    "ک.medi",
+    "ن.fina"
+   ],
+   "harvest": 5,
+   "probe": "ممکن"
+  },
+  {
+   "id": "ng.0046",
+   "source": "v1:548",
+   "groups": [
+    "م.init",
+    "ه.medi",
+    "م.medi",
+    "ALEF.fina"
+   ],
+   "harvest": 3,
+   "probe": "مهما"
+  },
+  {
+   "id": "ng.0047",
+   "source": "v2:41",
+   "groups": [
+    "ه.init",
+    "BEH.medi",
+    "BEH.medi",
+    "BEHF.fina"
+   ],
+   "harvest": 3,
+   "probe": "هیئت"
+  },
+  {
+   "id": "ng.0048",
+   "source": "v2:620",
+   "groups": [
+    "ه.init",
+    "SIN.medi",
+    "BEH.medi",
+    "YEH.fina"
+   ],
+   "harvest": 4,
+   "probe": "هسبی"
+  },
+  {
+   "id": "ng.0049",
+   "source": "v2:432",
+   "groups": [
+    "ک.init",
+    "BEH.medi",
+    "ل.medi",
+    "WAW.fina"
+   ],
+   "harvest": 5,
+   "probe": "کبلو"
+  },
+  {
+   "id": "ng.0051",
+   "source": "v2:105",
+   "groups": [
+    "AIN.init",
+    "JIM.medi",
+    "BEH.medi"
+   ],
+   "harvest": 0,
+   "probe": "عجبـ"
+  },
+  {
+   "id": "ng.0052",
+   "source": "v1:324",
+   "groups": [
+    "AIN.init",
+    "SIN.medi",
+    "ل.fina"
+   ],
+   "harvest": 3,
+   "probe": "عسل"
+  },
+  {
+   "id": "ng.0053",
+   "source": "v1:890",
+   "groups": [
+    "AIN.init",
+    "ل.medi",
+    "BEH.medi"
+   ],
+   "harvest": 1,
+   "probe": "غلتک"
+  },
+  {
+   "id": "ng.0054",
+   "source": "v2:877",
+   "groups": [
+    "AIN.medi",
+    "BEH.medi",
+    "BEH.medi"
+   ],
+   "harvest": 0,
+   "probe": "ـعببـ"
+  },
+  {
+   "id": "ng.0055",
+   "source": "v2:520+v1:844",
+   "groups": [
+    "BEH.init",
+    "AIN.medi",
+    "BEH.medi"
+   ],
+   "harvest": 1,
+   "probe": "بعثت"
+  },
+  {
+   "id": "ng.0055.ctx2",
+   "source": "v1:295+v1:844",
+   "groups": [
+    "BEH.init",
+    "AIN.medi",
+    "BEH.medi"
+   ],
+   "harvest": 0,
+   "probe": "یعنی"
+  },
+  {
+   "id": "ng.0056",
+   "source": "v2:134",
+   "groups": [
+    "BEH.init",
+    "AIN.medi",
+    "DAL.fina"
+   ],
+   "harvest": 6,
+   "probe": "بعد"
+  },
+  {
+   "id": "ng.0057",
+   "source": "v1:1037",
+   "groups": [
+    "BEH.init",
+    "BEH.medi",
+    "AIN.fina"
+   ],
+   "harvest": 6,
+   "probe": "تیغ"
+  },
+  {
+   "id": "ng.0058",
+   "source": "v1:963",
+   "groups": [
+    "BEH.init",
+    "BEH.medi",
+    "AIN.medi"
+   ],
+   "harvest": 3,
+   "probe": "تیغه"
+  },
+  {
+   "id": "ng.0059",
+   "source": "v2:1063",
+   "groups": [
+    "BEH.init",
+    "BEH.medi",
+    "ALEF.fina"
+   ],
+   "harvest": 17,
+   "probe": "بیا",
+   "expected": 3,
+   "observed": 3
+  },
+  {
+   "id": "ng.0060",
+   "source": "v1:694",
+   "groups": [
+    "BEH.init",
+    "BEH.medi",
+    "BEH.medi"
+   ],
+   "harvest": 7,
+   "probe": "تتبع",
+   "expected": 3,
+   "observed": 3
+  },
+  {
+   "id": "ng.0060.ctx35",
+   "source": "v2:648+v1:767+v1:767",
+   "groups": [
+    "BEH.init",
+    "BEH.medi",
+    "BEH.medi"
+   ],
+   "harvest": 1,
+   "probe": "می‌بینم",
+   "expected": 3,
+   "observed": 3
+  },
+  {
+   "id": "ng.0060.ctx7",
+   "source": "v1:694",
+   "groups": [
+    "BEH.init",
+    "BEH.medi",
+    "BEH.medi"
+   ],
+   "harvest": 1,
+   "probe": "بپیچ",
+   "expected": 3,
+   "observed": 3
+  },
+  {
+   "id": "ng.0061",
+   "source": "v1:353",
+   "groups": [
+    "BEH.init",
+    "BEH.medi",
+    "BEHF.fina"
+   ],
+   "harvest": 10,
+   "probe": "تیپ"
+  },
+  {
+   "id": "ng.0062",
+   "source": "v1:976",
+   "groups": [
+    "BEH.init",
+    "BEH.medi",
+    "DAL.fina"
+   ],
+   "harvest": 12,
+   "probe": "ببد"
+  },
+  {
+   "id": "ng.0063",
+   "source": "v2:208",
+   "groups": [
+    "BEH.init",
+    "BEH.medi",
+    "JIM.fina"
+   ],
+   "harvest": 7,
+   "probe": "پنج"
+  },
+  {
+   "id": "ng.0064",
+   "source": "v2:644",
+   "groups": [
+    "BEH.init",
+    "BEH.medi",
+    "JIM.medi"
+   ],
+   "harvest": 7,
+   "probe": "ببجـ"
+  },
+  {
+   "id": "ng.0065",
+   "source": "v2:585",
+   "groups": [
+    "BEH.init",
+    "BEH.medi",
+    "RA.fina"
+   ],
+   "harvest": 16,
+   "probe": "ببر",
+   "expected": 2,
+   "observed": 2
+  },
+  {
+   "id": "ng.0065.ctx19",
+   "source": "v2:585",
+   "groups": [
+    "BEH.init",
+    "BEH.medi",
+    "RA.fina"
+   ],
+   "harvest": 7,
+   "probe": "تأثیر",
+   "expected": 2,
+   "observed": 2
+  },
+  {
+   "id": "ng.0066",
+   "source": "v2:38",
+   "groups": [
+    "BEH.init",
+    "BEH.medi",
+    "SIN.fina"
+   ],
+   "harvest": 9,
+   "probe": "تپش"
+  },
+  {
+   "id": "ng.0068",
+   "source": "v1:321",
+   "groups": [
+    "BEH.init",
+    "BEH.medi",
+    "TA.medi"
+   ],
+   "harvest": 4,
+   "probe": "ببطـ"
+  },
+  {
+   "id": "ng.0069",
+   "source": "v1:389",
+   "groups": [
+    "BEH.init",
+    "BEH.medi",
+    "WAW.fina"
+   ],
+   "harvest": 7,
+   "probe": "ببو"
+  },
+  {
+   "id": "ng.0071",
+   "source": "v1:1096",
+   "groups": [
+    "BEH.init",
+    "BEH.medi",
+    "ن.fina"
+   ],
+   "harvest": 7,
+   "probe": "بین"
+  },
+  {
+   "id": "ng.0072",
+   "source": "v2:864",
+   "groups": [
+    "BEH.init",
+    "BEH.medi",
+    "ه.fina"
+   ],
+   "harvest": 3,
+   "probe": "ننه"
+  },
+  {
+   "id": "ng.0073",
+   "source": "v1:466",
+   "groups": [
+    "BEH.init",
+    "BEH.medi",
+    "گ.fina"
+   ],
+   "harvest": 5,
+   "probe": "بنگ"
+  },
+  {
+   "id": "ng.0074",
+   "source": "v1:589",
+   "groups": [
+    "BEH.init",
+    "FEH.medi",
+    "ALEF.fina"
+   ],
+   "harvest": 4,
+   "probe": "بفا"
+  },
+  {
+   "id": "ng.0075",
+   "source": "v1:925",
+   "groups": [
+    "BEH.init",
+    "FEH.medi",
+    "BEH.medi"
+   ],
+   "harvest": 3,
+   "probe": "بفبـ"
+  },
+  {
+   "id": "ng.0076",
+   "source": "v1:508",
+   "groups": [
+    "BEH.init",
+    "FEH.medi",
+    "RA.fina"
+   ],
+   "harvest": 6,
+   "probe": "بفر"
+  },
+  {
+   "id": "ng.0077",
+   "source": "v1:406",
+   "groups": [
+    "BEH.init",
+    "FEH.medi",
+    "SAD.fina"
+   ],
+   "harvest": 4,
+   "probe": "نقص"
+  },
+  {
+   "id": "ng.0078",
+   "source": "v2:254",
+   "groups": [
+    "BEH.init",
+    "FEH.medi",
+    "WAW.fina"
+   ],
+   "harvest": 3,
+   "probe": "بفو"
+  },
+  {
+   "id": "ng.0079",
+   "source": "v2:587",
+   "groups": [
+    "BEH.init",
+    "JIM.medi",
+    "ALEF.fina"
+   ],
+   "harvest": 7,
+   "probe": "بجا"
+  },
+  {
+   "id": "ng.0080",
+   "source": "v2:712",
+   "groups": [
+    "BEH.init",
+    "JIM.medi",
+    "BEH.medi"
+   ],
+   "harvest": 5,
+   "probe": "بجبـ"
+  },
+  {
+   "id": "ng.0081",
+   "source": "v2:504",
+   "groups": [
+    "BEH.init",
+    "JIM.medi",
+    "BEHF.fina"
+   ],
+   "harvest": 8,
+   "probe": "بحث"
+  },
+  {
+   "id": "ng.0082",
+   "source": "v2:567",
+   "groups": [
+    "BEH.init",
+    "JIM.medi",
+    "RA.fina"
+   ],
+   "harvest": 3,
+   "probe": "بجر"
+  },
+  {
+   "id": "ng.0083",
+   "source": "v1:1045",
+   "groups": [
+    "BEH.init",
+    "JIM.medi",
+    "SAD.medi"
+   ],
+   "harvest": 4,
+   "probe": "بجصـ"
+  },
+  {
+   "id": "ng.0084",
+   "source": "v1:1038",
+   "groups": [
+    "BEH.init",
+    "JIM.medi",
+    "SIN.fina"
+   ],
+   "harvest": 4,
+   "probe": "بچش"
+  },
+  {
+   "id": "ng.0085",
+   "source": "v1:781",
+   "groups": [
+    "BEH.init",
+    "JIM.medi",
+    "SIN.medi"
+   ],
+   "harvest": 3,
+   "probe": "بچسب"
+  },
+  {
+   "id": "ng.0086",
+   "source": "v2:227",
+   "groups": [
+    "BEH.init",
+    "JIM.medi",
+    "ه.fina"
+   ],
+   "harvest": 3,
+   "probe": "بجه"
+  },
+  {
+   "id": "ng.0087",
+   "source": "v2:813",
+   "groups": [
+    "BEH.init",
+    "SAD.medi",
+    "ALEF.fina"
+   ],
+   "harvest": 3,
+   "probe": "بصا"
+  },
+  {
+   "id": "ng.0089",
+   "source": "v2:1092",
+   "groups": [
+    "BEH.init",
+    "SIN.medi",
+    "BEHF.fina"
+   ],
+   "harvest": 4,
+   "probe": "بسب"
+  },
+  {
+   "id": "ng.0090",
+   "source": "v2:88",
+   "groups": [
+    "BEH.init",
+    "SIN.medi",
+    "DAL.fina"
+   ],
+   "harvest": 3,
+   "probe": "بسد"
+  },
+  {
+   "id": "ng.0091",
+   "source": "v1:797",
+   "groups": [
+    "BEH.init",
+    "SIN.medi",
+    "JIM.medi"
+   ],
+   "harvest": 4,
+   "probe": "نسخه"
+  },
+  {
+   "id": "ng.0093",
+   "source": "v1:613",
+   "groups": [
+    "BEH.init",
+    "TA.medi",
+    "ALEF.fina"
+   ],
+   "harvest": 3,
+   "probe": "بطا"
+  },
+  {
+   "id": "ng.0094",
+   "source": "v2:974",
+   "groups": [
+    "BEH.init",
+    "ل.medi",
+    "BEH.medi"
+   ],
+   "harvest": 1,
+   "probe": "ثلثی",
+   "expected": 3,
+   "observed": 3
+  },
+  {
+   "id": "ng.0095",
+   "source": "v2:513",
+   "groups": [
+    "BEH.init",
+    "ل.medi",
+    "ه.fina"
+   ],
+   "harvest": 4,
+   "probe": "بله"
+  },
+  {
+   "id": "ng.0096",
+   "source": "v2:735",
+   "groups": [
+    "BEH.init",
+    "م.medi",
+    "YEH.fina"
+   ],
+   "harvest": 4,
+   "probe": "بمی"
+  },
+  {
+   "id": "ng.0097",
+   "source": "v2:992",
+   "groups": [
+    "BEH.init",
+    "ه.medi",
+    "ALEF.fina"
+   ],
+   "harvest": 7,
+   "probe": "بها"
+  },
+  {
+   "id": "ng.0098",
+   "source": "v1:759",
+   "groups": [
+    "BEH.init",
+    "ه.medi",
+    "BEH.medi"
+   ],
+   "harvest": 4,
+   "probe": "نهنگ"
+  },
+  {
+   "id": "ng.0099",
+   "source": "v2:547",
+   "groups": [
+    "BEH.init",
+    "ه.medi",
+    "ن.fina"
+   ],
+   "harvest": 3,
+   "probe": "بهن"
+  },
+  {
+   "id": "ng.0100",
+   "source": "v1:339",
+   "groups": [
+    "BEH.init",
+    "ک.medi",
+    "BEH.medi"
+   ],
+   "harvest": 3,
+   "probe": "بکبـ"
+  },
+  {
+   "id": "ng.0101",
+   "source": "v1:295",
+   "groups": [
+    "BEH.init",
+    "گ.medi",
+    "BEH.medi"
+   ],
+   "harvest": 0,
+   "probe": "بگبـ"
+  },
+  {
+   "id": "ng.0101.ctx10",
+   "source": "v1:295+v1:829",
+   "groups": [
+    "BEH.init",
+    "گ.medi",
+    "BEH.medi"
+   ],
+   "harvest": 0,
+   "probe": "نگین"
+  },
+  {
+   "id": "ng.0102",
+   "source": "v1:14",
+   "groups": [
+    "BEH.init",
+    "گ.medi",
+    "RA.fina"
+   ],
+   "harvest": 4,
+   "probe": "بگر"
+  },
+  {
+   "id": "ng.0103",
+   "source": "v1:1071",
+   "groups": [
+    "BEH.medi",
+    "AIN.medi",
+    "ALEF.fina"
+   ],
+   "harvest": 1,
+   "probe": "ـبعا"
+  },
+  {
+   "id": "ng.0104",
+   "source": "v2:830",
+   "groups": [
+    "BEH.medi",
+    "BEH.medi",
+    "AIN.fina"
+   ],
+   "harvest": 0,
+   "probe": "ـببع"
+  },
+  {
+   "id": "ng.0105",
+   "source": "v1:959",
+   "groups": [
+    "BEH.medi",
+    "BEH.medi",
+    "ALEF.fina"
+   ],
+   "harvest": 4,
+   "probe": "ـببا",
+   "expected": 3,
+   "observed": 3
+  },
+  {
+   "id": "ng.0106",
+   "source": "v1:947",
+   "groups": [
+    "BEH.medi",
+    "BEH.medi",
+    "BEH.medi"
+   ],
+   "harvest": 2,
+   "probe": "ـبببـ",
+   "expected": 3,
+   "observed": 3
+  },
+  {
+   "id": "ng.0107",
+   "source": "v1:824",
+   "groups": [
+    "BEH.medi",
+    "BEH.medi",
+    "BEHF.fina"
+   ],
+   "harvest": 1,
+   "probe": "ـببب"
+  },
+  {
+   "id": "ng.0108",
+   "source": "v1:719",
+   "groups": [
+    "BEH.medi",
+    "BEH.medi",
+    "DAL.fina"
+   ],
+   "harvest": 1,
+   "probe": "ـببد"
+  },
+  {
+   "id": "ng.0109",
+   "source": "v2:1056",
+   "groups": [
+    "BEH.medi",
+    "BEH.medi",
+    "JIM.medi"
+   ],
+   "harvest": 0,
+   "probe": "ـببجـ"
+  },
+  {
+   "id": "ng.0110",
+   "source": "v1:767+v2:709",
+   "groups": [
+    "BEH.medi",
+    "BEH.medi",
+    "RA.fina"
+   ],
+   "harvest": 0,
+   "probe": "ـببر",
+   "expected": 2,
+   "observed": 2
+  },
+  {
+   "id": "ng.0111",
+   "source": "v1:368",
+   "groups": [
+    "BEH.medi",
+    "BEH.medi",
+    "YEH.fina"
+   ],
+   "harvest": 3,
+   "probe": "شیئی"
+  },
+  {
+   "id": "ng.0113",
+   "source": "v2:134",
+   "groups": [
+    "BEH.medi",
+    "BEH.medi",
+    "ن.fina"
+   ],
+   "harvest": 3,
+   "probe": "ـببن"
+  },
+  {
+   "id": "ng.0114",
+   "source": "v1:755",
+   "groups": [
+    "BEH.medi",
+    "BEH.medi",
+    "ه.fina"
+   ],
+   "harvest": 2,
+   "probe": "ـببه"
+  },
+  {
+   "id": "ng.0115",
+   "source": "v2:818",
+   "groups": [
+    "BEH.medi",
+    "FEH.medi",
+    "ه.fina"
+   ],
+   "harvest": 0,
+   "probe": "ـبفه"
+  },
+  {
+   "id": "ng.0116",
+   "source": "v1:863",
+   "groups": [
+    "BEH.medi",
+    "JIM.medi",
+    "ALEF.fina"
+   ],
+   "harvest": 0,
+   "probe": "ـبجا"
+  },
+  {
+   "id": "ng.0117",
+   "source": "v1:957",
+   "groups": [
+    "BEH.medi",
+    "JIM.medi",
+    "BEH.medi"
+   ],
+   "harvest": 0,
+   "probe": "ـبجبـ"
+  },
+  {
+   "id": "ng.0118",
+   "source": "v1:913",
+   "groups": [
+    "BEH.medi",
+    "JIM.medi",
+    "BEHF.fina"
+   ],
+   "harvest": 1,
+   "probe": "ـبجب"
+  },
+  {
+   "id": "ng.0120",
+   "source": "v2:518",
+   "groups": [
+    "BEH.medi",
+    "JIM.medi",
+    "SIN.medi"
+   ],
+   "harvest": 0,
+   "probe": "ـبجسـ"
+  },
+  {
+   "id": "ng.0121",
+   "source": "v2:31",
+   "groups": [
+    "BEH.medi",
+    "JIM.medi",
+    "YEH.fina"
+   ],
+   "harvest": 2,
+   "probe": "ـبجی"
+  },
+  {
+   "id": "ng.0122",
+   "source": "v2:1056",
+   "groups": [
+    "BEH.medi",
+    "JIM.medi",
+    "ه.fina"
+   ],
+   "harvest": 0,
+   "probe": "ـبجه"
+  },
+  {
+   "id": "ng.0123",
+   "source": "v1:637",
+   "groups": [
+    "BEH.medi",
+    "SIN.medi",
+    "ALEF.fina"
+   ],
+   "harvest": 1,
+   "probe": "ـبسا",
+   "expected": 5,
+   "observed": 5
+  },
+  {
+   "id": "ng.0124",
+   "source": "v1:1095",
+   "groups": [
+    "BEH.medi",
+    "SIN.medi",
+    "BEH.medi"
+   ],
+   "harvest": 0,
+   "probe": "ـبسبـ",
+   "expected": 5,
+   "observed": 5
+  },
+  {
+   "id": "ng.0126",
+   "source": "v2:180",
+   "groups": [
+    "BEH.medi",
+    "TA.medi",
+    "ALEF.fina"
+   ],
+   "harvest": 1,
+   "probe": "ـبطا"
+  },
+  {
+   "id": "ng.0127",
+   "source": "v1:34",
+   "groups": [
+    "BEH.medi",
+    "ل.medi",
+    "BEHF.fina"
+   ],
+   "harvest": 0,
+   "probe": "ـبلب"
+  },
+  {
+   "id": "ng.0128",
+   "source": "v2:432",
+   "groups": [
+    "BEH.medi",
+    "ل.medi",
+    "WAW.fina"
+   ],
+   "harvest": 0,
+   "probe": "ـبلو"
+  },
+  {
+   "id": "ng.0129",
+   "source": "v1:1058",
+   "groups": [
+    "BEH.medi",
+    "ل.medi",
+    "ه.fina"
+   ],
+   "harvest": 4,
+   "probe": "ـبله"
+  },
+  {
+   "id": "ng.0130",
+   "source": "v1:953",
+   "groups": [
+    "BEH.medi",
+    "م.medi",
+    "ALEF.fina"
+   ],
+   "harvest": 1,
+   "probe": "ـبما"
+  },
+  {
+   "id": "ng.0131",
+   "source": "v1:911",
+   "groups": [
+    "BEH.medi",
+    "م.medi",
+    "BEHF.fina"
+   ],
+   "harvest": 1,
+   "probe": "ـبمب"
+  },
+  {
+   "id": "ng.0132",
+   "source": "v1:829",
+   "groups": [
+    "BEH.medi",
+    "گ.medi",
+    "BEH.medi"
+   ],
+   "harvest": 2,
+   "probe": "ـبگبـ"
+  },
+  {
+   "id": "ng.0133",
+   "source": "v1:936",
+   "groups": [
+    "BEH.medi",
+    "گ.medi",
+    "YEH.fina"
+   ],
+   "harvest": 1,
+   "probe": "ـبگی"
+  },
+  {
+   "id": "ng.0135",
+   "source": "v2:111",
+   "groups": [
+    "FEH.init",
+    "BEH.medi",
+    "ALEF.fina"
+   ],
+   "harvest": 6,
+   "probe": "فبا"
+  },
+  {
+   "id": "ng.0136",
+   "source": "v2:1041",
+   "groups": [
+    "FEH.init",
+    "BEH.medi",
+    "RA.fina"
+   ],
+   "harvest": 4,
+   "probe": "فبر"
+  },
+  {
+   "id": "ng.0137",
+   "source": "v2:266",
+   "groups": [
+    "FEH.init",
+    "BEH.medi",
+    "SAD.fina"
+   ],
+   "harvest": 4,
+   "probe": "قبض"
+  },
+  {
+   "id": "ng.0138",
+   "source": "v2:841",
+   "groups": [
+    "FEH.init",
+    "BEH.medi",
+    "ق.fina"
+   ],
+   "harvest": 3,
+   "probe": "فبق"
+  },
+  {
+   "id": "ng.0139",
+   "source": "v2:109",
+   "groups": [
+    "FEH.init",
+    "BEH.medi",
+    "م.medi"
+   ],
+   "harvest": 1,
+   "probe": "فبمـ"
+  },
+  {
+   "id": "ng.0140",
+   "source": "v1:263",
+   "groups": [
+    "FEH.init",
+    "SAD.medi",
+    "ALEF.fina"
+   ],
+   "harvest": 3,
+   "probe": "فضا"
+  },
+  {
+   "id": "ng.0141",
+   "source": "v2:259",
+   "groups": [
+    "FEH.init",
+    "SAD.medi",
+    "ل.fina"
+   ],
+   "harvest": 3,
+   "probe": "فصل"
+  },
+  {
+   "id": "ng.0142",
+   "source": "v1:518",
+   "groups": [
+    "FEH.init",
+    "TA.medi",
+    "RA.fina"
+   ],
+   "harvest": 4,
+   "probe": "فطر"
+  },
+  {
+   "id": "ng.0143",
+   "source": "v2:1040",
+   "groups": [
+    "FEH.init",
+    "ل.medi",
+    "م.fina"
+   ],
+   "harvest": 3,
+   "probe": "فلم"
+  },
+  {
+   "id": "ng.0145",
+   "source": "v1:580",
+   "groups": [
+    "FEH.medi",
+    "BEH.medi",
+    "FEH.medi"
+   ],
+   "harvest": 0,
+   "probe": "ـفبفـ"
+  },
+  {
+   "id": "ng.0146",
+   "source": "v1:1083",
+   "groups": [
+    "FEH.medi",
+    "SIN.medi",
+    "ه.fina"
+   ],
+   "harvest": 0,
+   "probe": "ـفسه"
+  },
+  {
+   "id": "ng.0147",
+   "source": "v2:1093",
+   "groups": [
+    "JIM.init",
+    "BEH.medi",
+    "ALEF.fina"
+   ],
+   "harvest": 9,
+   "probe": "جبا"
+  },
+  {
+   "id": "ng.0148",
+   "source": "v2:1086",
+   "groups": [
+    "JIM.init",
+    "BEH.medi",
+    "BEH.medi"
+   ],
+   "harvest": 6,
+   "probe": "خنثی"
+  },
+  {
+   "id": "ng.0149",
+   "source": "v2:608",
+   "groups": [
+    "JIM.init",
+    "BEH.medi",
+    "DAL.fina"
+   ],
+   "harvest": 8,
+   "probe": "جبد"
+  },
+  {
+   "id": "ng.0150",
+   "source": "v2:537",
+   "groups": [
+    "JIM.init",
+    "BEH.medi",
+    "RA.fina"
+   ],
+   "harvest": 12,
+   "probe": "جبر"
+  },
+  {
+   "id": "ng.0151",
+   "source": "v2:522",
+   "groups": [
+    "JIM.init",
+    "BEH.medi",
+    "SIN.medi"
+   ],
+   "harvest": 0,
+   "probe": "جبسـ"
+  },
+  {
+   "id": "ng.0152",
+   "source": "v2:297",
+   "groups": [
+    "JIM.init",
+    "BEH.medi",
+    "گ.fina"
+   ],
+   "harvest": 3,
+   "probe": "چنگ"
+  },
+  {
+   "id": "ng.0153",
+   "source": "v1:887",
+   "groups": [
+    "JIM.init",
+    "BEH.medi",
+    "گ.medi"
+   ],
+   "harvest": 2,
+   "probe": "جبگـ"
+  },
+  {
+   "id": "ng.0154",
+   "source": "v1:980",
+   "groups": [
+    "JIM.init",
+    "FEH.medi",
+    "ALEF.fina"
+   ],
+   "harvest": 7,
+   "probe": "جفا"
+  },
+  {
+   "id": "ng.0155",
+   "source": "v1:580",
+   "groups": [
+    "JIM.init",
+    "FEH.medi",
+    "BEH.medi"
+   ],
+   "harvest": 3,
+   "probe": "جفبـ"
+  },
+  {
+   "id": "ng.0156",
+   "source": "v2:619",
+   "groups": [
+    "JIM.init",
+    "FEH.medi",
+    "DAL.fina"
+   ],
+   "harvest": 3,
+   "probe": "جفد"
+  },
+  {
+   "id": "ng.0157",
+   "source": "v1:1022",
+   "groups": [
+    "JIM.init",
+    "FEH.medi",
+    "TA.fina"
+   ],
+   "harvest": 4,
+   "probe": "حفظ"
+  },
+  {
+   "id": "ng.0158",
+   "source": "v1:351",
+   "groups": [
+    "JIM.init",
+    "SAD.medi",
+    "WAW.fina"
+   ],
+   "harvest": 3,
+   "probe": "جصو"
+  },
+  {
+   "id": "ng.0159",
+   "source": "v2:923",
+   "groups": [
+    "JIM.init",
+    "SIN.medi",
+    "BEHF.fina"
+   ],
+   "harvest": 4,
+   "probe": "جسب"
+  },
+  {
+   "id": "ng.0160",
+   "source": "v1:1084",
+   "groups": [
+    "JIM.init",
+    "SIN.medi",
+    "م.fina"
+   ],
+   "harvest": 4,
+   "probe": "چشم"
+  },
+  {
+   "id": "ng.0161",
+   "source": "v2:645",
+   "groups": [
+    "JIM.init",
+    "TA.medi",
+    "WAW.fina"
+   ],
+   "harvest": 5,
+   "probe": "جطو"
+  },
+  {
+   "id": "ng.0162",
+   "source": "v1:115",
+   "groups": [
+    "JIM.init",
+    "م.medi",
+    "AIN.fina"
+   ],
+   "harvest": 3,
+   "probe": "جمع"
+  },
+  {
+   "id": "ng.0163",
+   "source": "v1:161",
+   "groups": [
+    "JIM.init",
+    "ه.medi",
+    "ALEF.fina"
+   ],
+   "harvest": 6,
+   "probe": "جها"
+  },
+  {
+   "id": "ng.0164",
+   "source": "v2:1033",
+   "groups": [
+    "JIM.medi",
+    "BEH.medi",
+    "BEH.medi"
+   ],
+   "harvest": 0,
+   "probe": "ـجببـ"
+  },
+  {
+   "id": "ng.0165",
+   "source": "v1:301",
+   "groups": [
+    "JIM.medi",
+    "BEH.medi",
+    "BEHF.fina"
+   ],
+   "harvest": 0,
+   "probe": "ـجبب"
+  },
+  {
+   "id": "ng.0166",
+   "source": "v2:1045",
+   "groups": [
+    "JIM.medi",
+    "BEH.medi",
+    "DAL.fina"
+   ],
+   "harvest": 2,
+   "probe": "ـجبد"
+  },
+  {
+   "id": "ng.0167",
+   "source": "v2:712",
+   "groups": [
+    "JIM.medi",
+    "BEH.medi",
+    "RA.fina"
+   ],
+   "harvest": 0,
+   "probe": "ـجبر"
+  },
+  {
+   "id": "ng.0168",
+   "source": "v1:771",
+   "groups": [
+    "JIM.medi",
+    "BEH.medi",
+    "گ.medi"
+   ],
+   "harvest": 0,
+   "probe": "ـجبگـ"
+  },
+  {
+   "id": "ng.0169",
+   "source": "v1:862",
+   "groups": [
+    "JIM.medi",
+    "FEH.medi",
+    "WAW.fina"
+   ],
+   "harvest": 0,
+   "probe": "ـجفو"
+  },
+  {
+   "id": "ng.0170",
+   "source": "v2:518",
+   "groups": [
+    "JIM.medi",
+    "SIN.medi",
+    "BEH.medi"
+   ],
+   "harvest": 0,
+   "probe": "ـجسبـ"
+  },
+  {
+   "id": "ng.0171",
+   "source": "v1:799",
+   "groups": [
+    "JIM.medi",
+    "SIN.medi",
+    "SIN.fina"
+   ],
+   "harvest": 0,
+   "probe": "ـجسس"
+  },
+  {
+   "id": "ng.0172",
+   "source": "v2:823",
+   "groups": [
+    "JIM.medi",
+    "TA.medi",
+    "ه.fina"
+   ],
+   "harvest": 0,
+   "probe": "ـجطه"
+  },
+  {
+   "id": "ng.0173",
+   "source": "v2:260",
+   "groups": [
+    "SAD.init",
+    "BEH.medi",
+    "DAL.fina"
+   ],
+   "harvest": 4,
+   "probe": "صبد"
+  },
+  {
+   "id": "ng.0174",
+   "source": "v2:202",
+   "groups": [
+    "SAD.init",
+    "BEH.medi",
+    "JIM.fina"
+   ],
+   "harvest": 15,
+   "probe": "صبح"
+  },
+  {
+   "id": "ng.0175",
+   "source": "v2:519",
+   "groups": [
+    "SAD.init",
+    "BEH.medi",
+    "RA.fina"
+   ],
+   "harvest": 6,
+   "probe": "صبر"
+  },
+  {
+   "id": "ng.0176",
+   "source": "v1:229",
+   "groups": [
+    "SAD.init",
+    "BEH.medi",
+    "TA.fina"
+   ],
+   "harvest": 4,
+   "probe": "ضبط"
+  },
+  {
+   "id": "ng.0177",
+   "source": "v2:811",
+   "groups": [
+    "SAD.init",
+    "ل.medi",
+    "AIN.fina"
+   ],
+   "harvest": 3,
+   "probe": "صلع"
+  },
+  {
+   "id": "ng.0178",
+   "source": "v2:479",
+   "groups": [
+    "SAD.init",
+    "ل.medi",
+    "ه.fina"
+   ],
+   "harvest": 3,
+   "probe": "صله"
+  },
+  {
+   "id": "ng.0179",
+   "source": "v1:514",
+   "groups": [
+    "SIN.init",
+    "AIN.medi",
+    "ALEF.fina"
+   ],
+   "harvest": 4,
+   "probe": "سعا"
+  },
+  {
+   "id": "ng.0180",
+   "source": "v2:959",
+   "groups": [
+    "SIN.init",
+    "AIN.medi",
+    "RA.fina"
+   ],
+   "harvest": 4,
+   "probe": "سعر"
+  },
+  {
+   "id": "ng.0185",
+   "source": "v1:863",
+   "groups": [
+    "SIN.init",
+    "BEH.medi",
+    "JIM.medi"
+   ],
+   "harvest": 3,
+   "probe": "سبجـ"
+  },
+  {
+   "id": "ng.0186",
+   "source": "v2:1088",
+   "groups": [
+    "SIN.init",
+    "BEH.medi",
+    "RA.fina"
+   ],
+   "harvest": 20,
+   "probe": "سبر",
+   "expected": 4,
+   "observed": 4
+  },
+  {
+   "id": "ng.0187",
+   "source": "v1:1005",
+   "groups": [
+    "SIN.init",
+    "BEH.medi",
+    "گ.fina"
+   ],
+   "harvest": 6,
+   "probe": "سنگ"
+  },
+  {
+   "id": "ng.0188",
+   "source": "v2:947",
+   "groups": [
+    "SIN.init",
+    "FEH.medi",
+    "BEH.medi"
+   ],
+   "harvest": 6,
+   "probe": "سفبـ"
+  },
+  {
+   "id": "ng.0189",
+   "source": "v2:1048",
+   "groups": [
+    "SIN.init",
+    "FEH.medi",
+    "RA.fina"
+   ],
+   "harvest": 4,
+   "probe": "سفر"
+  },
+  {
+   "id": "ng.0190",
+   "source": "v1:314",
+   "groups": [
+    "SIN.init",
+    "FEH.medi",
+    "ف.fina"
+   ],
+   "harvest": 3,
+   "probe": "سقف"
+  },
+  {
+   "id": "ng.0191",
+   "source": "v2:890",
+   "groups": [
+    "SIN.init",
+    "JIM.medi",
+    "BEHF.fina"
+   ],
+   "harvest": 3,
+   "probe": "سجب"
+  },
+  {
+   "id": "ng.0192",
+   "source": "v2:512",
+   "groups": [
+    "SIN.init",
+    "م.medi",
+    "AIN.fina"
+   ],
+   "harvest": 3,
+   "probe": "سمع"
+  },
+  {
+   "id": "ng.0194",
+   "source": "v2:1066",
+   "groups": [
+    "SIN.init",
+    "ه.medi",
+    "RA.fina"
+   ],
+   "harvest": 4,
+   "probe": "سهر"
+  },
+  {
+   "id": "ng.0195",
+   "source": "v2:579",
+   "groups": [
+    "SIN.init",
+    "ک.medi",
+    "SIN.medi"
+   ],
+   "harvest": 3,
+   "probe": "سکسـ"
+  },
+  {
+   "id": "ng.0197",
+   "source": "v1:1095",
+   "groups": [
+    "SIN.medi",
+    "BEH.medi",
+    "BEH.medi"
+   ],
+   "harvest": 1,
+   "probe": "گشتیم",
+   "expected": 5,
+   "observed": 5
+  },
+  {
+   "id": "ng.0199",
+   "source": "v1:558",
+   "groups": [
+    "SIN.medi",
+    "BEH.medi",
+    "RA.fina"
+   ],
+   "harvest": 4,
+   "probe": "ـسبر",
+   "expected": 4,
+   "observed": 4
+  },
+  {
+   "id": "ng.0201",
+   "source": "v2:620",
+   "groups": [
+    "SIN.medi",
+    "BEH.medi",
+    "YEH.fina"
+   ],
+   "harvest": 0,
+   "probe": "ـسبی"
+  },
+  {
+   "id": "ng.0206",
+   "source": "v2:1085",
+   "groups": [
+    "SIN.medi",
+    "SIN.medi",
+    "BEHF.fina"
+   ],
+   "harvest": 0,
+   "probe": "ـسسب"
+  },
+  {
+   "id": "ng.0207",
+   "source": "v2:471",
+   "groups": [
+    "TA.init",
+    "BEH.medi",
+    "FEH.medi"
+   ],
+   "harvest": 0,
+   "probe": "طبفـ"
+  },
+  {
+   "id": "ng.0208",
+   "source": "v2:1054",
+   "groups": [
+    "TA.init",
+    "ه.medi",
+    "RA.fina"
+   ],
+   "harvest": 4,
+   "probe": "طهر"
+  },
+  {
+   "id": "ng.0209",
+   "source": "v1:827",
+   "groups": [
+    "TA.medi",
+    "BEH.medi",
+    "م.fina"
+   ],
+   "harvest": 1,
+   "probe": "ـطبم"
+  },
+  {
+   "id": "ng.0210",
+   "source": "v2:45",
+   "groups": [
+    "TA.medi",
+    "م.medi",
+    "BEH.medi"
+   ],
+   "harvest": 0,
+   "probe": "ـطمبـ"
+  },
+  {
+   "id": "ng.0212",
+   "source": "v2:51",
+   "groups": [
+    "ل.init",
+    "BEH.medi",
+    "BEHF.fina"
+   ],
+   "harvest": 3,
+   "probe": "لبب"
+  },
+  {
+   "id": "ng.0213",
+   "source": "v1:990",
+   "groups": [
+    "ل.init",
+    "FEH.medi",
+    "TA.fina"
+   ],
+   "harvest": 4,
+   "probe": "لفط"
+  },
+  {
+   "id": "ng.0214",
+   "source": "v2:177",
+   "groups": [
+    "ل.init",
+    "JIM.medi",
+    "TA.medi"
+   ],
+   "harvest": 0,
+   "probe": "لجطـ"
+  },
+  {
+   "id": "ng.0215",
+   "source": "v2:974",
+   "groups": [
+    "ل.medi",
+    "BEH.medi",
+    "DAL.fina"
+   ],
+   "harvest": 0,
+   "probe": "ـلبد"
+  },
+  {
+   "id": "ng.0216",
+   "source": "v1:1077",
+   "groups": [
+    "ل.medi",
+    "BEH.medi",
+    "TA.fina"
+   ],
+   "harvest": 0,
+   "probe": "ـلبط"
+  },
+  {
+   "id": "ng.0217",
+   "source": "v1:25",
+   "groups": [
+    "م.init",
+    "AIN.medi",
+    "ALEF.fina"
+   ],
+   "harvest": 3,
+   "probe": "معا"
+  },
+  {
+   "id": "ng.0218",
+   "source": "v2:289",
+   "groups": [
+    "م.init",
+    "AIN.medi",
+    "BEH.medi"
+   ],
+   "harvest": 3,
+   "probe": "معبـ"
+  },
+  {
+   "id": "ng.0219",
+   "source": "v1:359",
+   "groups": [
+    "م.init",
+    "AIN.medi",
+    "RA.fina"
+   ],
+   "harvest": 3,
+   "probe": "معر"
+  },
+  {
+   "id": "ng.0220",
+   "source": "v1:869",
+   "groups": [
+    "م.init",
+    "AIN.medi",
+    "ل.medi"
+   ],
+   "harvest": 4,
+   "probe": "معلق"
+  },
+  {
+   "id": "ng.0221",
+   "source": "v1:930",
+   "groups": [
+    "م.init",
+    "BEH.medi",
+    "AIN.medi"
+   ],
+   "harvest": 5,
+   "probe": "مبعـ"
+  },
+  {
+   "id": "ng.0222",
+   "source": "v2:115",
+   "groups": [
+    "م.init",
+    "BEH.medi",
+    "ALEF.fina"
+   ],
+   "harvest": 6,
+   "probe": "مبا"
+  },
+  {
+   "id": "ng.0223",
+   "source": "v1:496",
+   "groups": [
+    "م.init",
+    "BEH.medi",
+    "BEH.medi"
+   ],
+   "harvest": 8,
+   "probe": "منبع"
+  },
+  {
+   "id": "ng.0223.ctx21",
+   "source": "v1:496",
+   "groups": [
+    "م.init",
+    "BEH.medi",
+    "BEH.medi"
+   ],
+   "harvest": 1,
+   "probe": "منتظر"
+  },
+  {
+   "id": "ng.0224",
+   "source": "v1:504",
+   "groups": [
+    "م.init",
+    "BEH.medi",
+    "DAL.fina"
+   ],
+   "harvest": 7,
+   "probe": "مبد"
+  },
+  {
+   "id": "ng.0225",
+   "source": "v2:121",
+   "groups": [
+    "م.init",
+    "BEH.medi",
+    "FEH.medi"
+   ],
+   "harvest": 5,
+   "probe": "منفذ"
+  },
+  {
+   "id": "ng.0227",
+   "source": "v2:479",
+   "groups": [
+    "م.init",
+    "BEH.medi",
+    "RA.fina"
+   ],
+   "harvest": 8,
+   "probe": "مبر"
+  },
+  {
+   "id": "ng.0228",
+   "source": "v2:29",
+   "groups": [
+    "م.init",
+    "BEH.medi",
+    "SIN.medi"
+   ],
+   "harvest": 3,
+   "probe": "منشأ"
+  },
+  {
+   "id": "ng.0229",
+   "source": "v1:861",
+   "groups": [
+    "م.init",
+    "BEH.medi",
+    "TA.medi"
+   ],
+   "harvest": 3,
+   "probe": "منطق"
+  },
+  {
+   "id": "ng.0230",
+   "source": "v1:431",
+   "groups": [
+    "م.init",
+    "BEH.medi",
+    "WAW.fina"
+   ],
+   "harvest": 5,
+   "probe": "مبو"
+  },
+  {
+   "id": "ng.0231",
+   "source": "v1:34",
+   "groups": [
+    "م.init",
+    "BEH.medi",
+    "ل.medi"
+   ],
+   "harvest": 1,
+   "probe": "مبلغ"
+  },
+  {
+   "id": "ng.0232",
+   "source": "v1:792",
+   "groups": [
+    "م.init",
+    "FEH.medi",
+    "SAD.medi"
+   ],
+   "harvest": 3,
+   "probe": "مقصد"
+  },
+  {
+   "id": "ng.0233",
+   "source": "v1:231",
+   "groups": [
+    "م.init",
+    "JIM.medi",
+    "ALEF.fina"
+   ],
+   "harvest": 3,
+   "probe": "مجا"
+  },
+  {
+   "id": "ng.0234",
+   "source": "v1:225",
+   "groups": [
+    "م.init",
+    "JIM.medi",
+    "BEH.medi"
+   ],
+   "harvest": 7,
+   "probe": "محیط"
+  },
+  {
+   "id": "ng.0235",
+   "source": "v1:340",
+   "groups": [
+    "م.init",
+    "JIM.medi",
+    "DAL.fina"
+   ],
+   "harvest": 4,
+   "probe": "مجد"
+  },
+  {
+   "id": "ng.0236",
+   "source": "v2:840",
+   "groups": [
+    "م.init",
+    "JIM.medi",
+    "FEH.medi"
+   ],
+   "harvest": 5,
+   "probe": "محقق"
+  },
+  {
+   "id": "ng.0237",
+   "source": "v2:783",
+   "groups": [
+    "م.init",
+    "JIM.medi",
+    "RA.fina"
+   ],
+   "harvest": 3,
+   "probe": "مجر"
+  },
+  {
+   "id": "ng.0238",
+   "source": "v2:505",
+   "groups": [
+    "م.init",
+    "JIM.medi",
+    "ل.medi"
+   ],
+   "harvest": 4,
+   "probe": "مجلل"
+  },
+  {
+   "id": "ng.0239",
+   "source": "v1:489",
+   "groups": [
+    "م.init",
+    "JIM.medi",
+    "م.medi"
+   ],
+   "harvest": 3,
+   "probe": "مجمـ"
+  },
+  {
+   "id": "ng.0241",
+   "source": "v1:834",
+   "groups": [
+    "م.init",
+    "TA.medi",
+    "BEH.medi"
+   ],
+   "harvest": 3,
+   "probe": "مطیع"
+  },
+  {
+   "id": "ng.0242",
+   "source": "v1:950",
+   "groups": [
+    "م.init",
+    "TA.medi",
+    "ل.medi"
+   ],
+   "harvest": 3,
+   "probe": "مطلع"
+  },
+  {
+   "id": "ng.0243",
+   "source": "v1:152",
+   "groups": [
+    "م.init",
+    "TA.medi",
+    "م.medi"
+   ],
+   "harvest": 0,
+   "probe": "مطمـ"
+  },
+  {
+   "id": "ng.0244",
+   "source": "v2:20",
+   "groups": [
+    "م.init",
+    "م.medi",
+    "BEH.medi"
+   ],
+   "harvest": 1,
+   "probe": "ممبـ"
+  },
+  {
+   "id": "ng.0245",
+   "source": "v2:862",
+   "groups": [
+    "م.init",
+    "م.medi",
+    "ک.medi"
+   ],
+   "harvest": 0,
+   "probe": "ممکـ"
+  },
+  {
+   "id": "ng.0246",
+   "source": "v2:957",
+   "groups": [
+    "م.init",
+    "ه.medi",
+    "BEH.medi"
+   ],
+   "harvest": 3,
+   "probe": "مهبـ"
+  },
+  {
+   "id": "ng.0246.ctx8",
+   "source": "v2:957",
+   "groups": [
+    "م.init",
+    "ه.medi",
+    "BEH.medi"
+   ],
+   "harvest": 2,
+   "probe": "مهیج"
+  },
+  {
+   "id": "ng.0247",
+   "source": "v2:195",
+   "groups": [
+    "م.init",
+    "ه.medi",
+    "م.fina"
+   ],
+   "harvest": 5,
+   "probe": "مهم"
+  },
+  {
+   "id": "ng.0248",
+   "source": "v1:548",
+   "groups": [
+    "م.init",
+    "ه.medi",
+    "م.medi"
+   ],
+   "harvest": 0,
+   "probe": "مهمـ"
+  },
+  {
+   "id": "ng.0249",
+   "source": "v2:751",
+   "groups": [
+    "م.init",
+    "ک.medi",
+    "BEHF.fina"
+   ],
+   "harvest": 3,
+   "probe": "مکب"
+  },
+  {
+   "id": "ng.0250",
+   "source": "v1:36",
+   "groups": [
+    "م.medi",
+    "BEH.medi",
+    "BEH.medi"
+   ],
+   "harvest": 1,
+   "probe": "تمثیل"
+  },
+  {
+   "id": "ng.0251",
+   "source": "v1:746",
+   "groups": [
+    "م.medi",
+    "BEH.medi",
+    "DAL.fina"
+   ],
+   "harvest": 2,
+   "probe": "ـمند"
+  },
+  {
+   "id": "ng.0252",
+   "source": "v1:963",
+   "groups": [
+    "م.medi",
+    "BEH.medi",
+    "RA.fina"
+   ],
+   "harvest": 2,
+   "probe": "ـمبر"
+  },
+  {
+   "id": "ng.0253",
+   "source": "v2:20",
+   "groups": [
+    "م.medi",
+    "BEH.medi",
+    "WAW.fina"
+   ],
+   "harvest": 0,
+   "probe": "ـمبو"
+  },
+  {
+   "id": "ng.0254",
+   "source": "v2:629",
+   "groups": [
+    "م.medi",
+    "BEH.medi",
+    "ن.fina"
+   ],
+   "harvest": 1,
+   "probe": "ـمبن"
+  },
+  {
+   "id": "ng.0255",
+   "source": "v2:862",
+   "groups": [
+    "م.medi",
+    "ک.medi",
+    "ن.fina"
+   ],
+   "harvest": 0,
+   "probe": "ـمکن"
+  },
+  {
+   "id": "ng.0256",
+   "source": "v1:284",
+   "groups": [
+    "ه.init",
+    "BEH.medi",
+    "BEH.medi"
+   ],
+   "harvest": 2,
+   "probe": "هببـ"
+  },
+  {
+   "id": "ng.0257",
+   "source": "v1:795",
+   "groups": [
+    "ه.init",
+    "BEH.medi",
+    "DAL.fina"
+   ],
+   "harvest": 3,
+   "probe": "هبد"
+  },
+  {
+   "id": "ng.0258",
+   "source": "v1:1086",
+   "groups": [
+    "ه.init",
+    "BEH.medi",
+    "JIM.fina"
+   ],
+   "harvest": 5,
+   "probe": "هبج"
+  },
+  {
+   "id": "ng.0259",
+   "source": "v2:620",
+   "groups": [
+    "ه.init",
+    "SIN.medi",
+    "BEH.medi"
+   ],
+   "harvest": 1,
+   "probe": "هستم"
+  },
+  {
+   "id": "ng.0260",
+   "source": "v1:760",
+   "groups": [
+    "ه.init",
+    "م.medi",
+    "JIM.medi"
+   ],
+   "harvest": 3,
+   "probe": "همجـ"
+  },
+  {
+   "id": "ng.0261",
+   "source": "v2:571",
+   "groups": [
+    "ه.init",
+    "م.medi",
+    "ه.fina"
+   ],
+   "harvest": 3,
+   "probe": "همه"
+  },
+  {
+   "id": "ng.0262",
+   "source": "v2:957",
+   "groups": [
+    "ه.medi",
+    "BEH.medi",
+    "ALEF.fina"
+   ],
+   "harvest": 1,
+   "probe": "ـهبا"
+  },
+  {
+   "id": "ng.0263",
+   "source": "v1:749",
+   "groups": [
+    "ه.medi",
+    "BEH.medi",
+    "RA.fina"
+   ],
+   "harvest": 1,
+   "probe": "ـهبر"
+  },
+  {
+   "id": "ng.0264",
+   "source": "v2:558",
+   "groups": [
+    "ه.medi",
+    "م.medi",
+    "ALEF.fina"
+   ],
+   "harvest": 0,
+   "probe": "ـهما"
+  },
+  {
+   "id": "ng.0265",
+   "source": "v2:970",
+   "groups": [
+    "ک.init",
+    "BEH.medi",
+    "ALEF.fina"
+   ],
+   "harvest": 8,
+   "probe": "کبا"
+  },
+  {
+   "id": "ng.0267",
+   "source": "v1:681",
+   "groups": [
+    "ک.init",
+    "BEH.medi",
+    "SIN.medi"
+   ],
+   "harvest": 5,
+   "probe": "کبسـ"
+  },
+  {
+   "id": "ng.0268",
+   "source": "v2:638",
+   "groups": [
+    "ک.init",
+    "BEH.medi",
+    "ل.medi"
+   ],
+   "harvest": 0,
+   "probe": "کبلـ"
+  },
+  {
+   "id": "ng.0269",
+   "source": "v2:506",
+   "groups": [
+    "ک.init",
+    "FEH.medi",
+    "SIN.fina"
+   ],
+   "harvest": 3,
+   "probe": "کفش"
+  },
+  {
+   "id": "ng.0270",
+   "source": "v2:518",
+   "groups": [
+    "ک.init",
+    "JIM.medi",
+    "ALEF.fina"
+   ],
+   "harvest": 5,
+   "probe": "کجا"
+  },
+  {
+   "id": "ng.0272",
+   "source": "v1:1013",
+   "groups": [
+    "ک.init",
+    "SIN.medi",
+    "YEH.fina"
+   ],
+   "harvest": 3,
+   "probe": "کسی"
+  },
+  {
+   "id": "ng.0273",
+   "source": "v2:1067",
+   "groups": [
+    "ک.init",
+    "م.medi",
+    "YEH.fina"
+   ],
+   "harvest": 3,
+   "probe": "کمی"
+  },
+  {
+   "id": "ng.0274",
+   "source": "v2:152",
+   "groups": [
+    "ک.init",
+    "ه.medi",
+    "ن.fina"
+   ],
+   "harvest": 7,
+   "probe": "کهن"
+  },
+  {
+   "id": "ng.0275",
+   "source": "v1:894",
+   "groups": [
+    "ک.medi",
+    "BEH.medi",
+    "BEH.medi"
+   ],
+   "harvest": 0,
+   "probe": "ـکببـ"
+  },
+  {
+   "id": "ng.0276",
+   "source": "v1:910",
+   "groups": [
+    "ک.medi",
+    "SIN.medi",
+    "BEH.medi"
+   ],
+   "harvest": 1,
+   "probe": "ـکسبـ"
+  },
+  {
+   "id": "ng.0277",
+   "source": "v1:162",
+   "groups": [
+    "گ.init",
+    "FEH.medi",
+    "BEH.medi"
+   ],
+   "harvest": 4,
+   "probe": "گفتی"
+  },
+  {
+   "id": "ng.0279",
+   "source": "v1:892",
+   "groups": [
+    "گ.medi",
+    "BEH.medi",
+    "RA.fina"
+   ],
+   "harvest": 1,
+   "probe": "ـگبر"
+  },
+  {
+   "id": "ng.0281",
+   "source": "v1:764",
+   "groups": [
+    "AIN.init",
+    "ALEF.fina"
+   ],
+   "harvest": 10,
+   "probe": "عا"
+  },
+  {
+   "id": "ng.0282",
+   "source": "v1:767",
+   "groups": [
+    "AIN.init",
+    "BEH.medi"
+   ],
+   "harvest": 9,
+   "probe": "عبـ"
+  },
+  {
+   "id": "ng.0282.ctx3",
+   "source": "v1:767",
+   "groups": [
+    "AIN.init",
+    "BEH.medi"
+   ],
+   "harvest": 0,
+   "probe": "عیس"
+  },
+  {
+   "id": "ng.0283",
+   "source": "v2:468",
+   "groups": [
+    "AIN.init",
+    "BEHF.fina"
+   ],
+   "harvest": 11,
+   "probe": "عب"
+  },
+  {
+   "id": "ng.0284",
+   "source": "v2:835",
+   "groups": [
+    "AIN.init",
+    "DAL.fina"
+   ],
+   "harvest": 14,
+   "probe": "عد"
+  },
+  {
+   "id": "ng.0285",
+   "source": "v1:375",
+   "groups": [
+    "AIN.init",
+    "FEH.medi"
+   ],
+   "harvest": 5,
+   "probe": "عقب"
+  },
+  {
+   "id": "ng.0286",
+   "source": "v2:105",
+   "groups": [
+    "AIN.init",
+    "JIM.medi"
+   ],
+   "harvest": 4,
+   "probe": "عجـ"
+  },
+  {
+   "id": "ng.0287",
+   "source": "v1:282",
+   "groups": [
+    "AIN.init",
+    "RA.fina"
+   ],
+   "harvest": 12,
+   "probe": "عر"
+  },
+  {
+   "id": "ng.0288",
+   "source": "v1:633",
+   "groups": [
+    "AIN.init",
+    "SAD.medi"
+   ],
+   "harvest": 3,
+   "probe": "غصه"
+  },
+  {
+   "id": "ng.0289",
+   "source": "v1:324",
+   "groups": [
+    "AIN.init",
+    "SIN.medi"
+   ],
+   "harvest": 0,
+   "probe": "عسـ"
+  },
+  {
+   "id": "ng.0289.ctx5",
+   "source": "v1:821+v2:1010",
+   "groups": [
+    "AIN.init",
+    "SIN.medi"
+   ],
+   "harvest": 0,
+   "probe": "عشقم"
+  },
+  {
+   "id": "ng.0290",
+   "source": "v1:821",
+   "groups": [
+    "AIN.init",
+    "TA.medi"
+   ],
+   "harvest": 6,
+   "probe": "عطش"
+  },
+  {
+   "id": "ng.0291",
+   "source": "v1:44",
+   "groups": [
+    "AIN.init",
+    "WAW.fina"
+   ],
+   "harvest": 4,
+   "probe": "عو"
+  },
+  {
+   "id": "ng.0292",
+   "source": "v1:890",
+   "groups": [
+    "AIN.init",
+    "ل.medi"
+   ],
+   "harvest": 4,
+   "probe": "علـ"
+  },
+  {
+   "id": "ng.0293",
+   "source": "v1:687",
+   "groups": [
+    "AIN.init",
+    "م.medi"
+   ],
+   "harvest": 6,
+   "probe": "عمق"
+  },
+  {
+   "id": "ng.0294",
+   "source": "v1:98",
+   "groups": [
+    "AIN.medi",
+    "ALEF.fina"
+   ],
+   "harvest": 3,
+   "probe": "ـعا"
+  },
+  {
+   "id": "ng.0295",
+   "source": "v1:844",
+   "groups": [
+    "AIN.medi",
+    "BEH.medi"
+   ],
+   "harvest": 0,
+   "probe": "ـعبـ"
+  },
+  {
+   "id": "ng.0296",
+   "source": "v1:524",
+   "groups": [
+    "AIN.medi",
+    "BEHF.fina"
+   ],
+   "harvest": 1,
+   "probe": "ـعب"
+  },
+  {
+   "id": "ng.0297",
+   "source": "v2:134",
+   "groups": [
+    "AIN.medi",
+    "DAL.fina"
+   ],
+   "harvest": 0,
+   "probe": "ـعد"
+  },
+  {
+   "id": "ng.0298",
+   "source": "v1:469",
+   "groups": [
+    "AIN.medi",
+    "JIM.medi"
+   ],
+   "harvest": 0,
+   "probe": "ـعجـ"
+  },
+  {
+   "id": "ng.0299",
+   "source": "v2:959",
+   "groups": [
+    "AIN.medi",
+    "RA.fina"
+   ],
+   "harvest": 1,
+   "probe": "ـعر"
+  },
+  {
+   "id": "ng.0300",
+   "source": "v1:547",
+   "groups": [
+    "AIN.medi",
+    "WAW.fina"
+   ],
+   "harvest": 0,
+   "probe": "ـعو"
+  },
+  {
+   "id": "ng.0301",
+   "source": "v1:11",
+   "groups": [
+    "AIN.medi",
+    "YEH.fina"
+   ],
+   "harvest": 1,
+   "probe": "ـعی"
+  },
+  {
+   "id": "ng.0302",
+   "source": "v1:852",
+   "groups": [
+    "AIN.medi",
+    "ل.fina"
+   ],
+   "harvest": 0,
+   "probe": "ـعل"
+  },
+  {
+   "id": "ng.0303",
+   "source": "v2:1058",
+   "groups": [
+    "AIN.medi",
+    "ل.medi"
+   ],
+   "harvest": 0,
+   "probe": "ـعلـ"
+  },
+  {
+   "id": "ng.0304",
+   "source": "v1:963",
+   "groups": [
+    "AIN.medi",
+    "م.medi"
+   ],
+   "harvest": 0,
+   "probe": "ـعمـ"
+  },
+  {
+   "id": "ng.0305",
+   "source": "v1:512",
+   "groups": [
+    "AIN.medi",
+    "ه.fina"
+   ],
+   "harvest": 1,
+   "probe": "ـعه"
+  },
+  {
+   "id": "ng.0306",
+   "source": "v1:422",
+   "groups": [
+    "BEH.init",
+    "AIN.fina"
+   ],
+   "harvest": 3,
+   "probe": "بع"
+  },
+  {
+   "id": "ng.0307",
+   "source": "v1:885",
+   "groups": [
+    "BEH.init",
+    "AIN.medi"
+   ],
+   "harvest": 11,
+   "probe": "بغل"
+  },
+  {
+   "id": "ng.0308",
+   "source": "v1:4",
+   "groups": [
+    "BEH.init",
+    "ALEF.fina"
+   ],
+   "harvest": 174,
+   "probe": "با",
+   "expected": 2,
+   "observed": 2
+  },
+  {
+   "id": "ng.0308.ctx18",
+   "source": "v2:1058",
+   "groups": [
+    "BEH.init",
+    "ALEF.fina"
+   ],
+   "harvest": 10,
+   "probe": "آیا",
+   "expected": 2,
+   "observed": 2
+  },
+  {
+   "id": "ng.0308.ctx31",
+   "source": "v2:1058",
+   "groups": [
+    "BEH.init",
+    "ALEF.fina"
+   ],
+   "harvest": 6,
+   "probe": "هشت‌تایی",
+   "expected": 2,
+   "observed": 2
+  },
+  {
+   "id": "ng.0308.ctx33",
+   "source": "v1:4",
+   "groups": [
+    "BEH.init",
+    "ALEF.fina"
+   ],
+   "harvest": 6,
+   "probe": "باغ سبز",
+   "expected": 2,
+   "observed": 2
+  },
+  {
+   "id": "ng.0309",
+   "source": "v1:976",
+   "groups": [
+    "BEH.init",
+    "BEH.medi"
+   ],
+   "harvest": 20,
+   "probe": "ببـ",
+   "expected": 2,
+   "observed": 2
+  },
+  {
+   "id": "ng.0310",
+   "source": "v2:749",
+   "groups": [
+    "BEH.init",
+    "BEHF.fina"
+   ],
+   "harvest": 24,
+   "probe": "بب"
+  },
+  {
+   "id": "ng.0311",
+   "source": "v1:1082",
+   "groups": [
+    "BEH.init",
+    "DAL.fina"
+   ],
+   "harvest": 68,
+   "probe": "بد"
+  },
+  {
+   "id": "ng.0312",
+   "source": "v1:1090",
+   "groups": [
+    "BEH.init",
+    "FEH.medi"
+   ],
+   "harvest": 10,
+   "probe": "نفع"
+  },
+  {
+   "id": "ng.0313",
+   "source": "v2:772+v1:189",
+   "groups": [
+    "BEH.init",
+    "JIM.fina"
+   ],
+   "harvest": 11,
+   "probe": "یخ"
+  },
+  {
+   "id": "ng.0314",
+   "source": "v1:959",
+   "groups": [
+    "BEH.init",
+    "JIM.medi"
+   ],
+   "harvest": 13,
+   "probe": "بجـ"
+  },
+  {
+   "id": "ng.0315",
+   "source": "v2:1086",
+   "groups": [
+    "BEH.init",
+    "RA.fina"
+   ],
+   "harvest": 109,
+   "probe": "بر",
+   "expected": 1,
+   "observed": 1
+  },
+  {
+   "id": "ng.0315.ctx27",
+   "source": "v2:1086",
+   "groups": [
+    "BEH.init",
+    "RA.fina"
+   ],
+   "harvest": 8,
+   "probe": "بری",
+   "expected": 1,
+   "observed": 1
+  },
+  {
+   "id": "ng.0315.ctx36",
+   "source": "v2:1086",
+   "groups": [
+    "BEH.init",
+    "RA.fina"
+   ],
+   "harvest": 9,
+   "probe": "نژادی",
+   "expected": 1,
+   "observed": 1
+  },
+  {
+   "id": "ng.0316",
+   "source": "v1:918",
+   "groups": [
+    "BEH.init",
+    "SAD.medi"
+   ],
+   "harvest": 7,
+   "probe": "نصف"
+  },
+  {
+   "id": "ng.0317",
+   "source": "v1:64",
+   "groups": [
+    "BEH.init",
+    "SIN.fina"
+   ],
+   "harvest": 16,
+   "probe": "بس"
+  },
+  {
+   "id": "ng.0319",
+   "source": "v2:178",
+   "groups": [
+    "BEH.init",
+    "TA.medi"
+   ],
+   "harvest": 7,
+   "probe": "نظر"
+  },
+  {
+   "id": "ng.0320",
+   "source": "v2:53",
+   "groups": [
+    "BEH.init",
+    "WAW.fina"
+   ],
+   "harvest": 61,
+   "probe": "نو"
+  },
+  {
+   "id": "ng.0321",
+   "source": "v1:770",
+   "groups": [
+    "BEH.init",
+    "YEH.fina"
+   ],
+   "harvest": 41,
+   "probe": "بی"
+  },
+  {
+   "id": "ng.0322",
+   "source": "v2:822",
+   "groups": [
+    "BEH.init",
+    "ف.fina"
+   ],
+   "harvest": 6,
+   "probe": "پف"
+  },
+  {
+   "id": "ng.0323",
+   "source": "v1:611",
+   "groups": [
+    "BEH.init",
+    "ق.fina"
+   ],
+   "harvest": 6,
+   "probe": "نق"
+  },
+  {
+   "id": "ng.0324",
+   "source": "v1:348",
+   "groups": [
+    "BEH.init",
+    "ل.fina"
+   ],
+   "harvest": 4,
+   "probe": "بل"
+  },
+  {
+   "id": "ng.0325",
+   "source": "v2:640",
+   "groups": [
+    "BEH.init",
+    "ل.medi"
+   ],
+   "harvest": 11,
+   "probe": "بلد",
+   "expected": 2,
+   "observed": 2
+  },
+  {
+   "id": "ng.0326",
+   "source": "v2:866",
+   "groups": [
+    "BEH.init",
+    "م.fina"
+   ],
+   "harvest": 10,
+   "probe": "بم"
+  },
+  {
+   "id": "ng.0328",
+   "source": "v1:435",
+   "groups": [
+    "BEH.init",
+    "ن.fina"
+   ],
+   "harvest": 14,
+   "probe": "بن"
+  },
+  {
+   "id": "ng.0329",
+   "source": "v1:1088",
+   "groups": [
+    "BEH.init",
+    "ه.fina"
+   ],
+   "harvest": 32,
+   "probe": "به"
+  },
+  {
+   "id": "ng.0330",
+   "source": "v1:811",
+   "groups": [
+    "BEH.init",
+    "ه.medi"
+   ],
+   "harvest": 5,
+   "probe": "بهـ"
+  },
+  {
+   "id": "ng.0331",
+   "source": "v2:882",
+   "groups": [
+    "BEH.init",
+    "ک.fina"
+   ],
+   "harvest": 9,
+   "probe": "بک"
+  },
+  {
+   "id": "ng.0332",
+   "source": "v2:279",
+   "groups": [
+    "BEH.init",
+    "ک.medi"
+   ],
+   "harvest": 11,
+   "probe": "بکـ"
+  },
+  {
+   "id": "ng.0333",
+   "source": "v1:507",
+   "groups": [
+    "BEH.init",
+    "گ.fina"
+   ],
+   "harvest": 7,
+   "probe": "بگ"
+  },
+  {
+   "id": "ng.0334",
+   "source": "v1:295",
+   "groups": [
+    "BEH.init",
+    "گ.medi"
+   ],
+   "harvest": 9,
+   "probe": "بگـ"
+  },
+  {
+   "id": "ng.0335",
+   "source": "v2:284",
+   "groups": [
+    "BEH.medi",
+    "AIN.fina"
+   ],
+   "harvest": 0,
+   "probe": "ـبع"
+  },
+  {
+   "id": "ng.0336",
+   "source": "v1:930",
+   "groups": [
+    "BEH.medi",
+    "AIN.medi"
+   ],
+   "harvest": 4,
+   "probe": "ـبعـ"
+  },
+  {
+   "id": "ng.0337",
+   "source": "v1:894",
+   "groups": [
+    "BEH.medi",
+    "ALEF.fina"
+   ],
+   "harvest": 34,
+   "probe": "ـبا",
+   "expected": 2,
+   "observed": 2
+  },
+  {
+   "id": "ng.0338",
+   "source": "v1:767+v1:767",
+   "groups": [
+    "BEH.medi",
+    "BEH.medi"
+   ],
+   "harvest": 1,
+   "probe": "ـببـ",
+   "expected": 2,
+   "observed": 2
+  },
+  {
+   "id": "ng.0339",
+   "source": "v1:656",
+   "groups": [
+    "BEH.medi",
+    "BEHF.fina"
+   ],
+   "harvest": 6,
+   "probe": "ـبب"
+  },
+  {
+   "id": "ng.0340",
+   "source": "v2:884",
+   "groups": [
+    "BEH.medi",
+    "DAL.fina"
+   ],
+   "harvest": 32,
+   "probe": "ـبد"
+  },
+  {
+   "id": "ng.0341",
+   "source": "v2:120",
+   "groups": [
+    "BEH.medi",
+    "FEH.medi"
+   ],
+   "harvest": 7,
+   "probe": "ـبفـ"
+  },
+  {
+   "id": "ng.0342",
+   "source": "v1:538",
+   "groups": [
+    "BEH.medi",
+    "JIM.fina"
+   ],
+   "harvest": 8,
+   "probe": "سیخ"
+  },
+  {
+   "id": "ng.0343",
+   "source": "v1:913",
+   "groups": [
+    "BEH.medi",
+    "JIM.medi"
+   ],
+   "harvest": 1,
+   "probe": "ـبجـ"
+  },
+  {
+   "id": "ng.0344",
+   "source": "v2:709",
+   "groups": [
+    "BEH.medi",
+    "RA.fina"
+   ],
+   "harvest": 11,
+   "probe": "ـتر",
+   "expected": 1,
+   "observed": 1
+  },
+  {
+   "id": "ng.0345",
+   "source": "v1:502",
+   "groups": [
+    "BEH.medi",
+    "SAD.fina"
+   ],
+   "harvest": 3,
+   "probe": "ـبص"
+  },
+  {
+   "id": "ng.0346",
+   "source": "v1:809",
+   "groups": [
+    "BEH.medi",
+    "SAD.medi"
+   ],
+   "harvest": 0,
+   "probe": "ـبصـ"
+  },
+  {
+   "id": "ng.0347",
+   "source": "v1:302",
+   "groups": [
+    "BEH.medi",
+    "SIN.fina"
+   ],
+   "harvest": 3,
+   "probe": "سپس"
+  },
+  {
+   "id": "ng.0349",
+   "source": "v2:270",
+   "groups": [
+    "BEH.medi",
+    "TA.fina"
+   ],
+   "harvest": 1,
+   "probe": "ـبط"
+  },
+  {
+   "id": "ng.0350",
+   "source": "v1:1051",
+   "groups": [
+    "BEH.medi",
+    "TA.medi"
+   ],
+   "harvest": 0,
+   "probe": "ـبطـ"
+  },
+  {
+   "id": "ng.0351",
+   "source": "v1:784",
+   "groups": [
+    "BEH.medi",
+    "WAW.fina"
+   ],
+   "harvest": 7,
+   "probe": "ـبو"
+  },
+  {
+   "id": "ng.0352",
+   "source": "v1:844",
+   "groups": [
+    "BEH.medi",
+    "YEH.fina"
+   ],
+   "harvest": 5,
+   "probe": "ـبی"
+  },
+  {
+   "id": "ng.0353",
+   "source": "v2:273",
+   "groups": [
+    "BEH.medi",
+    "ف.fina"
+   ],
+   "harvest": 4,
+   "probe": "ـبف"
+  },
+  {
+   "id": "ng.0354",
+   "source": "v2:191",
+   "groups": [
+    "BEH.medi",
+    "ق.fina"
+   ],
+   "harvest": 0,
+   "probe": "ـبق"
+  },
+  {
+   "id": "ng.0355",
+   "source": "v1:708",
+   "groups": [
+    "BEH.medi",
+    "ل.fina"
+   ],
+   "harvest": 2,
+   "probe": "ـبل"
+  },
+  {
+   "id": "ng.0356",
+   "source": "v1:569",
+   "groups": [
+    "BEH.medi",
+    "ل.medi"
+   ],
+   "harvest": 0,
+   "probe": "ـبلـ",
+   "expected": 2,
+   "observed": 2
+  },
+  {
+   "id": "ng.0357",
+   "source": "v2:179",
+   "groups": [
+    "BEH.medi",
+    "م.fina"
+   ],
+   "harvest": 13,
+   "probe": "ـبم"
+  },
+  {
+   "id": "ng.0358",
+   "source": "v2:130",
+   "groups": [
+    "BEH.medi",
+    "م.medi"
+   ],
+   "harvest": 0,
+   "probe": "ـبمـ"
+  },
+  {
+   "id": "ng.0359",
+   "source": "v1:1096",
+   "groups": [
+    "BEH.medi",
+    "ن.fina"
+   ],
+   "harvest": 7,
+   "probe": "ـبن"
+  },
+  {
+   "id": "ng.0360",
+   "source": "v2:1032",
+   "groups": [
+    "BEH.medi",
+    "ه.fina"
+   ],
+   "harvest": 13,
+   "probe": "ـبه"
+  },
+  {
+   "id": "ng.0361",
+   "source": "v1:702",
+   "groups": [
+    "BEH.medi",
+    "ه.medi"
+   ],
+   "harvest": 1,
+   "probe": "ـبهـ"
+  },
+  {
+   "id": "ng.0362",
+   "source": "v1:245",
+   "groups": [
+    "BEH.medi",
+    "ک.fina"
+   ],
+   "harvest": 3,
+   "probe": "ـبک"
+  },
+  {
+   "id": "ng.0363",
+   "source": "v1:468",
+   "groups": [
+    "BEH.medi",
+    "ک.medi"
+   ],
+   "harvest": 1,
+   "probe": "شبکه"
+  },
+  {
+   "id": "ng.0364",
+   "source": "v1:1005",
+   "groups": [
+    "BEH.medi",
+    "گ.fina"
+   ],
+   "harvest": 4,
+   "probe": "ـبگ"
+  },
+  {
+   "id": "ng.0365",
+   "source": "v1:829",
+   "groups": [
+    "BEH.medi",
+    "گ.medi"
+   ],
+   "harvest": 1,
+   "probe": "ـبگـ"
+  },
+  {
+   "id": "ng.0366",
+   "source": "v1:234",
+   "groups": [
+    "FEH.init",
+    "AIN.medi"
+   ],
+   "harvest": 5,
+   "probe": "فعـ"
+  },
+  {
+   "id": "ng.0367",
+   "source": "v1:452",
+   "groups": [
+    "FEH.init",
+    "ALEF.fina"
+   ],
+   "harvest": 20,
+   "probe": "فا"
+  },
+  {
+   "id": "ng.0368",
+   "source": "v2:957",
+   "groups": [
+    "FEH.init",
+    "BEH.medi"
+   ],
+   "harvest": 13,
+   "probe": "قبل"
+  },
+  {
+   "id": "ng.0369",
+   "source": "v2:83",
+   "groups": [
+    "FEH.init",
+    "BEHF.fina"
+   ],
+   "harvest": 17,
+   "probe": "فب"
+  },
+  {
+   "id": "ng.0370",
+   "source": "v2:1078",
+   "groups": [
+    "FEH.init",
+    "DAL.fina"
+   ],
+   "harvest": 4,
+   "probe": "فد"
+  },
+  {
+   "id": "ng.0371",
+   "source": "v1:369",
+   "groups": [
+    "FEH.init",
+    "FEH.medi"
+   ],
+   "harvest": 4,
+   "probe": "فقط"
+  },
+  {
+   "id": "ng.0372",
+   "source": "v1:587",
+   "groups": [
+    "FEH.init",
+    "JIM.medi"
+   ],
+   "harvest": 4,
+   "probe": "فحش"
+  },
+  {
+   "id": "ng.0373",
+   "source": "v2:566",
+   "groups": [
+    "FEH.init",
+    "RA.fina"
+   ],
+   "harvest": 20,
+   "probe": "فر"
+  },
+  {
+   "id": "ng.0373.ctx22",
+   "source": "v2:566",
+   "groups": [
+    "FEH.init",
+    "RA.fina"
+   ],
+   "harvest": 2,
+   "probe": "قژقژ"
+  },
+  {
+   "id": "ng.0373.ctx23",
+   "source": "v2:566",
+   "groups": [
+    "FEH.init",
+    "RA.fina"
+   ],
+   "harvest": 2,
+   "probe": "قژقژ"
+  },
+  {
+   "id": "ng.0374",
+   "source": "v1:668",
+   "groups": [
+    "FEH.init",
+    "SAD.medi"
+   ],
+   "harvest": 7,
+   "probe": "قصص"
+  },
+  {
+   "id": "ng.0375",
+   "source": "v1:648",
+   "groups": [
+    "FEH.init",
+    "SIN.medi"
+   ],
+   "harvest": 5,
+   "probe": "فسخ"
+  },
+  {
+   "id": "ng.0376",
+   "source": "v1:231",
+   "groups": [
+    "FEH.init",
+    "TA.fina"
+   ],
+   "harvest": 5,
+   "probe": "فط"
+  },
+  {
+   "id": "ng.0377",
+   "source": "v2:1030",
+   "groups": [
+    "FEH.init",
+    "TA.medi"
+   ],
+   "harvest": 7,
+   "probe": "قطع"
+  },
+  {
+   "id": "ng.0378",
+   "source": "v2:839",
+   "groups": [
+    "FEH.init",
+    "WAW.fina"
+   ],
+   "harvest": 4,
+   "probe": "فو"
+  },
+  {
+   "id": "ng.0379",
+   "source": "v1:144",
+   "groups": [
+    "FEH.init",
+    "ق.fina"
+   ],
+   "harvest": 4,
+   "probe": "فق"
+  },
+  {
+   "id": "ng.0380",
+   "source": "v1:399",
+   "groups": [
+    "FEH.init",
+    "ل.fina"
+   ],
+   "harvest": 3,
+   "probe": "فل"
+  },
+  {
+   "id": "ng.0381",
+   "source": "v2:1040",
+   "groups": [
+    "FEH.init",
+    "ل.medi"
+   ],
+   "harvest": 8,
+   "probe": "قلب"
+  },
+  {
+   "id": "ng.0383",
+   "source": "v1:987",
+   "groups": [
+    "FEH.medi",
+    "ALEF.fina"
+   ],
+   "harvest": 3,
+   "probe": "ـفا"
+  },
+  {
+   "id": "ng.0384",
+   "source": "v1:162",
+   "groups": [
+    "FEH.medi",
+    "BEH.medi"
+   ],
+   "harvest": 7,
+   "probe": "ـفبـ"
+  },
+  {
+   "id": "ng.0385",
+   "source": "v2:692",
+   "groups": [
+    "FEH.medi",
+    "BEHF.fina"
+   ],
+   "harvest": 5,
+   "probe": "ـفب"
+  },
+  {
+   "id": "ng.0386",
+   "source": "v1:417",
+   "groups": [
+    "FEH.medi",
+    "DAL.fina"
+   ],
+   "harvest": 2,
+   "probe": "ـفد"
+  },
+  {
+   "id": "ng.0387",
+   "source": "v2:470",
+   "groups": [
+    "FEH.medi",
+    "JIM.medi"
+   ],
+   "harvest": 2,
+   "probe": "ـفجـ"
+  },
+  {
+   "id": "ng.0388",
+   "source": "v2:80",
+   "groups": [
+    "FEH.medi",
+    "RA.fina"
+   ],
+   "harvest": 1,
+   "probe": "ـفر"
+  },
+  {
+   "id": "ng.0389",
+   "source": "v1:406",
+   "groups": [
+    "FEH.medi",
+    "SAD.fina"
+   ],
+   "harvest": 0,
+   "probe": "ـفص"
+  },
+  {
+   "id": "ng.0390",
+   "source": "v1:678",
+   "groups": [
+    "FEH.medi",
+    "SAD.medi"
+   ],
+   "harvest": 0,
+   "probe": "ـفصـ"
+  },
+  {
+   "id": "ng.0391",
+   "source": "v1:369",
+   "groups": [
+    "FEH.medi",
+    "SIN.fina"
+   ],
+   "harvest": 1,
+   "probe": "ـفس"
+  },
+  {
+   "id": "ng.0392",
+   "source": "v1:1083",
+   "groups": [
+    "FEH.medi",
+    "SIN.medi"
+   ],
+   "harvest": 1,
+   "probe": "ـفسـ"
+  },
+  {
+   "id": "ng.0393",
+   "source": "v1:1022",
+   "groups": [
+    "FEH.medi",
+    "TA.fina"
+   ],
+   "harvest": 1,
+   "probe": "ـفط"
+  },
+  {
+   "id": "ng.0394",
+   "source": "v1:1090",
+   "groups": [
+    "FEH.medi",
+    "TA.medi"
+   ],
+   "harvest": 0,
+   "probe": "ـفطـ"
+  },
+  {
+   "id": "ng.0395",
+   "source": "v1:218",
+   "groups": [
+    "FEH.medi",
+    "WAW.fina"
+   ],
+   "harvest": 1,
+   "probe": "ـفو"
+  },
+  {
+   "id": "ng.0396",
+   "source": "v2:33",
+   "groups": [
+    "FEH.medi",
+    "YEH.fina"
+   ],
+   "harvest": 3,
+   "probe": "ـفی"
+  },
+  {
+   "id": "ng.0397",
+   "source": "v2:840",
+   "groups": [
+    "FEH.medi",
+    "ف.fina"
+   ],
+   "harvest": 0,
+   "probe": "ـفف"
+  },
+  {
+   "id": "ng.0398",
+   "source": "v1:247",
+   "groups": [
+    "FEH.medi",
+    "ل.fina"
+   ],
+   "harvest": 1,
+   "probe": "ـفل"
+  },
+  {
+   "id": "ng.0399",
+   "source": "v1:882",
+   "groups": [
+    "FEH.medi",
+    "ل.medi"
+   ],
+   "harvest": 2,
+   "probe": "ـفلـ"
+  },
+  {
+   "id": "ng.0400",
+   "source": "v2:48",
+   "groups": [
+    "FEH.medi",
+    "ه.fina"
+   ],
+   "harvest": 3,
+   "probe": "ـفه"
+  },
+  {
+   "id": "ng.0401",
+   "source": "v1:642",
+   "groups": [
+    "FEH.medi",
+    "ه.medi"
+   ],
+   "harvest": 1,
+   "probe": "ـفهـ"
+  },
+  {
+   "id": "ng.0402",
+   "source": "v1:346",
+   "groups": [
+    "JIM.init",
+    "AIN.medi"
+   ],
+   "harvest": 3,
+   "probe": "جعـ"
+  },
+  {
+   "id": "ng.0403",
+   "source": "v1:363",
+   "groups": [
+    "JIM.init",
+    "ALEF.fina"
+   ],
+   "harvest": 48,
+   "probe": "جا"
+  },
+  {
+   "id": "ng.0404",
+   "source": "v2:522",
+   "groups": [
+    "JIM.init",
+    "BEH.medi"
+   ],
+   "harvest": 19,
+   "probe": "حبس"
+  },
+  {
+   "id": "ng.0405",
+   "source": "v2:754",
+   "groups": [
+    "JIM.init",
+    "BEHF.fina"
+   ],
+   "harvest": 10,
+   "probe": "چت"
+  },
+  {
+   "id": "ng.0406",
+   "source": "v2:157",
+   "groups": [
+    "JIM.init",
+    "DAL.fina"
+   ],
+   "harvest": 12,
+   "probe": "جد"
+  },
+  {
+   "id": "ng.0407",
+   "source": "v1:250",
+   "groups": [
+    "JIM.init",
+    "FEH.medi"
+   ],
+   "harvest": 4,
+   "probe": "جفت"
+  },
+  {
+   "id": "ng.0408",
+   "source": "v1:556",
+   "groups": [
+    "JIM.init",
+    "JIM.medi"
+   ],
+   "harvest": 3,
+   "probe": "حجم"
+  },
+  {
+   "id": "ng.0409",
+   "source": "v1:1011",
+   "groups": [
+    "JIM.init",
+    "RA.fina"
+   ],
+   "harvest": 51,
+   "probe": "خر"
+  },
+  {
+   "id": "ng.0410",
+   "source": "v1:319",
+   "groups": [
+    "JIM.init",
+    "SAD.medi"
+   ],
+   "harvest": 2,
+   "probe": "جصـ"
+  },
+  {
+   "id": "ng.0411",
+   "source": "v2:923",
+   "groups": [
+    "JIM.init",
+    "SIN.medi"
+   ],
+   "harvest": 6,
+   "probe": "جشن"
+  },
+  {
+   "id": "ng.0411.ctx30",
+   "source": "v2:923",
+   "groups": [
+    "JIM.init",
+    "SIN.medi"
+   ],
+   "harvest": 2,
+   "probe": "شاخ‌خشک"
+  },
+  {
+   "id": "ng.0412",
+   "source": "v2:185",
+   "groups": [
+    "JIM.init",
+    "TA.fina"
+   ],
+   "harvest": 3,
+   "probe": "خط"
+  },
+  {
+   "id": "ng.0413",
+   "source": "v2:819",
+   "groups": [
+    "JIM.init",
+    "TA.medi"
+   ],
+   "harvest": 2,
+   "probe": "خطط"
+  },
+  {
+   "id": "ng.0414",
+   "source": "v2:531",
+   "groups": [
+    "JIM.init",
+    "WAW.fina"
+   ],
+   "harvest": 55,
+   "probe": "جو"
+  },
+  {
+   "id": "ng.0415",
+   "source": "v1:985",
+   "groups": [
+    "JIM.init",
+    "ل.fina"
+   ],
+   "harvest": 5,
+   "probe": "جل"
+  },
+  {
+   "id": "ng.0416",
+   "source": "v2:38",
+   "groups": [
+    "JIM.init",
+    "ل.medi"
+   ],
+   "harvest": 6,
+   "probe": "حلق"
+  },
+  {
+   "id": "ng.0417",
+   "source": "v2:226",
+   "groups": [
+    "JIM.init",
+    "م.fina"
+   ],
+   "harvest": 3,
+   "probe": "جم"
+  },
+  {
+   "id": "ng.0418",
+   "source": "v1:184",
+   "groups": [
+    "JIM.init",
+    "م.medi"
+   ],
+   "harvest": 5,
+   "probe": "جمـ"
+  },
+  {
+   "id": "ng.0419",
+   "source": "v1:836",
+   "groups": [
+    "JIM.init",
+    "ه.fina"
+   ],
+   "harvest": 16,
+   "probe": "جه"
+  },
+  {
+   "id": "ng.0420",
+   "source": "v1:755",
+   "groups": [
+    "JIM.init",
+    "ه.medi"
+   ],
+   "harvest": 2,
+   "probe": "جهش"
+  },
+  {
+   "id": "ng.0421",
+   "source": "v2:1014",
+   "groups": [
+    "JIM.init",
+    "ک.fina"
+   ],
+   "harvest": 7,
+   "probe": "جک"
+  },
+  {
+   "id": "ng.0422",
+   "source": "v1:748",
+   "groups": [
+    "JIM.init",
+    "ک.medi"
+   ],
+   "harvest": 5,
+   "probe": "حکم"
+  },
+  {
+   "id": "ng.0423",
+   "source": "v1:210",
+   "groups": [
+    "JIM.medi",
+    "ALEF.fina"
+   ],
+   "harvest": 5,
+   "probe": "ـجا"
+  },
+  {
+   "id": "ng.0424",
+   "source": "v1:499",
+   "groups": [
+    "JIM.medi",
+    "BEH.medi"
+   ],
+   "harvest": 2,
+   "probe": "ـجبـ"
+  },
+  {
+   "id": "ng.0425",
+   "source": "v1:165",
+   "groups": [
+    "JIM.medi",
+    "BEHF.fina"
+   ],
+   "harvest": 3,
+   "probe": "ـجب"
+  },
+  {
+   "id": "ng.0426",
+   "source": "v1:546",
+   "groups": [
+    "JIM.medi",
+    "DAL.fina"
+   ],
+   "harvest": 0,
+   "probe": "ـجد"
+  },
+  {
+   "id": "ng.0427",
+   "source": "v1:1069",
+   "groups": [
+    "JIM.medi",
+    "FEH.medi"
+   ],
+   "harvest": 0,
+   "probe": "ـجفـ"
+  },
+  {
+   "id": "ng.0428",
+   "source": "v1:765",
+   "groups": [
+    "JIM.medi",
+    "RA.fina"
+   ],
+   "harvest": 4,
+   "probe": "ـجر"
+  },
+  {
+   "id": "ng.0429",
+   "source": "v1:395",
+   "groups": [
+    "JIM.medi",
+    "SAD.medi"
+   ],
+   "harvest": 3,
+   "probe": "ـجصـ"
+  },
+  {
+   "id": "ng.0430",
+   "source": "v1:13",
+   "groups": [
+    "JIM.medi",
+    "SIN.fina"
+   ],
+   "harvest": 0,
+   "probe": "ـجس"
+  },
+  {
+   "id": "ng.0431",
+   "source": "v1:781",
+   "groups": [
+    "JIM.medi",
+    "SIN.medi"
+   ],
+   "harvest": 2,
+   "probe": "ـجسـ"
+  },
+  {
+   "id": "ng.0432",
+   "source": "v2:177",
+   "groups": [
+    "JIM.medi",
+    "TA.medi"
+   ],
+   "harvest": 2,
+   "probe": "مخطط"
+  },
+  {
+   "id": "ng.0433",
+   "source": "v1:760",
+   "groups": [
+    "JIM.medi",
+    "WAW.fina"
+   ],
+   "harvest": 3,
+   "probe": "ـجو"
+  },
+  {
+   "id": "ng.0434",
+   "source": "v2:224",
+   "groups": [
+    "JIM.medi",
+    "YEH.fina"
+   ],
+   "harvest": 2,
+   "probe": "ـجی"
+  },
+  {
+   "id": "ng.0435",
+   "source": "v1:817",
+   "groups": [
+    "JIM.medi",
+    "ل.medi"
+   ],
+   "harvest": 1,
+   "probe": "ـجلـ"
+  },
+  {
+   "id": "ng.0436",
+   "source": "v1:819",
+   "groups": [
+    "JIM.medi",
+    "م.medi"
+   ],
+   "harvest": 0,
+   "probe": "ـجمـ"
+  },
+  {
+   "id": "ng.0437",
+   "source": "v2:222",
+   "groups": [
+    "JIM.medi",
+    "ه.fina"
+   ],
+   "harvest": 5,
+   "probe": "ـجه"
+  },
+  {
+   "id": "ng.0438",
+   "source": "v1:877",
+   "groups": [
+    "JIM.medi",
+    "ک.medi"
+   ],
+   "harvest": 3,
+   "probe": "ـجکـ"
+  },
+  {
+   "id": "ng.0439",
+   "source": "v2:278",
+   "groups": [
+    "SAD.init",
+    "AIN.fina"
+   ],
+   "harvest": 3,
+   "probe": "صع"
+  },
+  {
+   "id": "ng.0440",
+   "source": "v1:547",
+   "groups": [
+    "SAD.init",
+    "AIN.medi"
+   ],
+   "harvest": 4,
+   "probe": "ضعف"
+  },
+  {
+   "id": "ng.0441",
+   "source": "v2:996",
+   "groups": [
+    "SAD.init",
+    "ALEF.fina"
+   ],
+   "harvest": 7,
+   "probe": "صا"
+  },
+  {
+   "id": "ng.0442",
+   "source": "v2:201",
+   "groups": [
+    "SAD.init",
+    "BEH.medi"
+   ],
+   "harvest": 4,
+   "probe": "صبـ"
+  },
+  {
+   "id": "ng.0443",
+   "source": "v2:776",
+   "groups": [
+    "SAD.init",
+    "DAL.fina"
+   ],
+   "harvest": 11,
+   "probe": "ضد"
+  },
+  {
+   "id": "ng.0444",
+   "source": "v1:768",
+   "groups": [
+    "SAD.init",
+    "JIM.medi"
+   ],
+   "harvest": 5,
+   "probe": "صجـ"
+  },
+  {
+   "id": "ng.0445",
+   "source": "v1:523",
+   "groups": [
+    "SAD.init",
+    "RA.fina"
+   ],
+   "harvest": 6,
+   "probe": "صر"
+  },
+  {
+   "id": "ng.0447",
+   "source": "v2:811",
+   "groups": [
+    "SAD.init",
+    "ل.medi"
+   ],
+   "harvest": 2,
+   "probe": "صلح"
+  },
+  {
+   "id": "ng.0448",
+   "source": "v1:275",
+   "groups": [
+    "SAD.init",
+    "م.medi"
+   ],
+   "harvest": 5,
+   "probe": "ضمن"
+  },
+  {
+   "id": "ng.0449",
+   "source": "v1:582",
+   "groups": [
+    "SAD.init",
+    "ه.fina"
+   ],
+   "harvest": 3,
+   "probe": "صه"
+  },
+  {
+   "id": "ng.0450",
+   "source": "v1:263",
+   "groups": [
+    "SAD.medi",
+    "ALEF.fina"
+   ],
+   "harvest": 3,
+   "probe": "ـصا"
+  },
+  {
+   "id": "ng.0451",
+   "source": "v1:918",
+   "groups": [
+    "SAD.medi",
+    "BEH.medi"
+   ],
+   "harvest": 0,
+   "probe": "ـصبـ"
+  },
+  {
+   "id": "ng.0452",
+   "source": "v2:763",
+   "groups": [
+    "SAD.medi",
+    "JIM.medi"
+   ],
+   "harvest": 0,
+   "probe": "ـصجـ"
+  },
+  {
+   "id": "ng.0453",
+   "source": "v1:767",
+   "groups": [
+    "SAD.medi",
+    "RA.fina"
+   ],
+   "harvest": 2,
+   "probe": "ـصر"
+  },
+  {
+   "id": "ng.0454",
+   "source": "v2:804",
+   "groups": [
+    "SAD.medi",
+    "SAD.fina"
+   ],
+   "harvest": 0,
+   "probe": "ـصص"
+  },
+  {
+   "id": "ng.0455",
+   "source": "v2:274",
+   "groups": [
+    "SAD.medi",
+    "WAW.fina"
+   ],
+   "harvest": 0,
+   "probe": "ـصو"
+  },
+  {
+   "id": "ng.0456",
+   "source": "v1:792",
+   "groups": [
+    "SAD.medi",
+    "ل.fina"
+   ],
+   "harvest": 0,
+   "probe": "ـصل"
+  },
+  {
+   "id": "ng.0457",
+   "source": "v2:276",
+   "groups": [
+    "SAD.medi",
+    "م.medi"
+   ],
+   "harvest": 0,
+   "probe": "ـصمـ"
+  },
+  {
+   "id": "ng.0458",
+   "source": "v1:809",
+   "groups": [
+    "SAD.medi",
+    "ه.fina"
+   ],
+   "harvest": 3,
+   "probe": "ـصه"
+  },
+  {
+   "id": "ng.0459",
+   "source": "v2:959",
+   "groups": [
+    "SIN.init",
+    "AIN.medi"
+   ],
+   "harvest": 2,
+   "probe": "شغل"
+  },
+  {
+   "id": "ng.0460",
+   "source": "v2:480",
+   "groups": [
+    "SIN.init",
+    "ALEF.fina"
+   ],
+   "harvest": 34,
+   "probe": "سا",
+   "expected": 4,
+   "observed": 4
+  },
+  {
+   "id": "ng.0462",
+   "source": "v2:198",
+   "groups": [
+    "SIN.init",
+    "BEHF.fina"
+   ],
+   "harvest": 98,
+   "probe": "شب"
+  },
+  {
+   "id": "ng.0463",
+   "source": "v2:863",
+   "groups": [
+    "SIN.init",
+    "DAL.fina"
+   ],
+   "harvest": 51,
+   "probe": "سد"
+  },
+  {
+   "id": "ng.0464",
+   "source": "v1:509",
+   "groups": [
+    "SIN.init",
+    "FEH.medi"
+   ],
+   "harvest": 3,
+   "probe": "سقط"
+  },
+  {
+   "id": "ng.0466",
+   "source": "v2:633",
+   "groups": [
+    "SIN.init",
+    "JIM.medi"
+   ],
+   "harvest": 6,
+   "probe": "شخص"
+  },
+  {
+   "id": "ng.0467",
+   "source": "v1:551",
+   "groups": [
+    "SIN.init",
+    "RA.fina"
+   ],
+   "harvest": 29,
+   "probe": "سر",
+   "expected": 3,
+   "observed": 3
+  },
+  {
+   "id": "ng.0468",
+   "source": "v1:602",
+   "groups": [
+    "SIN.init",
+    "SIN.fina"
+   ],
+   "harvest": 8,
+   "probe": "شش"
+  },
+  {
+   "id": "ng.0469",
+   "source": "v1:190",
+   "groups": [
+    "SIN.init",
+    "SIN.medi"
+   ],
+   "harvest": 5,
+   "probe": "ششم",
+   "expected": 6,
+   "observed": 6
+  },
+  {
+   "id": "ng.0470",
+   "source": "v1:102",
+   "groups": [
+    "SIN.init",
+    "WAW.fina"
+   ],
+   "harvest": 35,
+   "probe": "سو"
+  },
+  {
+   "id": "ng.0472",
+   "source": "v2:587",
+   "groups": [
+    "SIN.init",
+    "ل.medi"
+   ],
+   "harvest": 3,
+   "probe": "سلـ",
+   "expected": 4,
+   "observed": 4
+  },
+  {
+   "id": "ng.0473",
+   "source": "v2:986",
+   "groups": [
+    "SIN.init",
+    "م.medi"
+   ],
+   "harvest": 10,
+   "probe": "سمـ"
+  },
+  {
+   "id": "ng.0474",
+   "source": "v2:545",
+   "groups": [
+    "SIN.init",
+    "ن.fina"
+   ],
+   "harvest": 9,
+   "probe": "سن"
+  },
+  {
+   "id": "ng.0475",
+   "source": "v1:591",
+   "groups": [
+    "SIN.init",
+    "ه.fina"
+   ],
+   "harvest": 5,
+   "probe": "سه"
+  },
+  {
+   "id": "ng.0476",
+   "source": "v1:779",
+   "groups": [
+    "SIN.init",
+    "ه.medi"
+   ],
+   "harvest": 1,
+   "probe": "سهـ"
+  },
+  {
+   "id": "ng.0477",
+   "source": "v1:53+v2:951",
+   "groups": [
+    "SIN.init",
+    "ک.medi"
+   ],
+   "harvest": 4,
+   "probe": "شکل"
+  },
+  {
+   "id": "ng.0478",
+   "source": "v1:451",
+   "groups": [
+    "SIN.medi",
+    "AIN.medi"
+   ],
+   "harvest": 4,
+   "probe": "مشعل"
+  },
+  {
+   "id": "ng.0479",
+   "source": "v1:837",
+   "groups": [
+    "SIN.medi",
+    "ALEF.fina"
+   ],
+   "harvest": 7,
+   "probe": "ـسا",
+   "expected": 4,
+   "observed": 4
+  },
+  {
+   "id": "ng.0481",
+   "source": "v2:923",
+   "groups": [
+    "SIN.medi",
+    "BEHF.fina"
+   ],
+   "harvest": 3,
+   "probe": "ـسب"
+  },
+  {
+   "id": "ng.0482",
+   "source": "v1:199",
+   "groups": [
+    "SIN.medi",
+    "DAL.fina"
+   ],
+   "harvest": 1,
+   "probe": "ـسد"
+  },
+  {
+   "id": "ng.0484",
+   "source": "v1:866",
+   "groups": [
+    "SIN.medi",
+    "JIM.medi"
+   ],
+   "harvest": 2,
+   "probe": "مسجد"
+  },
+  {
+   "id": "ng.0486",
+   "source": "v2:795",
+   "groups": [
+    "SIN.medi",
+    "SIN.fina"
+   ],
+   "harvest": 0,
+   "probe": "ـسس"
+  },
+  {
+   "id": "ng.0488",
+   "source": "v1:881",
+   "groups": [
+    "SIN.medi",
+    "WAW.fina"
+   ],
+   "harvest": 3,
+   "probe": "ـسو"
+  },
+  {
+   "id": "ng.0489",
+   "source": "v2:550",
+   "groups": [
+    "SIN.medi",
+    "YEH.fina"
+   ],
+   "harvest": 1,
+   "probe": "ـسی"
+  },
+  {
+   "id": "ng.0490",
+   "source": "v1:324",
+   "groups": [
+    "SIN.medi",
+    "ل.fina"
+   ],
+   "harvest": 0,
+   "probe": "ـسل"
+  },
+  {
+   "id": "ng.0491",
+   "source": "v1:1014",
+   "groups": [
+    "SIN.medi",
+    "م.fina"
+   ],
+   "harvest": 3,
+   "probe": "ـسم"
+  },
+  {
+   "id": "ng.0492",
+   "source": "v1:623",
+   "groups": [
+    "SIN.medi",
+    "م.medi"
+   ],
+   "harvest": 0,
+   "probe": "ـسمـ"
+  },
+  {
+   "id": "ng.0493",
+   "source": "v1:190",
+   "groups": [
+    "SIN.medi",
+    "ه.fina"
+   ],
+   "harvest": 8,
+   "probe": "ـسه"
+  },
+  {
+   "id": "ng.0494",
+   "source": "v2:1086",
+   "groups": [
+    "SIN.medi",
+    "ک.fina"
+   ],
+   "harvest": 1,
+   "probe": "ـسک"
+  },
+  {
+   "id": "ng.0495",
+   "source": "v1:893",
+   "groups": [
+    "SIN.medi",
+    "ک.medi"
+   ],
+   "harvest": 3,
+   "probe": "ـسکـ"
+  },
+  {
+   "id": "ng.0496",
+   "source": "v2:1074",
+   "groups": [
+    "SIN.medi",
+    "گ.medi"
+   ],
+   "harvest": 2,
+   "probe": "ـسگـ"
+  },
+  {
+   "id": "ng.0497",
+   "source": "v1:735",
+   "groups": [
+    "TA.init",
+    "AIN.medi"
+   ],
+   "harvest": 3,
+   "probe": "طعـ"
+  },
+  {
+   "id": "ng.0498",
+   "source": "v1:501",
+   "groups": [
+    "TA.init",
+    "ALEF.fina"
+   ],
+   "harvest": 4,
+   "probe": "طا"
+  },
+  {
+   "id": "ng.0499",
+   "source": "v1:11",
+   "groups": [
+    "TA.init",
+    "BEH.medi"
+   ],
+   "harvest": 7,
+   "probe": "طبق"
+  },
+  {
+   "id": "ng.0500",
+   "source": "v2:838",
+   "groups": [
+    "TA.init",
+    "RA.fina"
+   ],
+   "harvest": 15,
+   "probe": "طر"
+  },
+  {
+   "id": "ng.0501",
+   "source": "v2:477",
+   "groups": [
+    "TA.init",
+    "WAW.fina"
+   ],
+   "harvest": 11,
+   "probe": "طو"
+  },
+  {
+   "id": "ng.0502",
+   "source": "v1:343",
+   "groups": [
+    "TA.init",
+    "ل.medi"
+   ],
+   "harvest": 5,
+   "probe": "طلـ"
+  },
+  {
+   "id": "ng.0503",
+   "source": "v1:685",
+   "groups": [
+    "TA.init",
+    "ه.medi"
+   ],
+   "harvest": 2,
+   "probe": "طهـ"
+  },
+  {
+   "id": "ng.0504",
+   "source": "v1:462",
+   "groups": [
+    "TA.medi",
+    "ALEF.fina"
+   ],
+   "harvest": 0,
+   "probe": "ـطا"
+  },
+  {
+   "id": "ng.0505",
+   "source": "v2:816",
+   "groups": [
+    "TA.medi",
+    "BEH.medi"
+   ],
+   "harvest": 3,
+   "probe": "ـطبـ"
+  },
+  {
+   "id": "ng.0506",
+   "source": "v1:1051",
+   "groups": [
+    "TA.medi",
+    "FEH.medi"
+   ],
+   "harvest": 0,
+   "probe": "ـطفـ"
+  },
+  {
+   "id": "ng.0507",
+   "source": "v1:47",
+   "groups": [
+    "TA.medi",
+    "RA.fina"
+   ],
+   "harvest": 3,
+   "probe": "ـطر"
+  },
+  {
+   "id": "ng.0508",
+   "source": "v2:589",
+   "groups": [
+    "TA.medi",
+    "WAW.fina"
+   ],
+   "harvest": 0,
+   "probe": "ـطو"
+  },
+  {
+   "id": "ng.0509",
+   "source": "v1:619",
+   "groups": [
+    "TA.medi",
+    "ل.medi"
+   ],
+   "harvest": 0,
+   "probe": "ـطلـ"
+  },
+  {
+   "id": "ng.0510",
+   "source": "v1:37",
+   "groups": [
+    "TA.medi",
+    "م.fina"
+   ],
+   "harvest": 0,
+   "probe": "ـطم"
+  },
+  {
+   "id": "ng.0511",
+   "source": "v2:45",
+   "groups": [
+    "TA.medi",
+    "م.medi"
+   ],
+   "harvest": 0,
+   "probe": "ـطمـ"
+  },
+  {
+   "id": "ng.0512",
+   "source": "v2:177",
+   "groups": [
+    "TA.medi",
+    "ه.fina"
+   ],
+   "harvest": 2,
+   "probe": "ـطه"
+  },
+  {
+   "id": "ng.0513",
+   "source": "v1:711",
+   "groups": [
+    "ل.init",
+    "AIN.medi"
+   ],
+   "harvest": 3,
+   "probe": "لغت"
+  },
+  {
+   "id": "ng.0514",
+   "source": "v1:32",
+   "groups": [
+    "ل.init",
+    "BEH.medi"
+   ],
+   "harvest": 14,
+   "probe": "لبـ",
+   "expected": 2,
+   "observed": 2
+  },
+  {
+   "id": "ng.0515",
+   "source": "v1:267",
+   "groups": [
+    "ل.init",
+    "BEHF.fina"
+   ],
+   "harvest": 5,
+   "probe": "لب"
+  },
+  {
+   "id": "ng.0516",
+   "source": "v2:780",
+   "groups": [
+    "ل.init",
+    "DAL.fina"
+   ],
+   "harvest": 4,
+   "probe": "لد"
+  },
+  {
+   "id": "ng.0517",
+   "source": "v2:1003",
+   "groups": [
+    "ل.init",
+    "FEH.medi"
+   ],
+   "harvest": 3,
+   "probe": "لفـ"
+  },
+  {
+   "id": "ng.0518",
+   "source": "v1:1006",
+   "groups": [
+    "ل.init",
+    "JIM.medi"
+   ],
+   "harvest": 5,
+   "probe": "لجن"
+  },
+  {
+   "id": "ng.0519",
+   "source": "v1:576",
+   "groups": [
+    "ل.init",
+    "RA.fina"
+   ],
+   "harvest": 3,
+   "probe": "لر",
+   "expected": 1,
+   "observed": 1
+  },
+  {
+   "id": "ng.0520",
+   "source": "v1:170",
+   "groups": [
+    "ل.init",
+    "TA.medi"
+   ],
+   "harvest": 3,
+   "probe": "لطف"
+  },
+  {
+   "id": "ng.0521",
+   "source": "v1:858",
+   "groups": [
+    "ل.init",
+    "WAW.fina"
+   ],
+   "harvest": 13,
+   "probe": "لو"
+  },
+  {
+   "id": "ng.0522",
+   "source": "v2:701",
+   "groups": [
+    "ل.init",
+    "YEH.fina"
+   ],
+   "harvest": 11,
+   "probe": "لی"
+  },
+  {
+   "id": "ng.0523",
+   "source": "v1:489",
+   "groups": [
+    "ل.init",
+    "ه.fina"
+   ],
+   "harvest": 5,
+   "probe": "له"
+  },
+  {
+   "id": "ng.0524",
+   "source": "v1:569",
+   "groups": [
+    "ل.medi",
+    "AIN.fina"
+   ],
+   "harvest": 0,
+   "probe": "ـلع"
+  },
+  {
+   "id": "ng.0525",
+   "source": "v1:1077",
+   "groups": [
+    "ل.medi",
+    "BEH.medi"
+   ],
+   "harvest": 6,
+   "probe": "ـلبـ",
+   "expected": 2,
+   "observed": 2
+  },
+  {
+   "id": "ng.0526",
+   "source": "v1:343",
+   "groups": [
+    "ل.medi",
+    "BEHF.fina"
+   ],
+   "harvest": 1,
+   "probe": "ـلب"
+  },
+  {
+   "id": "ng.0527",
+   "source": "v2:881",
+   "groups": [
+    "ل.medi",
+    "FEH.medi"
+   ],
+   "harvest": 0,
+   "probe": "ـلفـ"
+  },
+  {
+   "id": "ng.0528",
+   "source": "v1:476",
+   "groups": [
+    "ل.medi",
+    "JIM.fina"
+   ],
+   "harvest": 1,
+   "probe": "ـلج"
+  },
+  {
+   "id": "ng.0529",
+   "source": "v2:885",
+   "groups": [
+    "ل.medi",
+    "JIM.medi"
+   ],
+   "harvest": 0,
+   "probe": "ـلجـ"
+  },
+  {
+   "id": "ng.0531",
+   "source": "v1:811",
+   "groups": [
+    "ل.medi",
+    "WAW.fina"
+   ],
+   "harvest": 2,
+   "probe": "ـلو"
+  },
+  {
+   "id": "ng.0532",
+   "source": "v2:159",
+   "groups": [
+    "ل.medi",
+    "YEH.fina"
+   ],
+   "harvest": 3,
+   "probe": "ـلی"
+  },
+  {
+   "id": "ng.0533",
+   "source": "v1:743",
+   "groups": [
+    "ل.medi",
+    "ق.fina"
+   ],
+   "harvest": 1,
+   "probe": "ـلق"
+  },
+  {
+   "id": "ng.0534",
+   "source": "v2:856",
+   "groups": [
+    "ل.medi",
+    "ل.fina"
+   ],
+   "harvest": 0,
+   "probe": "ـلل"
+  },
+  {
+   "id": "ng.0535",
+   "source": "v2:1058",
+   "groups": [
+    "ل.medi",
+    "م.fina"
+   ],
+   "harvest": 2,
+   "probe": "ـلم"
+  },
+  {
+   "id": "ng.0536",
+   "source": "v2:552",
+   "groups": [
+    "ل.medi",
+    "ه.fina"
+   ],
+   "harvest": 2,
+   "probe": "ـله"
+  },
+  {
+   "id": "ng.0537",
+   "source": "v1:659",
+   "groups": [
+    "م.init",
+    "AIN.medi"
+   ],
+   "harvest": 8,
+   "probe": "معـ"
+  },
+  {
+   "id": "ng.0538",
+   "source": "v1:390",
+   "groups": [
+    "م.init",
+    "ALEF.fina"
+   ],
+   "harvest": 41,
+   "probe": "ما"
+  },
+  {
+   "id": "ng.0539",
+   "source": "v2:812",
+   "groups": [
+    "م.init",
+    "BEH.medi"
+   ],
+   "harvest": 13,
+   "probe": "مثل"
+  },
+  {
+   "id": "ng.0539.ctx47",
+   "source": "v2:812",
+   "groups": [
+    "م.init",
+    "BEH.medi"
+   ],
+   "harvest": 6,
+   "probe": "منجی"
+  },
+  {
+   "id": "ng.0539.ctx48",
+   "source": "v2:812",
+   "groups": [
+    "م.init",
+    "BEH.medi"
+   ],
+   "harvest": 2,
+   "probe": "مثمر"
+  },
+  {
+   "id": "ng.0539.ctx9",
+   "source": "v2:812",
+   "groups": [
+    "م.init",
+    "BEH.medi"
+   ],
+   "harvest": 1,
+   "probe": "میخ"
+  },
+  {
+   "id": "ng.0540",
+   "source": "v1:864",
+   "groups": [
+    "م.init",
+    "DAL.fina"
+   ],
+   "harvest": 17,
+   "probe": "مد"
+  },
+  {
+   "id": "ng.0541",
+   "source": "v2:119",
+   "groups": [
+    "م.init",
+    "FEH.medi"
+   ],
+   "harvest": 8,
+   "probe": "مفـ"
+  },
+  {
+   "id": "ng.0542",
+   "source": "v1:398",
+   "groups": [
+    "م.init",
+    "JIM.fina"
+   ],
+   "harvest": 4,
+   "probe": "مخ"
+  },
+  {
+   "id": "ng.0544",
+   "source": "v1:400",
+   "groups": [
+    "م.init",
+    "RA.fina"
+   ],
+   "harvest": 21,
+   "probe": "مر"
+  },
+  {
+   "id": "ng.0545",
+   "source": "v2:277",
+   "groups": [
+    "م.init",
+    "SAD.medi"
+   ],
+   "harvest": 8,
+   "probe": "مصـ"
+  },
+  {
+   "id": "ng.0547",
+   "source": "v1:950",
+   "groups": [
+    "م.init",
+    "TA.medi"
+   ],
+   "harvest": 3,
+   "probe": "مطـ"
+  },
+  {
+   "id": "ng.0548",
+   "source": "v1:732",
+   "groups": [
+    "م.init",
+    "WAW.fina"
+   ],
+   "harvest": 41,
+   "probe": "مو"
+  },
+  {
+   "id": "ng.0549",
+   "source": "v1:325",
+   "groups": [
+    "م.init",
+    "YEH.fina"
+   ],
+   "harvest": 20,
+   "probe": "می"
+  },
+  {
+   "id": "ng.0550",
+   "source": "v2:65",
+   "groups": [
+    "م.init",
+    "آ.fina"
+   ],
+   "harvest": 4,
+   "probe": "مآ"
+  },
+  {
+   "id": "ng.0551",
+   "source": "v2:771",
+   "groups": [
+    "م.init",
+    "ل.medi"
+   ],
+   "harvest": 8,
+   "probe": "ملخ"
+  },
+  {
+   "id": "ng.0552",
+   "source": "v2:863",
+   "groups": [
+    "م.init",
+    "م.medi"
+   ],
+   "harvest": 1,
+   "probe": "ممـ"
+  },
+  {
+   "id": "ng.0553",
+   "source": "v2:532",
+   "groups": [
+    "م.init",
+    "ن.fina"
+   ],
+   "harvest": 9,
+   "probe": "من"
+  },
+  {
+   "id": "ng.0554",
+   "source": "v2:1042",
+   "groups": [
+    "م.init",
+    "ه.fina"
+   ],
+   "harvest": 6,
+   "probe": "مه"
+  },
+  {
+   "id": "ng.0555",
+   "source": "v2:707",
+   "groups": [
+    "م.init",
+    "ه.medi"
+   ],
+   "harvest": 3,
+   "probe": "مهـ"
+  },
+  {
+   "id": "ng.0556",
+   "source": "v2:781",
+   "groups": [
+    "م.init",
+    "ک.medi"
+   ],
+   "harvest": 3,
+   "probe": "مکـ"
+  },
+  {
+   "id": "ng.0557",
+   "source": "v2:101",
+   "groups": [
+    "م.medi",
+    "AIN.fina"
+   ],
+   "harvest": 4,
+   "probe": "طمع"
+  },
+  {
+   "id": "ng.0558",
+   "source": "v2:542",
+   "groups": [
+    "م.medi",
+    "ALEF.fina"
+   ],
+   "harvest": 6,
+   "probe": "ـما"
+  },
+  {
+   "id": "ng.0559",
+   "source": "v1:152",
+   "groups": [
+    "م.medi",
+    "BEH.medi"
+   ],
+   "harvest": 1,
+   "probe": "ـمبـ"
+  },
+  {
+   "id": "ng.0560",
+   "source": "v1:911",
+   "groups": [
+    "م.medi",
+    "BEHF.fina"
+   ],
+   "harvest": 1,
+   "probe": "ـمب"
+  },
+  {
+   "id": "ng.0561",
+   "source": "v1:760",
+   "groups": [
+    "م.medi",
+    "JIM.medi"
+   ],
+   "harvest": 0,
+   "probe": "ـمجـ"
+  },
+  {
+   "id": "ng.0562",
+   "source": "v2:1049",
+   "groups": [
+    "م.medi",
+    "RA.fina"
+   ],
+   "harvest": 4,
+   "probe": "ـمر"
+  },
+  {
+   "id": "ng.0564",
+   "source": "v1:489",
+   "groups": [
+    "م.medi",
+    "WAW.fina"
+   ],
+   "harvest": 3,
+   "probe": "ـمو"
+  },
+  {
+   "id": "ng.0565",
+   "source": "v2:1069",
+   "groups": [
+    "م.medi",
+    "YEH.fina"
+   ],
+   "harvest": 1,
+   "probe": "ـمی"
+  },
+  {
+   "id": "ng.0566",
+   "source": "v1:711",
+   "groups": [
+    "م.medi",
+    "ل.fina"
+   ],
+   "harvest": 2,
+   "probe": "ـمل"
+  },
+  {
+   "id": "ng.0567",
+   "source": "v1:1096",
+   "groups": [
+    "م.medi",
+    "ل.medi"
+   ],
+   "harvest": 1,
+   "probe": "ـملـ"
+  },
+  {
+   "id": "ng.0568",
+   "source": "v2:534",
+   "groups": [
+    "م.medi",
+    "ه.fina"
+   ],
+   "harvest": 4,
+   "probe": "ـمه"
+  },
+  {
+   "id": "ng.0570",
+   "source": "v2:645",
+   "groups": [
+    "م.medi",
+    "ک.medi"
+   ],
+   "harvest": 1,
+   "probe": "ـمکـ"
+  },
+  {
+   "id": "ng.0571",
+   "source": "v1:990",
+   "groups": [
+    "ه.init",
+    "ALEF.fina"
+   ],
+   "harvest": 21,
+   "probe": "ها"
+  },
+  {
+   "id": "ng.0572",
+   "source": "v1:284",
+   "groups": [
+    "ه.init",
+    "BEH.medi"
+   ],
+   "harvest": 7,
+   "probe": "هتل"
+  },
+  {
+   "id": "ng.0573",
+   "source": "v1:854",
+   "groups": [
+    "ه.init",
+    "DAL.fina"
+   ],
+   "harvest": 3,
+   "probe": "هد"
+  },
+  {
+   "id": "ng.0574",
+   "source": "v2:168",
+   "groups": [
+    "ه.init",
+    "RA.fina"
+   ],
+   "harvest": 9,
+   "probe": "هر"
+  },
+  {
+   "id": "ng.0575",
+   "source": "v2:629",
+   "groups": [
+    "ه.init",
+    "SIN.medi"
+   ],
+   "harvest": 3,
+   "probe": "هسـ"
+  },
+  {
+   "id": "ng.0576",
+   "source": "v2:517",
+   "groups": [
+    "ه.init",
+    "WAW.fina"
+   ],
+   "harvest": 12,
+   "probe": "هو"
+  },
+  {
+   "id": "ng.0577",
+   "source": "v2:1091",
+   "groups": [
+    "ه.init",
+    "YEH.fina"
+   ],
+   "harvest": 3,
+   "probe": "هی"
+  },
+  {
+   "id": "ng.0578",
+   "source": "v1:991",
+   "groups": [
+    "ه.init",
+    "م.fina"
+   ],
+   "harvest": 8,
+   "probe": "هم"
+  },
+  {
+   "id": "ng.0579",
+   "source": "v2:534",
+   "groups": [
+    "ه.init",
+    "م.medi"
+   ],
+   "harvest": 4,
+   "probe": "همـ"
+  },
+  {
+   "id": "ng.0579.ctx0",
+   "source": "v1:167+v1:534",
+   "groups": [
+    "ه.init",
+    "م.medi"
+   ],
+   "harvest": 0,
+   "probe": "هما"
+  },
+  {
+   "id": "ng.0580",
+   "source": "v1:522",
+   "groups": [
+    "ه.medi",
+    "ALEF.fina"
+   ],
+   "harvest": 4,
+   "probe": "ـها"
+  },
+  {
+   "id": "ng.0581",
+   "source": "v1:377",
+   "groups": [
+    "ه.medi",
+    "BEH.medi"
+   ],
+   "harvest": 0,
+   "probe": "ـهبـ"
+  },
+  {
+   "id": "ng.0582",
+   "source": "v2:826",
+   "groups": [
+    "ه.medi",
+    "DAL.fina"
+   ],
+   "harvest": 4,
+   "probe": "ـهد"
+  },
+  {
+   "id": "ng.0583",
+   "source": "v2:483",
+   "groups": [
+    "ه.medi",
+    "RA.fina"
+   ],
+   "harvest": 2,
+   "probe": "ـهر"
+  },
+  {
+   "id": "ng.0584",
+   "source": "v1:642",
+   "groups": [
+    "ه.medi",
+    "WAW.fina"
+   ],
+   "harvest": 3,
+   "probe": "ـهو"
+  },
+  {
+   "id": "ng.0585",
+   "source": "v2:195",
+   "groups": [
+    "ه.medi",
+    "م.fina"
+   ],
+   "harvest": 0,
+   "probe": "ـهم"
+  },
+  {
+   "id": "ng.0586",
+   "source": "v2:469",
+   "groups": [
+    "ه.medi",
+    "م.medi"
+   ],
+   "harvest": 1,
+   "probe": "ـهمـ"
+  },
+  {
+   "id": "ng.0587",
+   "source": "v2:65",
+   "groups": [
+    "ه.medi",
+    "ن.fina"
+   ],
+   "harvest": 1,
+   "probe": "ـهن"
+  },
+  {
+   "id": "ng.0588",
+   "source": "v2:875",
+   "groups": [
+    "ه.medi",
+    "ه.fina"
+   ],
+   "harvest": 1,
+   "probe": "ـهه"
+  },
+  {
+   "id": "ng.0589",
+   "source": "v2:253",
+   "groups": [
+    "ک.init",
+    "ALEF.fina"
+   ],
+   "harvest": 19,
+   "probe": "کا"
+  },
+  {
+   "id": "ng.0590",
+   "source": "v1:450",
+   "groups": [
+    "ک.init",
+    "BEH.medi"
+   ],
+   "harvest": 13,
+   "probe": "کپی"
+  },
+  {
+   "id": "ng.0591",
+   "source": "v2:1030",
+   "groups": [
+    "ک.init",
+    "BEHF.fina"
+   ],
+   "harvest": 6,
+   "probe": "کب"
+  },
+  {
+   "id": "ng.0592",
+   "source": "v2:609",
+   "groups": [
+    "ک.init",
+    "DAL.fina"
+   ],
+   "harvest": 3,
+   "probe": "کد"
+  },
+  {
+   "id": "ng.0593",
+   "source": "v2:506",
+   "groups": [
+    "ک.init",
+    "FEH.medi"
+   ],
+   "harvest": 0,
+   "probe": "کفـ"
+  },
+  {
+   "id": "ng.0594",
+   "source": "v2:518",
+   "groups": [
+    "ک.init",
+    "JIM.medi"
+   ],
+   "harvest": 1,
+   "probe": "کچل"
+  },
+  {
+   "id": "ng.0595",
+   "source": "v2:268",
+   "groups": [
+    "ک.init",
+    "RA.fina"
+   ],
+   "harvest": 22,
+   "probe": "کر"
+  },
+  {
+   "id": "ng.0595.ctx20",
+   "source": "v2:268",
+   "groups": [
+    "ک.init",
+    "RA.fina"
+   ],
+   "harvest": 1,
+   "probe": "تذکره"
+  },
+  {
+   "id": "ng.0596",
+   "source": "v2:610",
+   "groups": [
+    "ک.init",
+    "SIN.medi"
+   ],
+   "harvest": 10,
+   "probe": "کشف"
+  },
+  {
+   "id": "ng.0597",
+   "source": "v2:1014",
+   "groups": [
+    "ک.init",
+    "WAW.fina"
+   ],
+   "harvest": 25,
+   "probe": "کو"
+  },
+  {
+   "id": "ng.0598",
+   "source": "v1:55",
+   "groups": [
+    "ک.init",
+    "ل.medi"
+   ],
+   "harvest": 4,
+   "probe": "کلـ"
+  },
+  {
+   "id": "ng.0599",
+   "source": "v2:576",
+   "groups": [
+    "ک.init",
+    "م.fina"
+   ],
+   "harvest": 7,
+   "probe": "کم"
+  },
+  {
+   "id": "ng.0600",
+   "source": "v2:951+v1:534",
+   "groups": [
+    "ک.init",
+    "م.medi"
+   ],
+   "harvest": 1,
+   "probe": "کمـ"
+  },
+  {
+   "id": "ng.0600.ctx1",
+   "source": "v1:450+v2:951+v1:534",
+   "groups": [
+    "ک.init",
+    "م.medi"
+   ],
+   "harvest": 1,
+   "probe": "کما"
+  },
+  {
+   "id": "ng.0600.ctx6",
+   "source": "v1:450+v1:534",
+   "groups": [
+    "ک.init",
+    "م.medi"
+   ],
+   "harvest": 2,
+   "probe": "کمک"
+  },
+  {
+   "id": "ng.0601",
+   "source": "v2:519",
+   "groups": [
+    "ک.init",
+    "ن.fina"
+   ],
+   "harvest": 10,
+   "probe": "کن"
+  },
+  {
+   "id": "ng.0602",
+   "source": "v2:152",
+   "groups": [
+    "ک.init",
+    "ه.medi"
+   ],
+   "harvest": 1,
+   "probe": "کهـ"
+  },
+  {
+   "id": "ng.0603",
+   "source": "v1:497",
+   "groups": [
+    "ک.medi",
+    "ALEF.fina"
+   ],
+   "harvest": 2,
+   "probe": "ـکا"
+  },
+  {
+   "id": "ng.0604",
+   "source": "v1:784",
+   "groups": [
+    "ک.medi",
+    "BEH.medi"
+   ],
+   "harvest": 3,
+   "probe": "ـکبـ"
+  },
+  {
+   "id": "ng.0605",
+   "source": "v1:898",
+   "groups": [
+    "ک.medi",
+    "BEHF.fina"
+   ],
+   "harvest": 1,
+   "probe": "ـکب"
+  },
+  {
+   "id": "ng.0606",
+   "source": "v1:512",
+   "groups": [
+    "ک.medi",
+    "DAL.fina"
+   ],
+   "harvest": 1,
+   "probe": "ـکد"
+  },
+  {
+   "id": "ng.0607",
+   "source": "v1:944",
+   "groups": [
+    "ک.medi",
+    "RA.fina"
+   ],
+   "harvest": 3,
+   "probe": "ـکر"
+  },
+  {
+   "id": "ng.0608",
+   "source": "v2:579",
+   "groups": [
+    "ک.medi",
+    "SIN.medi"
+   ],
+   "harvest": 1,
+   "probe": "ـکسـ"
+  },
+  {
+   "id": "ng.0609",
+   "source": "v1:659",
+   "groups": [
+    "ک.medi",
+    "WAW.fina"
+   ],
+   "harvest": 2,
+   "probe": "ـکو"
+  },
+  {
+   "id": "ng.0610",
+   "source": "v2:1022",
+   "groups": [
+    "ک.medi",
+    "YEH.fina"
+   ],
+   "harvest": 1,
+   "probe": "ـکی"
+  },
+  {
+   "id": "ng.0611",
+   "source": "v2:203",
+   "groups": [
+    "ک.medi",
+    "م.fina"
+   ],
+   "harvest": 0,
+   "probe": "ـکم"
+  },
+  {
+   "id": "ng.0612",
+   "source": "v2:645",
+   "groups": [
+    "ک.medi",
+    "ن.fina"
+   ],
+   "harvest": 1,
+   "probe": "ـکن"
+  },
+  {
+   "id": "ng.0613",
+   "source": "v1:468",
+   "groups": [
+    "ک.medi",
+    "ه.fina"
+   ],
+   "harvest": 0,
+   "probe": "ـکه"
+  },
+  {
+   "id": "ng.0614",
+   "source": "v2:240",
+   "groups": [
+    "گ.init",
+    "ALEF.fina"
+   ],
+   "harvest": 5,
+   "probe": "گا"
+  },
+  {
+   "id": "ng.0615",
+   "source": "v1:495",
+   "groups": [
+    "گ.init",
+    "BEH.medi"
+   ],
+   "harvest": 11,
+   "probe": "گنج"
+  },
+  {
+   "id": "ng.0616",
+   "source": "v1:586",
+   "groups": [
+    "گ.init",
+    "DAL.fina"
+   ],
+   "harvest": 5,
+   "probe": "گد"
+  },
+  {
+   "id": "ng.0616.ctx25",
+   "source": "v1:586",
+   "groups": [
+    "گ.init",
+    "DAL.fina"
+   ],
+   "harvest": 1,
+   "probe": "تأثیرگذار"
+  },
+  {
+   "id": "ng.0617",
+   "source": "v2:536",
+   "groups": [
+    "گ.init",
+    "FEH.medi"
+   ],
+   "harvest": 2,
+   "probe": "گفـ"
+  },
+  {
+   "id": "ng.0618",
+   "source": "v1:999",
+   "groups": [
+    "گ.init",
+    "JIM.fina"
+   ],
+   "harvest": 5,
+   "probe": "گچ"
+  },
+  {
+   "id": "ng.0619",
+   "source": "v1:903",
+   "groups": [
+    "گ.init",
+    "RA.fina"
+   ],
+   "harvest": 25,
+   "probe": "گر"
+  },
+  {
+   "id": "ng.0621",
+   "source": "v2:1013",
+   "groups": [
+    "گ.init",
+    "WAW.fina"
+   ],
+   "harvest": 9,
+   "probe": "گو"
+  },
+  {
+   "id": "ng.0622",
+   "source": "v2:1032",
+   "groups": [
+    "گ.init",
+    "ل.fina"
+   ],
+   "harvest": 7,
+   "probe": "گل"
+  },
+  {
+   "id": "ng.0623",
+   "source": "v2:729",
+   "groups": [
+    "گ.medi",
+    "ALEF.fina"
+   ],
+   "harvest": 2,
+   "probe": "ـگا"
+  },
+  {
+   "id": "ng.0624",
+   "source": "v1:829",
+   "groups": [
+    "گ.medi",
+    "BEH.medi"
+   ],
+   "harvest": 2,
+   "probe": "ـگبـ"
+  },
+  {
+   "id": "ng.0626",
+   "source": "v1:14",
+   "groups": [
+    "گ.medi",
+    "RA.fina"
+   ],
+   "harvest": 4,
+   "probe": "ـگر"
+  },
+  {
+   "id": "ng.0627",
+   "source": "v1:84",
+   "groups": [
+    "گ.medi",
+    "WAW.fina"
+   ],
+   "harvest": 3,
+   "probe": "ـگو"
+  },
+  {
+   "id": "ng.0628",
+   "source": "v2:247",
+   "groups": [
+    "گ.medi",
+    "YEH.fina"
+   ],
+   "harvest": 2,
+   "probe": "ـگی"
+  },
+  {
+   "id": "ng.0629",
+   "source": "v2:640+v1:792",
+   "groups": [
+    "گ.medi",
+    "ل.fina"
+   ],
+   "harvest": 2,
+   "probe": "ـگل"
+  },
+  {
+   "id": "ng.uni0640uni0637uni062D",
+   "source": "v1:220",
+   "groups": [
+    "TA.medi",
+    "JIM.fina"
+   ],
+   "harvest": 1,
+   "probe": "سطح"
+  },
+  {
+   "id": "ng.uni0640uni0639uni0646uni06CC",
+   "source": "v1:844",
+   "groups": [
+    "AIN.medi",
+    "BEH.medi",
+    "YEH.fina"
+   ],
+   "harvest": 1,
+   "probe": "ـعبی"
+  },
+  {
+   "id": "ng.uni0640uni0645uni06A9",
+   "source": "v1:534+v1:374",
+   "groups": [
+    "م.medi",
+    "ک.fina"
+   ],
+   "harvest": 2,
+   "probe": "ـمک"
+  },
+  {
+   "id": "ng.uni06A9uni0628uni0631",
+   "source": "v1:414",
+   "groups": [
+    "ک.init",
+    "BEH.medi",
+    "RA.fina"
+   ],
+   "harvest": 1,
+   "probe": "کبر"
+  },
+  {
+   "id": "ng.uni06A9uni0647",
+   "source": "v1:61",
+   "groups": [
+    "ک.init",
+    "ه.fina"
+   ],
+   "harvest": 1,
+   "probe": "که"
+  }
+ ]
+}

@@ -1,9 +1,11 @@
 # Heli Matn Hand: a font built from both handwriting collections
 
 This directory turns the **2,200 Apple Pencil samples** in both committed databases into an installable
-OpenType font, **Heli Matn Hand**. The current release is **v43**.
-[Compare v27, v43 and the handwriting](output/audit/v27_v43.png), [inspect the eight original words](output/audit/v19_v43.png) or read the
-[manual audit](output/AUDIT.md). Versions 20–43 use visual comparisons and independent readings without OCR.
+OpenType font, **Heli Matn Hand**. The current release is **v99**.
+[Compare v43, v71, v99 and the captures](output/REPORT.md) or browse the
+[biggest improvements](output/audit/v99/gains-01.png), [largest declines](output/audit/v99/declines-01.png)
+and [lowest-scoring examples](output/audit/v99/lowest-01.png).
+The v99 review used local image measurements and independent sub-agents for reading.
 
 | Database | Fingerprint | Samples | Content |
 |---|---|---:|---|
@@ -12,12 +14,12 @@ OpenType font, **Heli Matn Hand**. The current release is **v43**.
 
 | Deliverable | Path |
 |---|---|
-| Font | [v43 TTF](output/fonts/HeliMatnHand-v43.ttf) · [v43 WOFF2](output/fonts/HeliMatnHand-v43.woff2) · [All releases](output/fonts/) |
+| Font | [v99 TTF](output/fonts/HeliMatnHand-v99.ttf) · [v99 WOFF2](output/fonts/HeliMatnHand-v99.woff2) · [All releases](output/fonts/) |
 | Handwriting vs. font sheets | `output/showcase/db_comparison_holdout_*.png` (all 220 held-out samples), `db_comparison_harvest.png` |
 | Random-text sheets | `output/showcase/random_{pseudo,phrases,sentences,numeric}.png`, `random_mixed_fallback.png` |
 | Glyph table, live tester | `output/showcase/glyph_table.png`, `output/showcase/index.html` |
 | Iteration log | `output/ITERATIONS.md`, `output/iterations/summary.json`, `output/iterations/<v>/{config,metrics}.json` and historical OCR results |
-| Visual audit (current and historical) | `output/AUDIT.md`, `output/audit/v43/` and `output/audit/v19_v43.png` |
+| Visual audit (current and historical) | `output/AUDIT.md`, [v99 ledger](output/audit/v99/LEDGER.md) and [paired scores](output/audit/v99/scores.csv) |
 | OCR baseline on the handwriting | `output/ocr/baseline_handwriting.json` |
 | Report | `output/REPORT.md` |
 
@@ -28,6 +30,7 @@ The filename follows the iteration number. The embedded version remains as origi
 
 | Release | TTF | WOFF2 | Source | Embedded version |
 |---|---|---|---|---|
+| v99 | [Download](output/fonts/HeliMatnHand-v99.ttf) | [Download](output/fonts/HeliMatnHand-v99.woff2) | [Build configuration](output/iterations/v99/config.json) | 6.99 |
 | v43 | [Download](output/fonts/HeliMatnHand-v43.ttf) | [Download](output/fonts/HeliMatnHand-v43.woff2) | [Build configuration](output/iterations/v43/config.json) | 6.43 |
 | v27 | [Download](output/fonts/HeliMatnHand-v27.ttf) | [Download](output/fonts/HeliMatnHand-v27.woff2) | `4846707` | 6.27 |
 | v19 | [Download](output/fonts/HeliMatnHand-v19.ttf) | [Download](output/fonts/HeliMatnHand-v19.woff2) | `1cfe44e` | 6.19 |
@@ -93,7 +96,7 @@ mkdir -p vendor && curl -sL -o vendor/vz.zip \
 Vazirmatn is used as the layout prior for segmentation and as the fallback when rendering. It is never
 shipped inside the font.
 
-## Rebuild v43 without OCR
+## Rebuild v99 without OCR
 
 Run these commands from `font/` after setup. The labelled sheets require Pillow with RAQM and the
 FriBidi runtime (Ubuntu package `libfribidi0`). No API key is required.
@@ -101,11 +104,23 @@ FriBidi runtime (Ubuntu package `libfribidi0`). No API key is required.
 ```sh
 .venv/bin/python -m hwfont verify
 .venv/bin/python -c "from hwfont.harvest import harvest; harvest(r2=True, name='library_r3', ranker='anatomy')"
-.venv/bin/python -m hwfont version v43 --no-ocr --config output/iterations/v43/config.json
-.venv/bin/python -m hwfont showcase --version v43
-.venv/bin/python -m hwfont.review
+.venv/bin/python -m hwfont version v99 --no-ocr --config output/iterations/v99/config.json
+.venv/bin/python -m hwfont showcase --version v99
 .venv/bin/python -m pytest tests -q
 ```
+
+To regenerate the v99 comparison locally on Linux, also build the v71 checkpoint in the work directory.
+The comparison uses the archived v43 and v99 binaries. It reuses the frozen split and the original reading records.
+
+```sh
+.venv/bin/python -m hwfont version v71 --config output/iterations/v71/config.json
+.venv/bin/python -m hwfont.fidelity
+.venv/bin/python -m hwfont.gallery
+```
+
+Run `.venv/bin/python -m hwfont.comparison 99` to replay a numbered trial from 44 through 99
+on the harvest only. See the [ledger](output/audit/v99/LEDGER.md) for settings and results.
+From v44 the `refinement` object applies captured strokes, curves and mark adjustments after the v43 review.
 
 The `review` number in a round-4 config applies the corresponding manual edits in
 `hwfont/curate.py` after the v19 selection. Patterns use body groups. A leading or trailing

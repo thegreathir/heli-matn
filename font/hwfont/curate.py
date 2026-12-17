@@ -289,7 +289,14 @@ class Review:
             self.alternate(pattern, prior, nxt="ـج")
 
 
-def revise(model, lib, version):
+def revise(model, lib, version, refinement=None):
+    if refinement is not None:
+        from .refine import apply
+        if version <= 43:
+            raise ValueError("Refinement needs a new review number")
+        revise(model, lib, 43)
+        apply(model, lib, refinement)
+        return
     if version not in range(20, 44):
         raise ValueError(f"Unknown manual review version {version}")
     model.contexts = []

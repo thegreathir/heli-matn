@@ -1,6 +1,6 @@
 # Heli Matn Hand iteration log
 
-**Shipped version `v43`** (see [REPORT.md](REPORT.md) for why; visual audit in [AUDIT.md](AUDIT.md), consistency checks in [CONSISTENCY.md](CONSISTENCY.md)).
+**Shipped version `v99`** (see [REPORT.md](REPORT.md) for why; visual audit in [AUDIT.md](AUDIT.md), consistency checks in [CONSISTENCY.md](CONSISTENCY.md)).
 
 Each version is a complete font. **Visual** = mean similarity to the 220 held-out handwriting samples (110 from each database; never used to build glyphs). **OCR** = `gpt-6.2-astra` zero-shot character error rate (lower is better) on the font rendering of the same held-out texts, and on 180 unseen strings (80 pseudo-words, 50 phrases, 20 sentences, 30 numeric strings).
 
@@ -55,6 +55,9 @@ Reference: Astra reads the **original held-out handwriting** at **18.2% CER** (6
 | `v41` | Distinguish the teeth before mim | 0.686 | 2.19 | 0.561 | — | — | — | — | — | — | — | — |
 | `v42` | Keep the dot near its own tooth | 0.687 | 2.18 | 0.561 | — | — | — | — | — | — | — | — |
 | `v43` | Separate the nun dot in نژادی | 0.687 | 2.18 | 0.561 | — | — | — | — | — | — | — | — |
+| `v69` | Refine shared bowls, loops, mark clearance, spacing and numerals | 0.691 | 2.15 | 0.565 | — | — | — | — | — | — | — | — |
+| `v71` | Use local mark adjustments for crowded joins and preserve the ordinary teh bar | 0.690 | 2.15 | 0.565 | — | — | — | — | — | — | — | — |
+| `v99` | Separate medial heads and balance Persian curves, marks and repeated kashida | 0.692 | 2.12 | 0.566 | — | — | — | — | — | — | — | — |
 
 ### `v1`
 
@@ -231,4 +234,16 @@ Use full clearance for با only before an isolated ain bowl. Retain the ordinar
 ### `v43`
 
 Keep the upper dot outside the zhe loop before an isolated alef. Recheck all shared joins and contextual alternates.
+
+### `v69`
+
+Keep both strokes of the angular ending in تاریخ. Separate the marks inside ساندویچ. See the refinement report for all harvest trials v44–v69.
+
+### `v71`
+
+Recheck the paired blind readings, all six sizes and all shared bodies. See the report for the full v44–v71 harvest experiments.
+
+### `v99`
+
+Compare the release with the v43 archive and the v71 checkpoint in REPORT.md. The refinement ledger covers v44–v99.
 

@@ -1,0 +1,827 @@
+[
+ {
+  "key": "v2:883",
+  "text": "تیک‌تاک",
+  "row": 1,
+  "middle": "v99",
+  "frozen": false,
+  "votes": [
+   "v99",
+   "v99"
+  ]
+ },
+ {
+  "key": "v2:753",
+  "text": "حجج",
+  "row": 2,
+  "middle": "v99",
+  "frozen": false,
+  "votes": [
+   "v99",
+   "v99"
+  ]
+ },
+ {
+  "key": "v1:85",
+  "text": "ساندویچ",
+  "row": 3,
+  "middle": "v43",
+  "frozen": false,
+  "votes": [
+   "v99",
+   "v99"
+  ]
+ },
+ {
+  "key": "v2:32",
+  "text": "متکئ",
+  "row": 4,
+  "middle": "v43",
+  "frozen": true,
+  "votes": [
+   "tie",
+   "tie"
+  ]
+ },
+ {
+  "key": "v1:487",
+  "text": "تصاحب",
+  "row": 5,
+  "middle": "v43",
+  "frozen": true,
+  "votes": [
+   "tie",
+   "tie"
+  ]
+ },
+ {
+  "key": "v1:939",
+  "text": "رأی‌گیری",
+  "row": 6,
+  "middle": "v99",
+  "frozen": false,
+  "votes": [
+   "v99",
+   "v99"
+  ]
+ },
+ {
+  "key": "v1:608",
+  "text": "علی‌رغم",
+  "row": 7,
+  "middle": "v99",
+  "frozen": true,
+  "votes": [
+   "tie",
+   "v43"
+  ]
+ },
+ {
+  "key": "v1:467",
+  "text": "رؤسا",
+  "row": 8,
+  "middle": "v43",
+  "frozen": true,
+  "votes": [
+   "v43",
+   "v43"
+  ]
+ },
+ {
+  "key": "v2:573",
+  "text": "پنجره باز است؛ باد آمد",
+  "row": 9,
+  "middle": "v43",
+  "frozen": false,
+  "votes": [
+   "v99",
+   "v99"
+  ]
+ },
+ {
+  "key": "v2:521",
+  "text": "حتماً، فردا می‌آیم",
+  "row": 10,
+  "middle": "v43",
+  "frozen": true,
+  "votes": [
+   "v43",
+   "v43"
+  ]
+ },
+ {
+  "key": "v2:498",
+  "text": "علم، هنر و ادب",
+  "row": 11,
+  "middle": "v99",
+  "frozen": false,
+  "votes": [
+   "v43",
+   "v43"
+  ]
+ },
+ {
+  "key": "v2:1036",
+  "text": "صدای آب آرامش می‌دهد",
+  "row": 12,
+  "middle": "v99",
+  "frozen": true,
+  "votes": [
+   "v99",
+   "v99"
+  ]
+ },
+ {
+  "key": "v2:544",
+  "text": "باران آمد؛ هوا خنک شد",
+  "row": 13,
+  "middle": "v99",
+  "frozen": true,
+  "votes": [
+   "tie",
+   "v43"
+  ]
+ },
+ {
+  "key": "v1:333",
+  "text": "برگ",
+  "row": 14,
+  "middle": "v99",
+  "frozen": true,
+  "votes": [
+   "tie",
+   "tie"
+  ]
+ },
+ {
+  "key": "v1:631",
+  "text": "منحصراً",
+  "row": 15,
+  "middle": "v99",
+  "frozen": false,
+  "votes": [
+   "v43",
+   "v99"
+  ]
+ },
+ {
+  "key": "v1:671",
+  "text": "بپذیرم",
+  "row": 16,
+  "middle": "v99",
+  "frozen": false,
+  "votes": [
+   "v99",
+   "v99"
+  ]
+ },
+ {
+  "key": "v2:13",
+  "text": "۱۲۳",
+  "row": 17,
+  "middle": "v43",
+  "frozen": false,
+  "votes": [
+   "v43",
+   "v99"
+  ]
+ },
+ {
+  "key": "v1:705",
+  "text": "کاپ",
+  "row": 18,
+  "middle": "v43",
+  "frozen": true,
+  "votes": [
+   "tie",
+   "tie"
+  ]
+ },
+ {
+  "key": "v1:392",
+  "text": "لیگ",
+  "row": 19,
+  "middle": "v99",
+  "frozen": true,
+  "votes": [
+   "tie",
+   "v43"
+  ]
+ },
+ {
+  "key": "v1:875",
+  "text": "عضلانی",
+  "row": 20,
+  "middle": "v43",
+  "frozen": true,
+  "votes": [
+   "tie",
+   "tie"
+  ]
+ },
+ {
+  "key": "v2:1017",
+  "text": "غار تاریک",
+  "row": 21,
+  "middle": "v99",
+  "frozen": true,
+  "votes": [
+   "v43",
+   "tie"
+  ]
+ },
+ {
+  "key": "v2:659",
+  "text": "ظـفر",
+  "row": 22,
+  "middle": "v99",
+  "frozen": false,
+  "votes": [
+   "v99",
+   "v99"
+  ]
+ },
+ {
+  "key": "v1:47",
+  "text": "شطرنج",
+  "row": 23,
+  "middle": "v43",
+  "frozen": false,
+  "votes": [
+   "v99",
+   "v99"
+  ]
+ },
+ {
+  "key": "v1:268",
+  "text": "خشک",
+  "row": 24,
+  "middle": "v43",
+  "frozen": false,
+  "votes": [
+   "v99",
+   "v99"
+  ]
+ },
+ {
+  "key": "v2:708",
+  "text": "تـــا فردا",
+  "row": 25,
+  "middle": "v43",
+  "frozen": false,
+  "votes": [
+   "v43",
+   "v43"
+  ]
+ },
+ {
+  "key": "v2:467",
+  "text": "سال ۱۴۰۵",
+  "row": 26,
+  "middle": "v43",
+  "frozen": true,
+  "votes": [
+   "v99",
+   "v99"
+  ]
+ },
+ {
+  "key": "v2:425",
+  "text": "۵۸٫۹",
+  "row": 27,
+  "middle": "v99",
+  "frozen": false,
+  "votes": [
+   "v43",
+   "v43"
+  ]
+ },
+ {
+  "key": "v2:963",
+  "text": "خواب و بیداری",
+  "row": 28,
+  "middle": "v99",
+  "frozen": false,
+  "votes": [
+   "v43",
+   "v43"
+  ]
+ },
+ {
+  "key": "v1:710",
+  "text": "تشریح",
+  "row": 29,
+  "middle": "v43",
+  "frozen": false,
+  "votes": [
+   "v99",
+   "v99"
+  ]
+ },
+ {
+  "key": "v2:30",
+  "text": "مکافئ",
+  "row": 30,
+  "middle": "v99",
+  "frozen": true,
+  "votes": [
+   "v99",
+   "v99"
+  ]
+ },
+ {
+  "key": "v1:187",
+  "text": "ترس",
+  "row": 31,
+  "middle": "v99",
+  "frozen": true,
+  "votes": [
+   "v43",
+   "v43"
+  ]
+ },
+ {
+  "key": "v1:157",
+  "text": "چپ",
+  "row": 32,
+  "middle": "v99",
+  "frozen": true,
+  "votes": [
+   "tie",
+   "tie"
+  ]
+ },
+ {
+  "key": "v1:481",
+  "text": "وضوح",
+  "row": 33,
+  "middle": "v99",
+  "frozen": true,
+  "votes": [
+   "v43",
+   "v43"
+  ]
+ },
+ {
+  "key": "v1:571",
+  "text": "بازپرس",
+  "row": 34,
+  "middle": "v99",
+  "frozen": true,
+  "votes": [
+   "v99",
+   "v99"
+  ]
+ },
+ {
+  "key": "v1:384",
+  "text": "مشخص",
+  "row": 35,
+  "middle": "v99",
+  "frozen": true,
+  "votes": [
+   "v43",
+   "v99"
+  ]
+ },
+ {
+  "key": "v2:697",
+  "text": "امـید",
+  "row": 36,
+  "middle": "v43",
+  "frozen": true,
+  "votes": [
+   "v99",
+   "v99"
+  ]
+ },
+ {
+  "key": "v1:188",
+  "text": "پی",
+  "row": 37,
+  "middle": "v43",
+  "frozen": true,
+  "votes": [
+   "tie",
+   "v99"
+  ]
+ },
+ {
+  "key": "v2:717",
+  "text": "آفریـــن بر تو",
+  "row": 38,
+  "middle": "v43",
+  "frozen": false,
+  "votes": [
+   "tie",
+   "v43"
+  ]
+ },
+ {
+  "key": "v2:902",
+  "text": "چشم در چشم",
+  "row": 39,
+  "middle": "v43",
+  "frozen": true,
+  "votes": [
+   "v99",
+   "tie"
+  ]
+ },
+ {
+  "key": "v2:599",
+  "text": "چرا دیر کردی؟",
+  "row": 40,
+  "middle": "v99",
+  "frozen": true,
+  "votes": [
+   "tie",
+   "tie"
+  ]
+ },
+ {
+  "key": "v1:725",
+  "text": "منصفه",
+  "row": 41,
+  "middle": "v99",
+  "frozen": true,
+  "votes": [
+   "tie",
+   "tie"
+  ]
+ },
+ {
+  "key": "v2:1",
+  "text": "رود",
+  "row": 42,
+  "middle": "v99",
+  "frozen": true,
+  "votes": [
+   "v43",
+   "v43"
+  ]
+ },
+ {
+  "key": "v1:300",
+  "text": "نزدم",
+  "row": 43,
+  "middle": "v99",
+  "frozen": false,
+  "votes": [
+   "v99",
+   "v99"
+  ]
+ },
+ {
+  "key": "v1:306",
+  "text": "چرخ",
+  "row": 44,
+  "middle": "v43",
+  "frozen": false,
+  "votes": [
+   "v99",
+   "v99"
+  ]
+ },
+ {
+  "key": "v2:361",
+  "text": "۸۰۲",
+  "row": 45,
+  "middle": "v43",
+  "frozen": false,
+  "votes": [
+   "v99",
+   "v99"
+  ]
+ },
+ {
+  "key": "v1:927",
+  "text": "رؤیابافی",
+  "row": 46,
+  "middle": "v99",
+  "frozen": true,
+  "votes": [
+   "v43",
+   "v43"
+  ]
+ },
+ {
+  "key": "v2:320",
+  "text": "۲۹",
+  "row": 47,
+  "middle": "v43",
+  "frozen": true,
+  "votes": [
+   "v43",
+   "v43"
+  ]
+ },
+ {
+  "key": "v2:1060",
+  "text": "خوشنویسی هنر زیبایی است",
+  "row": 48,
+  "middle": "v99",
+  "frozen": true,
+  "votes": [
+   "v43",
+   "v43"
+  ]
+ },
+ {
+  "key": "v2:187",
+  "text": "طرح نو",
+  "row": 49,
+  "middle": "v43",
+  "frozen": true,
+  "votes": [
+   "v99",
+   "v43"
+  ]
+ },
+ {
+  "key": "v2:701",
+  "text": "بسیـــار عالی",
+  "row": 50,
+  "middle": "v99",
+  "frozen": false,
+  "votes": [
+   "v43",
+   "v43"
+  ]
+ },
+ {
+  "key": "v2:209",
+  "text": "حج",
+  "row": 51,
+  "middle": "v43",
+  "frozen": false,
+  "votes": [
+   "v99",
+   "v99"
+  ]
+ },
+ {
+  "key": "v2:710",
+  "text": "عجـــب هوایی",
+  "row": 52,
+  "middle": "v43",
+  "frozen": false,
+  "votes": [
+   "tie",
+   "tie"
+  ]
+ },
+ {
+  "key": "v1:101",
+  "text": "ای",
+  "row": 53,
+  "middle": "v43",
+  "frozen": false,
+  "votes": [
+   "v99",
+   "v99"
+  ]
+ },
+ {
+  "key": "v1:429",
+  "text": "آرنج",
+  "row": 54,
+  "middle": "v43",
+  "frozen": false,
+  "votes": [
+   "v99",
+   "v99"
+  ]
+ },
+ {
+  "key": "v2:827",
+  "text": "جمع عمومی",
+  "row": 55,
+  "middle": "v99",
+  "frozen": true,
+  "votes": [
+   "tie",
+   "tie"
+  ]
+ },
+ {
+  "key": "v2:438",
+  "text": "۲۰٪",
+  "row": 56,
+  "middle": "v99",
+  "frozen": true,
+  "votes": [
+   "v99",
+   "v99"
+  ]
+ },
+ {
+  "key": "v2:949",
+  "text": "پشت و رو",
+  "row": 57,
+  "middle": "v43",
+  "frozen": true,
+  "votes": [
+   "v43",
+   "v43"
+  ]
+ },
+ {
+  "key": "v1:28",
+  "text": "بچرخ",
+  "row": 58,
+  "middle": "v43",
+  "frozen": false,
+  "votes": [
+   "v43",
+   "v43"
+  ]
+ },
+ {
+  "key": "v2:417",
+  "text": "۱۰٫۵",
+  "row": 59,
+  "middle": "v43",
+  "frozen": false,
+  "votes": [
+   "v99",
+   "v99"
+  ]
+ },
+ {
+  "key": "v1:45",
+  "text": "تاریخ",
+  "row": 60,
+  "middle": "v99",
+  "frozen": false,
+  "votes": [
+   "v99",
+   "v99"
+  ]
+ },
+ {
+  "key": "v2:493",
+  "text": "پدر، مادر و خواهر",
+  "row": 61,
+  "middle": "v99",
+  "frozen": false,
+  "votes": [
+   "v43",
+   "v43"
+  ]
+ },
+ {
+  "key": "v1:651",
+  "text": "مآل",
+  "row": 62,
+  "middle": "v99",
+  "frozen": true,
+  "votes": [
+   "tie",
+   "tie"
+  ]
+ },
+ {
+  "key": "v1:172",
+  "text": "بعضی",
+  "row": 63,
+  "middle": "v43",
+  "frozen": true,
+  "votes": [
+   "tie",
+   "v99"
+  ]
+ },
+ {
+  "key": "v1:574",
+  "text": "آغشته",
+  "row": 64,
+  "middle": "v99",
+  "frozen": true,
+  "votes": [
+   "v99",
+   "v99"
+  ]
+ },
+ {
+  "key": "v2:17",
+  "text": "سـلام",
+  "row": 65,
+  "middle": "v99",
+  "frozen": false,
+  "votes": [
+   "v43",
+   "v43"
+  ]
+ },
+ {
+  "key": "v1:793",
+  "text": "انعطاف",
+  "row": 66,
+  "middle": "v99",
+  "frozen": true,
+  "votes": [
+   "tie",
+   "tie"
+  ]
+ },
+ {
+  "key": "v2:19",
+  "text": "هوا خوب است",
+  "row": 67,
+  "middle": "v99",
+  "frozen": true,
+  "votes": [
+   "v43",
+   "v43"
+  ]
+ },
+ {
+  "key": "v1:1061",
+  "text": "کژفهمی",
+  "row": 68,
+  "middle": "v99",
+  "frozen": true,
+  "votes": [
+   "tie",
+   "v99"
+  ]
+ },
+ {
+  "key": "v2:973",
+  "text": "تخت چوبی",
+  "row": 69,
+  "middle": "v99",
+  "frozen": true,
+  "votes": [
+   "tie",
+   "tie"
+  ]
+ },
+ {
+  "key": "v2:716",
+  "text": "بـــاور نکردنی",
+  "row": 70,
+  "middle": "v99",
+  "frozen": true,
+  "votes": [
+   "v43",
+   "v43"
+  ]
+ },
+ {
+  "key": "v1:121",
+  "text": "رأس",
+  "row": 71,
+  "middle": "v43",
+  "frozen": false,
+  "votes": [
+   "v99",
+   "v99"
+  ]
+ },
+ {
+  "key": "v2:507",
+  "text": "پیچ، مهره و آچار",
+  "row": 72,
+  "middle": "v43",
+  "frozen": false,
+  "votes": [
+   "v43",
+   "v43"
+  ]
+ },
+ {
+  "key": "v2:732",
+  "text": "ـگر",
+  "row": 73,
+  "middle": "v43",
+  "frozen": false,
+  "votes": [
+   "v43",
+   "v43"
+  ]
+ },
+ {
+  "key": "v2:914",
+  "text": "۹۹۹",
+  "row": 74,
+  "middle": "v99",
+  "frozen": false,
+  "votes": [
+   "v43",
+   "v43"
+  ]
+ },
+ {
+  "key": "v1:326",
+  "text": "شلوغ",
+  "row": 75,
+  "middle": "v99",
+  "frozen": false,
+  "votes": [
+   "v43",
+   "v99"
+  ]
+ }
+]
