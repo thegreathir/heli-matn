@@ -197,3 +197,70 @@ def test_hem_before_tooth_keeps_rounded_mim():
         assert "ng.0579.ctx51" in {g[0] for g in shape(f.hbfont, word)}
     for size in SIZES:
         assert not list(scan(ttf, words, size))
+
+
+def test_connected_tooth_preserved_across_finals_and_contexts():
+    """Connected ی/ب/ت/ن must keep a visible tooth before ن، ف، و and final ب/ت."""
+    from scipy.signal import find_peaks
+
+    ttf = release_path("v101")
+    f = shaper(str(ttf))
+    bod = Bodies(ttf)
+
+    def body_peaks(text):
+        arr = np.asarray(bod.render(text, 0.160, pad=20)) < 128
+        cols = np.where(arr.any(0))[0]
+        arr = arr[:, cols[0] : cols[-1] + 1]
+        h = arr.shape[0]
+        height = h - np.where(arr.any(0), arr.argmax(0), h)
+        peaks, _ = find_peaks(np.r_[-1000, height, -1000], prominence=10, distance=18)
+        return [int(height[x - 1]) for x in peaks]
+
+    # Single-glyph peak counts for recut BEH.medi + final joins and contextual alternates.
+    assert len(tooth_profile(f, "ng.0359")) == 3
+    yen_ctx = next(
+        name for name, *_ in shape(f.hbfont, "همین") if name.startswith("ng.0359.ctx")
+    )
+    assert len(tooth_profile(f, yen_ctx)) == 3
+    assert len(tooth_profile(f, "ng.0351")) == 2
+    assert len(tooth_profile(f, "ng.0128")) == 3
+    behf_ctx = next(
+        name
+        for name, *_ in shape(f.hbfont, "عیب")
+        if name.startswith("body.BEHF.fina.ctx")
+    )
+    assert len(tooth_profile(f, behf_ctx)) == 2
+
+    # Differential check: inserting connected ی adds a peak (never swallowed).
+    for without_yeh, with_yeh in [
+        ("همن", "همین"),
+        ("ماشن", "ماشین"),
+        ("دلنشن", "دلنشین"),
+        ("سمن", "سمین"),
+        ("لطف", "لطیف"),
+        ("سف", "سیف"),
+        ("شوه", "شیوه"),
+        ("سمو", "سمیو"),
+        ("عب", "عیب"),
+        ("ببب", "ببیب"),
+    ]:
+        assert len(body_peaks(with_yeh)) > len(body_peaks(without_yeh)), (
+            without_yeh,
+            with_yeh,
+        )
+    probes = [
+        "همین",
+        "همین‌طور",
+        "ماشین",
+        "دلنشین",
+        "سمین",
+        "لطیف",
+        "سیف",
+        "شیوه",
+        "سمیو",
+        "عیب",
+        "ببیب",
+        "کیلو",
+    ]
+    for size in SIZES:
+        assert not list(scan(ttf, probes, size))

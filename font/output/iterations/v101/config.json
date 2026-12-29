@@ -1206,13 +1206,13 @@
   }
  },
  "build": {
-  "glyphs": 942,
+  "glyphs": 944,
   "cmap": 215,
   "ascent": 3025,
   "descent": -1868,
-  "bodies": 112,
+  "bodies": 113,
   "ngrams": 574,
-  "variants": 74,
+  "variants": 76,
   "marks": 73
  },
  "notes": "No external OCR. Capture comparisons, local raster audits and independent readings are documented in audit/v101."

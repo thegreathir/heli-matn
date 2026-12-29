@@ -105,8 +105,17 @@
   "groups": [
    "BEHF.fina"
   ],
-  "harvest": 41,
+  "harvest": 32,
   "probe": "گپ"
+ },
+ {
+  "id": "body.BEHF.fina.ctx56",
+  "source": "v2:532",
+  "groups": [
+   "BEHF.fina"
+  ],
+  "harvest": 9,
+  "probe": "کیپ"
  },
  {
   "id": "body.BEHF.isol",
@@ -2329,7 +2338,7 @@
  },
  {
   "id": "ng.0128",
-  "source": "v2:432",
+  "source": "v1:767+v1:811",
   "groups": [
    "BEH.medi",
    "ل.medi",
@@ -4598,7 +4607,7 @@
  },
  {
   "id": "ng.0351",
-  "source": "v1:784",
+  "source": "v1:834",
   "groups": [
    "BEH.medi",
    "WAW.fina"
@@ -4618,7 +4627,7 @@
  },
  {
   "id": "ng.0353",
-  "source": "v2:273",
+  "source": "v2:506",
   "groups": [
    "BEH.medi",
    "ف.fina"
@@ -4680,13 +4689,23 @@
  },
  {
   "id": "ng.0359",
-  "source": "v2:59",
+  "source": "v2:45",
   "groups": [
    "BEH.medi",
    "ن.fina"
   ],
-  "harvest": 7,
+  "harvest": 5,
   "probe": "ـبن"
+ },
+ {
+  "id": "ng.0359.ctx55",
+  "source": "v2:45",
+  "groups": [
+   "BEH.medi",
+   "ن.fina"
+  ],
+  "harvest": 2,
+  "probe": "همین"
  },
  {
   "id": "ng.0360",

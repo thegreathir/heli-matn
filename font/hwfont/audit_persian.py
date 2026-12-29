@@ -323,6 +323,8 @@ def check_profiles(model, path):
         "ل.init": 1,
         "ل.medi": 1,
         "ه.fina": 1,
+        "ن.fina": 2,
+        "WAW.fina": 1,
     }
     hb = shaper(str(path))
     rows = []

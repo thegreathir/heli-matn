@@ -17,9 +17,9 @@ HarfBuzz and FreeType tested 184,443 inputs per size at 16, 20, 24, 32, 40, 55 a
 | Inventory witnesses and reading samples | 824 + 488 |
 | Captures, including words, sentences, punctuation and digits | 2,200 |
 
-The new 1,554 cases exposed **841** flagged v100 renders across the seven sizes. The main issues were upper marks against the ک slash and hamza or multiple dots reaching into a preceding or following body. V101 clears all of them. The raster test flags two or more common pixels above 100/255 coverage, excluding intentional body seams. A single outline can still contain an unintended stroke. All 100 simple silhouettes with predictable peaks passed the separate [peak check](audit/v101/profiles.json).
+The new 1,554 cases exposed **841** flagged v100 renders across the seven sizes. The main issues were upper marks against the ک slash and hamza or multiple dots reaching into a preceding or following body. V101 clears all of them. The raster test flags two or more common pixels above 100/255 coverage, excluding intentional body seams. A single outline can still contain an unintended stroke. All 117 simple silhouettes with predictable peaks (now including `ن.fina` and `WAW.fina` joins) passed the separate [peak check](audit/v101/profiles.json).
 
-All 717 modeled bodies have witnesses. On 177,307 distinct inputs, the OpenType result matched the generator for glyph IDs, advances and detached mark origins. The 154,066 comparisons sharing the same skeletal contexts agreed after removing the marks. A separate randomized check passed 3,480 twin pairs. The TTF and decoded WOFF2 were compared across the pair suite. Both files passed OpenType Sanitizer. All 113 automated tests passed (with 1 skipped). Rebuilding from the saved configuration reproduced both fonts after normalizing the creation and modification times and the resulting checksum. The family retains 942 glyphs, 215 encoded characters, a 1,000-unit em, ascent 3,025 and descent −1,868.
+All 719 modeled bodies have witnesses. On 177,312 distinct inputs, the OpenType result matched the generator for glyph IDs, advances and detached mark origins. The 154,071 comparisons sharing the same skeletal contexts agreed after removing the marks. A separate randomized check passed 3,480 twin pairs. The TTF and decoded WOFF2 were compared across the pair suite. All 114 automated tests passed (with 1 skipped). Rebuilding from the saved configuration reproduced both fonts after normalizing the creation and modification times and the resulting checksum. The family retains 944 glyphs, 215 encoded characters, a 1,000-unit em, ascent 3,025 and descent −1,868.
 
 ## Geometry and shaping
 
@@ -27,11 +27,11 @@ The generator applies the v100 corrections first, then the recuts in `hwfont/joi
 
 - `ng.0100` and `ng.0604` use the same ک and tooth cuts. Their detached diagonals differ with available space. The generator trims only the high tips to keep the previous line metrics.
 - `ng.0326`, `ng.0357` and `body.uni0645.fina.TOOTH` use the same final loop. The standalone ending gets a 115-unit lead.
-- `ng.0359` uses the pen run from همین الآن. All three compact م alternates (`ng.0579.ctx51`, `ng.0586.ctx52` and `ng.0600.ctx53`) retain their rounded heads with an 85-unit exit before a medial tooth.
+- `ng.0359` (`ـین`), `ng.0353` (`ـیف`), `ng.0351` (`ـیو`) and `ng.0128` (`ـبلو`) use tooth-preserving captures or composed joins (`v2:45`, `v2:506`, `v1:834`, `ـبـ + ـلو`). All three compact م alternates (`ng.0579.ctx51`, `ng.0586.ctx52` and `ng.0600.ctx53`) retain their rounded heads with an 85-unit exit before a medial tooth. Two additional `calt` alternates supply a compact `ـین` (`0.88×` width, preserving all 3 peaks) after any `م.medi` and a right-shouldered `body.BEHF.fina` (`v2:532`) after any `BEH.medi`.
 - `ng.0338` uses an intact pair of medial teeth. For `ng.0148`, an overly tight captured pair made حبیبی harder to read. The release keeps the v100 head, trims the flat connectors and raises the first tooth. This context retains more space to accommodate repeated bars.
-- The v101 settings file records 16 small pen-path adjustments before stroking, 244 component anchor changes, 198 pair changes, 378 local mark adjustments and five overhang changes relative to the recut model. The stroke width is unchanged. The complete list is in `hwfont/positioning_v101.json`.
+- The v101 settings file records 16 small pen-path adjustments before stroking, 246 component anchor changes, 198 pair changes, 378 local mark adjustments and five overhang changes relative to the recut model. The stroke width is unchanged. The complete list is in `hwfont/positioning_v101.json`.
 
-The tooth ledger measures 358 initial and medial components on 278 bodies, including the unmodified and irregular ones. Crest positions and cut widths use capture pixels. The spacing ledger estimates horizontal distances between consecutive high points. It excludes ambiguous tooth cuts, heights outside 5–20 px, and distances outside 5–32 px. These figures guide inspection. A pen cut can include part of a valley, and its width need not equal the crest distance.
+The tooth ledger measures 359 initial and medial components on 279 bodies, including the unmodified and irregular ones. Crest positions and cut widths use capture pixels. The spacing ledger estimates horizontal distances between consecutive high points. It excludes ambiguous tooth cuts, heights outside 5–20 px, and distances outside 5–32 px. These figures guide inspection. A pen cut can include part of a valley, and its width need not equal the crest distance.
 
 ## Calibration and comparison
 
@@ -41,7 +41,7 @@ Measurements used the original translation-only scorer, collector scale and spli
 
 ## Independent reading
 
-Two separate subagents read shuffled numbered images with no key or external OCR. Each identified all 24 items, including all eight target words. At 32 px the reader marked این‌گونه as uncertain, and both noted tight clearance around شفته and شکم. A visual reading cannot establish the Unicode boundary. The shaping tests verify the control directly. See the [16 px results](audit/v101/readings-16.json) and [32 px results](audit/v101/readings-32.json).
+Two separate subagents read shuffled numbered images with no key or external OCR. Each identified all 24 items, including all eight target words (with zero hesitation on همین، همیشه and همیشه‌سبز). Both flagged the compact کنم tooth as uncertain (and the 16 px reader flagged شفته). A visual reading cannot establish the Unicode boundary. The shaping tests verify the control directly. See the [16 px results](audit/v101/readings-16.json) and [32 px results](audit/v101/readings-32.json).
 
 ## Remaining stress cases
 
@@ -49,13 +49,13 @@ A separate seed-997 sample of 25,000 six-letter strings includes rare hamza sequ
 
 | px | v100 | v101 | Resolved | New |
 |---:|---:|---:|---:|---:|
-| 16 | 1,508 | 1,178 | 398 | 68 |
-| 20 | 1,552 | 1,214 | 405 | 67 |
-| 24 | 1,634 | 1,300 | 415 | 81 |
-| 32 | 1,668 | 1,330 | 416 | 78 |
-| 40 | 1,699 | 1,370 | 411 | 82 |
-| 55 | 1,748 | 1,418 | 419 | 89 |
-| 80 | 1,762 | 1,440 | 417 | 95 |
+| 16 | 1,508 | 1,175 | 404 | 71 |
+| 20 | 1,552 | 1,213 | 411 | 72 |
+| 24 | 1,634 | 1,300 | 420 | 86 |
+| 32 | 1,668 | 1,328 | 423 | 83 |
+| 40 | 1,699 | 1,366 | 419 | 86 |
+| 55 | 1,748 | 1,419 | 426 | 97 |
+| 80 | 1,762 | 1,436 | 425 | 99 |
 
 ---
 

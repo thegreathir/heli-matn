@@ -138,6 +138,16 @@
   ]
  },
  {
+  "glyph": "ng.0044",
+  "expected": 4,
+  "heights": [
+   36,
+   59,
+   61,
+   64
+  ]
+ },
+ {
   "glyph": "ng.0059",
   "expected": 3,
   "heights": [
@@ -190,6 +200,25 @@
   ]
  },
  {
+  "glyph": "ng.0069",
+  "expected": 3,
+  "heights": [
+   41,
+   44,
+   66
+  ]
+ },
+ {
+  "glyph": "ng.0071",
+  "expected": 4,
+  "heights": [
+   84,
+   51,
+   53,
+   77
+  ]
+ },
+ {
   "glyph": "ng.0072",
   "expected": 3,
   "heights": [
@@ -222,6 +251,15 @@
   "heights": [
    48,
    72
+  ]
+ },
+ {
+  "glyph": "ng.0078",
+  "expected": 3,
+  "heights": [
+   26,
+   50,
+   82
   ]
  },
  {
@@ -269,6 +307,16 @@
   ]
  },
  {
+  "glyph": "ng.0113",
+  "expected": 4,
+  "heights": [
+   72,
+   45,
+   37,
+   38
+  ]
+ },
+ {
   "glyph": "ng.0114",
   "expected": 3,
   "heights": [
@@ -306,6 +354,15 @@
    32,
    31,
    43
+  ]
+ },
+ {
+  "glyph": "ng.0128",
+  "expected": 3,
+  "heights": [
+   48,
+   103,
+   50
   ]
  },
  {
@@ -491,6 +548,15 @@
   ]
  },
  {
+  "glyph": "ng.0230",
+  "expected": 3,
+  "heights": [
+   59,
+   74,
+   78
+  ]
+ },
+ {
   "glyph": "ng.0231",
   "expected": 3,
   "heights": [
@@ -523,6 +589,25 @@
   "heights": [
    38,
    48
+  ]
+ },
+ {
+  "glyph": "ng.0253",
+  "expected": 3,
+  "heights": [
+   36,
+   59,
+   61
+  ]
+ },
+ {
+  "glyph": "ng.0254",
+  "expected": 4,
+  "heights": [
+   77,
+   48,
+   46,
+   38
   ]
  },
  {
@@ -602,6 +687,14 @@
   ]
  },
  {
+  "glyph": "ng.0320",
+  "expected": 2,
+  "heights": [
+   31,
+   64
+  ]
+ },
+ {
   "glyph": "ng.0325",
   "expected": 2,
   "heights": [
@@ -615,6 +708,15 @@
   "heights": [
    54,
    71
+  ]
+ },
+ {
+  "glyph": "ng.0328",
+  "expected": 3,
+  "heights": [
+   111,
+   102,
+   110
   ]
  },
  {
@@ -657,6 +759,14 @@
   ]
  },
  {
+  "glyph": "ng.0351",
+  "expected": 2,
+  "heights": [
+   47,
+   50
+  ]
+ },
+ {
   "glyph": "ng.0356",
   "expected": 2,
   "heights": [
@@ -678,6 +788,24 @@
   "heights": [
    39,
    53
+  ]
+ },
+ {
+  "glyph": "ng.0359",
+  "expected": 3,
+  "heights": [
+   76,
+   47,
+   58
+  ]
+ },
+ {
+  "glyph": "ng.0359.ctx55",
+  "expected": 3,
+  "heights": [
+   76,
+   47,
+   58
   ]
  },
  {
@@ -766,6 +894,16 @@
   ]
  },
  {
+  "glyph": "ng.0470",
+  "expected": 4,
+  "heights": [
+   45,
+   46,
+   57,
+   72
+  ]
+ },
+ {
   "glyph": "ng.0472",
   "expected": 4,
   "heights": [
@@ -786,6 +924,17 @@
   ]
  },
  {
+  "glyph": "ng.0474",
+  "expected": 5,
+  "heights": [
+   77,
+   57,
+   55,
+   64,
+   80
+  ]
+ },
+ {
   "glyph": "ng.0475",
   "expected": 4,
   "heights": [
@@ -803,6 +952,16 @@
    48,
    38,
    46
+  ]
+ },
+ {
+  "glyph": "ng.0488",
+  "expected": 4,
+  "heights": [
+   24,
+   28,
+   28,
+   42
   ]
  },
  {

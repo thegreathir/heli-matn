@@ -3507,20 +3507,20 @@
  "v101": {
   "description": "Compact Persian joins from intact pen runs, calibrated bearings and local anchors for the shared tooth family.",
   "visual": {
-   "similarity": 0.6928342900475046,
-   "chamfer_px": 2.1106504759029554,
-   "iou": 0.5670865017955058
+   "similarity": 0.6929067932828067,
+   "chamfer_px": 2.110805381718323,
+   "iou": 0.5671861768127828
   },
   "visual_by_dataset": {
    "v1": {
-    "similarity": 0.7054094387568939,
-    "chamfer_px": 1.9257545729223537,
-    "iou": 0.5828952141968815
+    "similarity": 0.7053771528880122,
+    "chamfer_px": 1.9281082051231917,
+    "iou": 0.5829833032810866
    },
    "v2": {
-    "similarity": 0.6802591413381152,
-    "chamfer_px": 2.295546378883557,
-    "iou": 0.5512777893941301
+    "similarity": 0.6804364336776012,
+    "chamfer_px": 2.2935025583134547,
+    "iou": 0.5513890503444789
    }
   },
   "visual_by_category": {
@@ -3529,23 +3529,23 @@
    "numerals": 0.7569180633387641,
    "punctuation": 0.6722124633669898,
    "repetitions": 0.7024740582023973,
-   "sentences": 0.6430222133604936,
+   "sentences": 0.6444152245993128,
    "tatweel": 0.636437906345884,
    "warmup": 0.6608652664962634,
-   "words": 0.7054094387568939
+   "words": 0.7053771528880122
   },
   "build": {
-   "glyphs": 942,
+   "glyphs": 944,
    "cmap": 215,
    "ascent": 3025,
    "descent": -1868,
-   "bodies": 112,
+   "bodies": 113,
    "ngrams": 574,
-   "variants": 74,
+   "variants": 76,
    "marks": 73
   },
   "fill_notes": [],
   "notes": "No external OCR. Capture comparisons, local raster audits and independent readings are documented in audit/v101.",
-  "seconds": 55.8
+  "seconds": 56.5
  }
 }

@@ -38,10 +38,10 @@ Median distance (px, aligned chamfer in glyph space) from the chosen shared body
 | FEH.init BEH.medi | `ng.0368` | `فت` 3.4 (12) ⚠, `قی` 2.6 (9), `قب` 1.4 (6), `فی` 2.2 (4) |
 | BEH.medi BEHF.fina | `ng.0339` | `یت` 2.4 (9), `یب` 4.5 (7), `بت` 4.2 (6), `یپ` 2.9 (5), `ئت` 6.5 (3) ⚠ |
 | SAD.init BEH.medi | `ng.0442` | `صب` 2.3 (20), `صن` 3.1 (5) ⚠, `ضب` 1.9 (4) |
-| BEH.medi ن.fina | `ng.0359` | `ین` 5.4 (25), `ئن` 4.9 (3) |
+| BEH.medi ن.fina | `ng.0359` | `ین` 4.8 (25), `ئن` 3.3 (3) |
 | SIN.init RA.fina | `ng.0467` | `سر` 4.4 (21), `شر` 2.5 (7) |
 | ک.init BEH.medi | `ng.0590` | `کی` 8.0 (12), `کت` 18.1 (9) ⚠, `کن` 11.5 (6) |
-| BEH.medi WAW.fina | `ng.0351` | `نو` 2.0 (9), `ئو` 4.0 (7) ⚠, `یو` 2.9 (6), `بو` 1.8 (4) |
+| BEH.medi WAW.fina | `ng.0351` | `نو` 2.0 (9), `ئو` 1.9 (7), `یو` 3.0 (6), `بو` 3.1 (4) |
 | JIM.medi ALEF.fina | `ng.0423` | `جا` 1.8 (18), `حا` 1.4 (8) |
 | JIM.medi BEH.medi | `ng.0424` | `خت` 2.4 (7), `خی` 2.7 (5), `جی` 2.3 (4), `حی` 1.8 (4), `خن` 4.6 (3) ⚠, `جن` 2.2 (3) |
 | BEH.medi JIM.medi | `ng.0343` | `نج` 3.1 (11) ⚠, `بخ` 2.4 (5), `تخ` 2.1 (5), `یچ` 1.8 (3) |
@@ -73,4 +73,4 @@ Median distance (px, aligned chamfer in glyph space) from the chosen shared body
 | TA.init RA.fina | `ng.0500` | `ظر` 2.3 (11), `طر` 21.0 (4) ⚠ |
 | SIN.init BEH.medi RA.fina | `ng.0186` | `شیر` 2.4 (7), `سبز` 2.3 (7) |
 
-123 n-grams serve two or more spellings with at least 3 instances each; 37 spelling cells flagged in the table above.
+123 n-grams serve two or more spellings with at least 3 instances each; 36 spelling cells flagged in the table above.

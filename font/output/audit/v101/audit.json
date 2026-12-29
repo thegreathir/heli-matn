@@ -209,49 +209,49 @@
    },
    "variants": {
     "16": {
-     "cases": 10440,
+     "cases": 10449,
      "mark": 0,
      "body": 0,
      "flagged": 0,
      "examples": []
     },
     "20": {
-     "cases": 10440,
+     "cases": 10449,
      "mark": 0,
      "body": 0,
      "flagged": 0,
      "examples": []
     },
     "24": {
-     "cases": 10440,
+     "cases": 10449,
      "mark": 0,
      "body": 0,
      "flagged": 0,
      "examples": []
     },
     "32": {
-     "cases": 10440,
+     "cases": 10449,
      "mark": 0,
      "body": 0,
      "flagged": 0,
      "examples": []
     },
     "40": {
-     "cases": 10440,
+     "cases": 10449,
      "mark": 0,
      "body": 0,
      "flagged": 0,
      "examples": []
     },
     "55": {
-     "cases": 10440,
+     "cases": 10449,
      "mark": 0,
      "body": 0,
      "flagged": 0,
      "examples": []
     },
     "80": {
-     "cases": 10440,
+     "cases": 10449,
      "mark": 0,
      "body": 0,
      "flagged": 0,
@@ -579,49 +579,49 @@
    },
    "inventory": {
     "16": {
-     "cases": 824,
+     "cases": 825,
      "mark": 0,
      "body": 0,
      "flagged": 0,
      "examples": []
     },
     "20": {
-     "cases": 824,
+     "cases": 825,
      "mark": 0,
      "body": 0,
      "flagged": 0,
      "examples": []
     },
     "24": {
-     "cases": 824,
+     "cases": 825,
      "mark": 0,
      "body": 0,
      "flagged": 0,
      "examples": []
     },
     "32": {
-     "cases": 824,
+     "cases": 825,
      "mark": 0,
      "body": 0,
      "flagged": 0,
      "examples": []
     },
     "40": {
-     "cases": 824,
+     "cases": 825,
      "mark": 0,
      "body": 0,
      "flagged": 0,
      "examples": []
     },
     "55": {
-     "cases": 824,
+     "cases": 825,
      "mark": 0,
      "body": 0,
      "flagged": 0,
      "examples": []
     },
     "80": {
-     "cases": 824,
+     "cases": 825,
      "mark": 0,
      "body": 0,
      "flagged": 0,
@@ -989,49 +989,49 @@
    },
    "variants": {
     "16": {
-     "cases": 10440,
+     "cases": 10449,
      "mark": 0,
      "body": 0,
      "flagged": 0,
      "examples": []
     },
     "20": {
-     "cases": 10440,
+     "cases": 10449,
      "mark": 0,
      "body": 0,
      "flagged": 0,
      "examples": []
     },
     "24": {
-     "cases": 10440,
+     "cases": 10449,
      "mark": 0,
      "body": 0,
      "flagged": 0,
      "examples": []
     },
     "32": {
-     "cases": 10440,
+     "cases": 10449,
      "mark": 0,
      "body": 0,
      "flagged": 0,
      "examples": []
     },
     "40": {
-     "cases": 10440,
+     "cases": 10449,
      "mark": 0,
      "body": 0,
      "flagged": 0,
      "examples": []
     },
     "55": {
-     "cases": 10440,
+     "cases": 10449,
      "mark": 0,
      "body": 0,
      "flagged": 0,
      "examples": []
     },
     "80": {
-     "cases": 10440,
+     "cases": 10449,
      "mark": 0,
      "body": 0,
      "flagged": 0,
@@ -1142,49 +1142,49 @@
    },
    "inventory": {
     "16": {
-     "cases": 824,
+     "cases": 825,
      "mark": 0,
      "body": 0,
      "flagged": 0,
      "examples": []
     },
     "20": {
-     "cases": 824,
+     "cases": 825,
      "mark": 0,
      "body": 0,
      "flagged": 0,
      "examples": []
     },
     "24": {
-     "cases": 824,
+     "cases": 825,
      "mark": 0,
      "body": 0,
      "flagged": 0,
      "examples": []
     },
     "32": {
-     "cases": 824,
+     "cases": 825,
      "mark": 0,
      "body": 0,
      "flagged": 0,
      "examples": []
     },
     "40": {
-     "cases": 824,
+     "cases": 825,
      "mark": 0,
      "body": 0,
      "flagged": 0,
      "examples": []
     },
     "55": {
-     "cases": 824,
+     "cases": 825,
      "mark": 0,
      "body": 0,
      "flagged": 0,
      "examples": []
     },
     "80": {
-     "cases": 824,
+     "cases": 825,
      "mark": 0,
      "body": 0,
      "flagged": 0,
@@ -1350,9 +1350,9 @@
   "16": {
    "cases": 25000,
    "before": 1508,
-   "after": 1178,
-   "new_flags": 68,
-   "resolved": 398,
+   "after": 1175,
+   "new_flags": 71,
+   "resolved": 404,
    "examples": [
     "ءثکتقی",
     "ءژزگصء",
@@ -1364,9 +1364,9 @@
   "20": {
    "cases": 25000,
    "before": 1552,
-   "after": 1214,
-   "new_flags": 67,
-   "resolved": 405,
+   "after": 1213,
+   "new_flags": 72,
+   "resolved": 411,
    "examples": [
     "ءثکتقی",
     "آؤدآءق",
@@ -1379,8 +1379,8 @@
    "cases": 25000,
    "before": 1634,
    "after": 1300,
-   "new_flags": 81,
-   "resolved": 415,
+   "new_flags": 86,
+   "resolved": 420,
    "examples": [
     "ءبژیئز",
     "ءثکتقی",
@@ -1392,9 +1392,9 @@
   "32": {
    "cases": 25000,
    "before": 1668,
-   "after": 1330,
-   "new_flags": 78,
-   "resolved": 416,
+   "after": 1328,
+   "new_flags": 83,
+   "resolved": 423,
    "examples": [
     "ءثکتقی",
     "ءژزگصء",
@@ -1406,9 +1406,9 @@
   "40": {
    "cases": 25000,
    "before": 1699,
-   "after": 1370,
-   "new_flags": 82,
-   "resolved": 411,
+   "after": 1366,
+   "new_flags": 86,
+   "resolved": 419,
    "examples": [
     "ءبژیئز",
     "ءثکتقی",
@@ -1420,9 +1420,9 @@
   "55": {
    "cases": 25000,
    "before": 1748,
-   "after": 1418,
-   "new_flags": 89,
-   "resolved": 419,
+   "after": 1419,
+   "new_flags": 97,
+   "resolved": 426,
    "examples": [
     "ءبژیئز",
     "ءثکتقی",
@@ -1434,9 +1434,9 @@
   "80": {
    "cases": 25000,
    "before": 1762,
-   "after": 1440,
-   "new_flags": 95,
-   "resolved": 417,
+   "after": 1436,
+   "new_flags": 99,
+   "resolved": 425,
    "examples": [
     "ءبژیئز",
     "ءثکتقی",
@@ -1446,13 +1446,13 @@
    ]
   }
  },
- "bodies": 717,
+ "bodies": 719,
  "unreached": [],
- "peaks": 100,
+ "peaks": 117,
  "peak_errors": [],
  "layout": {
-  "strings": 177307,
-  "twins": 154066,
+  "strings": 177312,
+  "twins": 154071,
   "errors": []
  }
 }

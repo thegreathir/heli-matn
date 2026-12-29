@@ -62,7 +62,7 @@ def main_paths(body):
 
 
 def dimensions(model, name):
-    body = model.bodies[name]
+    body = model.bodies.get(name) or model.bodies[name.rsplit(".ctx", 1)[0]]
     if not TOOTH.intersection(body.groups):
         return
     paths = main_paths(body)

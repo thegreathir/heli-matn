@@ -6,8 +6,35 @@ from pathlib import Path
 
 import numpy as np
 
+from .clearance import profiles
 from .curate import groups
 from .persian import _entry, _exit
+
+
+def _refresh_gaps(model, ids):
+    """Recompute closed-edge clearance for bodies replaced or added in recut()."""
+    pen = model.P.pen + 48
+    second = {}
+    for b in model.bodies.values():
+        if b.groups[0].endswith((".isol", ".init")):
+            _, second[b.id] = profiles(b.strokes, b.advance, pen)
+    for key in ("ـ.medi", "ـ.repeat"):
+        bar = model.other[key]
+        name = "uni0640" if key == "ـ.medi" else "uni0640.repeat"
+        _, second[name] = profiles(bar.strokes, bar.advance, pen)
+    right = np.array(list(second.values()))
+    targets = list(second)
+    for name in ids:
+        b = model.bodies[name]
+        if not b.groups[-1].endswith((".isol", ".fina")):
+            continue
+        left, _ = profiles(b.strokes, b.advance, pen)
+        needed = np.max(right - left, axis=1)
+        for target, value in zip(targets, needed):
+            if value > 0:
+                model.gaps[name, target] = int(np.ceil(value / 80)) * 80
+            else:
+                model.gaps.pop((name, target), None)
 
 
 def _tooth_context(review, pattern, body):
@@ -65,11 +92,29 @@ def recut(review):
     m.bodies[mim.id] = mim
     r.put("بم", r.combine(r.capture("v1:505", 0), mim))
 
-    # The detached yeh bar was classified as part of the noon bowl.
-    # Keep the bowl and use the normal mark-to-ligature attachment.
-    r.put("ـین", r.capture("v2:59", 2, 2, keep={1: [0]}))
+    # Replace tooth-swallowing BEH.medi + final shortcuts with intact
+    # tooth-bearing captures so connected ی/ب/ت/ن/پ keeps its peak.
+    r.put("ـین", r.capture("v2:45", 3, 2))
+    r.put("ـیف", r.capture("v2:506", 1, 2))
+    r.put("ـیو", r.capture("v1:834", 2, 2))
+    r.put("ـبلو", r.combine(r.get("ـبـ"), r.get("ـلو")))
     for pattern in ("همـ", "ـهمـ", "کمـ"):
         _tooth_context(r, pattern, _exit(deepcopy(r.get(pattern)), 85))
+
+    # Contextual compact ـین after any م.medi (which already supplies an
+    # 85-unit exit), preserving all three peaks without connector bloat.
+    compact_yen = deepcopy(r.get("ـین"))
+    for stroke in compact_yen.strokes:
+        stroke[:, 0] *= 0.88
+    for comp in compact_yen.comps:
+        for point in comp.values():
+            point[0] *= 0.88
+    compact_yen.advance = round(compact_yen.advance * 0.88)
+    r.alternate("ـین", compact_yen, prev="ـمـ")
+
+    # Contextual right-shouldered final ب/ت/پ/ث after any medial tooth so
+    # a preceding tooth does not blend into a flat bowl entry (عیب، ببیب).
+    r.alternate("ـب", r.capture("v2:532", 13), prev="ـبـ")
 
     # The two teeth following the jim family need enough room for two
     # consecutive detached bars. Trim only the flat ends of the connectors.
@@ -95,12 +140,23 @@ def recut(review):
     r.put("ـبیـ", r.capture("v1:1095", 6, 2))
 
     # Centre common detached marks on their new strokes.
-    r.move(r.get("ـین"), 0, "below", 8, 0)
     r.move(r.get("بکنـ"), 0, "above", 2, -7)
     r.move(r.get("بکنـ"), 0, "below", 7, 0)
     r.move(r.get("ـبم"), 0, "below", 9, 0)
     r.move(r.get("ـکنـ"), 1, "below", 8, 0)
     r.move(r.get("بکنـ"), 2, "below", 7, 0)
+
+    _refresh_gaps(
+        m,
+        [
+            r.get("ـین").id,
+            r.get("ـیف").id,
+            r.get("ـیو").id,
+            r.get("ـبلو").id,
+            compact_yen.id,
+            m.contexts[-1][3],
+        ],
+    )
 
 
 def fit_strokes(body, sx, sy):

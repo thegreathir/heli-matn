@@ -2,7 +2,7 @@
 
 [Install the TTF](fonts/HeliMatnHand-v101.ttf) · [Download WOFF2](fonts/HeliMatnHand-v101.woff2) · [Local tester](showcase/index.html) · [Audit](AUDIT.md)
 
-Version 7.01 restores compact handwritten joins across the shared ن، ب، پ، ت، ث، ی and ئ tooth family. The mean similarity on the 220 benchmark samples is **0.69283**, up from **0.68775** in v100 and **0.69237** in v99. The improvement over v99 is small. Both earlier fonts remain in the archive.
+Version 7.01 restores compact handwritten joins across the shared ن، ب، پ، ت، ث، ی and ئ tooth family. The mean similarity on the 220 benchmark samples is **0.69291**, up from **0.68775** in v100 and **0.69237** in v99. The improvement over v99 is small. Both earlier fonts remain in the archive.
 
 [Native screen sizes](audit/v101/screens.png) · [Pen strokes and anchors](audit/v101/components.png) · [Related joins](audit/v101/related.png) · [Sentences](audit/v101/paragraphs.png)
 
@@ -18,7 +18,7 @@ The v100 generator joined several separately cut components that each contained 
 | رفتم | Keep the open ف and distinct ت tooth. Use a complete final م loop with a short incoming lead after a tooth. |
 | شفته | Retain the three س/ش rises, ف/ق loop and single medial tooth. The earlier split included a rise from the neighboring component. The v100 rendering is unchanged. |
 | نکنم، بکنم، نکنید | Take the initial tooth, upright ک and next tooth together from نکنید. Use the diagonal from بکنیم at an open start and a shorter diagonal inside connected runs. Keep one tooth before م and remove the extra stretch. |
-| همین، همیشه | Keep the rounded م head in همـ and reduce the extra exit before a medial tooth from 210 to 85 units across همـ، ـهمـ and کمـ. Take ـین from همین الآن, separating the detached ی bar from the ن bowl and positioning it through GPOS. |
+| همین، همیشه | Keep the rounded م head in همـ and reduce the extra exit before a medial tooth from 210 to 85 units across همـ، ـهمـ and کمـ. Replace tooth-swallowing BEH.medi + final shortcuts (ـین، ـیف، ـیو، ـبلو) with intact tooth-bearing captures, add a compact contextual ـین alternate after م.medi, and add a right-shouldered final ب/ت alternate after BEH.medi. |
 | این‌که | Keep U+200C with zero advance and a real joining break. Retain the clearance between the ن dot and the diagonal, and preserve the initial alef gap at 16 and 20 px. |
 | سکه | Keep the required upright ک before joined ه, including Arabic ك input. Longer runs cannot consume this ک first. The v100 rendering is unchanged. |
 
@@ -31,7 +31,7 @@ Widths below measure the largest connected ink region in original collector pixe
 | نکنم | — | 71 | 89 | **64** |
 | نکنید, shared opening | 78 | 74 | 88 | **67** |
 | بشکنم, shared ending | 95 | 108 | 118 | **107** |
-| همین | 94 and 97 | 106 | 115 | **97** |
+| همین | 94 and 97 | 106 | 115 | **98** |
 
 The whole-word spans still differ on the two partial references. Full ink similarity improves on both, including their dots and diagonal. These are fitting examples. The benchmark is reported separately.
 
@@ -41,22 +41,22 @@ The whole-word spans still differ on the two partial references. Full ink simila
 | بشکنم (v1:893) | 0.80167 | 0.67924 | 0.82905 |
 | بکنیم (v1:339) | 0.89278 | 0.61673 | 0.82234 |
 | تکثیر (v1:965) | 0.74690 | 0.50874 | 0.73729 |
-| همین الآن (v2:59) | 0.72349 | 0.68201 | 0.72794 |
-| همین‌طور (v1:167) | 0.65254 | 0.61765 | 0.69173 |
+| همین الآن (v2:59) | 0.72349 | 0.68201 | 0.74425 |
+| همین‌طور (v1:167) | 0.65254 | 0.61765 | 0.64083 |
 
 ## Similarity and tradeoffs
 
 | Sample group | Count | v99 | v100 | v101 |
 |---|---:|---:|---:|---:|
-| Fitting | 1,650 | 0.72414 | 0.71594 | 0.72811 |
-| Validation | 330 | 0.72509 | 0.71346 | 0.72024 |
-| Benchmark | 220 | 0.69237 | 0.68775 | **0.69283** |
-| Benchmark with detached marks removed | 220 | 0.70106 | 0.69820 | **0.70216** |
-| Entire collection | 2,200 | 0.72111 | 0.71275 | 0.72340 |
+| Fitting | 1,650 | 0.72414 | 0.71594 | 0.72846 |
+| Validation | 330 | 0.72509 | 0.71346 | 0.72040 |
+| Benchmark | 220 | 0.69237 | 0.68775 | **0.69291** |
+| Benchmark with detached marks removed | 220 | 0.70106 | 0.69820 | **0.70214** |
+| Entire collection | 2,200 | 0.72111 | 0.71275 | 0.72370 |
 
-On the benchmark, 90 samples improved over v100, 82 were unchanged and 48 declined. The largest declines include چشم در چشم, واژه‌سازی and اسم نیک. Both databases improved over v100. The v1 benchmark subset and the 330 validation samples remain below v99. The [paired scores](audit/v101/scores.csv) include every capture and the dotless comparisons.
+On the benchmark, 90 samples improved over v100, 81 were unchanged and 49 declined. The largest declines include چشم در چشم, واژه‌سازی and اسم نیک. Both databases improved over v100. The v1 benchmark subset and the 330 validation samples remain below v99. The [paired scores](audit/v101/scores.csv) include every capture and the dotless comparisons.
 
-Both independent readers identified all 24 items on the shuffled 16 and 32 px sheets, including all eight target words. The 32 px reader marked این‌گونه as uncertain. The [audit](AUDIT.md) documents these readings, the remaining synthetic stress failures and the limits of the tests. No external OCR was used.
+Both independent readers identified all 24 items on the shuffled 16 and 32 px sheets, including all eight target words (همین، همیشه and همیشه‌سبز had no hesitation; both flagged the compact کنم tooth as uncertain). The [audit](AUDIT.md) documents these readings, the remaining synthetic stress failures and the limits of the tests. No external OCR was used.
 
 ![v100 and v101 with and without detached marks](audit/v101/comparison.png)
 
