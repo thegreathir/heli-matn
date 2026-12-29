@@ -322,7 +322,7 @@
   "گ.init|FEH.medi": 1,
   "BEH.init|SIN.medi|SIN.medi|BEHF.fina": 1
  },
- "review": 99,
+ "review": 101,
  "refinement": {
   "captures": [
    [
@@ -1198,6 +1198,8 @@
   "zhe": [
    -4,
    13
-  ]
+  ],
+  "persian": 100,
+  "joins": 101
  }
 }

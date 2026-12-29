@@ -138,6 +138,10 @@ class Model:
     marks: dict = field(default_factory=dict)      # mark glyph name -> Mark
     other: dict = field(default_factory=dict)      # symbol / kashida key -> GlyphGeom
     report: dict = field(default_factory=dict)
+    priority: set = field(default_factory=set)  # pairs consumed before the ordinary n-grams
+    overhang: dict = field(default_factory=dict)  # three successive bodies or a space between two
+    offsets: dict = field(default_factory=dict)  # local mark shifts at a closed edge
+    gaps: dict = field(default_factory=dict)  # (preceding body, following body) -> advance
 
 
 # ---------------------------------------------------------------- harvesting helpers
@@ -388,6 +392,13 @@ def tokens(text, M: Model):
     out = []
     for comp in sorted(comps):
         idx = comps[comp]
+        # Reserve required pairs before even a longer prefix can absorb them.
+        reserved = {}
+        if M.priority:
+            for j in range(len(idx) - 1):
+                pair = tuple(unit_group(units[k]) for k in idx[j:j + 2])
+                if pair in M.priority:
+                    reserved[j] = M.ngrams[pair]
         toks = []
         i = 0
         while i < len(idx):
@@ -396,6 +407,10 @@ def tokens(text, M: Model):
                 toks.append({"id": u.key, "units": [idx[i]], "kind": "other"})
                 i += 1
                 continue
+            if i in reserved:
+                toks.append({"id": reserved[i], "units": idx[i:i + 2], "kind": "body"})
+                i += 2
+                continue
             done = False
             if not is_lamalef(u.text):
                 for L in range(min(MAX_N, len(idx) - i), 1, -1):
@@ -403,7 +418,7 @@ def tokens(text, M: Model):
                     if any(r.kind != "letter" or is_lamalef(r.text) for r in run):
                         continue
                     key = tuple(unit_group(r) for r in run)
-                    if key in M.ngrams:
+                    if key in M.ngrams and not any(j in reserved for j in range(i + 1, i + L)):
                         toks.append({"id": M.ngrams[key], "units": idx[i:i + L], "kind": "body"})
                         i += L
                         done = True
@@ -446,6 +461,20 @@ def tokens(text, M: Model):
                         and (not right or nxt and nxt.groups[0] == right)):
                     tok["id"] = alt
                     break
+    if M.gaps:
+        bars = {"ـ.medi": "uni0640", "ـ.repeat": "uni0640.repeat"}
+        for i, (a, b) in enumerate(zip(out, out[1:])):
+            word = units[b["units"][0]].word
+            before = units[a["units"][-1]].word
+            if before == word:
+                pair = tuple(bars.get(t["id"], t["id"]) for t in (a, b))
+                b["gap"] = M.gaps.get(pair, 0)
+                if pair in M.offsets:
+                    a["offsets"] = M.offsets[pair]
+                if i + 2 < len(out) and units[out[i+2]["units"][0]].word == word:
+                    b["gap"] += M.overhang.get((*pair, out[i+2]["id"]), 0)
+            elif before + 1 == word:
+                b["gap"] = M.overhang.get((a["id"], "space", b["id"]), 0)
     return units, out
 
 
@@ -453,7 +482,7 @@ def tokens(text, M: Model):
 def token_strokes(tok, units, M: Model):
     if tok["kind"] == "other":
         g = M.other.get(tok["id"])
-        return (list(g.strokes), g.advance) if g else ([], 0)
+        return (list(g.strokes), g.advance + tok.get("gap", 0)) if g else ([], 0)
     b = M.bodies.get(tok["id"])
     if b is None:
         return [], 0
@@ -464,8 +493,9 @@ def token_strokes(tok, units, M: Model):
             if m is None:
                 continue
             comp = b.comps[min(k + ci, len(b.comps) - 1)]
-            strokes += [s + comp.get(name, comp[m.kind]) for s in m.strokes]
-    return strokes, b.advance
+            anchor = comp.get(name, comp[m.kind]) + tok.get("offsets", {}).get(name, 0)
+            strokes += [s + anchor for s in m.strokes]
+    return strokes, b.advance + tok.get("gap", 0)
 
 
 def layout(text, M: Model):
@@ -590,7 +620,8 @@ def build(M: Model, out_path, version="6.16", woff2=True) -> dict:
         comps = [(b.id, 0, 0)]
         for mname, ci in unit_marks(u):
             if mname in M.marks and mname != "uni064B":
-                a = b.comps[min(ci, len(b.comps) - 1)][M.marks[mname].kind]
+                comp = b.comps[min(ci, len(b.comps) - 1)]
+                a = comp.get(mname, comp[M.marks[mname].kind])
                 comps.append((mname, int(round(a[0])), int(round(a[1]))))
         pen = TTGlyphPen(glyphs)
         for cn, dx, dy in comps:
@@ -645,10 +676,12 @@ def build(M: Model, out_path, version="6.16", woff2=True) -> dict:
             if lam and alef_g in M.single and lig_g in M.single:
                 la.append(f"    sub {M.bodies[lam].id} {M.single[alef_g]} by {M.single[lig_g]};")
     rl.append("  lookup LAMALEF {\n    lookupflag IgnoreMarks;\n" + "\n".join(la) + "\n  } LAMALEF;")
-    if M.ngrams:
+    for lookup, keys in (("PRIORITY", M.priority), ("NGRAM", M.ngrams.keys() - M.priority)):
+        if not keys:
+            continue
         ng = [f"    sub {' '.join(M.single[g] for g in key)} by {bid};"
-              for key, bid in sorted(M.ngrams.items(), key=lambda t: (-len(t[0]), t[1]))]
-        rl.append("  lookup NGRAM {\n    lookupflag IgnoreMarks;\n" + "\n".join(ng) + "\n  } NGRAM;")
+              for key, bid in sorted(M.ngrams.items(), key=lambda t: (-len(t[0]), t[1])) if key in keys]
+        rl.append("  lookup " + lookup + " {\n    lookupflag IgnoreMarks;\n" + "\n".join(ng) + "\n  } " + lookup + ";")
     rl.append("} rlig;")
     fea.append("\n".join(rl))
 
@@ -698,15 +731,34 @@ def build(M: Model, out_path, version="6.16", woff2=True) -> dict:
         fea.append("feature calt {\n  lookup JOINED {\n    lookupflag IgnoreMarks;\n" +
                    "\n".join(rules) + "\n  } JOINED;\n} calt;")
 
+    # Advance the visually left glyph before attaching marks. A contextual
+    # backtrack sees through ZWNJ, while an intervening space stops it.
+    if M.gaps:
+        pairs = defaultdict(list)
+        for (prev, target), gap in sorted(M.gaps.items()):
+            pairs[target, gap].append(prev)
+        rules = [f"    pos [{' '.join(prev)}] {target}' <0 0 {gap} 0>;"
+                 for (target, gap), prev in sorted(pairs.items())]
+        # Keep contextual subtables within the OpenType 16-bit offset limit.
+        for i in range(0, len(rules), 320):
+            fea.append(f"feature dist {{ lookup CLEARANCE{i} useExtension {{ lookupflag IgnoreMarks;\n" +
+                       "\n".join(rules[i:i + 320]) + f"\n}} CLEARANCE{i}; }} dist;")
+
+    if M.overhang:
+        rules = [(f"pos {a} space {c}' <0 0 {gap} 0>;" if b == "space"
+                  else f"pos {a} {b}' <0 0 {gap} 0> {c};")
+                 for (a, b, c), gap in sorted(M.overhang.items())]
+        fea.append("feature dist { lookup RETURN { lookupflag IgnoreMarks;\n" +
+                   "\n".join(rules) + "\n} RETURN; } dist;")
+
     # ---------------- GPOS mark attachment
-    # An unusually tall mark may need its own anchor on one component.
-    # Other bodies use the same above anchor as before.
+    # Split out marks with individual component anchors on either side.
     special = sorted({key for b in M.bodies.values() for c in b.comps for key in c if key in M.marks})
     above = [n for n, m in M.marks.items() if m.kind == "above" and n not in special]
     fea.append("markClass [" + " ".join(above) + "] <anchor 0 0> @ABOVE;")
     for i, name in enumerate(special):
         fea.append(f"markClass {name} <anchor 0 0> @SPECIAL{i};")
-    below = [n for n, m in M.marks.items() if m.kind == "below"]
+    below = [n for n, m in M.marks.items() if m.kind == "below" and n not in special]
     if below:
         fea.append("markClass [" + " ".join(below) + "] <anchor 0 0> @BELOW;")
     def A(xy):
@@ -717,12 +769,13 @@ def build(M: Model, out_path, version="6.16", woff2=True) -> dict:
         if below:
             anchors += f" {A(c['below'])} mark @BELOW"
         for i, name in enumerate(special):
-            anchors += f" {A(c.get(name, c['above']))} mark @SPECIAL{i}"
+            anchors += f" {A(c.get(name, c[M.marks[name].kind]))} mark @SPECIAL{i}"
         return anchors
 
     lines = []
     ligs = set(M.ngrams.values()) | {M.single[g] for g in M.single if g.startswith(("LAMALEF.", "لآ."))}
     ligs.update(alt for _, target, _, alt in M.contexts if target in ligs)
+    ligs.update(b.id for b in M.bodies.values() if len(b.comps) > 1)
     for bid, b in M.bodies.items():
         if bid in ligs:
             parts = [attachment(c) for c in b.comps]
@@ -730,7 +783,26 @@ def build(M: Model, out_path, version="6.16", woff2=True) -> dict:
         else:
             c = b.comps[0]
             lines.append(f"  pos base {bid} {attachment(c)};")
-    fea.append("feature mark {\n" + "\n".join(lines) + "\n} mark;")
+    if len(special) > 8:
+        # Many per-component classes exceed one LigatureArray. Group by
+        # glyph type first so each lookup has one attachment format.
+        for kind in ("base", "ligature"):
+            subset = [line for line in lines if line.startswith("  pos " + kind)]
+            for i in range(0, len(subset), 80):
+                name = f"ATTACH_{kind}_{i}"
+                fea.append(f"feature mark {{ lookup {name} useExtension {{\n" +
+                           "\n".join(subset[i:i+80]) + f"\n}} {name}; }} mark;")
+    else:
+        fea.append("feature mark {\n" + "\n".join(lines) + "\n} mark;")
+    # A detached mark may need to move away from a following diagonal.
+    # Filter intervening marks without skipping the target mark itself.
+    grouped = defaultdict(list)
+    for (prev, nxt), changes in sorted(M.offsets.items()):
+        for name, (dx, dy) in changes.items():
+            grouped[name].append(f"pos {prev} {name}' <{dx} {dy} 0 0> {nxt};")
+    for i, (name, rules) in enumerate(sorted(grouped.items())):
+        fea.append(f"feature mark {{ lookup EDGE{i} {{ lookupflag UseMarkFilteringSet [{name}];\n" +
+                   "\n".join(rules) + f"\n}} EDGE{i}; }} mark;")
     marks_all = list(M.marks)
     bases = [n for n in order if n not in marks_all and n not in ligs and n not in (".notdef", "space", "uni200C")]
     fea.append("table GDEF {\n  GlyphClassDef [" + " ".join(bases) + "], [" + " ".join(sorted(ligs)) + "], [" +
@@ -740,6 +812,8 @@ def build(M: Model, out_path, version="6.16", woff2=True) -> dict:
     desc = int(min(b[1] for b in bounds.values()) - 40)
     fb = FontBuilder(1000, isTTF=True)
     fb.setupGlyphOrder(order)
+    if float(version) >= 7:
+        fb.font["head"].fontRevision = float(version)
     fb.setupCharacterMap(cmap)
     fb.setupGlyf(glyphs)
     fb.setupHorizontalMetrics(metrics)

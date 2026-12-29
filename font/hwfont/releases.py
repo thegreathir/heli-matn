@@ -8,6 +8,13 @@ from . import OUTPUT, PS_NAME, REPO
 FONTS = OUTPUT / "fonts"
 
 
+def internal_version(version):
+    number = int(version.removeprefix("v"))
+    if number < 100:
+        return f"6.{number}"
+    return f"{6 + number // 100}.{number % 100:02}"
+
+
 def release_path(version, directory=FONTS):
     if not re.fullmatch(r"v[1-9][0-9]*", version):
         raise ValueError(f"Expected a release number like v27, got {version!r}")

@@ -99,6 +99,12 @@ def apply(model, library, settings):
     _spacing_and_symbols(review, library, settings)
     _contexts(review, settings)
     _refit(review, settings)
+    if "persian" in settings:
+        from .persian import revise
+        revise(review, settings["persian"])
+    if "joins" in settings:
+        from .joins import revise
+        revise(review, settings["joins"])
 
 
 def _spacing_and_symbols(review, library, settings):

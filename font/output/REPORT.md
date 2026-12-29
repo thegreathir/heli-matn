@@ -1,3 +1,113 @@
+# Heli Matn Hand v101
+
+[Install the TTF](fonts/HeliMatnHand-v101.ttf) · [Download WOFF2](fonts/HeliMatnHand-v101.woff2) · [Local tester](showcase/index.html) · [Audit](AUDIT.md)
+
+Version 7.01 restores compact handwritten joins across the shared ن، ب، پ، ت، ث، ی and ئ tooth family. The mean similarity on the 220 benchmark samples is **0.69283**, up from **0.68775** in v100 and **0.69237** in v99. The improvement over v99 is small. Both earlier fonts remain in the archive.
+
+[Native screen sizes](audit/v101/screens.png) · [Pen strokes and anchors](audit/v101/components.png) · [Related joins](audit/v101/related.png) · [Sentences](audit/v101/paragraphs.png)
+
+![Captured handwriting with v99, v100 and v101 at the same scale](audit/v101/spacing.png)
+
+## Findings and repairs
+
+The v100 generator joined several separately cut components that each contained part of the connecting stroke. Extra flat segments accumulated between teeth. A wider entrance to final م and a 210-unit exit from medial م then amplified the difference. The new generator prefers intact pen runs and keeps the lead into the next component only where needed. It selects these forms by joining position and shared skeleton. There are no word-specific substitutions.
+
+| Example | Shared change |
+|---|---|
+| عجیبی، عجیبه | Preserve the separate ع/غ head and ج/چ/ح/خ middle. The original cut assigned part of the second head to the first. Both words match v100 pixel for pixel at all seven sizes. |
+| رفتم | Keep the open ف and distinct ت tooth. Use a complete final م loop with a short incoming lead after a tooth. |
+| شفته | Retain the three س/ش rises, ف/ق loop and single medial tooth. The earlier split included a rise from the neighboring component. The v100 rendering is unchanged. |
+| نکنم، بکنم، نکنید | Take the initial tooth, upright ک and next tooth together from نکنید. Use the diagonal from بکنیم at an open start and a shorter diagonal inside connected runs. Keep one tooth before م and remove the extra stretch. |
+| همین، همیشه | Keep the rounded م head in همـ and reduce the extra exit before a medial tooth from 210 to 85 units across همـ، ـهمـ and کمـ. Take ـین from همین الآن, separating the detached ی bar from the ن bowl and positioning it through GPOS. |
+| این‌که | Keep U+200C with zero advance and a real joining break. Retain the clearance between the ن dot and the diagonal, and preserve the initial alef gap at 16 and 20 px. |
+| سکه | Keep the required upright ک before joined ه, including Arabic ك input. Longer runs cannot consume this ک first. The v100 rendering is unchanged. |
+
+## Comparison with the handwriting
+
+Widths below measure the largest connected ink region in original collector pixels. Detached marks and diagonals are excluded. The two exact همین crops come from همین الآن and همین‌طور. The collection has no standalone نکنم. The nearest opening and ending establish local shapes, with no exact overall width target.
+
+| Text | Capture | v99 | v100 | v101 |
+|---|---:|---:|---:|---:|
+| نکنم | — | 71 | 89 | **64** |
+| نکنید, shared opening | 78 | 74 | 88 | **67** |
+| بشکنم, shared ending | 95 | 108 | 118 | **107** |
+| همین | 94 and 97 | 106 | 115 | **97** |
+
+The whole-word spans still differ on the two partial references. Full ink similarity improves on both, including their dots and diagonal. These are fitting examples. The benchmark is reported separately.
+
+| Capture | v99 | v100 | v101 |
+|---|---:|---:|---:|
+| نکنید (v1:505) | 0.70771 | 0.40187 | 0.72612 |
+| بشکنم (v1:893) | 0.80167 | 0.67924 | 0.82905 |
+| بکنیم (v1:339) | 0.89278 | 0.61673 | 0.82234 |
+| تکثیر (v1:965) | 0.74690 | 0.50874 | 0.73729 |
+| همین الآن (v2:59) | 0.72349 | 0.68201 | 0.72794 |
+| همین‌طور (v1:167) | 0.65254 | 0.61765 | 0.69173 |
+
+## Similarity and tradeoffs
+
+| Sample group | Count | v99 | v100 | v101 |
+|---|---:|---:|---:|---:|
+| Fitting | 1,650 | 0.72414 | 0.71594 | 0.72811 |
+| Validation | 330 | 0.72509 | 0.71346 | 0.72024 |
+| Benchmark | 220 | 0.69237 | 0.68775 | **0.69283** |
+| Benchmark with detached marks removed | 220 | 0.70106 | 0.69820 | **0.70216** |
+| Entire collection | 2,200 | 0.72111 | 0.71275 | 0.72340 |
+
+On the benchmark, 90 samples improved over v100, 82 were unchanged and 48 declined. The largest declines include چشم در چشم, واژه‌سازی and اسم نیک. Both databases improved over v100. The v1 benchmark subset and the 330 validation samples remain below v99. The [paired scores](audit/v101/scores.csv) include every capture and the dotless comparisons.
+
+Both independent readers identified all 24 items on the shuffled 16 and 32 px sheets, including all eight target words. The 32 px reader marked این‌گونه as uncertain. The [audit](AUDIT.md) documents these readings, the remaining synthetic stress failures and the limits of the tests. No external OCR was used.
+
+![v100 and v101 with and without detached marks](audit/v101/comparison.png)
+
+---
+
+# Heli Matn Hand v100
+
+[Install the TTF](fonts/HeliMatnHand-v100.ttf) · [Download WOFF2](fonts/HeliMatnHand-v100.woff2) · [Local tester](showcase/index.html) · [Audit](AUDIT.md)
+
+This release targets Persian screen text at 16–32 px. It preserves the pen width, ascender, descender, 215 encoded characters and original handwriting sources. Both fonts carry version 7.00. The archive retains v99 for comparison.
+
+[Screen sizes](audit/v100/screens.png) · [Related words](audit/v100/related.png) · [Pen paths and mark origins](audit/v100/components.png) · [Sentences](audit/v100/paragraphs.png)
+
+![Before and after for the eight examples, also shown with detached marks hidden](audit/v100/comparison.png)
+
+## Findings and repairs
+
+| Example | Cause | Change to the shared design |
+|---|---|---|
+| عجیبی | The cut in sample v2:105 included the ج head in ع and part of the next tooth in ج. | Recompose the ع/غ entry and ج/چ/ح/خ middle from separate complete strokes. Preserve the exit and lower marks through longer runs. |
+| رفتم | The short ف join and tooth before final م shared too little horizontal space. | Open the ف loop and retain a distinct tooth and a separate م loop. Extend the incoming connection to م after the tooth family. |
+| شفته | A medial capture included another rise from its neighbor. | Rebuild the س/ش, ف/ق and tooth sequence. Keep three rises, one loop and one tooth before ه. |
+| نکنم | A cut through the ک and following tooth carried an extra rise into the next component. | Use the upright medial ک, a clean single tooth and the separate final م. Reposition the diagonal. |
+| همین، همیشه | A short exit from the compact م hid the beginning of the next medial tooth. | Lengthen that exit by 210 font units when a tooth follows, including at ligature boundaries. Preserve the shape of the head and move its anchors with it. |
+| این‌که | U+200C stopped joining but left the projecting diagonal and ن dot in the same space. | Adjust clearance between closed bodies and shift affected marks locally. The zero-width control remains in the text and carries no advance. |
+| سکه | A longer preceding substitution consumed ک before the ه join could be selected. | Reserve medial ک with either joined ه form in required ligatures. Initial ک already has an upright form in these joins. Retain the round variant in other contexts. |
+
+## Spacing compared with the original handwriting
+
+![Original Apple Pencil samples beside v99 and v100, with connected widths at the capture scale](audit/v100/spacing.png)
+
+The connected body of **همین** measures **94 and 97 px** in two original captures, **106 px** in v99 and **115 px** in v100. The new body is 19–22% wider than the handwriting. Both captures show a compact connection between م and ی. The source images are crops from همین الآن (v2:59) and همین‌طور (v1:167).
+
+There is no exact **نکنم** among the 2,200 captures. Its connected body increased from **71 to 89 px**. The opening نکنـ occurs in نکنید (v1:505), which measures 78 px in the capture and 88 px in v100. The ending ـکنم occurs in بشکنم (v1:893), which measures 95 px in the capture and 118 px in v100. These are whole-word spans for the two reference words. They do not establish an exact target width for نکنم.
+
+I measured the horizontal extent of the largest connected ink component at the same pixel scale used for similarity scoring, with grayscale values below 160 counted as ink. The bars exclude detached strokes. The image enlarges every sample equally. For both target words, disabling GPOS `dist` left the advance unchanged. The added width comes from the revised connected shapes and their advances. In همین, 210 of the 251 additional advance units come from the extended م exit.
+
+## Other affected forms
+
+The review also separated lower marks in حبیبی, restored the م before final ک in نمک, revised adjacent ف/ق loops, narrowed the projecting final ج return and pulled the گ hook toward its stem. Other changes include the joins in شکم and فهمیدن, component anchors for lam–alef variants, and side clearance for ۰, ۴ and ۵. Limiting deep lower-mark shifts to the following bowl protects ordinary combinations such as لیگ.
+
+The source uses shared skeletal groups, positional forms and neighboring glyphs. The test words are inputs to the review. No lookup searches for a complete reported word.
+
+## Reading and fidelity
+
+Two independent subagents transcribed all eight words and 16 controls on each of the shuffled [16 px](audit/v100/reading-16.png) and [32 px](audit/v100/reading-32.png) sheets. Both hesitated over ف in شفته. The ZWNJ was checked directly in shaping. No external OCR was used.
+
+Mean similarity to the 220 handwriting references changed from **0.69237 to 0.68775**. The wider joins and separated marks sometimes depart from compact original strokes. The score measures image resemblance. The references were reused during review, so this is a comparison on the existing benchmark. [v99 metrics](iterations/v99/metrics.json) · [v100 metrics](iterations/v100/metrics.json)
+
+The [audit](AUDIT.md) found no flagged overlaps in 1,280,223 controlled renders. At 32 px the exploratory test flagged 1,668 of 25,000 random strings, down from 7,703. Of these, 180 were newly flagged. Long combinations can still produce collisions. The previous release report follows for historical reference.
+
 # Heli Matn Hand v99
 
 [Install the TTF](fonts/HeliMatnHand-v99.ttf) · [Web font](fonts/HeliMatnHand-v99.woff2) · [Local tester](showcase/index.html) · [All 2,200 scores](audit/v99/scores.csv) · [Trial ledger](audit/v99/LEDGER.md)

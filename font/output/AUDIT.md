@@ -1,3 +1,116 @@
+# Persian screen text audit for v101
+
+[Report](REPORT.md) · [Counts](audit/v101/audit.json) · [All bodies](audit/v101/inventory.json) · [Tooth geometry](audit/v101/teeth.csv) · [Source spacing](audit/v101/pitches.csv) · [Similarity](audit/v101/scores.csv)
+
+## Scope and results
+
+HarfBuzz and FreeType tested 184,443 inputs per size at 16, 20, 24, 32, 40, 55 and 80 px per em. All **1,291,101** controlled renders passed the overlap check. The counts include repeats across suites. Arbitrary longer strings remain a separate risk.
+
+| Scope | Cases per size |
+|---|---:|
+| All 37 letters and hamza forms in four boundary contexts | 148 |
+| Ordered pairs with open or closed ends, with and without U+200C | 10,952 |
+| Ordered triples, then all triples split at either internal boundary | 50,653 + 101,306 |
+| One or two substitutions on the same skeleton | 10,440 |
+| Longer runs including all neighbors of که | 5,878 |
+| Initial and medial teeth before کنم with seven dot patterns and three boundary types | 1,554 |
+| Inventory witnesses and reading samples | 824 + 488 |
+| Captures, including words, sentences, punctuation and digits | 2,200 |
+
+The new 1,554 cases exposed **841** flagged v100 renders across the seven sizes. The main issues were upper marks against the ک slash and hamza or multiple dots reaching into a preceding or following body. V101 clears all of them. The raster test flags two or more common pixels above 100/255 coverage, excluding intentional body seams. A single outline can still contain an unintended stroke. All 100 simple silhouettes with predictable peaks passed the separate [peak check](audit/v101/profiles.json).
+
+All 717 modeled bodies have witnesses. On 177,307 distinct inputs, the OpenType result matched the generator for glyph IDs, advances and detached mark origins. The 154,066 comparisons sharing the same skeletal contexts agreed after removing the marks. A separate randomized check passed 3,480 twin pairs. The TTF and decoded WOFF2 were compared across the pair suite. Both files passed OpenType Sanitizer. All 113 automated tests passed (with 1 skipped). Rebuilding from the saved configuration reproduced both fonts after normalizing the creation and modification times and the resulting checksum. The family retains 942 glyphs, 215 encoded characters, a 1,000-unit em, ascent 3,025 and descent −1,868.
+
+## Geometry and shaping
+
+The generator applies the v100 corrections first, then the recuts in `hwfont/joins.py`. Required GSUB ligatures reserve the upright ک before joined ه. Contextual alternates select the short م exit when the following group is a tooth, including across ligature boundaries. GDEF identifies marks and ligatures. GPOS `mark` uses the component's own anchor and filters intervening marks for local corrections. GPOS `dist` adjusts closed joins, including across U+200C. A normal space interrupts those pair lookups. Five explicit space contexts add clearance for the projecting diagonal.
+
+- `ng.0100` and `ng.0604` use the same ک and tooth cuts. Their detached diagonals differ with available space. The generator trims only the high tips to keep the previous line metrics.
+- `ng.0326`, `ng.0357` and `body.uni0645.fina.TOOTH` use the same final loop. The standalone ending gets a 115-unit lead.
+- `ng.0359` uses the pen run from همین الآن. All three compact م alternates (`ng.0579.ctx51`, `ng.0586.ctx52` and `ng.0600.ctx53`) retain their rounded heads with an 85-unit exit before a medial tooth.
+- `ng.0338` uses an intact pair of medial teeth. For `ng.0148`, an overly tight captured pair made حبیبی harder to read. The release keeps the v100 head, trims the flat connectors and raises the first tooth. This context retains more space to accommodate repeated bars.
+- The v101 settings file records 16 small pen-path adjustments before stroking, 244 component anchor changes, 198 pair changes, 378 local mark adjustments and five overhang changes relative to the recut model. The stroke width is unchanged. The complete list is in `hwfont/positioning_v101.json`.
+
+The tooth ledger measures 358 initial and medial components on 278 bodies, including the unmodified and irregular ones. Crest positions and cut widths use capture pixels. The spacing ledger estimates horizontal distances between consecutive high points. It excludes ambiguous tooth cuts, heights outside 5–20 px, and distances outside 5–32 px. These figures guide inspection. A pen cut can include part of a valley, and its width need not equal the crest distance.
+
+## Calibration and comparison
+
+The fixed harvest contains 1,980 samples. Shuffling the sorted keys with seed 101 assigns the first 330 to validation and the remaining 1,650 to calibration. The underlying historical font was built from the full harvest. The 330 are a check on the new fitting stage. The separate 220 benchmark images supplied no glyphs. Aggregate benchmark results were checked during development, so this is a repeated benchmark.
+
+Measurements used the original translation-only scorer, collector scale and split. Trials compared changes to common mark origins, nonjoining advances and pen paths on the fitting samples. Collision checks and the protected joins excluded unsuitable changes. The reviewed deltas are frozen in the generator. Running `python -m hwfont.audit_persian` builds the structural checks and proofs. Running `python -m hwfont.join_audit` reproduces the paired visual scores, dotless scores and geometry tables.
+
+## Independent reading
+
+Two separate subagents read shuffled numbered images with no key or external OCR. Each identified all 24 items, including all eight target words. At 32 px the reader marked این‌گونه as uncertain, and both noted tight clearance around شفته and شکم. A visual reading cannot establish the Unicode boundary. The shaping tests verify the control directly. See the [16 px results](audit/v101/readings-16.json) and [32 px results](audit/v101/readings-32.json).
+
+## Remaining stress cases
+
+A separate seed-997 sample of 25,000 six-letter strings includes rare hamza sequences and unusual combinations of overhangs and marks. Fewer strings triggered a flag at every size, but the sets differ. The flags include real overlap risks and require further visual review.
+
+| px | v100 | v101 | Resolved | New |
+|---:|---:|---:|---:|---:|
+| 16 | 1,508 | 1,178 | 398 | 68 |
+| 20 | 1,552 | 1,214 | 405 | 67 |
+| 24 | 1,634 | 1,300 | 415 | 81 |
+| 32 | 1,668 | 1,330 | 416 | 78 |
+| 40 | 1,699 | 1,370 | 411 | 82 |
+| 55 | 1,748 | 1,418 | 419 | 89 |
+| 80 | 1,762 | 1,440 | 417 | 95 |
+
+---
+
+# Persian screen text review for v100
+
+[Release report](REPORT.md) · [Detailed results](audit/v100/audit.json) · [All contextual bodies](audit/v100/inventory.json) · [Peak counts](audit/v100/profiles.json) · [Glyph table](showcase/glyph_table.png)
+
+## Scope and measurements
+
+Run `python -m hwfont.audit_persian` from the configured font directory. The audit compares the archived v99 and v100 TTFs at 16, 20, 24, 32, 40, 55 and 80 px per em. The coverage suite has 182,889 entries per size, including repeats across suites. All 1,280,223 v100 renders cleared the overlap test.
+
+| Suite | Entries per size | Coverage |
+|---|---:|---|
+| Forms | 148 | 32 Persian letters and 5 alef or hamza forms in four boundary contexts. Each letter follows its joining class. |
+| Pairs | 10,952 | Every pair with four outer boundary settings and with or without U+200C |
+| Triples | 50,653 | Every ordered triple of the 37 letters |
+| Split triples | 101,306 | Every ordered triple with U+200C at either interior boundary |
+| Mark variants | 10,440 | One or two letters changed on a witnessed body while holding its skeletal sequence fixed |
+| Longer runs | 5,878 | Surrounding forms for critical joins, including all alphabet neighbors of که |
+| Inventory | 824 | Witness strings for individual components and substitutions |
+| Reading samples | 488 | Reported words, controls, phrases, sentences, punctuation and numerals |
+| Handwriting corpus | 2,200 | 1,980 source samples and 220 benchmark samples |
+
+FreeType masks count pixels with coverage above 100/255. Two or more common pixels flag a mark touching another glyph or contact across an unjoined boundary. Connected body seams are intentional and excluded. This test cannot see a duplicate stroke inside one outline, measure optical spacing or prove readability. The [component proof](audit/v100/components.png), [dotless comparisons](audit/v100/comparison.png) and [related joins](audit/v100/related.png) complement it. All 100 simple silhouettes with predictable peak counts passed. Bowls and diagonal overhangs require visual review.
+
+HarfBuzz reached all 717 modeled bodies. On 175,753 distinct probes, glyph IDs, advances and mark origins agreed with the source resolver. All 152,620 repeat comparisons of matching skeletal contexts had the same body glyphs and advances after removing detached marks. An independent [random twin check](CONSISTENCY.md) also passed 3,480 pairs. The 92 automated tests passed. They include TTF versus decoded WOFF2 shaping, the Arabic ك alias, joined که with contextual alternates disabled, and explicit checks for U+200C in این‌که. Both files passed OpenType Sanitizer.
+
+## Positioning and substitutions
+
+The v100 source reuses existing pen paths and recomposes complete components. A required GSUB lookup selects medial ک before ه ahead of the general longest-match lookup. Contextual alternates choose the expanded م exit by the next body group. GDEF and mark-to-ligature positioning retain component indices, including both letters of lam–alef variants.
+
+GPOS `dist` uses the opposing horizontal pen profiles of closed ends and local adjustments for projecting marks or returning strokes. GPOS `mark` uses separate above and below attachment classes, component-specific origins and a filtered contextual adjustment after attachment. The U+200C boundary keeps the letters separate. Required clearance goes on the neighboring glyph. Ordinary spaces interrupt these pairs, with separate positioning for specific overhanging outlines across a space.
+
+The [positioning data](../hwfont/positioning_v100.json) stores reviewed measurements in 1,000 units per em. The 1,041 anchor changes use body, component index and mark. The 510 local shifts use two bodies and a mark. The 1,409 advance overrides and 109 three-glyph adjustments supplement the geometric calculation. These values were fitted using sampled pen distances and screen checks. Retest them when changing the source captures or glyph IDs.
+
+## Blind reading
+
+Two subagents saw only a numbered image. The [16 px sheet](audit/v100/reading-16.png) used seed 904 and the [32 px sheet](audit/v100/reading-32.png) used seed 531. Each reader returned all 24 words correctly, including the contrast عجیبی and حبیبی. Both flagged ف in شفته as uncertain. The smaller-size reader also flagged ح in حبیبی and م in نمک. The larger-size reader flagged گ in این‌گونه. The readers inferred invisible boundaries. These two readings are limited evidence of legibility. No external OCR was used.
+
+## Remaining risk in long strings
+
+The separate stress test uses 25,000 uniformly sampled six-letter strings with seed 997. It includes artificial mark sequences and combinations of several ligatures. The test informed adjustments to spacing, so the comparison describes this set only. Counts below are strings with at least one flagged overlap. New flags identify cases that passed in v99.
+
+| px | v99 | v100 | New flags |
+|---:|---:|---:|---:|
+| 16 | 6,772 | 1,508 | 170 |
+| 20 | 7,089 | 1,552 | 168 |
+| 24 | 7,495 | 1,634 | 169 |
+| 32 | 7,703 | 1,668 | 180 |
+| 40 | 7,995 | 1,699 | 173 |
+| 55 | 8,113 | 1,748 | 172 |
+| 80 | 8,287 | 1,762 | 174 |
+
+Marks can still collide at the edges of adjacent ligatures and around projecting returns in longer runs. The stress results include examples at each size. Moving every affected mark or widening every occurrence of a shared body also changed ordinary words in trial builds. The release prioritizes the reviewed screen sizes and natural text. Rendering may vary in other shaping engines.
+
 # Manual review of Heli Matn Hand v99
 
 [Release report](REPORT.md) · [Trial ledger](audit/v99/LEDGER.md) · [V43, v71, v99 and the original strokes](audit/v99/harvest-01.png)

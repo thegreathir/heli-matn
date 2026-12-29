@@ -3459,5 +3459,93 @@
   "fill_notes": [],
   "notes": "Compare the release with the v43 archive and the v71 checkpoint in REPORT.md. The refinement ledger covers v44–v99.",
   "seconds": 56.8
+ },
+ "v100": {
+  "description": "Persian screen text. Recut heads and teeth, prioritize connected kaf and heh, clear detached marks and closed boundaries.",
+  "visual": {
+   "similarity": 0.6877459638676897,
+   "chamfer_px": 2.1639277943704114,
+   "iou": 0.5610360149698178
+  },
+  "visual_by_dataset": {
+   "v1": {
+    "similarity": 0.698521717424442,
+    "chamfer_px": 1.9955006850423898,
+    "iou": 0.5745559040115441
+   },
+   "v2": {
+    "similarity": 0.6769702103109375,
+    "chamfer_px": 2.332354903698433,
+    "iou": 0.5475161259280916
+   }
+  },
+  "visual_by_category": {
+   "expressions": 0.712338315369322,
+   "forms": 0.6553830108949802,
+   "numerals": 0.7573023231031132,
+   "punctuation": 0.6534719133361863,
+   "repetitions": 0.7025084725625221,
+   "sentences": 0.6334694932008309,
+   "tatweel": 0.6433264161161044,
+   "warmup": 0.6539115635504931,
+   "words": 0.698521717424442
+  },
+  "build": {
+   "glyphs": 942,
+   "cmap": 215,
+   "ascent": 3025,
+   "descent": -1868,
+   "bodies": 112,
+   "ngrams": 574,
+   "variants": 74,
+   "marks": 73
+  },
+  "fill_notes": [],
+  "notes": "Local HarfBuzz and FreeType audit, blind subagent readings and comparison with v99. See audit/v100 for coverage and review.",
+  "seconds": 56.0
+ },
+ "v101": {
+  "description": "Compact Persian joins from intact pen runs, calibrated bearings and local anchors for the shared tooth family.",
+  "visual": {
+   "similarity": 0.6928342900475046,
+   "chamfer_px": 2.1106504759029554,
+   "iou": 0.5670865017955058
+  },
+  "visual_by_dataset": {
+   "v1": {
+    "similarity": 0.7054094387568939,
+    "chamfer_px": 1.9257545729223537,
+    "iou": 0.5828952141968815
+   },
+   "v2": {
+    "similarity": 0.6802591413381152,
+    "chamfer_px": 2.295546378883557,
+    "iou": 0.5512777893941301
+   }
+  },
+  "visual_by_category": {
+   "expressions": 0.7097359757734224,
+   "forms": 0.6558918188325589,
+   "numerals": 0.7569180633387641,
+   "punctuation": 0.6722124633669898,
+   "repetitions": 0.7024740582023973,
+   "sentences": 0.6430222133604936,
+   "tatweel": 0.636437906345884,
+   "warmup": 0.6608652664962634,
+   "words": 0.7054094387568939
+  },
+  "build": {
+   "glyphs": 942,
+   "cmap": 215,
+   "ascent": 3025,
+   "descent": -1868,
+   "bodies": 112,
+   "ngrams": 574,
+   "variants": 74,
+   "marks": 73
+  },
+  "fill_notes": [],
+  "notes": "No external OCR. Capture comparisons, local raster audits and independent readings are documented in audit/v101.",
+  "seconds": 55.8
  }
 }
