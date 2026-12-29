@@ -1,6 +1,6 @@
 # Heli Matn Hand iteration log
 
-**Shipped version `v99`** (see [REPORT.md](REPORT.md) for why; visual audit in [AUDIT.md](AUDIT.md), consistency checks in [CONSISTENCY.md](CONSISTENCY.md)).
+**Shipped version `v101`** (see [REPORT.md](REPORT.md) for why; visual audit in [AUDIT.md](AUDIT.md), consistency checks in [CONSISTENCY.md](CONSISTENCY.md)).
 
 Each version is a complete font. **Visual** = mean similarity to the 220 held-out handwriting samples (110 from each database; never used to build glyphs). **OCR** = `gpt-6.2-astra` zero-shot character error rate (lower is better) on the font rendering of the same held-out texts, and on 180 unseen strings (80 pseudo-words, 50 phrases, 20 sentences, 30 numeric strings).
 
@@ -58,6 +58,8 @@ Reference: Astra reads the **original held-out handwriting** at **18.2% CER** (6
 | `v69` | Refine shared bowls, loops, mark clearance, spacing and numerals | 0.691 | 2.15 | 0.565 | — | — | — | — | — | — | — | — |
 | `v71` | Use local mark adjustments for crowded joins and preserve the ordinary teh bar | 0.690 | 2.15 | 0.565 | — | — | — | — | — | — | — | — |
 | `v99` | Separate medial heads and balance Persian curves, marks and repeated kashida | 0.692 | 2.12 | 0.566 | — | — | — | — | — | — | — | — |
+| `v100` | Persian screen text. Recut heads and teeth, prioritize connected kaf and heh, clear detached marks and closed boundaries. | 0.688 | 2.16 | 0.561 | — | — | — | — | — | — | — | — |
+| `v101` | Compact Persian joins from intact pen runs, calibrated bearings and local anchors for the shared tooth family. | 0.693 | 2.11 | 0.567 | — | — | — | — | — | — | — | — |
 
 ### `v1`
 
@@ -246,4 +248,12 @@ Recheck the paired blind readings, all six sizes and all shared bodies. See the 
 ### `v99`
 
 Compare the release with the v43 archive and the v71 checkpoint in REPORT.md. The refinement ledger covers v44–v99.
+
+### `v100`
+
+Local HarfBuzz and FreeType audit, blind subagent readings and comparison with v99. See audit/v100 for coverage and review.
+
+### `v101`
+
+No external OCR. Capture comparisons, local raster audits and independent readings are documented in audit/v101.
 

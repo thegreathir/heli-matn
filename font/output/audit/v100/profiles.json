@@ -1,0 +1,894 @@
+[
+ {
+  "glyph": "body.BEH.init",
+  "expected": 1,
+  "heights": [
+   76
+  ]
+ },
+ {
+  "glyph": "body.BEH.init.ctx41",
+  "expected": 1,
+  "heights": [
+   76
+  ]
+ },
+ {
+  "glyph": "body.BEH.init.ctx46",
+  "expected": 1,
+  "heights": [
+   76
+  ]
+ },
+ {
+  "glyph": "body.BEH.medi",
+  "expected": 1,
+  "heights": [
+   50
+  ]
+ },
+ {
+  "glyph": "body.SIN.init",
+  "expected": 3,
+  "heights": [
+   49,
+   49,
+   57
+  ]
+ },
+ {
+  "glyph": "body.SIN.init.ctx11",
+  "expected": 3,
+  "heights": [
+   49,
+   49,
+   57
+  ]
+ },
+ {
+  "glyph": "body.SIN.init.ctx13",
+  "expected": 3,
+  "heights": [
+   49,
+   49,
+   57
+  ]
+ },
+ {
+  "glyph": "body.SIN.init.ctx15",
+  "expected": 3,
+  "heights": [
+   49,
+   49,
+   57
+  ]
+ },
+ {
+  "glyph": "body.SIN.medi",
+  "expected": 3,
+  "heights": [
+   44,
+   42,
+   42
+  ]
+ },
+ {
+  "glyph": "ng.0010",
+  "expected": 4,
+  "heights": [
+   36,
+   47,
+   50,
+   70
+  ]
+ },
+ {
+  "glyph": "ng.0012",
+  "expected": 3,
+  "heights": [
+   40,
+   46,
+   63
+  ]
+ },
+ {
+  "glyph": "ng.0015",
+  "expected": 6,
+  "heights": [
+   46,
+   39,
+   40,
+   40,
+   55,
+   79
+  ]
+ },
+ {
+  "glyph": "ng.0032",
+  "expected": 6,
+  "heights": [
+   21,
+   32,
+   40,
+   32,
+   33,
+   33
+  ]
+ },
+ {
+  "glyph": "ng.0037",
+  "expected": 4,
+  "heights": [
+   135,
+   49,
+   57,
+   73
+  ]
+ },
+ {
+  "glyph": "ng.0040",
+  "expected": 6,
+  "heights": [
+   113,
+   36,
+   30,
+   48,
+   55,
+   72
+  ]
+ },
+ {
+  "glyph": "ng.0059",
+  "expected": 3,
+  "heights": [
+   116,
+   38,
+   48
+  ]
+ },
+ {
+  "glyph": "ng.0060",
+  "expected": 3,
+  "heights": [
+   51,
+   62,
+   73
+  ]
+ },
+ {
+  "glyph": "ng.0060.ctx35",
+  "expected": 3,
+  "heights": [
+   50,
+   50,
+   76
+  ]
+ },
+ {
+  "glyph": "ng.0060.ctx7",
+  "expected": 3,
+  "heights": [
+   51,
+   62,
+   73
+  ]
+ },
+ {
+  "glyph": "ng.0065",
+  "expected": 2,
+  "heights": [
+   47,
+   58
+  ]
+ },
+ {
+  "glyph": "ng.0065.ctx19",
+  "expected": 2,
+  "heights": [
+   47,
+   58
+  ]
+ },
+ {
+  "glyph": "ng.0072",
+  "expected": 3,
+  "heights": [
+   27,
+   43,
+   54
+  ]
+ },
+ {
+  "glyph": "ng.0074",
+  "expected": 3,
+  "heights": [
+   94,
+   52,
+   77
+  ]
+ },
+ {
+  "glyph": "ng.0075",
+  "expected": 3,
+  "heights": [
+   35,
+   49,
+   79
+  ]
+ },
+ {
+  "glyph": "ng.0076",
+  "expected": 2,
+  "heights": [
+   48,
+   72
+  ]
+ },
+ {
+  "glyph": "ng.0094",
+  "expected": 3,
+  "heights": [
+   69,
+   114,
+   55
+  ]
+ },
+ {
+  "glyph": "ng.0095",
+  "expected": 3,
+  "heights": [
+   50,
+   111,
+   53
+  ]
+ },
+ {
+  "glyph": "ng.0105",
+  "expected": 3,
+  "heights": [
+   109,
+   26,
+   37
+  ]
+ },
+ {
+  "glyph": "ng.0106",
+  "expected": 3,
+  "heights": [
+   38,
+   37,
+   38
+  ]
+ },
+ {
+  "glyph": "ng.0110",
+  "expected": 2,
+  "heights": [
+   38,
+   50
+  ]
+ },
+ {
+  "glyph": "ng.0114",
+  "expected": 3,
+  "heights": [
+   32,
+   31,
+   34
+  ]
+ },
+ {
+  "glyph": "ng.0115",
+  "expected": 3,
+  "heights": [
+   29,
+   57,
+   50
+  ]
+ },
+ {
+  "glyph": "ng.0123",
+  "expected": 5,
+  "heights": [
+   107,
+   37,
+   33,
+   40,
+   47
+  ]
+ },
+ {
+  "glyph": "ng.0124",
+  "expected": 5,
+  "heights": [
+   44,
+   34,
+   32,
+   31,
+   43
+  ]
+ },
+ {
+  "glyph": "ng.0129",
+  "expected": 3,
+  "heights": [
+   44,
+   89,
+   39
+  ]
+ },
+ {
+  "glyph": "ng.0130",
+  "expected": 3,
+  "heights": [
+   122,
+   39,
+   41
+  ]
+ },
+ {
+  "glyph": "ng.0135",
+  "expected": 3,
+  "heights": [
+   116,
+   45,
+   84
+  ]
+ },
+ {
+  "glyph": "ng.0136",
+  "expected": 2,
+  "heights": [
+   59,
+   60
+  ]
+ },
+ {
+  "glyph": "ng.0139",
+  "expected": 3,
+  "heights": [
+   47,
+   50,
+   73
+  ]
+ },
+ {
+  "glyph": "ng.0145",
+  "expected": 3,
+  "heights": [
+   47,
+   35,
+   52
+  ]
+ },
+ {
+  "glyph": "ng.0146",
+  "expected": 5,
+  "heights": [
+   28,
+   27,
+   27,
+   40,
+   48
+  ]
+ },
+ {
+  "glyph": "ng.0186",
+  "expected": 4,
+  "heights": [
+   47,
+   38,
+   43,
+   50
+  ]
+ },
+ {
+  "glyph": "ng.0188",
+  "expected": 5,
+  "heights": [
+   50,
+   66,
+   49,
+   49,
+   57
+  ]
+ },
+ {
+  "glyph": "ng.0189",
+  "expected": 4,
+  "heights": [
+   45,
+   45,
+   56,
+   67
+  ]
+ },
+ {
+  "glyph": "ng.0197",
+  "expected": 5,
+  "heights": [
+   34,
+   41,
+   33,
+   34,
+   34
+  ]
+ },
+ {
+  "glyph": "ng.0197.ctx54",
+  "expected": 5,
+  "heights": [
+   34,
+   41,
+   33,
+   34,
+   34
+  ]
+ },
+ {
+  "glyph": "ng.0199",
+  "expected": 4,
+  "heights": [
+   29,
+   29,
+   39,
+   42
+  ]
+ },
+ {
+  "glyph": "ng.0222",
+  "expected": 3,
+  "heights": [
+   127,
+   40,
+   46
+  ]
+ },
+ {
+  "glyph": "ng.0223",
+  "expected": 3,
+  "heights": [
+   54,
+   69,
+   73
+  ]
+ },
+ {
+  "glyph": "ng.0223.ctx21",
+  "expected": 3,
+  "heights": [
+   54,
+   69,
+   73
+  ]
+ },
+ {
+  "glyph": "ng.0225",
+  "expected": 3,
+  "heights": [
+   64,
+   72,
+   80
+  ]
+ },
+ {
+  "glyph": "ng.0227",
+  "expected": 2,
+  "heights": [
+   58,
+   52
+  ]
+ },
+ {
+  "glyph": "ng.0228",
+  "expected": 5,
+  "heights": [
+   44,
+   42,
+   42,
+   61,
+   70
+  ]
+ },
+ {
+  "glyph": "ng.0231",
+  "expected": 3,
+  "heights": [
+   98,
+   39,
+   64
+  ]
+ },
+ {
+  "glyph": "ng.0244",
+  "expected": 3,
+  "heights": [
+   67,
+   69,
+   72
+  ]
+ },
+ {
+  "glyph": "ng.0250",
+  "expected": 3,
+  "heights": [
+   39,
+   56,
+   30
+  ]
+ },
+ {
+  "glyph": "ng.0252",
+  "expected": 2,
+  "heights": [
+   38,
+   48
+  ]
+ },
+ {
+  "glyph": "ng.0308",
+  "expected": 2,
+  "heights": [
+   98,
+   54
+  ]
+ },
+ {
+  "glyph": "ng.0308.ctx18",
+  "expected": 2,
+  "heights": [
+   97,
+   27
+  ]
+ },
+ {
+  "glyph": "ng.0308.ctx31",
+  "expected": 2,
+  "heights": [
+   97,
+   27
+  ]
+ },
+ {
+  "glyph": "ng.0308.ctx33",
+  "expected": 2,
+  "heights": [
+   98,
+   54
+  ]
+ },
+ {
+  "glyph": "ng.0309",
+  "expected": 2,
+  "heights": [
+   55,
+   69
+  ]
+ },
+ {
+  "glyph": "ng.0312",
+  "expected": 2,
+  "heights": [
+   57,
+   78
+  ]
+ },
+ {
+  "glyph": "ng.0315",
+  "expected": 1,
+  "heights": [
+   52
+  ]
+ },
+ {
+  "glyph": "ng.0315.ctx27",
+  "expected": 1,
+  "heights": [
+   52
+  ]
+ },
+ {
+  "glyph": "ng.0315.ctx36",
+  "expected": 1,
+  "heights": [
+   52
+  ]
+ },
+ {
+  "glyph": "ng.0315.ctx49",
+  "expected": 1,
+  "heights": [
+   52
+  ]
+ },
+ {
+  "glyph": "ng.0325",
+  "expected": 2,
+  "heights": [
+   107,
+   61
+  ]
+ },
+ {
+  "glyph": "ng.0326",
+  "expected": 2,
+  "heights": [
+   62,
+   76
+  ]
+ },
+ {
+  "glyph": "ng.0329",
+  "expected": 2,
+  "heights": [
+   41,
+   63
+  ]
+ },
+ {
+  "glyph": "ng.0337",
+  "expected": 2,
+  "heights": [
+   100,
+   44
+  ]
+ },
+ {
+  "glyph": "ng.0338",
+  "expected": 2,
+  "heights": [
+   50,
+   50
+  ]
+ },
+ {
+  "glyph": "ng.0341",
+  "expected": 2,
+  "heights": [
+   47,
+   44
+  ]
+ },
+ {
+  "glyph": "ng.0344",
+  "expected": 1,
+  "heights": [
+   38
+  ]
+ },
+ {
+  "glyph": "ng.0356",
+  "expected": 2,
+  "heights": [
+   120,
+   50
+  ]
+ },
+ {
+  "glyph": "ng.0357",
+  "expected": 2,
+  "heights": [
+   62,
+   50
+  ]
+ },
+ {
+  "glyph": "ng.0358",
+  "expected": 2,
+  "heights": [
+   39,
+   53
+  ]
+ },
+ {
+  "glyph": "ng.0360",
+  "expected": 2,
+  "heights": [
+   23,
+   37
+  ]
+ },
+ {
+  "glyph": "ng.0368",
+  "expected": 2,
+  "heights": [
+   50,
+   73
+  ]
+ },
+ {
+  "glyph": "ng.0375",
+  "expected": 4,
+  "heights": [
+   35,
+   36,
+   53,
+   83
+  ]
+ },
+ {
+  "glyph": "ng.0384",
+  "expected": 2,
+  "heights": [
+   50,
+   57
+  ]
+ },
+ {
+  "glyph": "ng.0392",
+  "expected": 4,
+  "heights": [
+   44,
+   42,
+   42,
+   57
+  ]
+ },
+ {
+  "glyph": "ng.0460",
+  "expected": 4,
+  "heights": [
+   113,
+   41,
+   37,
+   37
+  ]
+ },
+ {
+  "glyph": "ng.0464",
+  "expected": 4,
+  "heights": [
+   59,
+   42,
+   45,
+   62
+  ]
+ },
+ {
+  "glyph": "ng.0467",
+  "expected": 3,
+  "heights": [
+   43,
+   56,
+   61
+  ]
+ },
+ {
+  "glyph": "ng.0469",
+  "expected": 6,
+  "heights": [
+   30,
+   32,
+   36,
+   42,
+   42,
+   55
+  ]
+ },
+ {
+  "glyph": "ng.0472",
+  "expected": 4,
+  "heights": [
+   107,
+   43,
+   45,
+   41
+  ]
+ },
+ {
+  "glyph": "ng.0473",
+  "expected": 4,
+  "heights": [
+   42,
+   41,
+   50,
+   60
+  ]
+ },
+ {
+  "glyph": "ng.0475",
+  "expected": 4,
+  "heights": [
+   32,
+   40,
+   56,
+   65
+  ]
+ },
+ {
+  "glyph": "ng.0479",
+  "expected": 4,
+  "heights": [
+   136,
+   48,
+   38,
+   46
+  ]
+ },
+ {
+  "glyph": "ng.0491",
+  "expected": 4,
+  "heights": [
+   60,
+   38,
+   39,
+   36
+  ]
+ },
+ {
+  "glyph": "ng.0492",
+  "expected": 4,
+  "heights": [
+   47,
+   44,
+   42,
+   42
+  ]
+ },
+ {
+  "glyph": "ng.0493",
+  "expected": 4,
+  "heights": [
+   29,
+   44,
+   42,
+   42
+  ]
+ },
+ {
+  "glyph": "ng.0514",
+  "expected": 2,
+  "heights": [
+   52,
+   98
+  ]
+ },
+ {
+  "glyph": "ng.0525",
+  "expected": 2,
+  "heights": [
+   46,
+   86
+  ]
+ },
+ {
+  "glyph": "ng.0539",
+  "expected": 2,
+  "heights": [
+   61,
+   70
+  ]
+ },
+ {
+  "glyph": "ng.0539.ctx47",
+  "expected": 2,
+  "heights": [
+   61,
+   70
+  ]
+ },
+ {
+  "glyph": "ng.0539.ctx48",
+  "expected": 2,
+  "heights": [
+   61,
+   70
+  ]
+ },
+ {
+  "glyph": "ng.0539.ctx9",
+  "expected": 2,
+  "heights": [
+   61,
+   70
+  ]
+ },
+ {
+  "glyph": "ng.0559",
+  "expected": 2,
+  "heights": [
+   55,
+   50
+  ]
+ }
+]

@@ -19,6 +19,7 @@ from .data import by_key
 from .harvest import load_library
 from .metrics import compare
 from .outline import Params, candidate_geometry
+from .releases import internal_version
 from .render import VAZIR, png_bytes, render_like_sample, renderer
 from .split import split
 from .textgen import suites
@@ -56,7 +57,7 @@ def build_version(version, cfg, lib=None):
     if cfg.get("round") == 4:
         from . import font2
         M, P = font2.model_from_cfg(cfg)
-        info = font2.build(M, font_path(version), version=f"6.{version.lstrip('v')}", woff2=False)
+        info = font2.build(M, font_path(version), version=internal_version(version), woff2=False)
         return P, info
     lib = lib or load_library(cfg.get("library", "library"))
     geoms, P = make_geoms(lib, cfg)

@@ -14,7 +14,7 @@ from .build import build
 from .data import by_key
 from .harvest import load_library
 from .iterate import ITER, font_path, make_geoms
-from .releases import release_path
+from .releases import internal_version, release_path
 from .render import renderer
 from .sheets import comparison_sheet, glyph_table, text_sheet
 from .split import split
@@ -59,11 +59,11 @@ def main(version):
     if cfg.get("round") == 4:
         from . import font2
         M, P = font2.model_from_cfg(cfg)
-        info = font2.build(M, built, version=f"6.{version.lstrip('v')}", woff2=True)
+        info = font2.build(M, built, version=internal_version(version), woff2=True)
     else:
         lib = load_library(cfg.get("library", "library"))
         geoms, P = make_geoms(lib, cfg)
-        info = build(geoms, P, built, version=f"6.{version.lstrip('v')}", woff2=True)
+        info = build(geoms, P, built, version=internal_version(version), woff2=True)
     _publish(built, ttf)
     if cfg.get("review"):
         from .consistency import write_report

@@ -1,0 +1,1458 @@
+{
+ "baseline": "HeliMatnHand-v100.ttf",
+ "candidate": "HeliMatnHand-v101.ttf",
+ "raster": {
+  "before": {
+   "forms": {
+    "16": {
+     "cases": 148,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "20": {
+     "cases": 148,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "24": {
+     "cases": 148,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "32": {
+     "cases": 148,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "40": {
+     "cases": 148,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "55": {
+     "cases": 148,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "80": {
+     "cases": 148,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    }
+   },
+   "pairs": {
+    "16": {
+     "cases": 10952,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "20": {
+     "cases": 10952,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "24": {
+     "cases": 10952,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "32": {
+     "cases": 10952,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "40": {
+     "cases": 10952,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "55": {
+     "cases": 10952,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "80": {
+     "cases": 10952,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    }
+   },
+   "triples": {
+    "16": {
+     "cases": 50653,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "20": {
+     "cases": 50653,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "24": {
+     "cases": 50653,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "32": {
+     "cases": 50653,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "40": {
+     "cases": 50653,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "55": {
+     "cases": 50653,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "80": {
+     "cases": 50653,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    }
+   },
+   "split_triples": {
+    "16": {
+     "cases": 101306,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "20": {
+     "cases": 101306,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "24": {
+     "cases": 101306,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "32": {
+     "cases": 101306,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "40": {
+     "cases": 101306,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "55": {
+     "cases": 101306,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "80": {
+     "cases": 101306,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    }
+   },
+   "variants": {
+    "16": {
+     "cases": 10449,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "20": {
+     "cases": 10449,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "24": {
+     "cases": 10449,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "32": {
+     "cases": 10449,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "40": {
+     "cases": 10449,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "55": {
+     "cases": 10449,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "80": {
+     "cases": 10449,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    }
+   },
+   "extended": {
+    "16": {
+     "cases": 5878,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "20": {
+     "cases": 5878,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "24": {
+     "cases": 5878,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "32": {
+     "cases": 5878,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "40": {
+     "cases": 5878,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "55": {
+     "cases": 5878,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "80": {
+     "cases": 5878,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    }
+   },
+   "tooth_boundaries": {
+    "16": {
+     "cases": 1554,
+     "mark": 109,
+     "body": 0,
+     "flagged": 109,
+     "examples": [
+      [
+       "خ‌تکنم",
+       "mark",
+       "mark.uni062E",
+       "mark.uni062A.init"
+      ],
+      [
+       "خ‌ثکنم",
+       "mark",
+       "mark.uni062E",
+       "mark.uni062B.init"
+      ],
+      [
+       "ژتکنم",
+       "mark",
+       "mark.uni0698",
+       "mark.uni062A.init"
+      ],
+      [
+       "ژئکنم",
+       "mark",
+       "mark.uni0698",
+       "mark.uni0626.init"
+      ],
+      [
+       "ژثکنم",
+       "mark",
+       "mark.uni0698",
+       "mark.uni062B.init"
+      ]
+     ]
+    },
+    "20": {
+     "cases": 1554,
+     "mark": 111,
+     "body": 0,
+     "flagged": 111,
+     "examples": [
+      [
+       "خ‌تکنم",
+       "mark",
+       "mark.uni062E",
+       "mark.uni062A.init"
+      ],
+      [
+       "خ‌ثکنم",
+       "mark",
+       "mark.uni062E",
+       "mark.uni062B.init"
+      ],
+      [
+       "ژتکنم",
+       "mark",
+       "mark.uni0698",
+       "mark.uni062A.init"
+      ],
+      [
+       "ژئکنم",
+       "mark",
+       "mark.uni0698",
+       "mark.uni0626.init"
+      ],
+      [
+       "ژثکنم",
+       "mark",
+       "mark.uni0698",
+       "mark.uni062B.init"
+      ]
+     ]
+    },
+    "24": {
+     "cases": 1554,
+     "mark": 123,
+     "body": 0,
+     "flagged": 123,
+     "examples": [
+      [
+       "خ‌تکنم",
+       "mark",
+       "mark.uni062E",
+       "mark.uni062A.init"
+      ],
+      [
+       "خ‌ثکنم",
+       "mark",
+       "mark.uni062E",
+       "mark.uni062B.init"
+      ],
+      [
+       "ژتکنم",
+       "mark",
+       "mark.uni0698",
+       "mark.uni062A.init"
+      ],
+      [
+       "ژئکنم",
+       "mark",
+       "mark.uni0698",
+       "mark.uni0626.init"
+      ],
+      [
+       "ژثکنم",
+       "mark",
+       "mark.uni0698",
+       "mark.uni062B.init"
+      ]
+     ]
+    },
+    "32": {
+     "cases": 1554,
+     "mark": 116,
+     "body": 0,
+     "flagged": 116,
+     "examples": [
+      [
+       "خ‌تکنم",
+       "mark",
+       "mark.uni062E",
+       "mark.uni062A.init"
+      ],
+      [
+       "خ‌ثکنم",
+       "mark",
+       "mark.uni062E",
+       "mark.uni062B.init"
+      ],
+      [
+       "ژتکنم",
+       "mark",
+       "mark.uni0698",
+       "mark.uni062A.init"
+      ],
+      [
+       "ژئکنم",
+       "mark",
+       "mark.uni0698",
+       "mark.uni0626.init"
+      ],
+      [
+       "ژثکنم",
+       "mark",
+       "mark.uni0698",
+       "mark.uni062B.init"
+      ]
+     ]
+    },
+    "40": {
+     "cases": 1554,
+     "mark": 127,
+     "body": 0,
+     "flagged": 127,
+     "examples": [
+      [
+       "خ‌تکنم",
+       "mark",
+       "mark.uni062E",
+       "mark.uni062A.init"
+      ],
+      [
+       "خ‌ئکنم",
+       "mark",
+       "mark.uni062E",
+       "mark.uni0626.init"
+      ],
+      [
+       "خ‌ثکنم",
+       "mark",
+       "mark.uni062E",
+       "mark.uni062B.init"
+      ],
+      [
+       "ژتکنم",
+       "mark",
+       "mark.uni0698",
+       "mark.uni062A.init"
+      ],
+      [
+       "ژئکنم",
+       "mark",
+       "mark.uni0698",
+       "mark.uni0626.init"
+      ]
+     ]
+    },
+    "55": {
+     "cases": 1554,
+     "mark": 127,
+     "body": 0,
+     "flagged": 127,
+     "examples": [
+      [
+       "خ‌تکنم",
+       "mark",
+       "mark.uni062E",
+       "mark.uni062A.init"
+      ],
+      [
+       "خ‌ئکنم",
+       "mark",
+       "mark.uni062E",
+       "mark.uni0626.init"
+      ],
+      [
+       "خ‌ثکنم",
+       "mark",
+       "mark.uni062E",
+       "mark.uni062B.init"
+      ],
+      [
+       "ژتکنم",
+       "mark",
+       "mark.uni0698",
+       "mark.uni062A.init"
+      ],
+      [
+       "ژئکنم",
+       "mark",
+       "mark.uni0698",
+       "mark.uni0626.init"
+      ]
+     ]
+    },
+    "80": {
+     "cases": 1554,
+     "mark": 128,
+     "body": 0,
+     "flagged": 128,
+     "examples": [
+      [
+       "خ‌تکنم",
+       "mark",
+       "mark.uni062E",
+       "mark.uni062A.init"
+      ],
+      [
+       "خ‌ئکنم",
+       "mark",
+       "mark.uni062E",
+       "mark.uni0626.init"
+      ],
+      [
+       "خ‌ثکنم",
+       "mark",
+       "mark.uni062E",
+       "mark.uni062B.init"
+      ],
+      [
+       "ژتکنم",
+       "mark",
+       "mark.uni0698",
+       "mark.uni062A.init"
+      ],
+      [
+       "ژئکنم",
+       "mark",
+       "mark.uni0698",
+       "mark.uni0626.init"
+      ]
+     ]
+    }
+   },
+   "inventory": {
+    "16": {
+     "cases": 825,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "20": {
+     "cases": 825,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "24": {
+     "cases": 825,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "32": {
+     "cases": 825,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "40": {
+     "cases": 825,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "55": {
+     "cases": 825,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "80": {
+     "cases": 825,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    }
+   },
+   "readings": {
+    "16": {
+     "cases": 488,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "20": {
+     "cases": 488,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "24": {
+     "cases": 488,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "32": {
+     "cases": 488,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "40": {
+     "cases": 488,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "55": {
+     "cases": 488,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "80": {
+     "cases": 488,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    }
+   },
+   "harvest": {
+    "16": {
+     "cases": 1980,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "20": {
+     "cases": 1980,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "24": {
+     "cases": 1980,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "32": {
+     "cases": 1980,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "40": {
+     "cases": 1980,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "55": {
+     "cases": 1980,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "80": {
+     "cases": 1980,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    }
+   },
+   "holdout": {
+    "16": {
+     "cases": 220,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "20": {
+     "cases": 220,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "24": {
+     "cases": 220,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "32": {
+     "cases": 220,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "40": {
+     "cases": 220,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "55": {
+     "cases": 220,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "80": {
+     "cases": 220,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    }
+   }
+  },
+  "after": {
+   "forms": {
+    "16": {
+     "cases": 148,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "20": {
+     "cases": 148,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "24": {
+     "cases": 148,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "32": {
+     "cases": 148,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "40": {
+     "cases": 148,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "55": {
+     "cases": 148,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "80": {
+     "cases": 148,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    }
+   },
+   "pairs": {
+    "16": {
+     "cases": 10952,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "20": {
+     "cases": 10952,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "24": {
+     "cases": 10952,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "32": {
+     "cases": 10952,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "40": {
+     "cases": 10952,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "55": {
+     "cases": 10952,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "80": {
+     "cases": 10952,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    }
+   },
+   "triples": {
+    "16": {
+     "cases": 50653,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "20": {
+     "cases": 50653,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "24": {
+     "cases": 50653,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "32": {
+     "cases": 50653,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "40": {
+     "cases": 50653,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "55": {
+     "cases": 50653,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "80": {
+     "cases": 50653,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    }
+   },
+   "split_triples": {
+    "16": {
+     "cases": 101306,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "20": {
+     "cases": 101306,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "24": {
+     "cases": 101306,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "32": {
+     "cases": 101306,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "40": {
+     "cases": 101306,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "55": {
+     "cases": 101306,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "80": {
+     "cases": 101306,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    }
+   },
+   "variants": {
+    "16": {
+     "cases": 10449,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "20": {
+     "cases": 10449,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "24": {
+     "cases": 10449,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "32": {
+     "cases": 10449,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "40": {
+     "cases": 10449,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "55": {
+     "cases": 10449,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "80": {
+     "cases": 10449,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    }
+   },
+   "extended": {
+    "16": {
+     "cases": 5878,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "20": {
+     "cases": 5878,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "24": {
+     "cases": 5878,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "32": {
+     "cases": 5878,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "40": {
+     "cases": 5878,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "55": {
+     "cases": 5878,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "80": {
+     "cases": 5878,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    }
+   },
+   "tooth_boundaries": {
+    "16": {
+     "cases": 1554,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "20": {
+     "cases": 1554,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "24": {
+     "cases": 1554,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "32": {
+     "cases": 1554,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "40": {
+     "cases": 1554,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "55": {
+     "cases": 1554,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "80": {
+     "cases": 1554,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    }
+   },
+   "inventory": {
+    "16": {
+     "cases": 825,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "20": {
+     "cases": 825,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "24": {
+     "cases": 825,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "32": {
+     "cases": 825,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "40": {
+     "cases": 825,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "55": {
+     "cases": 825,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "80": {
+     "cases": 825,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    }
+   },
+   "readings": {
+    "16": {
+     "cases": 488,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "20": {
+     "cases": 488,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "24": {
+     "cases": 488,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "32": {
+     "cases": 488,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "40": {
+     "cases": 488,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "55": {
+     "cases": 488,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "80": {
+     "cases": 488,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    }
+   },
+   "harvest": {
+    "16": {
+     "cases": 1980,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "20": {
+     "cases": 1980,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "24": {
+     "cases": 1980,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "32": {
+     "cases": 1980,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "40": {
+     "cases": 1980,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "55": {
+     "cases": 1980,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "80": {
+     "cases": 1980,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    }
+   },
+   "holdout": {
+    "16": {
+     "cases": 220,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "20": {
+     "cases": 220,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "24": {
+     "cases": 220,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "32": {
+     "cases": 220,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "40": {
+     "cases": 220,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "55": {
+     "cases": 220,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "80": {
+     "cases": 220,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    }
+   }
+  }
+ },
+ "stress": {
+  "16": {
+   "cases": 25000,
+   "before": 1508,
+   "after": 1175,
+   "new_flags": 71,
+   "resolved": 404,
+   "examples": [
+    "ءثکتقی",
+    "ءژزگصء",
+    "آؤدآءق",
+    "آحفشبگ",
+    "آقظسجس"
+   ]
+  },
+  "20": {
+   "cases": 25000,
+   "before": 1552,
+   "after": 1213,
+   "new_flags": 72,
+   "resolved": 411,
+   "examples": [
+    "ءثکتقی",
+    "آؤدآءق",
+    "آثدمپج",
+    "آحفشبگ",
+    "آقظسجس"
+   ]
+  },
+  "24": {
+   "cases": 25000,
+   "before": 1634,
+   "after": 1300,
+   "new_flags": 86,
+   "resolved": 420,
+   "examples": [
+    "ءبژیئز",
+    "ءثکتقی",
+    "آتیرزخ",
+    "آثدمپج",
+    "آحفشبگ"
+   ]
+  },
+  "32": {
+   "cases": 25000,
+   "before": 1668,
+   "after": 1328,
+   "new_flags": 83,
+   "resolved": 423,
+   "examples": [
+    "ءثکتقی",
+    "ءژزگصء",
+    "آتیرزخ",
+    "آحفشبگ",
+    "آقظسجس"
+   ]
+  },
+  "40": {
+   "cases": 25000,
+   "before": 1699,
+   "after": 1366,
+   "new_flags": 86,
+   "resolved": 419,
+   "examples": [
+    "ءبژیئز",
+    "ءثکتقی",
+    "آحفشبگ",
+    "آقظسجس",
+    "آقظوثر"
+   ]
+  },
+  "55": {
+   "cases": 25000,
+   "before": 1748,
+   "after": 1419,
+   "new_flags": 97,
+   "resolved": 426,
+   "examples": [
+    "ءبژیئز",
+    "ءثکتقی",
+    "آتیرزخ",
+    "آحفشبگ",
+    "آقظسجس"
+   ]
+  },
+  "80": {
+   "cases": 25000,
+   "before": 1762,
+   "after": 1436,
+   "new_flags": 99,
+   "resolved": 425,
+   "examples": [
+    "ءبژیئز",
+    "ءثکتقی",
+    "ءژزگصء",
+    "آتیرزخ",
+    "آحفشبگ"
+   ]
+  }
+ },
+ "bodies": 719,
+ "unreached": [],
+ "peaks": 117,
+ "peak_errors": [],
+ "layout": {
+  "strings": 177312,
+  "twins": 154071,
+  "errors": []
+ }
+}

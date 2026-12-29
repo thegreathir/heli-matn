@@ -59,6 +59,8 @@ def inventory(model, path):
         inspect(word)
     for word in READING + "کما عشقم کمک نگین اشک شگشت آهنگ شگ تذکره تأثیر کوچ آثار وج کمان بپیچ مهیج میخ همی ـآ".split():
         inspect(word)
+    for word in ("شکم", "سکه", "سکهها", "همین", "فهمیدن", "کمیاب", "ـسییع", "عیب"):
+        inspect(word)
     for a in LETTERS:
         for b in LETTERS:
             inspect(a+b)

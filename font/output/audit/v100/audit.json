@@ -1,0 +1,3291 @@
+{
+ "baseline": "HeliMatnHand-v99.ttf",
+ "candidate": "HeliMatnHand-v100.ttf",
+ "raster": {
+  "before": {
+   "forms": {
+    "16": {
+     "cases": 148,
+     "mark": 0,
+     "body": 2,
+     "flagged": 2,
+     "examples": [
+      [
+       "ـدـ",
+       "body",
+       "body.DAL.fina",
+       "uni0640"
+      ],
+      [
+       "ـذـ",
+       "body",
+       "body.DAL.fina",
+       "uni0640"
+      ]
+     ]
+    },
+    "20": {
+     "cases": 148,
+     "mark": 0,
+     "body": 6,
+     "flagged": 6,
+     "examples": [
+      [
+       "دـ",
+       "body",
+       "body.DAL.isol",
+       "uni0640"
+      ],
+      [
+       "ـدـ",
+       "body",
+       "body.DAL.fina",
+       "uni0640"
+      ],
+      [
+       "ذـ",
+       "body",
+       "body.DAL.isol",
+       "uni0640"
+      ],
+      [
+       "ـذـ",
+       "body",
+       "body.DAL.fina",
+       "uni0640"
+      ],
+      [
+       "وـ",
+       "body",
+       "body.WAW.isol",
+       "uni0640"
+      ]
+     ]
+    },
+    "24": {
+     "cases": 148,
+     "mark": 0,
+     "body": 7,
+     "flagged": 7,
+     "examples": [
+      [
+       "دـ",
+       "body",
+       "body.DAL.isol",
+       "uni0640"
+      ],
+      [
+       "ـدـ",
+       "body",
+       "body.DAL.fina",
+       "uni0640"
+      ],
+      [
+       "ذـ",
+       "body",
+       "body.DAL.isol",
+       "uni0640"
+      ],
+      [
+       "ـذـ",
+       "body",
+       "body.DAL.fina",
+       "uni0640"
+      ],
+      [
+       "وـ",
+       "body",
+       "body.WAW.isol",
+       "uni0640"
+      ]
+     ]
+    },
+    "32": {
+     "cases": 148,
+     "mark": 0,
+     "body": 11,
+     "flagged": 11,
+     "examples": [
+      [
+       "دـ",
+       "body",
+       "body.DAL.isol",
+       "uni0640"
+      ],
+      [
+       "ـدـ",
+       "body",
+       "body.DAL.fina",
+       "uni0640"
+      ],
+      [
+       "ذـ",
+       "body",
+       "body.DAL.isol",
+       "uni0640"
+      ],
+      [
+       "ـذـ",
+       "body",
+       "body.DAL.fina",
+       "uni0640"
+      ],
+      [
+       "رـ",
+       "body",
+       "body.RA.isol",
+       "uni0640"
+      ]
+     ]
+    },
+    "40": {
+     "cases": 148,
+     "mark": 0,
+     "body": 8,
+     "flagged": 8,
+     "examples": [
+      [
+       "دـ",
+       "body",
+       "body.DAL.isol",
+       "uni0640"
+      ],
+      [
+       "ـدـ",
+       "body",
+       "body.DAL.fina",
+       "uni0640"
+      ],
+      [
+       "ذـ",
+       "body",
+       "body.DAL.isol",
+       "uni0640"
+      ],
+      [
+       "ـذـ",
+       "body",
+       "body.DAL.fina",
+       "uni0640"
+      ],
+      [
+       "وـ",
+       "body",
+       "body.WAW.isol",
+       "uni0640"
+      ]
+     ]
+    },
+    "55": {
+     "cases": 148,
+     "mark": 0,
+     "body": 15,
+     "flagged": 15,
+     "examples": [
+      [
+       "اـ",
+       "body",
+       "body.ALEF.isol",
+       "uni0640"
+      ],
+      [
+       "ـاـ",
+       "body",
+       "body.ALEF.fina",
+       "uni0640"
+      ],
+      [
+       "دـ",
+       "body",
+       "body.DAL.isol",
+       "uni0640"
+      ],
+      [
+       "ـدـ",
+       "body",
+       "body.DAL.fina",
+       "uni0640"
+      ],
+      [
+       "ذـ",
+       "body",
+       "body.DAL.isol",
+       "uni0640"
+      ]
+     ]
+    },
+    "80": {
+     "cases": 148,
+     "mark": 0,
+     "body": 11,
+     "flagged": 11,
+     "examples": [
+      [
+       "دـ",
+       "body",
+       "body.DAL.isol",
+       "uni0640"
+      ],
+      [
+       "ـدـ",
+       "body",
+       "body.DAL.fina",
+       "uni0640"
+      ],
+      [
+       "ذـ",
+       "body",
+       "body.DAL.isol",
+       "uni0640"
+      ],
+      [
+       "ـذـ",
+       "body",
+       "body.DAL.fina",
+       "uni0640"
+      ],
+      [
+       "رـ",
+       "body",
+       "body.RA.isol",
+       "uni0640"
+      ]
+     ]
+    }
+   },
+   "pairs": {
+    "16": {
+     "cases": 10952,
+     "mark": 288,
+     "body": 1472,
+     "flagged": 1709,
+     "examples": [
+      [
+       "اآ",
+       "body",
+       "body.ALEF.isol",
+       "body.uni0622.isol"
+      ],
+      [
+       "بء",
+       "body",
+       "body.BEHF.isol",
+       "body.uni0621.isol"
+      ],
+      [
+       "پء",
+       "body",
+       "body.BEHF.isol",
+       "body.uni0621.isol"
+      ],
+      [
+       "تؤ",
+       "mark",
+       "mark.uni062A.init",
+       "mark.uni0624.fina"
+      ],
+      [
+       "تء",
+       "body",
+       "body.BEHF.isol",
+       "body.uni0621.isol"
+      ]
+     ]
+    },
+    "20": {
+     "cases": 10952,
+     "mark": 318,
+     "body": 1765,
+     "flagged": 2026,
+     "examples": [
+      [
+       "اآ",
+       "body",
+       "body.ALEF.isol",
+       "body.uni0622.isol"
+      ],
+      [
+       "بء",
+       "body",
+       "body.BEHF.isol",
+       "body.uni0621.isol"
+      ],
+      [
+       "پچ",
+       "mark",
+       "mark.uni067E.init",
+       "mark.uni0686.fina"
+      ],
+      [
+       "پء",
+       "body",
+       "body.BEHF.isol",
+       "body.uni0621.isol"
+      ],
+      [
+       "تؤ",
+       "mark",
+       "mark.uni062A.init",
+       "mark.uni0624.fina"
+      ]
+     ]
+    },
+    "24": {
+     "cases": 10952,
+     "mark": 331,
+     "body": 2121,
+     "flagged": 2386,
+     "examples": [
+      [
+       "بء",
+       "body",
+       "body.BEHF.isol",
+       "body.uni0621.isol"
+      ],
+      [
+       "پچ",
+       "mark",
+       "mark.uni067E.init",
+       "mark.uni0686.fina"
+      ],
+      [
+       "پء",
+       "body",
+       "body.BEHF.isol",
+       "body.uni0621.isol"
+      ],
+      [
+       "تؤ",
+       "mark",
+       "mark.uni062A.init",
+       "mark.uni0624.fina"
+      ],
+      [
+       "تء",
+       "body",
+       "body.BEHF.isol",
+       "body.uni0621.isol"
+      ]
+     ]
+    },
+    "32": {
+     "cases": 10952,
+     "mark": 344,
+     "body": 2270,
+     "flagged": 2547,
+     "examples": [
+      [
+       "بء",
+       "body",
+       "body.BEHF.isol",
+       "body.uni0621.isol"
+      ],
+      [
+       "پچ",
+       "mark",
+       "mark.uni067E.init",
+       "mark.uni0686.fina"
+      ],
+      [
+       "پء",
+       "body",
+       "body.BEHF.isol",
+       "body.uni0621.isol"
+      ],
+      [
+       "تظ",
+       "mark",
+       "mark.uni062A.init",
+       "mark.uni0638.fina"
+      ],
+      [
+       "تؤ",
+       "mark",
+       "mark.uni062A.init",
+       "mark.uni0624.fina"
+      ]
+     ]
+    },
+    "40": {
+     "cases": 10952,
+     "mark": 354,
+     "body": 2177,
+     "flagged": 2458,
+     "examples": [
+      [
+       "بء",
+       "body",
+       "body.BEHF.isol",
+       "body.uni0621.isol"
+      ],
+      [
+       "پچ",
+       "mark",
+       "mark.uni067E.init",
+       "mark.uni0686.fina"
+      ],
+      [
+       "پء",
+       "body",
+       "body.BEHF.isol",
+       "body.uni0621.isol"
+      ],
+      [
+       "تظ",
+       "mark",
+       "mark.uni062A.init",
+       "mark.uni0638.fina"
+      ],
+      [
+       "تؤ",
+       "mark",
+       "mark.uni062A.init",
+       "mark.uni0624.fina"
+      ]
+     ]
+    },
+    "55": {
+     "cases": 10952,
+     "mark": 366,
+     "body": 2627,
+     "flagged": 2884,
+     "examples": [
+      [
+       "بء",
+       "body",
+       "body.BEHF.isol",
+       "body.uni0621.isol"
+      ],
+      [
+       "پچ",
+       "mark",
+       "mark.uni067E.init",
+       "mark.uni0686.fina"
+      ],
+      [
+       "پء",
+       "body",
+       "body.BEHF.isol",
+       "body.uni0621.isol"
+      ],
+      [
+       "تظ",
+       "mark",
+       "mark.uni062A.init",
+       "mark.uni0638.fina"
+      ],
+      [
+       "تؤ",
+       "mark",
+       "mark.uni062A.init",
+       "mark.uni0624.fina"
+      ]
+     ]
+    },
+    "80": {
+     "cases": 10952,
+     "mark": 367,
+     "body": 2572,
+     "flagged": 2849,
+     "examples": [
+      [
+       "بء",
+       "body",
+       "body.BEHF.isol",
+       "body.uni0621.isol"
+      ],
+      [
+       "پچ",
+       "mark",
+       "mark.uni067E.init",
+       "mark.uni0686.fina"
+      ],
+      [
+       "پء",
+       "body",
+       "body.BEHF.isol",
+       "body.uni0621.isol"
+      ],
+      [
+       "تظ",
+       "mark",
+       "mark.uni062A.init",
+       "mark.uni0638.fina"
+      ],
+      [
+       "تؤ",
+       "mark",
+       "mark.uni062A.init",
+       "mark.uni0624.fina"
+      ]
+     ]
+    }
+   },
+   "triples": {
+    "16": {
+     "cases": 50653,
+     "mark": 3549,
+     "body": 2015,
+     "flagged": 5407,
+     "examples": [
+      [
+       "ااآ",
+       "body",
+       "body.ALEF.isol",
+       "body.uni0622.isol"
+      ],
+      [
+       "ابص",
+       "body",
+       "body.ALEF.isol",
+       "body.BEH.init"
+      ],
+      [
+       "ابض",
+       "body",
+       "body.ALEF.isol",
+       "body.BEH.init"
+      ],
+      [
+       "ابط",
+       "body",
+       "body.ALEF.isol",
+       "body.BEH.init"
+      ],
+      [
+       "ابظ",
+       "body",
+       "body.ALEF.isol",
+       "body.BEH.init"
+      ]
+     ]
+    },
+    "20": {
+     "cases": 50653,
+     "mark": 3805,
+     "body": 2213,
+     "flagged": 5821,
+     "examples": [
+      [
+       "ااآ",
+       "body",
+       "body.ALEF.isol",
+       "body.uni0622.isol"
+      ],
+      [
+       "ابص",
+       "body",
+       "body.ALEF.isol",
+       "body.BEH.init"
+      ],
+      [
+       "ابض",
+       "body",
+       "body.ALEF.isol",
+       "body.BEH.init"
+      ],
+      [
+       "ابط",
+       "body",
+       "body.ALEF.isol",
+       "body.BEH.init"
+      ],
+      [
+       "ابظ",
+       "body",
+       "body.ALEF.isol",
+       "body.BEH.init"
+      ]
+     ]
+    },
+    "24": {
+     "cases": 50653,
+     "mark": 3929,
+     "body": 2281,
+     "flagged": 6016,
+     "examples": [
+      [
+       "ابص",
+       "body",
+       "body.ALEF.isol",
+       "body.BEH.init"
+      ],
+      [
+       "ابض",
+       "body",
+       "body.ALEF.isol",
+       "body.BEH.init"
+      ],
+      [
+       "ابط",
+       "body",
+       "body.ALEF.isol",
+       "body.BEH.init"
+      ],
+      [
+       "ابظ",
+       "body",
+       "body.ALEF.isol",
+       "body.BEH.init"
+      ],
+      [
+       "ابآ",
+       "body",
+       "body.ALEF.isol",
+       "body.BEH.init"
+      ]
+     ]
+    },
+    "32": {
+     "cases": 50653,
+     "mark": 4059,
+     "body": 2455,
+     "flagged": 6262,
+     "examples": [
+      [
+       "ابص",
+       "body",
+       "body.ALEF.isol",
+       "body.BEH.init"
+      ],
+      [
+       "ابض",
+       "body",
+       "body.ALEF.isol",
+       "body.BEH.init"
+      ],
+      [
+       "ابط",
+       "body",
+       "body.ALEF.isol",
+       "body.BEH.init"
+      ],
+      [
+       "ابظ",
+       "body",
+       "body.ALEF.isol",
+       "body.BEH.init"
+      ],
+      [
+       "ابآ",
+       "body",
+       "body.ALEF.isol",
+       "body.BEH.init"
+      ]
+     ]
+    },
+    "40": {
+     "cases": 50653,
+     "mark": 4199,
+     "body": 2565,
+     "flagged": 6496,
+     "examples": [
+      [
+       "ابص",
+       "body",
+       "body.ALEF.isol",
+       "body.BEH.init"
+      ],
+      [
+       "ابض",
+       "body",
+       "body.ALEF.isol",
+       "body.BEH.init"
+      ],
+      [
+       "ابط",
+       "body",
+       "body.ALEF.isol",
+       "body.BEH.init"
+      ],
+      [
+       "ابظ",
+       "body",
+       "body.ALEF.isol",
+       "body.BEH.init"
+      ],
+      [
+       "ابآ",
+       "body",
+       "body.ALEF.isol",
+       "body.BEH.init"
+      ]
+     ]
+    },
+    "55": {
+     "cases": 50653,
+     "mark": 4226,
+     "body": 2539,
+     "flagged": 6502,
+     "examples": [
+      [
+       "ابص",
+       "body",
+       "body.ALEF.isol",
+       "body.BEH.init"
+      ],
+      [
+       "ابض",
+       "body",
+       "body.ALEF.isol",
+       "body.BEH.init"
+      ],
+      [
+       "ابط",
+       "body",
+       "body.ALEF.isol",
+       "body.BEH.init"
+      ],
+      [
+       "ابظ",
+       "body",
+       "body.ALEF.isol",
+       "body.BEH.init"
+      ],
+      [
+       "ابآ",
+       "body",
+       "body.ALEF.isol",
+       "body.BEH.init"
+      ]
+     ]
+    },
+    "80": {
+     "cases": 50653,
+     "mark": 4302,
+     "body": 2726,
+     "flagged": 6745,
+     "examples": [
+      [
+       "ابص",
+       "body",
+       "body.ALEF.isol",
+       "body.BEH.init"
+      ],
+      [
+       "ابض",
+       "body",
+       "body.ALEF.isol",
+       "body.BEH.init"
+      ],
+      [
+       "ابط",
+       "body",
+       "body.ALEF.isol",
+       "body.BEH.init"
+      ],
+      [
+       "ابظ",
+       "body",
+       "body.ALEF.isol",
+       "body.BEH.init"
+      ],
+      [
+       "ابآ",
+       "body",
+       "body.ALEF.isol",
+       "body.BEH.init"
+      ]
+     ]
+    }
+   },
+   "split_triples": {
+    "16": {
+     "cases": 101306,
+     "mark": 4250,
+     "body": 19073,
+     "flagged": 22416,
+     "examples": [
+      [
+       "ا‌اآ",
+       "body",
+       "body.ALEF.isol",
+       "body.uni0622.isol"
+      ],
+      [
+       "ا‌بص",
+       "body",
+       "body.ALEF.isol",
+       "body.BEH.init"
+      ],
+      [
+       "ا‌بض",
+       "body",
+       "body.ALEF.isol",
+       "body.BEH.init"
+      ],
+      [
+       "ا‌بط",
+       "body",
+       "body.ALEF.isol",
+       "body.BEH.init"
+      ],
+      [
+       "ا‌بظ",
+       "body",
+       "body.ALEF.isol",
+       "body.BEH.init"
+      ]
+     ]
+    },
+    "20": {
+     "cases": 101306,
+     "mark": 4683,
+     "body": 21742,
+     "flagged": 25241,
+     "examples": [
+      [
+       "ا‌اآ",
+       "body",
+       "body.ALEF.isol",
+       "body.uni0622.isol"
+      ],
+      [
+       "ا‌بص",
+       "body",
+       "body.ALEF.isol",
+       "body.BEH.init"
+      ],
+      [
+       "ا‌بض",
+       "body",
+       "body.ALEF.isol",
+       "body.BEH.init"
+      ],
+      [
+       "ا‌بط",
+       "body",
+       "body.ALEF.isol",
+       "body.BEH.init"
+      ],
+      [
+       "ا‌بظ",
+       "body",
+       "body.ALEF.isol",
+       "body.BEH.init"
+      ]
+     ]
+    },
+    "24": {
+     "cases": 101306,
+     "mark": 4721,
+     "body": 23869,
+     "flagged": 27324,
+     "examples": [
+      [
+       "ا‌بص",
+       "body",
+       "body.ALEF.isol",
+       "body.BEH.init"
+      ],
+      [
+       "ا‌بض",
+       "body",
+       "body.ALEF.isol",
+       "body.BEH.init"
+      ],
+      [
+       "ا‌بط",
+       "body",
+       "body.ALEF.isol",
+       "body.BEH.init"
+      ],
+      [
+       "ا‌بظ",
+       "body",
+       "body.ALEF.isol",
+       "body.BEH.init"
+      ],
+      [
+       "ا‌بآ",
+       "body",
+       "body.ALEF.isol",
+       "body.BEH.init"
+      ]
+     ]
+    },
+    "32": {
+     "cases": 101306,
+     "mark": 5137,
+     "body": 24480,
+     "flagged": 28180,
+     "examples": [
+      [
+       "ا‌بص",
+       "body",
+       "body.ALEF.isol",
+       "body.BEH.init"
+      ],
+      [
+       "ا‌بض",
+       "body",
+       "body.ALEF.isol",
+       "body.BEH.init"
+      ],
+      [
+       "ا‌بط",
+       "body",
+       "body.ALEF.isol",
+       "body.BEH.init"
+      ],
+      [
+       "ا‌بظ",
+       "body",
+       "body.ALEF.isol",
+       "body.BEH.init"
+      ],
+      [
+       "ا‌بآ",
+       "body",
+       "body.ALEF.isol",
+       "body.BEH.init"
+      ]
+     ]
+    },
+    "40": {
+     "cases": 101306,
+     "mark": 5147,
+     "body": 25980,
+     "flagged": 29621,
+     "examples": [
+      [
+       "ا‌بص",
+       "body",
+       "body.ALEF.isol",
+       "body.BEH.init"
+      ],
+      [
+       "ا‌بض",
+       "body",
+       "body.ALEF.isol",
+       "body.BEH.init"
+      ],
+      [
+       "ا‌بط",
+       "body",
+       "body.ALEF.isol",
+       "body.BEH.init"
+      ],
+      [
+       "ا‌بظ",
+       "body",
+       "body.ALEF.isol",
+       "body.BEH.init"
+      ],
+      [
+       "ا‌بآ",
+       "body",
+       "body.ALEF.isol",
+       "body.BEH.init"
+      ]
+     ]
+    },
+    "55": {
+     "cases": 101306,
+     "mark": 5253,
+     "body": 26432,
+     "flagged": 30167,
+     "examples": [
+      [
+       "ا‌بص",
+       "body",
+       "body.ALEF.isol",
+       "body.BEH.init"
+      ],
+      [
+       "ا‌بض",
+       "body",
+       "body.ALEF.isol",
+       "body.BEH.init"
+      ],
+      [
+       "ا‌بط",
+       "body",
+       "body.ALEF.isol",
+       "body.BEH.init"
+      ],
+      [
+       "ا‌بظ",
+       "body",
+       "body.ALEF.isol",
+       "body.BEH.init"
+      ],
+      [
+       "ا‌بآ",
+       "body",
+       "body.ALEF.isol",
+       "body.BEH.init"
+      ]
+     ]
+    },
+    "80": {
+     "cases": 101306,
+     "mark": 5238,
+     "body": 27139,
+     "flagged": 30845,
+     "examples": [
+      [
+       "ا‌بص",
+       "body",
+       "body.ALEF.isol",
+       "body.BEH.init"
+      ],
+      [
+       "ا‌بض",
+       "body",
+       "body.ALEF.isol",
+       "body.BEH.init"
+      ],
+      [
+       "ا‌بط",
+       "body",
+       "body.ALEF.isol",
+       "body.BEH.init"
+      ],
+      [
+       "ا‌بظ",
+       "body",
+       "body.ALEF.isol",
+       "body.BEH.init"
+      ],
+      [
+       "ا‌بآ",
+       "body",
+       "body.ALEF.isol",
+       "body.BEH.init"
+      ]
+     ]
+    }
+   },
+   "variants": {
+    "16": {
+     "cases": 10440,
+     "mark": 979,
+     "body": 127,
+     "flagged": 1101,
+     "examples": [
+      [
+       "آئأ",
+       "mark",
+       "mark.uni0626.init",
+       "mark.uni0623.fina"
+      ],
+      [
+       "آئشفشان",
+       "mark",
+       "body.uni0622.isol",
+       "mark.uni0626.init"
+      ],
+      [
+       "آثأ",
+       "mark",
+       "mark.uni062B.init",
+       "mark.uni0623.fina"
+      ],
+      [
+       "آثشفشان",
+       "mark",
+       "body.uni0622.isol",
+       "mark.uni062B.init"
+      ],
+      [
+       "آنأ",
+       "mark",
+       "ng.0308.ctx18",
+       "mark.uni0646.init"
+      ]
+     ]
+    },
+    "20": {
+     "cases": 10440,
+     "mark": 1066,
+     "body": 7,
+     "flagged": 1071,
+     "examples": [
+      [
+       "آئأ",
+       "mark",
+       "mark.uni0626.init",
+       "mark.uni0623.fina"
+      ],
+      [
+       "آئأ",
+       "mark",
+       "ng.0308.ctx18",
+       "mark.uni0626.init"
+      ],
+      [
+       "آئا",
+       "mark",
+       "ng.0308.ctx18",
+       "mark.uni0626.init"
+      ],
+      [
+       "آئشفشان",
+       "mark",
+       "body.uni0622.isol",
+       "mark.uni0626.init"
+      ],
+      [
+       "آئشفشان",
+       "body",
+       "body.uni0622.isol",
+       "body.BEH.init.ctx41"
+      ]
+     ]
+    },
+    "24": {
+     "cases": 10440,
+     "mark": 1128,
+     "body": 133,
+     "flagged": 1254,
+     "examples": [
+      [
+       "آئأ",
+       "mark",
+       "mark.uni0626.init",
+       "mark.uni0623.fina"
+      ],
+      [
+       "آئأ",
+       "mark",
+       "ng.0308.ctx18",
+       "mark.uni0626.init"
+      ],
+      [
+       "آئا",
+       "mark",
+       "ng.0308.ctx18",
+       "mark.uni0626.init"
+      ],
+      [
+       "آئشفشان",
+       "body",
+       "body.uni0622.isol",
+       "body.BEH.init.ctx41"
+      ],
+      [
+       "آبشفشان",
+       "body",
+       "body.uni0622.isol",
+       "body.BEH.init.ctx41"
+      ]
+     ]
+    },
+    "32": {
+     "cases": 10440,
+     "mark": 1123,
+     "body": 133,
+     "flagged": 1248,
+     "examples": [
+      [
+       "آئأ",
+       "mark",
+       "mark.uni0626.init",
+       "mark.uni0623.fina"
+      ],
+      [
+       "آئأ",
+       "mark",
+       "ng.0308.ctx18",
+       "mark.uni0626.init"
+      ],
+      [
+       "آئا",
+       "mark",
+       "ng.0308.ctx18",
+       "mark.uni0626.init"
+      ],
+      [
+       "آئشفشان",
+       "body",
+       "body.uni0622.isol",
+       "body.BEH.init.ctx41"
+      ],
+      [
+       "آبشفشان",
+       "body",
+       "body.uni0622.isol",
+       "body.BEH.init.ctx41"
+      ]
+     ]
+    },
+    "40": {
+     "cases": 10440,
+     "mark": 1165,
+     "body": 133,
+     "flagged": 1289,
+     "examples": [
+      [
+       "آئأ",
+       "mark",
+       "mark.uni0626.init",
+       "mark.uni0623.fina"
+      ],
+      [
+       "آئأ",
+       "mark",
+       "ng.0308.ctx18",
+       "mark.uni0626.init"
+      ],
+      [
+       "آئا",
+       "mark",
+       "ng.0308.ctx18",
+       "mark.uni0626.init"
+      ],
+      [
+       "آئشفشان",
+       "mark",
+       "body.uni0622.isol",
+       "mark.uni0626.init"
+      ],
+      [
+       "آئشفشان",
+       "body",
+       "body.uni0622.isol",
+       "body.BEH.init.ctx41"
+      ]
+     ]
+    },
+    "55": {
+     "cases": 10440,
+     "mark": 1183,
+     "body": 133,
+     "flagged": 1306,
+     "examples": [
+      [
+       "آئأ",
+       "mark",
+       "mark.uni0626.init",
+       "mark.uni0623.fina"
+      ],
+      [
+       "آئأ",
+       "mark",
+       "ng.0308.ctx18",
+       "mark.uni0626.init"
+      ],
+      [
+       "آئا",
+       "mark",
+       "ng.0308.ctx18",
+       "mark.uni0626.init"
+      ],
+      [
+       "آئشفشان",
+       "mark",
+       "body.uni0622.isol",
+       "mark.uni0626.init"
+      ],
+      [
+       "آئشفشان",
+       "body",
+       "body.uni0622.isol",
+       "body.BEH.init.ctx41"
+      ]
+     ]
+    },
+    "80": {
+     "cases": 10440,
+     "mark": 1215,
+     "body": 133,
+     "flagged": 1338,
+     "examples": [
+      [
+       "آئأ",
+       "mark",
+       "mark.uni0626.init",
+       "mark.uni0623.fina"
+      ],
+      [
+       "آئأ",
+       "mark",
+       "ng.0308.ctx18",
+       "mark.uni0626.init"
+      ],
+      [
+       "آئا",
+       "mark",
+       "ng.0308.ctx18",
+       "mark.uni0626.init"
+      ],
+      [
+       "آئشفشان",
+       "mark",
+       "body.uni0622.isol",
+       "mark.uni0626.init"
+      ],
+      [
+       "آئشفشان",
+       "body",
+       "body.uni0622.isol",
+       "body.BEH.init.ctx41"
+      ]
+     ]
+    }
+   },
+   "extended": {
+    "16": {
+     "cases": 5878,
+     "mark": 1192,
+     "body": 575,
+     "flagged": 1676,
+     "examples": [
+      [
+       "آکهء",
+       "body",
+       "body.uni0622.isol",
+       "ng.uni06A9uni0647"
+      ],
+      [
+       "آکهآ",
+       "body",
+       "body.uni0622.isol",
+       "ng.0602"
+      ],
+      [
+       "آکهأ",
+       "body",
+       "body.uni0622.isol",
+       "ng.0602"
+      ],
+      [
+       "آکهؤ",
+       "body",
+       "body.uni0622.isol",
+       "ng.0602"
+      ],
+      [
+       "آکهئ",
+       "body",
+       "body.uni0622.isol",
+       "ng.0602"
+      ]
+     ]
+    },
+    "20": {
+     "cases": 5878,
+     "mark": 1286,
+     "body": 537,
+     "flagged": 1731,
+     "examples": [
+      [
+       "آکهء",
+       "body",
+       "body.uni0622.isol",
+       "ng.uni06A9uni0647"
+      ],
+      [
+       "آکهآ",
+       "body",
+       "body.uni0622.isol",
+       "ng.0602"
+      ],
+      [
+       "آکهأ",
+       "body",
+       "body.uni0622.isol",
+       "ng.0602"
+      ],
+      [
+       "آکهؤ",
+       "body",
+       "body.uni0622.isol",
+       "ng.0602"
+      ],
+      [
+       "آکهئ",
+       "body",
+       "body.uni0622.isol",
+       "ng.0602"
+      ]
+     ]
+    },
+    "24": {
+     "cases": 5878,
+     "mark": 1242,
+     "body": 556,
+     "flagged": 1684,
+     "examples": [
+      [
+       "آکهء",
+       "body",
+       "body.uni0622.isol",
+       "ng.uni06A9uni0647"
+      ],
+      [
+       "آکهآ",
+       "body",
+       "body.uni0622.isol",
+       "ng.0602"
+      ],
+      [
+       "آکهأ",
+       "body",
+       "body.uni0622.isol",
+       "ng.0602"
+      ],
+      [
+       "آکهؤ",
+       "body",
+       "body.uni0622.isol",
+       "ng.0602"
+      ],
+      [
+       "آکهئ",
+       "body",
+       "body.uni0622.isol",
+       "ng.0602"
+      ]
+     ]
+    },
+    "32": {
+     "cases": 5878,
+     "mark": 1374,
+     "body": 548,
+     "flagged": 1819,
+     "examples": [
+      [
+       "آکهء",
+       "body",
+       "body.uni0622.isol",
+       "ng.uni06A9uni0647"
+      ],
+      [
+       "آکهآ",
+       "body",
+       "body.uni0622.isol",
+       "ng.0602"
+      ],
+      [
+       "آکهأ",
+       "body",
+       "body.uni0622.isol",
+       "ng.0602"
+      ],
+      [
+       "آکهؤ",
+       "body",
+       "body.uni0622.isol",
+       "ng.0602"
+      ],
+      [
+       "آکهئ",
+       "body",
+       "body.uni0622.isol",
+       "ng.0602"
+      ]
+     ]
+    },
+    "40": {
+     "cases": 5878,
+     "mark": 1372,
+     "body": 570,
+     "flagged": 1826,
+     "examples": [
+      [
+       "آکهء",
+       "body",
+       "body.uni0622.isol",
+       "ng.uni06A9uni0647"
+      ],
+      [
+       "آکهآ",
+       "body",
+       "body.uni0622.isol",
+       "ng.0602"
+      ],
+      [
+       "آکهأ",
+       "body",
+       "body.uni0622.isol",
+       "ng.0602"
+      ],
+      [
+       "آکهؤ",
+       "body",
+       "body.uni0622.isol",
+       "ng.0602"
+      ],
+      [
+       "آکهئ",
+       "body",
+       "body.uni0622.isol",
+       "ng.0602"
+      ]
+     ]
+    },
+    "55": {
+     "cases": 5878,
+     "mark": 1377,
+     "body": 540,
+     "flagged": 1818,
+     "examples": [
+      [
+       "آکهء",
+       "body",
+       "body.uni0622.isol",
+       "ng.uni06A9uni0647"
+      ],
+      [
+       "آکهآ",
+       "body",
+       "body.uni0622.isol",
+       "ng.0602"
+      ],
+      [
+       "آکهأ",
+       "body",
+       "body.uni0622.isol",
+       "ng.0602"
+      ],
+      [
+       "آکهؤ",
+       "body",
+       "body.uni0622.isol",
+       "ng.0602"
+      ],
+      [
+       "آکهئ",
+       "body",
+       "body.uni0622.isol",
+       "ng.0602"
+      ]
+     ]
+    },
+    "80": {
+     "cases": 5878,
+     "mark": 1397,
+     "body": 562,
+     "flagged": 1843,
+     "examples": [
+      [
+       "ءکهء",
+       "body",
+       "ng.uni06A9uni0647",
+       "body.uni0621.isol"
+      ],
+      [
+       "آکهء",
+       "body",
+       "ng.uni06A9uni0647",
+       "body.uni0621.isol"
+      ],
+      [
+       "آکهء",
+       "body",
+       "body.uni0622.isol",
+       "ng.uni06A9uni0647"
+      ],
+      [
+       "آکهآ",
+       "body",
+       "body.uni0622.isol",
+       "ng.0602"
+      ],
+      [
+       "آکهأ",
+       "body",
+       "body.uni0622.isol",
+       "ng.0602"
+      ]
+     ]
+    }
+   },
+   "inventory": {
+    "16": {
+     "cases": 824,
+     "mark": 3,
+     "body": 5,
+     "flagged": 8,
+     "examples": [
+      [
+       "ارزش‌گذاری",
+       "body",
+       "body.SIN.isol.ctx45",
+       "ng.0616"
+      ],
+      [
+       "الآن",
+       "body",
+       "body.ALEF.isol",
+       "body.uni0644uni0622.isol"
+      ],
+      [
+       "بجا",
+       "mark",
+       "mark.uni0628.init",
+       "mark.uni062C.medi"
+      ],
+      [
+       "خون‌گرم",
+       "body",
+       "body.uni0646.isol.ctx44",
+       "ng.0619"
+      ],
+      [
+       "ـببع",
+       "mark",
+       "ng.0104",
+       "mark.uni0628.medi"
+      ]
+     ]
+    },
+    "20": {
+     "cases": 824,
+     "mark": 3,
+     "body": 5,
+     "flagged": 8,
+     "examples": [
+      [
+       "آتشفشان",
+       "body",
+       "body.uni0622.isol",
+       "body.BEH.init.ctx41"
+      ],
+      [
+       "ارزش‌گذاری",
+       "body",
+       "body.SIN.isol.ctx45",
+       "ng.0616"
+      ],
+      [
+       "الآن",
+       "body",
+       "body.ALEF.isol",
+       "body.uni0644uni0622.isol"
+      ],
+      [
+       "بجا",
+       "mark",
+       "mark.uni0628.init",
+       "mark.uni062C.medi"
+      ],
+      [
+       "خون‌گرم",
+       "body",
+       "body.uni0646.isol.ctx44",
+       "ng.0619"
+      ]
+     ]
+    },
+    "24": {
+     "cases": 824,
+     "mark": 3,
+     "body": 6,
+     "flagged": 9,
+     "examples": [
+      [
+       "آتشفشان",
+       "body",
+       "body.uni0622.isol",
+       "body.BEH.init.ctx41"
+      ],
+      [
+       "ارزش‌گذاری",
+       "body",
+       "body.SIN.isol.ctx45",
+       "ng.0616"
+      ],
+      [
+       "الآن",
+       "body",
+       "body.ALEF.isol",
+       "body.uni0644uni0622.isol"
+      ],
+      [
+       "بجا",
+       "mark",
+       "mark.uni0628.init",
+       "mark.uni062C.medi"
+      ],
+      [
+       "خون‌گرم",
+       "body",
+       "body.uni0646.isol.ctx44",
+       "ng.0619"
+      ]
+     ]
+    },
+    "32": {
+     "cases": 824,
+     "mark": 3,
+     "body": 6,
+     "flagged": 9,
+     "examples": [
+      [
+       "آتشفشان",
+       "body",
+       "body.uni0622.isol",
+       "body.BEH.init.ctx41"
+      ],
+      [
+       "ارزش‌گذاری",
+       "body",
+       "body.SIN.isol.ctx45",
+       "ng.0616"
+      ],
+      [
+       "الآن",
+       "body",
+       "body.ALEF.isol",
+       "body.uni0644uni0622.isol"
+      ],
+      [
+       "بجا",
+       "mark",
+       "mark.uni0628.init",
+       "mark.uni062C.medi"
+      ],
+      [
+       "خون‌گرم",
+       "body",
+       "body.uni0646.isol.ctx44",
+       "ng.0619"
+      ]
+     ]
+    },
+    "40": {
+     "cases": 824,
+     "mark": 3,
+     "body": 6,
+     "flagged": 9,
+     "examples": [
+      [
+       "آتشفشان",
+       "body",
+       "body.uni0622.isol",
+       "body.BEH.init.ctx41"
+      ],
+      [
+       "ارزش‌گذاری",
+       "body",
+       "body.SIN.isol.ctx45",
+       "ng.0616"
+      ],
+      [
+       "الآن",
+       "body",
+       "body.ALEF.isol",
+       "body.uni0644uni0622.isol"
+      ],
+      [
+       "بجا",
+       "mark",
+       "mark.uni0628.init",
+       "mark.uni062C.medi"
+      ],
+      [
+       "خون‌گرم",
+       "body",
+       "body.uni0646.isol.ctx44",
+       "ng.0619"
+      ]
+     ]
+    },
+    "55": {
+     "cases": 824,
+     "mark": 3,
+     "body": 6,
+     "flagged": 9,
+     "examples": [
+      [
+       "آتشفشان",
+       "body",
+       "body.uni0622.isol",
+       "body.BEH.init.ctx41"
+      ],
+      [
+       "ارزش‌گذاری",
+       "body",
+       "body.SIN.isol.ctx45",
+       "ng.0616"
+      ],
+      [
+       "الآن",
+       "body",
+       "body.ALEF.isol",
+       "body.uni0644uni0622.isol"
+      ],
+      [
+       "بجا",
+       "mark",
+       "mark.uni0628.init",
+       "mark.uni062C.medi"
+      ],
+      [
+       "خون‌گرم",
+       "body",
+       "body.uni0646.isol.ctx44",
+       "ng.0619"
+      ]
+     ]
+    },
+    "80": {
+     "cases": 824,
+     "mark": 3,
+     "body": 6,
+     "flagged": 9,
+     "examples": [
+      [
+       "آتشفشان",
+       "body",
+       "body.uni0622.isol",
+       "body.BEH.init.ctx41"
+      ],
+      [
+       "ارزش‌گذاری",
+       "body",
+       "body.SIN.isol.ctx45",
+       "ng.0616"
+      ],
+      [
+       "الآن",
+       "body",
+       "body.ALEF.isol",
+       "body.uni0644uni0622.isol"
+      ],
+      [
+       "بجا",
+       "mark",
+       "mark.uni0628.init",
+       "mark.uni062C.medi"
+      ],
+      [
+       "خون‌گرم",
+       "body",
+       "body.uni0646.isol.ctx44",
+       "ng.0619"
+      ]
+     ]
+    }
+   },
+   "readings": {
+    "16": {
+     "cases": 488,
+     "mark": 4,
+     "body": 50,
+     "flagged": 51,
+     "examples": [
+      [
+       "این‌که",
+       "mark",
+       "mark.uni0646.fina",
+       "ng.uni06A9uni0647"
+      ],
+      [
+       "این‌که",
+       "body",
+       "ng.0328",
+       "ng.uni06A9uni0647"
+      ],
+      [
+       "فهمیدن",
+       "body",
+       "ng.0340",
+       "body.uni0646.isol"
+      ],
+      [
+       "آن‌که",
+       "mark",
+       "mark.uni0646",
+       "ng.uni06A9uni0647"
+      ],
+      [
+       "آن‌که",
+       "body",
+       "body.uni0646.isol",
+       "ng.uni06A9uni0647"
+      ]
+     ]
+    },
+    "20": {
+     "cases": 488,
+     "mark": 4,
+     "body": 56,
+     "flagged": 57,
+     "examples": [
+      [
+       "این‌که",
+       "mark",
+       "mark.uni0646.fina",
+       "ng.uni06A9uni0647"
+      ],
+      [
+       "این‌که",
+       "body",
+       "ng.0328",
+       "ng.uni06A9uni0647"
+      ],
+      [
+       "فهمیدن",
+       "body",
+       "ng.0340",
+       "body.uni0646.isol"
+      ],
+      [
+       "آن‌که",
+       "mark",
+       "mark.uni0646",
+       "ng.uni06A9uni0647"
+      ],
+      [
+       "آن‌که",
+       "body",
+       "body.uni0646.isol",
+       "ng.uni06A9uni0647"
+      ]
+     ]
+    },
+    "24": {
+     "cases": 488,
+     "mark": 6,
+     "body": 55,
+     "flagged": 57,
+     "examples": [
+      [
+       "این‌که",
+       "mark",
+       "mark.uni0646.fina",
+       "ng.uni06A9uni0647"
+      ],
+      [
+       "این‌که",
+       "body",
+       "ng.0328",
+       "ng.uni06A9uni0647"
+      ],
+      [
+       "فهمیدن",
+       "body",
+       "ng.0340",
+       "body.uni0646.isol"
+      ],
+      [
+       "آن‌که",
+       "mark",
+       "mark.uni0646",
+       "ng.uni06A9uni0647"
+      ],
+      [
+       "آن‌که",
+       "body",
+       "body.uni0646.isol",
+       "ng.uni06A9uni0647"
+      ]
+     ]
+    },
+    "32": {
+     "cases": 488,
+     "mark": 5,
+     "body": 61,
+     "flagged": 62,
+     "examples": [
+      [
+       "این‌که",
+       "mark",
+       "mark.uni0646.fina",
+       "ng.uni06A9uni0647"
+      ],
+      [
+       "این‌که",
+       "body",
+       "ng.0328",
+       "ng.uni06A9uni0647"
+      ],
+      [
+       "فهمیدن",
+       "body",
+       "ng.0340",
+       "body.uni0646.isol"
+      ],
+      [
+       "آن‌که",
+       "mark",
+       "mark.uni0646",
+       "ng.uni06A9uni0647"
+      ],
+      [
+       "آن‌که",
+       "body",
+       "body.uni0646.isol",
+       "ng.uni06A9uni0647"
+      ]
+     ]
+    },
+    "40": {
+     "cases": 488,
+     "mark": 6,
+     "body": 65,
+     "flagged": 66,
+     "examples": [
+      [
+       "این‌که",
+       "mark",
+       "mark.uni0646.fina",
+       "ng.uni06A9uni0647"
+      ],
+      [
+       "این‌که",
+       "body",
+       "ng.0328",
+       "ng.uni06A9uni0647"
+      ],
+      [
+       "فهمیدن",
+       "body",
+       "ng.0340",
+       "body.uni0646.isol"
+      ],
+      [
+       "آن‌که",
+       "mark",
+       "mark.uni0646",
+       "ng.uni06A9uni0647"
+      ],
+      [
+       "آن‌که",
+       "body",
+       "body.uni0646.isol",
+       "ng.uni06A9uni0647"
+      ]
+     ]
+    },
+    "55": {
+     "cases": 488,
+     "mark": 5,
+     "body": 68,
+     "flagged": 69,
+     "examples": [
+      [
+       "این‌که",
+       "mark",
+       "mark.uni0646.fina",
+       "ng.uni06A9uni0647"
+      ],
+      [
+       "این‌که",
+       "body",
+       "ng.0328",
+       "ng.uni06A9uni0647"
+      ],
+      [
+       "فهمیدن",
+       "body",
+       "ng.0340",
+       "body.uni0646.isol"
+      ],
+      [
+       "آن‌که",
+       "mark",
+       "mark.uni0646",
+       "ng.uni06A9uni0647"
+      ],
+      [
+       "آن‌که",
+       "body",
+       "body.uni0646.isol",
+       "ng.uni06A9uni0647"
+      ]
+     ]
+    },
+    "80": {
+     "cases": 488,
+     "mark": 5,
+     "body": 65,
+     "flagged": 66,
+     "examples": [
+      [
+       "این‌که",
+       "mark",
+       "mark.uni0646.fina",
+       "ng.uni06A9uni0647"
+      ],
+      [
+       "این‌که",
+       "body",
+       "ng.0328",
+       "ng.uni06A9uni0647"
+      ],
+      [
+       "فهمیدن",
+       "body",
+       "ng.0340",
+       "body.uni0646.isol"
+      ],
+      [
+       "آن‌که",
+       "mark",
+       "mark.uni0646",
+       "ng.uni06A9uni0647"
+      ],
+      [
+       "آن‌که",
+       "body",
+       "body.uni0646.isol",
+       "ng.uni06A9uni0647"
+      ]
+     ]
+    }
+   },
+   "harvest": {
+    "16": {
+     "cases": 1980,
+     "mark": 0,
+     "body": 111,
+     "flagged": 111,
+     "examples": [
+      [
+       "شرایط",
+       "body",
+       "body.ALEF.isol",
+       "body.BEH.init"
+      ],
+      [
+       "کپسول",
+       "body",
+       "body.WAW.fina",
+       "body.uni0644.isol"
+      ],
+      [
+       "خوش‌لباس",
+       "body",
+       "body.SIN.isol",
+       "ng.0514"
+      ],
+      [
+       "الآن",
+       "body",
+       "body.ALEF.isol",
+       "body.uni0644uni0622.isol"
+      ],
+      [
+       "فوق‌العاده",
+       "body",
+       "ng.0378",
+       "body.uni0642.isol"
+      ]
+     ]
+    },
+    "20": {
+     "cases": 1980,
+     "mark": 0,
+     "body": 109,
+     "flagged": 109,
+     "examples": [
+      [
+       "شرایط",
+       "body",
+       "body.ALEF.isol",
+       "body.BEH.init"
+      ],
+      [
+       "کپسول",
+       "body",
+       "body.WAW.fina",
+       "body.uni0644.isol"
+      ],
+      [
+       "خوش‌لباس",
+       "body",
+       "body.SIN.isol",
+       "ng.0514"
+      ],
+      [
+       "الآن",
+       "body",
+       "body.ALEF.isol",
+       "body.uni0644uni0622.isol"
+      ],
+      [
+       "فوق‌العاده",
+       "body",
+       "ng.0378",
+       "body.uni0642.isol"
+      ]
+     ]
+    },
+    "24": {
+     "cases": 1980,
+     "mark": 1,
+     "body": 127,
+     "flagged": 128,
+     "examples": [
+      [
+       "شرایط",
+       "body",
+       "body.ALEF.isol",
+       "body.BEH.init"
+      ],
+      [
+       "خوش‌لباس",
+       "body",
+       "body.SIN.isol",
+       "ng.0514"
+      ],
+      [
+       "الآن",
+       "body",
+       "body.ALEF.isol",
+       "body.uni0644uni0622.isol"
+      ],
+      [
+       "فوق‌العاده",
+       "body",
+       "ng.0378",
+       "body.uni0642.isol"
+      ],
+      [
+       "همین‌طور",
+       "body",
+       "ng.0501",
+       "body.RA.isol"
+      ]
+     ]
+    },
+    "32": {
+     "cases": 1980,
+     "mark": 0,
+     "body": 145,
+     "flagged": 145,
+     "examples": [
+      [
+       "شرایط",
+       "body",
+       "body.ALEF.isol",
+       "body.BEH.init"
+      ],
+      [
+       "ذوق",
+       "body",
+       "body.WAW.isol",
+       "body.uni0642.isol"
+      ],
+      [
+       "خوش‌لباس",
+       "body",
+       "body.SIN.isol",
+       "ng.0514"
+      ],
+      [
+       "ژرف‌نگری",
+       "body",
+       "body.uni0641.isol",
+       "ng.0102"
+      ],
+      [
+       "الآن",
+       "body",
+       "body.ALEF.isol",
+       "body.uni0644uni0622.isol"
+      ]
+     ]
+    },
+    "40": {
+     "cases": 1980,
+     "mark": 0,
+     "body": 158,
+     "flagged": 158,
+     "examples": [
+      [
+       "شرایط",
+       "body",
+       "body.ALEF.isol",
+       "body.BEH.init"
+      ],
+      [
+       "ذوق",
+       "body",
+       "body.WAW.isol",
+       "body.uni0642.isol"
+      ],
+      [
+       "خوش‌لباس",
+       "body",
+       "body.SIN.isol",
+       "ng.0514"
+      ],
+      [
+       "ژرف‌نگری",
+       "body",
+       "body.uni0641.isol",
+       "ng.0102"
+      ],
+      [
+       "خداحافظ",
+       "body",
+       "ng.0406",
+       "body.ALEF.isol"
+      ]
+     ]
+    },
+    "55": {
+     "cases": 1980,
+     "mark": 0,
+     "body": 165,
+     "flagged": 165,
+     "examples": [
+      [
+       "شرایط",
+       "body",
+       "body.ALEF.isol",
+       "body.BEH.init"
+      ],
+      [
+       "کپسول",
+       "body",
+       "body.WAW.fina",
+       "body.uni0644.isol"
+      ],
+      [
+       "خوش‌لباس",
+       "body",
+       "body.SIN.isol",
+       "ng.0514"
+      ],
+      [
+       "ژرف‌نگری",
+       "body",
+       "body.uni0641.isol",
+       "ng.0102"
+      ],
+      [
+       "خداحافظ",
+       "body",
+       "ng.0406",
+       "body.ALEF.isol"
+      ]
+     ]
+    },
+    "80": {
+     "cases": 1980,
+     "mark": 0,
+     "body": 167,
+     "flagged": 167,
+     "examples": [
+      [
+       "شرایط",
+       "body",
+       "body.ALEF.isol",
+       "body.BEH.init"
+      ],
+      [
+       "کپسول",
+       "body",
+       "body.WAW.fina",
+       "body.uni0644.isol"
+      ],
+      [
+       "ذوق",
+       "body",
+       "body.WAW.isol",
+       "body.uni0642.isol"
+      ],
+      [
+       "خوش‌لباس",
+       "body",
+       "body.SIN.isol",
+       "ng.0514"
+      ],
+      [
+       "ژرف‌نگری",
+       "body",
+       "body.uni0641.isol",
+       "ng.0102"
+      ]
+     ]
+    }
+   },
+   "holdout": {
+    "16": {
+     "cases": 220,
+     "mark": 9,
+     "body": 12,
+     "flagged": 19,
+     "examples": [
+      [
+       "آقا",
+       "mark",
+       "body.uni0622.isol",
+       "mark.uni0642.init"
+      ],
+      [
+       "گرگ",
+       "body",
+       "ng.0619",
+       "body.uni06AF.isol"
+      ],
+      [
+       "گیج",
+       "mark",
+       "mark.uni06CC.medi",
+       "body.JIM.fina.TOOTH"
+      ],
+      [
+       "آکادمی",
+       "body",
+       "body.uni0622.isol",
+       "ng.0589"
+      ],
+      [
+       "متأثر",
+       "mark",
+       "mark.uni0623.fina",
+       "mark.uni062B.init"
+      ]
+     ]
+    },
+    "20": {
+     "cases": 220,
+     "mark": 9,
+     "body": 17,
+     "flagged": 24,
+     "examples": [
+      [
+       "متأسفانه",
+       "body",
+       "ng.0222",
+       "ng.0464"
+      ],
+      [
+       "آقا",
+       "mark",
+       "body.uni0622.isol",
+       "mark.uni0642.init"
+      ],
+      [
+       "گرگ",
+       "body",
+       "ng.0619",
+       "body.uni06AF.isol"
+      ],
+      [
+       "گیج",
+       "mark",
+       "mark.uni06CC.medi",
+       "body.JIM.fina.TOOTH"
+      ],
+      [
+       "آکادمی",
+       "body",
+       "body.uni0622.isol",
+       "ng.0589"
+      ]
+     ]
+    },
+    "24": {
+     "cases": 220,
+     "mark": 9,
+     "body": 18,
+     "flagged": 25,
+     "examples": [
+      [
+       "متأسفانه",
+       "body",
+       "ng.0222",
+       "ng.0464"
+      ],
+      [
+       "آقا",
+       "mark",
+       "body.uni0622.isol",
+       "mark.uni0642.init"
+      ],
+      [
+       "گرگ",
+       "body",
+       "ng.0619",
+       "body.uni06AF.isol"
+      ],
+      [
+       "گیج",
+       "mark",
+       "mark.uni06CC.medi",
+       "body.JIM.fina.TOOTH"
+      ],
+      [
+       "آکادمی",
+       "body",
+       "body.uni0622.isol",
+       "ng.0589"
+      ]
+     ]
+    },
+    "32": {
+     "cases": 220,
+     "mark": 9,
+     "body": 18,
+     "flagged": 25,
+     "examples": [
+      [
+       "آقا",
+       "mark",
+       "body.uni0622.isol",
+       "mark.uni0642.init"
+      ],
+      [
+       "گرگ",
+       "body",
+       "ng.0619",
+       "body.uni06AF.isol"
+      ],
+      [
+       "گیج",
+       "mark",
+       "mark.uni06CC.medi",
+       "body.JIM.fina.TOOTH"
+      ],
+      [
+       "آکادمی",
+       "body",
+       "body.uni0622.isol",
+       "ng.0589"
+      ],
+      [
+       "آنلاین",
+       "body",
+       "body.uni0622.isol",
+       "body.BEH.init.ctx41"
+      ]
+     ]
+    },
+    "40": {
+     "cases": 220,
+     "mark": 9,
+     "body": 19,
+     "flagged": 26,
+     "examples": [
+      [
+       "آقا",
+       "mark",
+       "body.uni0622.isol",
+       "mark.uni0642.init"
+      ],
+      [
+       "گرگ",
+       "body",
+       "ng.0619",
+       "body.uni06AF.isol"
+      ],
+      [
+       "گیج",
+       "mark",
+       "mark.uni06CC.medi",
+       "body.JIM.fina.TOOTH"
+      ],
+      [
+       "آکادمی",
+       "body",
+       "body.uni0622.isol",
+       "ng.0589"
+      ],
+      [
+       "آنلاین",
+       "body",
+       "body.uni0622.isol",
+       "body.BEH.init.ctx41"
+      ]
+     ]
+    },
+    "55": {
+     "cases": 220,
+     "mark": 9,
+     "body": 19,
+     "flagged": 26,
+     "examples": [
+      [
+       "آقا",
+       "mark",
+       "body.uni0622.isol",
+       "mark.uni0642.init"
+      ],
+      [
+       "گرگ",
+       "body",
+       "ng.0619",
+       "body.uni06AF.isol"
+      ],
+      [
+       "گیج",
+       "mark",
+       "mark.uni06CC.medi",
+       "body.JIM.fina.TOOTH"
+      ],
+      [
+       "آکادمی",
+       "body",
+       "body.uni0622.isol",
+       "ng.0589"
+      ],
+      [
+       "آنلاین",
+       "body",
+       "body.uni0622.isol",
+       "body.BEH.init.ctx41"
+      ]
+     ]
+    },
+    "80": {
+     "cases": 220,
+     "mark": 10,
+     "body": 20,
+     "flagged": 28,
+     "examples": [
+      [
+       "آقا",
+       "mark",
+       "body.uni0622.isol",
+       "mark.uni0642.init"
+      ],
+      [
+       "گرگ",
+       "body",
+       "ng.0619",
+       "body.uni06AF.isol"
+      ],
+      [
+       "گیج",
+       "mark",
+       "mark.uni06CC.medi",
+       "body.JIM.fina.TOOTH"
+      ],
+      [
+       "آکادمی",
+       "body",
+       "body.uni0622.isol",
+       "ng.0589"
+      ],
+      [
+       "آنلاین",
+       "body",
+       "body.uni0622.isol",
+       "body.BEH.init.ctx41"
+      ]
+     ]
+    }
+   }
+  },
+  "after": {
+   "forms": {
+    "16": {
+     "cases": 148,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "20": {
+     "cases": 148,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "24": {
+     "cases": 148,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "32": {
+     "cases": 148,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "40": {
+     "cases": 148,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "55": {
+     "cases": 148,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "80": {
+     "cases": 148,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    }
+   },
+   "pairs": {
+    "16": {
+     "cases": 10952,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "20": {
+     "cases": 10952,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "24": {
+     "cases": 10952,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "32": {
+     "cases": 10952,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "40": {
+     "cases": 10952,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "55": {
+     "cases": 10952,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "80": {
+     "cases": 10952,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    }
+   },
+   "triples": {
+    "16": {
+     "cases": 50653,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "20": {
+     "cases": 50653,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "24": {
+     "cases": 50653,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "32": {
+     "cases": 50653,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "40": {
+     "cases": 50653,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "55": {
+     "cases": 50653,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "80": {
+     "cases": 50653,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    }
+   },
+   "split_triples": {
+    "16": {
+     "cases": 101306,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "20": {
+     "cases": 101306,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "24": {
+     "cases": 101306,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "32": {
+     "cases": 101306,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "40": {
+     "cases": 101306,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "55": {
+     "cases": 101306,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "80": {
+     "cases": 101306,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    }
+   },
+   "variants": {
+    "16": {
+     "cases": 10440,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "20": {
+     "cases": 10440,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "24": {
+     "cases": 10440,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "32": {
+     "cases": 10440,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "40": {
+     "cases": 10440,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "55": {
+     "cases": 10440,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "80": {
+     "cases": 10440,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    }
+   },
+   "extended": {
+    "16": {
+     "cases": 5878,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "20": {
+     "cases": 5878,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "24": {
+     "cases": 5878,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "32": {
+     "cases": 5878,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "40": {
+     "cases": 5878,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "55": {
+     "cases": 5878,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "80": {
+     "cases": 5878,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    }
+   },
+   "inventory": {
+    "16": {
+     "cases": 824,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "20": {
+     "cases": 824,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "24": {
+     "cases": 824,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "32": {
+     "cases": 824,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "40": {
+     "cases": 824,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "55": {
+     "cases": 824,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "80": {
+     "cases": 824,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    }
+   },
+   "readings": {
+    "16": {
+     "cases": 488,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "20": {
+     "cases": 488,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "24": {
+     "cases": 488,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "32": {
+     "cases": 488,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "40": {
+     "cases": 488,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "55": {
+     "cases": 488,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "80": {
+     "cases": 488,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    }
+   },
+   "harvest": {
+    "16": {
+     "cases": 1980,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "20": {
+     "cases": 1980,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "24": {
+     "cases": 1980,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "32": {
+     "cases": 1980,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "40": {
+     "cases": 1980,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "55": {
+     "cases": 1980,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "80": {
+     "cases": 1980,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    }
+   },
+   "holdout": {
+    "16": {
+     "cases": 220,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "20": {
+     "cases": 220,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "24": {
+     "cases": 220,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "32": {
+     "cases": 220,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "40": {
+     "cases": 220,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "55": {
+     "cases": 220,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    },
+    "80": {
+     "cases": 220,
+     "mark": 0,
+     "body": 0,
+     "flagged": 0,
+     "examples": []
+    }
+   }
+  }
+ },
+ "stress": {
+  "16": {
+   "cases": 25000,
+   "before": 6772,
+   "after": 1508,
+   "new_flags": 170,
+   "resolved": 5434,
+   "examples": [
+    "ءآظنئط",
+    "ءژگپکف",
+    "آئلذچع",
+    "آاضجتج",
+    "آسهیجع"
+   ]
+  },
+  "20": {
+   "cases": 25000,
+   "before": 7089,
+   "after": 1552,
+   "new_flags": 168,
+   "resolved": 5705,
+   "examples": [
+    "ءآظنئط",
+    "ءهنتأو",
+    "ءژگپکف",
+    "آسهیجع",
+    "آوصخکئ"
+   ]
+  },
+  "24": {
+   "cases": 25000,
+   "before": 7495,
+   "after": 1634,
+   "new_flags": 169,
+   "resolved": 6030,
+   "examples": [
+    "ءآظنئط",
+    "ءژگپکف",
+    "آوصخکئ",
+    "آپثفنن",
+    "أبثصدء"
+   ]
+  },
+  "32": {
+   "cases": 25000,
+   "before": 7703,
+   "after": 1668,
+   "new_flags": 180,
+   "resolved": 6215,
+   "examples": [
+    "ءآظنئط",
+    "ءژگپکف",
+    "آوصخکئ",
+    "آپثفنن",
+    "أبثصدء"
+   ]
+  },
+  "40": {
+   "cases": 25000,
+   "before": 7995,
+   "after": 1699,
+   "new_flags": 173,
+   "resolved": 6469,
+   "examples": [
+    "ءآظنئط",
+    "آئلذچع",
+    "آوصخکئ",
+    "آپثفنن",
+    "أبثلسأ"
+   ]
+  },
+  "55": {
+   "cases": 25000,
+   "before": 8113,
+   "after": 1748,
+   "new_flags": 172,
+   "resolved": 6537,
+   "examples": [
+    "ءآظنئط",
+    "آئلذچع",
+    "آپثفنن",
+    "أبثلسأ",
+    "أثفقند"
+   ]
+  },
+  "80": {
+   "cases": 25000,
+   "before": 8287,
+   "after": 1762,
+   "new_flags": 174,
+   "resolved": 6699,
+   "examples": [
+    "ءآظنئط",
+    "ءظتضحا",
+    "ءپثلسد",
+    "آئلذچع",
+    "آپثفنن"
+   ]
+  }
+ },
+ "bodies": 717,
+ "unreached": [],
+ "peaks": 100,
+ "peak_errors": [],
+ "layout": {
+  "strings": 175753,
+  "twins": 152620,
+  "errors": []
+ }
+}
